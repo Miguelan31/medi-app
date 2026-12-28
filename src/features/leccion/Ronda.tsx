@@ -5,9 +5,16 @@ import { guardarRespuesta, marcarTerminada } from '../../data/progreso.ts';
 import { TarjetaPregunta } from '../../ui/lectura/TarjetaPregunta.tsx';
 import { Resultado } from './Resultado.tsx';
 
+interface Props {
+  ficha: FichaPublicada;
+  leccion: Leccion;
+  /** Preguntas de la primera vuelta. */
+  iniciales: Pregunta[];
+}
+
 /** Una vuelta por las preguntas. Cada respuesta se guarda al valorarla. */
-export function Ronda({ ficha, leccion }: { ficha: FichaPublicada; leccion: Leccion }) {
-  const [preguntas, setPreguntas] = useState(leccion.preguntas);
+export function Ronda({ ficha, leccion, iniciales }: Props) {
+  const [preguntas, setPreguntas] = useState(iniciales);
   const [posicion, setPosicion] = useState(0);
   const [revelada, setRevelada] = useState(false);
   const [pendientes, setPendientes] = useState<Pregunta[]>([]);

@@ -9,5 +9,6 @@ export const enlaces = {
   buscar: '#/buscar',
   leccion: (id: string): string => `#/leccion/${id}`,
   preguntas: (id: string): string => `#/leccion/${id}/preguntas`,
+  pendientes: (id: string): string => `#/leccion/${id}/pendientes`,
   materia: (id: MateriaId, nivel?: NivelId): string => `#/temario/${id}${nivel ? `/${nivel}` : ''}`,
 };

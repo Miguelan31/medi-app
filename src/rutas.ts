@@ -5,7 +5,7 @@ import { buscarMateria, esNivel, type Materia, type NivelId } from './data/mater
 export type Ruta =
   | { seccion: 'hoy' | 'temario' | 'repasar' | 'progreso' | 'buscar' }
   | { seccion: 'materia'; materia: Materia; nivel: NivelId | undefined }
-  | { seccion: 'leccion' | 'preguntas'; leccion: FichaPublicada }
+  | { seccion: 'leccion' | 'preguntas' | 'pendientes'; leccion: FichaPublicada }
   | { seccion: 'perdida' };
 
 export function leerRuta(hash: string): Ruta {
@@ -18,7 +18,8 @@ export function leerRuta(hash: string): Ruta {
     }
   }
   const leccion = seccion === 'leccion' && sobra === undefined ? buscarLeccion(id) : undefined;
-  if (leccion && (!nivel || nivel === 'preguntas')) return { seccion: nivel ? 'preguntas' : 'leccion', leccion };
+  if (leccion && !nivel) return { seccion: 'leccion', leccion };
+  if (leccion && (nivel === 'preguntas' || nivel === 'pendientes')) return { seccion: nivel, leccion };
   const simple = (['hoy', 'temario', 'repasar', 'progreso', 'buscar'] as const).find((s) => s === seccion);
   return simple && !id ? { seccion: simple } : { seccion: 'perdida' };
 }

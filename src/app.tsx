@@ -32,7 +32,8 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
     case 'temario': return <Temario />;
     case 'materia': return <VistaMateria materia={ruta.materia} nivel={ruta.nivel} />;
     case 'leccion': return <Leccion ficha={ruta.leccion} />;
-    case 'preguntas': return <Preguntas ficha={ruta.leccion} />;
+    case 'preguntas': return <Preguntas key="todas" ficha={ruta.leccion} />;
+    case 'pendientes': return <Preguntas key="pendientes" ficha={ruta.leccion} soloPendientes />;
     case 'repasar': return <Repasar />;
     case 'progreso': return <Progreso />;
     case 'buscar': return <Buscar />;
@@ -45,7 +46,7 @@ function clave(ruta: Ruta): string {
   if (ruta.seccion === 'materia') return ruta.materia.id;
   return 'leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion;
 }
-const EN_TEMARIO = ['materia', 'leccion', 'preguntas'];
+const EN_TEMARIO = ['materia', 'leccion', 'preguntas', 'pendientes'];
 
 export function App() {
   const ruta = useRuta();
