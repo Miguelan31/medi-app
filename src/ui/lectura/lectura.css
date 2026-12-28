@@ -17,7 +17,7 @@
   .lectura-nombre, .lectura-leido { display: none; }
 }
 /* Fondo sólido, sin tarjeta: el texto va directo sobre la página. */
-.hoja { display: grid; gap: var(--e12); font-size: var(--t-lectura); line-height: 1.65; }
+.hoja { display: grid; gap: var(--e12); overflow-wrap: anywhere; font-size: var(--t-lectura); line-height: 1.65; }
 .hoja > * { width: 100%; max-width: var(--ancho-texto); margin-inline: auto; min-width: 0; }
 .hoja-encabezado { display: grid; gap: var(--e2); }
 .hoja-encabezado p { font-size: var(--t-etiqueta); }

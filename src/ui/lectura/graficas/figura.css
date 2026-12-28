@@ -59,7 +59,7 @@
   box-shadow: 0 0 0 2px var(--superficie); transform: translateX(calc(var(--en) * 1cqi)); transition: transform var(--normal) var(--curva);
 }
 .rango-eje { position: relative; height: 1.4rem; border-top: 1px solid var(--borde-control); font-size: var(--t-pie); color: var(--texto-2); }
-.rango-eje span { position: absolute; top: 4px; transform: translateX(-50%); }
+.rango-eje span { position: absolute; top: 4px; transform: translateX(-50%); white-space: nowrap; }
 .rango-unidad { margin-top: calc(-1 * var(--e4)); font-size: var(--t-pie); text-align: center; color: var(--texto-2); }
 
 .ejemplos { display: grid; grid-template-columns: repeat(auto-fit, minmax(3.7rem, 1fr)); gap: var(--e2); margin: 0; padding: 0; border: 0; }
@@ -71,3 +71,9 @@
 .ejemplos input:focus-visible + span { outline: 3px solid var(--texto); outline-offset: 3px; }
 .veredicto { display: inline-flex; align-items: center; gap: var(--e1); font-weight: var(--peso-fuerte); }
 .veredicto-dentro { color: var(--exito); }
+
+/* Con el texto muy ampliado, el nombre del momento ocupa su propia fila. */
+@media (max-width: 20em) {
+  .momentos { flex-wrap: wrap; padding-bottom: 0; }
+  .momento-nombre { position: static; width: 100%; padding-inline: 12px; transform: none; white-space: normal; }
+}
