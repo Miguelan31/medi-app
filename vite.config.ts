@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { indiceLecciones } from './scripts/indice-lecciones.ts';
+import { contenido } from './scripts/contenido-vite.ts';
 import { DESCRIPCION, NOMBRE_APP } from './src/config.ts';
 
 /** Debe ser igual al nombre del repositorio, porque así es la dirección en GitHub Pages. */
@@ -10,7 +10,8 @@ const COLOR_NAVEGACION = '#F7F8F9';
 export default defineConfig({
   base: BASE,
   plugins: [
-    indiceLecciones(process.env.CARPETA_CONTENIDO),
+    // VER_BORRADORES sirve para probar en local; la publicación no la usa.
+    contenido('content', process.env.VER_BORRADORES === '1'),
     {
       name: 'nombre-app',
       transformIndexHtml: (html) =>

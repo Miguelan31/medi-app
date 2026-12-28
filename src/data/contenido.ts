@@ -1,18 +1,42 @@
-import { lecciones } from 'virtual:indice-lecciones';
+import { temario } from 'virtual:temario';
+import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
+import type { Leccion } from './leccion.ts';
 import type { MateriaId, NivelId } from './materias.ts';
 
-/** Ficha de una lección verificada. El texto completo no viaja en el índice. */
-export interface FichaLeccion {
-  id: string;
-  titulo: string;
-  materia: MateriaId;
-  nivel: NivelId;
-  orden: number;
-  minutos: number;
-  preguntas: number;
-}
-
-export { lecciones };
+export type { FichaLeccion, FichaPublicada } from './ficha.ts';
+export { estaPublicada, temario };
 
 export const leccionesDe = (materia: MateriaId, nivel?: NivelId): FichaLeccion[] =>
-  lecciones.filter((l) => l.materia === materia && (!nivel || l.nivel === nivel));
+  temario.filter((l) => l.materia === materia && (!nivel || l.nivel === nivel));
+
+export const buscarLeccion = (id: string | undefined): FichaPublicada | undefined =>
+  temario.filter(estaPublicada).find((l) => l.id === id);
+
+const CACHE = 'lecciones';
+
+/**
+ * Descarga la lección al abrirla y la guarda para usarla sin internet.
+ * Si hay una versión nueva pero no hay conexión, sirve la última guardada.
+ */
+export async function cargarLeccion({ id, publicada }: FichaPublicada): Promise<Leccion> {
+  const url = new URL(import.meta.env.BASE_URL + publicada.archivo, location.origin).href;
+  const cache = 'caches' in globalThis ? await caches.open(CACHE).catch(() => undefined) : undefined;
+  const guardada = await cache?.match(url);
+  if (guardada) return guardada.json() as Promise<Leccion>;
+
+  const anteriores = (await cache?.keys())?.filter((r) => r.url.includes(`/lecciones/${id}.`)) ?? [];
+  try {
+    const respuesta = await fetch(url);
+    if (!respuesta.ok) throw new Error(`Respuesta ${respuesta.status}`);
+    const leccion = (await respuesta.clone().json()) as Leccion;
+    if (cache) {
+      await cache.put(url, respuesta).catch(() => undefined);
+      await Promise.all(anteriores.map((r) => cache.delete(r)));
+    }
+    return leccion;
+  } catch (error) {
+    const anterior = anteriores[0] && (await cache?.match(anteriores[0]));
+    if (anterior) return anterior.json() as Promise<Leccion>;
+    throw error;
+  }
+}

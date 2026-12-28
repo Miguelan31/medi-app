@@ -3,6 +3,19 @@
 Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con dos archivos. Las materias y niveles válidos están
 en [`src/data/materias.ts`](../src/data/materias.ts).
 
+## Temario
+
+`content/<materia>/temario.md` lista las lecciones previstas de cada nivel, en orden: `1. id | Título`. Es una
+**propuesta basada en programas universitarios comparables, no el programa oficial de la U.D.C.A**. Para cambiar
+títulos, orden o lecciones previstas solo se tocan esos archivos. Si la lección ya está escrita, su encabezado debe
+coincidir; el validador avisa. No cambies el `id` de una lección publicada: el progreso guardado depende de él.
+
+## Lección molde
+
+[Ciclo menstrual](../content/ginecologia-obstetricia/basico/ciclo-menstrual/leccion.md) es el modelo. Orden: qué vas a
+poder explicar, idea central, desarrollo, valores normales, errores frecuentes y resumen en 5 puntos. La app añade al
+final las fuentes y las preguntas. Entre 10 y 14 minutos, términos definidos la primera vez y párrafos cortos.
+
 ## leccion.md
 
 ```
@@ -24,13 +37,21 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 
 - `estado`: `borrador` o `verificado`. La app publicada solo muestra las verificadas.
 - `fuentes`: identificadores del [registro de fuentes](fuentes.md).
+- Se admite: `##` apartado, `###` subtítulo, párrafos, listas `-` y `1.`, tablas, `**negrita**` y gráficos.
+- Gráfico: `![Pie visible](archivo.svg)`, con el SVG en la misma carpeta. Debe ser propio, llevar `<title>` y `<desc>`,
+  usar las clases `g-*` de `src/ui/lectura/grafico.css` y leerse a 360 px.
 - `[^id]` enlaza la fuente. `{critico}` marca el párrafo o punto que contiene un dato crítico.
 
 ## preguntas.json
 
 ```json
-[{ "id": "unico", "pregunta": "…", "respuesta": "…", "fuentes": ["id-fuente-1"] }]
+[{
+  "id": "unico-en-la-leccion", "tipo": "comprension",
+  "pregunta": "…", "respuesta": "…", "explicacion": "…", "fuentes": ["id-fuente-1"]
+}]
 ```
+
+`tipo` es `comprension` o `aplicacion`. El molde usa 5 y 3. No cambies el `id` de una pregunta publicada.
 
 ## Reglas de verificación
 1. Cada afirmación importante enlaza su fuente.
@@ -39,11 +60,14 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
    sitios oficiales, revisiones de PubMed y libros universitarios abiertos.
 4. Si dos guías difieren, se muestran ambas con país y año.
 5. Si algo no se puede verificar, no se publica.
-6. Redacción propia; no se copian textos con derechos de autor.
+6. Se cita solo lo leído. Si un dato se vio en otra parte, se escribe "según X, recogido en Y" y se cita Y.
+7. Un dato que varía entre fuentes se da con su margen y sus fuentes, o se deja fuera.
+8. Redacción propia; no se copian textos con derechos de autor.
 
 ## Qué comprueba el validador
-`npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; citas sin
-registrar o fuentes sin citar; datos críticos sin respaldo suficiente; cifras o leyes sin marcar; o preguntas
+`npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; lugar distinto
+al del temario; gráficos ausentes; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
+cifras o leyes sin marcar, también en las respuestas; o preguntas
 incompletas. A los borradores solo les avisa, salvo que fallen la carpeta, el `id` o el `estado`.
 
 **Límite:** comprueba la forma, no la verdad. No sabe si una fuente dice lo que se le atribuye ni reconoce todos los

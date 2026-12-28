@@ -1,8 +1,8 @@
-.volver { justify-self: start; display: inline-flex; align-items: center; min-height: var(--tactil); font-weight: var(--peso-medio); text-underline-offset: 4px; }
 .album { display: grid; grid-template-columns: minmax(6rem, 8.5rem) minmax(0, 1fr); gap: var(--e6) var(--e4); align-items: center; }
 .album-lecciones { grid-column: 1 / -1; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-panel); }
 .album-panel { padding: var(--e6) var(--e4); }
-.album-panel:has(.lista) { padding: var(--e2); }
+.grupo h2 { padding-bottom: var(--e2); }
+.grupo .fila { padding-inline: 0; gap: var(--e3); }
 
 .pestanas { display: flex; flex-wrap: wrap; padding: 0 var(--e2); border-bottom: 1px solid var(--borde); }
 .pestanas button {

@@ -1,0 +1,77 @@
+import { useEffect, useRef, useState } from 'preact/hooks';
+import { guardarLectura, leerLectura } from '../../data/progreso.ts';
+
+const ESPERA_GUARDAR = 400;
+
+/** Sigue el apartado que se lee, mueve la barra, guarda el punto y lo recupera al volver. */
+export function usePuntoLectura(id: string, texto: { current: HTMLElement | null }, barra: { current: HTMLElement | null }) {
+  const [activo, setActivo] = useState<string>();
+  const terminada = useRef(false);
+
+  useEffect(() => {
+    const hoja = texto.current;
+    if (!hoja) return;
+    const apartados = [...hoja.querySelectorAll<HTMLElement>('[data-seccion]')];
+    let punto: { seccion: string; dentro: number } | undefined;
+    let cuadro = 0;
+    let espera: ReturnType<typeof setTimeout> | undefined;
+    let vivo = true;
+    // La línea de lectura está en el primer cuarto de la pantalla.
+    const linea = (): number => innerHeight / 4;
+
+    const medir = (): void => {
+      cuadro = 0;
+      const caja = hoja.getBoundingClientRect();
+      const parte = Math.min(1, Math.max(0, -caja.top / Math.max(1, caja.height - innerHeight)));
+      if (barra.current) barra.current.style.transform = `scaleX(${parte})`;
+      const actual = apartados.findLast((a) => a.getBoundingClientRect().top <= linea()) ?? apartados[0];
+      if (!actual?.dataset.seccion) return;
+      const { top, height } = actual.getBoundingClientRect();
+      punto = { seccion: actual.dataset.seccion, dentro: Math.min(1, Math.max(0, (linea() - top) / height)) };
+      setActivo(punto.seccion);
+    };
+    const guardar = (): void => {
+      clearTimeout(espera);
+      espera = undefined;
+      if (punto) void guardarLectura({ leccion: id, ...punto, terminada: terminada.current }).catch(() => undefined);
+    };
+    const alMover = (): void => {
+      cuadro ||= requestAnimationFrame(medir);
+      clearTimeout(espera);
+      espera = setTimeout(guardar, ESPERA_GUARDAR);
+    };
+    const alOcultar = (): void => {
+      if (espera !== undefined) guardar();
+    };
+
+    const empezar = async (): Promise<void> => {
+      const [previa] = await Promise.all([leerLectura(id).catch(() => undefined), document.fonts.ready]);
+      if (!vivo) return;
+      terminada.current = previa?.terminada ?? false;
+      const destino = apartados.find((a) => a.dataset.seccion === previa?.seccion);
+      // Una lección terminada se abre desde el principio.
+      if (previa && destino && !previa.terminada && scrollY === 0) {
+        const { top, height } = destino.getBoundingClientRect();
+        scrollTo(0, top + scrollY + height * previa.dentro - linea());
+      }
+      medir();
+      addEventListener('scroll', alMover, { passive: true });
+      addEventListener('pagehide', alOcultar);
+    };
+    void empezar();
+    return () => {
+      vivo = false;
+      alOcultar();
+      cancelAnimationFrame(cuadro);
+      removeEventListener('scroll', alMover);
+      removeEventListener('pagehide', alOcultar);
+    };
+  }, [id]);
+
+  const ir = (seccion: string): void => {
+    const titulo = texto.current?.querySelector<HTMLElement>(`[data-seccion="${seccion}"] h2`);
+    titulo?.scrollIntoView();
+    titulo?.focus({ preventScroll: true });
+  };
+  return { activo, ir };
+}

@@ -1,0 +1,56 @@
+import type { ComponentChildren } from 'preact';
+import { useRef, useState } from 'preact/hooks';
+import type { FichaPublicada } from '../../data/contenido.ts';
+import type { Leccion } from '../../data/leccion.ts';
+import { Boton } from '../../ui/Boton.tsx';
+import { Dialogo } from '../../ui/Dialogo.tsx';
+import { enlaces } from '../../ui/enlaces.ts';
+import { Bloques } from '../../ui/lectura/Bloques.tsx';
+import { Indice } from '../../ui/lectura/Indice.tsx';
+import { ListaFuentes } from '../../ui/lectura/ListaFuentes.tsx';
+import { Apartado, PlantillaLectura } from '../../ui/lectura/PlantillaLectura.tsx';
+import { usePuntoLectura } from './usePuntoLectura.ts';
+
+interface Props {
+  ficha: FichaPublicada;
+  leccion: Leccion;
+  volver: ComponentChildren;
+  encabezado: ComponentChildren;
+}
+
+const FINALES = [
+  { id: 'fuentes', titulo: 'Fuentes' },
+  { id: 'preguntas', titulo: 'Comprueba lo que recuerdas' },
+];
+
+export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
+  const texto = useRef<HTMLElement>(null);
+  const barra = useRef<HTMLDivElement>(null);
+  const [cita, setCita] = useState<string[]>();
+  const { activo, ir } = usePuntoLectura(ficha.id, texto, barra);
+  const { secciones, fuentes, preguntas } = leccion;
+  return (
+    <>
+      <PlantillaLectura materia={ficha.materia} volver={volver} encabezado={encabezado} texto={texto} barra={barra}
+        indice={<Indice apartados={[...secciones, ...FINALES]} activo={activo} alElegir={ir} />}>
+        {secciones.map((s) => (
+          <Apartado key={s.id} id={s.id} titulo={s.titulo}>
+            <Bloques bloques={s.bloques} fuentes={fuentes} alCitar={setCita} />
+          </Apartado>
+        ))}
+        <Apartado id="fuentes" titulo="Fuentes"><ListaFuentes fuentes={fuentes} /></Apartado>
+        <Apartado id="preguntas" titulo="Comprueba lo que recuerdas">
+          <p>Son {preguntas.length} preguntas para responder de memoria. Lo que recuerdes se estampa en la portada.</p>
+          <div><Boton href={enlaces.preguntas(ficha.id)}>Responder las preguntas</Boton></div>
+        </Apartado>
+      </PlantillaLectura>
+      {cita && (
+        <Dialogo titulo={cita.length > 1 ? 'Fuentes de este dato' : 'Fuente de este dato'} variante="hoja"
+          onCerrar={() => setCita(undefined)}>
+          <ListaFuentes fuentes={fuentes} ids={cita} />
+          <Boton variante="secundario" onClick={() => setCita(undefined)}>Seguir leyendo</Boton>
+        </Dialogo>
+      )}
+    </>
+  );
+}

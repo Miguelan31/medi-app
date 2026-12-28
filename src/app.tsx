@@ -2,6 +2,8 @@ import { useEffect, useRef } from 'preact/hooks';
 import { NOMBRE_APP } from './config.ts';
 import { Buscar } from './features/buscar/Buscar.tsx';
 import { Hoy } from './features/hoy/Hoy.tsx';
+import { Leccion } from './features/leccion/Leccion.tsx';
+import { Preguntas } from './features/leccion/Preguntas.tsx';
 import { Progreso } from './features/progreso/Progreso.tsx';
 import { Repasar } from './features/repasar/Repasar.tsx';
 import { Temario } from './features/temario/Temario.tsx';
@@ -29,6 +31,9 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
     case 'hoy': return <Hoy />;
     case 'temario': return <Temario />;
     case 'materia': return <VistaMateria materia={ruta.materia} nivel={ruta.nivel} />;
+    case 'leccion': return <Leccion ficha={ruta.leccion} />;
+    case 'preguntas': return <Preguntas key="todas" ficha={ruta.leccion} />;
+    case 'pendientes': return <Preguntas key="pendientes" ficha={ruta.leccion} soloPendientes />;
     case 'repasar': return <Repasar />;
     case 'progreso': return <Progreso />;
     case 'buscar': return <Buscar />;
@@ -36,11 +41,18 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
   }
 }
 
+/** Identifica la pantalla: cambiar de nivel dentro de una materia no cuenta como pantalla nueva. */
+function clave(ruta: Ruta): string {
+  if (ruta.seccion === 'materia') return ruta.materia.id;
+  return 'leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion;
+}
+const EN_TEMARIO = ['materia', 'leccion', 'preguntas', 'pendientes'];
+
 export function App() {
   const ruta = useRuta();
   const principal = useRef<HTMLElement>(null);
   const primera = useRef(true);
-  const pantalla = ruta.seccion === 'materia' ? ruta.materia.id : ruta.seccion;
+  const pantalla = clave(ruta);
 
   // Al cambiar de pantalla, el lector de pantalla y el teclado empiezan en su título.
   useEffect(() => {
@@ -56,7 +68,7 @@ export function App() {
   return (
     <div class="marco">
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
-      <Navegacion actual={ruta.seccion === 'materia' ? 'temario' : ruta.seccion} />
+      <Navegacion actual={EN_TEMARIO.includes(ruta.seccion) ? 'temario' : ruta.seccion} />
       <main ref={principal} tabIndex={-1}><div key={pantalla} class="pagina entra"><Pantalla ruta={ruta} /></div></main>
       <AvisoActualizacion />
     </div>

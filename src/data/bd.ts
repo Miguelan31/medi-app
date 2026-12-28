@@ -1,4 +1,4 @@
-import { MIGRACIONES, VERSION, type Ajuste, type Recuerdo } from './esquema.ts';
+import { MIGRACIONES, VERSION, type Ajuste, type Lectura, type Recuerdo } from './esquema.ts';
 
 /** Única puerta a IndexedDB: ningún otro archivo debe usarla directamente. */
 const NOMBRE_BD = 'medi-app';
@@ -6,10 +6,13 @@ const NOMBRE_BD = 'medi-app';
 interface Almacenes {
   recuerdos: Recuerdo;
   ajustes: Ajuste;
+  lecturas: Lectura;
 }
+const ALMACENES = ['recuerdos', 'ajustes', 'lecturas'] as const;
 export interface Datos {
   recuerdos: Recuerdo[];
   ajustes: Ajuste[];
+  lecturas: Lectura[];
 }
 
 let conexion: Promise<IDBDatabase> | undefined;
@@ -51,10 +54,9 @@ const terminar = (tx: IDBTransaction): Promise<void> =>
     tx.onabort = () => rechazar(tx.error);
   });
 
-export async function leerAjuste(clave: string): Promise<string | undefined> {
-  const tx = (await abrir()).transaction('ajustes');
-  const fila = await resultado<Ajuste | undefined>(tx.objectStore('ajustes').get(clave));
-  return fila?.valor;
+export async function leer<A extends keyof Almacenes>(almacen: A, clave: string): Promise<Almacenes[A] | undefined> {
+  const tx = (await abrir()).transaction(almacen);
+  return resultado<Almacenes[A] | undefined>(tx.objectStore(almacen).get(clave));
 }
 
 export async function guardar<A extends keyof Almacenes>(almacen: A, fila: Almacenes[A]): Promise<void> {
@@ -64,18 +66,19 @@ export async function guardar<A extends keyof Almacenes>(almacen: A, fila: Almac
 }
 
 export async function leerTodo(): Promise<Datos> {
-  const tx = (await abrir()).transaction(['recuerdos', 'ajustes']);
-  const [recuerdos, ajustes] = await Promise.all([
+  const tx = (await abrir()).transaction(ALMACENES);
+  const [recuerdos, ajustes, lecturas] = await Promise.all([
     resultado<Recuerdo[]>(tx.objectStore('recuerdos').getAll()),
     resultado<Ajuste[]>(tx.objectStore('ajustes').getAll()),
+    resultado<Lectura[]>(tx.objectStore('lecturas').getAll()),
   ]);
-  return { recuerdos, ajustes };
+  return { recuerdos, ajustes, lecturas };
 }
 
 /** Reemplaza todo en una sola transacción: si algo falla, queda lo anterior. */
 export async function reemplazarTodo(datos: Datos): Promise<void> {
-  const tx = (await abrir()).transaction(['recuerdos', 'ajustes'], 'readwrite');
-  for (const almacen of ['recuerdos', 'ajustes'] as const) {
+  const tx = (await abrir()).transaction(ALMACENES, 'readwrite');
+  for (const almacen of ALMACENES) {
     tx.objectStore(almacen).clear();
     for (const fila of datos[almacen]) tx.objectStore(almacen).put(fila);
   }

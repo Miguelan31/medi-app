@@ -2,11 +2,23 @@ import type { MateriaId } from './materias.ts';
 
 /** Una pregunta que ya se practicó al menos una vez. */
 export interface Recuerdo {
+  /** `leccion/pregunta`, ver `idRecuerdo`. */
   id: string;
   leccion: string;
   materia: MateriaId;
   recordada: boolean;
   /** Fecha ISO del último repaso. */
+  fecha: string;
+}
+
+/** Punto de lectura de una lección empezada. */
+export interface Lectura {
+  leccion: string;
+  /** Apartado que se estaba leyendo y qué parte de él ya había pasado, de 0 a 1. */
+  seccion: string;
+  dentro: number;
+  /** Se respondieron todas sus preguntas al menos una vez. */
+  terminada: boolean;
   fecha: string;
 }
 
@@ -23,6 +35,9 @@ export const MIGRACIONES: ReadonlyArray<(bd: IDBDatabase, tx: IDBTransaction) =>
   (bd) => {
     bd.createObjectStore('recuerdos', { keyPath: 'id' }).createIndex('materia', 'materia');
     bd.createObjectStore('ajustes', { keyPath: 'clave' });
+  },
+  (bd) => {
+    bd.createObjectStore('lecturas', { keyPath: 'leccion' });
   },
 ];
 

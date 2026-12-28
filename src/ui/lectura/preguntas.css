@@ -1,0 +1,16 @@
+.preguntas { max-width: 42rem; }
+.tarjeta { display: grid; gap: var(--e4); justify-items: start; padding: var(--e6) var(--e4); line-height: 1.6; }
+.tarjeta h2 { line-height: 1.3; letter-spacing: -0.015em; text-wrap: pretty; }
+.tarjeta h2:focus, .tarjeta h3:focus { outline: none; }
+.tarjeta h3 { margin: 0; font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); color: var(--texto-2); }
+.tarjeta-respuesta { display: grid; gap: var(--e3); width: 100%; padding-top: var(--e4); border-top: 1px solid var(--borde); font-size: var(--t-lectura); }
+.tarjeta-clave { font-weight: var(--peso-medio); }
+.tarjeta-fuentes summary { display: inline-flex; align-items: center; min-height: var(--tactil); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.tarjeta-valorar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr)); gap: var(--e3); }
+.tarjeta-error { color: var(--error); font-weight: var(--peso-medio); }
+.resumen-inicio { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e4); }
+.resumen-portada { width: 7rem; }
+.resumen-pendientes { width: 100%; }
+.resumen-pendientes .lista { margin-top: var(--e2); }
+.resumen-pendientes li { padding-block: var(--e3); }
+@media (min-width: 45em) { .tarjeta { padding: var(--e8); } }

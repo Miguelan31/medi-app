@@ -1,0 +1,93 @@
+[
+  {
+    "id": "contar-ciclo",
+    "tipo": "comprension",
+    "pregunta": "¿Qué día es el día 1 del ciclo y cómo se mide cuánto dura?",
+    "respuesta": "Es el primer día de sangrado menstrual. La duración se mide desde ese día hasta el primer día de la menstruación siguiente.",
+    "explicacion": "Se cuenta de comienzo a comienzo. Contar desde el final del sangrado haría que el ciclo pareciera más corto.",
+    "fuentes": [
+      "jain-2023-figo",
+      "endotext-ciclo"
+    ]
+  },
+  {
+    "id": "fases-paralelas",
+    "tipo": "comprension",
+    "pregunta": "¿Qué fases del endometrio coinciden con la fase folicular del ovario y cuál con la fase lútea?",
+    "respuesta": "Con la folicular coinciden la menstrual y la proliferativa. Con la lútea coincide la secretora.",
+    "explicacion": "El estradiol de los folículos reconstruye el endometrio; la progesterona del cuerpo lúteo lo transforma después de ovular.",
+    "fuentes": [
+      "statpearls-ciclo",
+      "msd-endocrino"
+    ]
+  },
+  {
+    "id": "freno-acelerador",
+    "tipo": "comprension",
+    "pregunta": "¿Cómo pasa el estradiol de frenar la LH a dispararla?",
+    "respuesta": "Cuando el folículo dominante mantiene el estradiol alto durante unos 2 días, la retroalimentación negativa se vuelve positiva y se produce la descarga de LH.",
+    "explicacion": "No basta con un aumento breve: importan el nivel y el tiempo que se mantiene.",
+    "fuentes": [
+      "endotext-ciclo",
+      "statpearls-ovulacion"
+    ]
+  },
+  {
+    "id": "causa-menstruacion",
+    "tipo": "comprension",
+    "pregunta": "Si no hay embarazo, ¿qué cambio hormonal desencadena la menstruación y de dónde viene?",
+    "respuesta": "La caída de la progesterona, porque el cuerpo lúteo involuciona.",
+    "explicacion": "El estradiol también cae. Sin ese apoyo, los vasos espirales se contraen y la capa superficial del endometrio se desprende.",
+    "fuentes": [
+      "jain-2023-figo",
+      "endotext-ciclo"
+    ]
+  },
+  {
+    "id": "parametros-figo",
+    "tipo": "comprension",
+    "pregunta": "Según FIGO, ¿cada cuánto es normal que llegue un ciclo y cuánto puede durar el sangrado?",
+    "respuesta": "Un ciclo cada 24 a 38 días y un sangrado de hasta 8 días.",
+    "explicacion": "Otros textos usan de 21 a 35 días. Al dar un rango, conviene decir de dónde sale.",
+    "fuentes": [
+      "jain-2023-figo",
+      "msd-parametros",
+      "endotext-ciclo",
+      "bull-2019"
+    ]
+  },
+  {
+    "id": "caso-regularidad",
+    "tipo": "aplicacion",
+    "pregunta": "Una persona de 30 años tuvo ciclos de 25, 28 y 35 días en los últimos meses. ¿Son normales en frecuencia y en regularidad según FIGO?",
+    "respuesta": "En frecuencia, sí: todos están entre 24 y 38 días. En regularidad, no: la diferencia entre el más corto y el más largo es de 10 días.",
+    "explicacion": "De 26 a 41 años se acepta una diferencia de hasta 7 días. Cada parámetro se valora por separado.",
+    "fuentes": [
+      "jain-2023-figo",
+      "statpearls-ciclo"
+    ]
+  },
+  {
+    "id": "caso-ciclo-largo",
+    "tipo": "aplicacion",
+    "pregunta": "Alguien con ciclos regulares de 34 días cree que ovula el día 14. ¿Qué le explicarías?",
+    "respuesta": "Que probablemente ovula más tarde, hacia el día 20, y que ese cálculo es solo una estimación.",
+    "explicacion": "La ovulación suele ocurrir unas 2 semanas antes de la menstruación siguiente, y los ciclos largos suelen tener una fase folicular más larga. Como ambas fases varían, contar días no permite asegurar la fecha.",
+    "fuentes": [
+      "statpearls-ciclo",
+      "bull-2019"
+    ]
+  },
+  {
+    "id": "caso-prueba-lh",
+    "tipo": "aplicacion",
+    "pregunta": "Una prueba de orina detecta hoy el ascenso de LH. ¿Confirma que ya hubo ovulación?",
+    "respuesta": "No. Indica que la ovulación probablemente está cerca, alrededor de 36 horas después de que la LH empieza a subir.",
+    "explicacion": "La LH sube antes de la ovulación. Desde el pico, su punto más alto, quedan solo unas 10 a 12 horas, pero una prueba aislada no dice en qué momento del ascenso está la persona.",
+    "fuentes": [
+      "endotext-ciclo",
+      "statpearls-ovulacion",
+      "bull-2019"
+    ]
+  }
+]

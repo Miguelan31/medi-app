@@ -1,2 +1,2 @@
 .estado-vacio { display: grid; gap: var(--e2); justify-items: start; max-width: var(--ancho-lectura); }
-.estado-vacio .boton { margin-top: var(--e4); }
+.estado-vacio > .boton { margin-top: var(--e4); }
