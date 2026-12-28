@@ -42,10 +42,10 @@ La FSH sube un poco al final del ciclo anterior y permite que crezca un grupo de
 
 ### Ovulación
 
-Es la rotura del folículo dominante y la salida del ovocito, que suele ser captado por la trompa uterina [^statpearls-ovulacion]. La desencadena un ascenso brusco de LH, llamado **pico preovulatorio** o descarga de LH. Conviene separar dos momentos:
+Es la rotura del folículo dominante y la salida del ovocito, que suele ser captado por la trompa uterina [^statpearls-ovulacion]. La desencadena un ascenso brusco de LH, llamado **descarga de LH**. Su punto más alto es el **pico**. Conviene separar dos momentos:
 
 - **Desde que la LH empieza a subir** pasan alrededor de 36 horas hasta la ovulación. Las fuentes dan márgenes distintos: 34 a 36 horas, 36 a 44 horas o 28 a 48 horas [^endotext-ciclo][^statpearls-ciclo][^bull-2019]. {critico}
-- **Desde que la LH llega a su punto más alto** pasan solo unas 10 a 12 horas [^endotext-ciclo][^bull-2019]. {critico}
+- **Desde el pico de LH** pasan solo unas 10 a 12 horas [^endotext-ciclo][^bull-2019]. {critico}
 
 ### Fase lútea
 
@@ -98,6 +98,8 @@ La **Federación Internacional de Ginecología y Obstetricia** (FIGO) describe e
 
 En la adolescencia y cerca de la menopausia, las normas de regularidad no están bien definidas, porque es frecuente que la ovulación falle [^jain-2023-figo][^endotext-ciclo].
 
+El sangrado entre menstruaciones regulares se considera anormal [^jain-2023-figo]. La ausencia de menstruación sin una causa médica que la provoque, como un tratamiento, se llama **amenorrea** [^jain-2023-figo].
+
 ### Dos rangos que vas a encontrar
 
 - **24 a 38 días:** es el rango de FIGO, recogido en las fuentes de la tabla. Es el que usa esta app [^jain-2023-figo][^msd-parametros]. {critico}
@@ -113,7 +115,7 @@ Con el volumen pasa algo parecido. En investigación se usa un límite de 80 mL 
 
 **"Se ovula el día 14."** Es una aproximación para un ciclo de 28 días [^statpearls-ciclo][^statpearls-ovulacion]. En un estudio de más de 600 000 ciclos, la fase folicular duró en promedio 16,9 días y varió mucho entre ciclos [^bull-2019][^henry-2024]. {critico}
 
-**"La fase lútea dura siempre 14 días."** Varios textos la describen como casi constante, con 14 días [^endotext-ciclo][^msd-endocrino]. Los estudios muestran otra cosa: cambia menos que la folicular, pero cambia. Sus promedios van de unos 11 a 14 días y sus márgenes llegan de 7 a 17 [^bull-2019][^henry-2024]. También puede variar de un ciclo a otro en la misma persona [^henry-2024]. {critico}
+**"La fase lútea dura siempre 14 días."** Varios textos la describen como casi constante, con 14 días [^endotext-ciclo][^msd-endocrino]. Los estudios muestran otra cosa: cambia menos que la folicular, pero cambia. En ese estudio de más de 600 000 ciclos, el promedio fue de 12,4 días y el 95 % de los ciclos estuvo entre 7 y 17; otra muestra, citada en su introducción, encontró de 7 a 19 días en ciclos de 28 [^bull-2019]. También puede variar de un ciclo a otro en la misma persona [^henry-2024]. {critico}
 
 **"Si hay sangrado, hubo ovulación."** No siempre. Un ciclo puede ser **anovulatorio**, es decir, sin ovulación. Sin cuerpo lúteo falta progesterona, y el endometrio puede desprenderse de forma irregular. Es común poco después de la primera menstruación y cerca de la menopausia [^statpearls-ciclo][^endotext-ciclo].
 

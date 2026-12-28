@@ -83,7 +83,7 @@
     "tipo": "aplicacion",
     "pregunta": "Una prueba de orina detecta hoy el ascenso de LH. ¿Confirma que ya hubo ovulación?",
     "respuesta": "No. Indica que la ovulación probablemente está cerca, alrededor de 36 horas después de que la LH empieza a subir.",
-    "explicacion": "La LH sube antes de la ovulación. Desde su punto más alto quedan solo unas 10 a 12 horas, pero una prueba aislada no dice en qué momento del ascenso está la persona.",
+    "explicacion": "La LH sube antes de la ovulación. Desde el pico, su punto más alto, quedan solo unas 10 a 12 horas, pero una prueba aislada no dice en qué momento del ascenso está la persona.",
     "fuentes": [
       "endotext-ciclo",
       "statpearls-ovulacion",
