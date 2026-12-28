@@ -5,11 +5,11 @@ import type { Recuerdo } from './esquema.ts';
 import type { FichaLeccion } from './ficha.ts';
 
 const ficha = (id: string, preguntas?: string[]): FichaLeccion => ({
-  id, titulo: id, materia: 'etica-medica', nivel: 'basico', orden: 1,
+  id, titulo: id, nivel: 'basico', orden: 1,
   ...(preguntas && { publicada: { minutos: 5, preguntas, archivo: '', borrador: false } }),
 });
 const recuerdo = (leccion: string, pregunta: string, recordada = true): Recuerdo => ({
-  id: idRecuerdo(leccion, pregunta), leccion, materia: 'etica-medica', recordada, fecha: '2026-01-01',
+  id: idRecuerdo(leccion, pregunta), leccion, materia: 'ginecologia-obstetricia', recordada, fecha: '2026-01-01',
 });
 const lectura = (leccion: string, terminada: boolean) => ({ leccion, seccion: 's', dentro: 0, terminada, fecha: '2026-01-01' });
 const temario = [ficha('a', ['1', '2']), ficha('b'), ficha('c', [])];

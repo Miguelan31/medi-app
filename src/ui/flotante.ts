@@ -83,7 +83,7 @@ export function useTeclado(): boolean {
   return abierto;
 }
 
-/** Tinte del degradado: una materia, `progreso` o `solido`. Al salir vuelve al neutro. */
+/** Tinte del degradado: `materia`, `progreso` o `solido`. Al salir vuelve al neutro. */
 export function useTinte(tinte: string | undefined): void {
   useLayoutEffect(() => {
     const { dataset } = document.documentElement;

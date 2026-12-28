@@ -23,13 +23,13 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | --- | --- |
 | Nombre de la app o aviso médico | `src/config.ts` |
 | Color, tamaño, espacio, tiempo | `src/styles/tokens.css` |
-| Materias o niveles | `src/data/materias.ts` (y su color en tokens, su dibujo en `src/ui/dibujos.ts`) |
-| Títulos, orden o lecciones previstas | `content/<materia>/temario.md` |
-| Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/<materia>/<nivel>/<leccion>/` |
+| Niveles | `src/data/materias.ts` (y su tono en tokens) |
+| Títulos, orden o lecciones previstas | `content/ginecologia-obstetricia/temario.md` |
+| Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/ginecologia-obstetricia/<nivel>/<leccion>/` |
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
 | Punto de lectura, ronda de preguntas | `src/features/leccion/` |
 | Portada o dorado | `src/ui/Portada.tsx`, `src/ui/portada.css`, `src/ui/Dibujo.tsx` |
-| Trazos de un dibujo o su versión pequeña | `src/ui/dibujos.ts` |
+| Trazos del dibujo o su versión pequeña | `src/ui/dibujos.ts` |
 | Cómo funciona una gráfica interactiva | `src/ui/lectura/graficas/` y `src/data/grafica.ts` |
 | Menú flotante o una sección nueva | `src/ui/Navegacion.tsx` |
 | Cuándo se esconde el menú, espacio inferior, tinte del fondo | `src/ui/flotante.ts` |

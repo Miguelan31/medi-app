@@ -3,8 +3,8 @@ import { idRecuerdo } from './avance.ts';
 import { guardar, leer, leerTodo, type Datos } from './bd.ts';
 import { temario, type FichaPublicada } from './contenido.ts';
 import type { Lectura } from './esquema.ts';
-import { CLAVE_MATERIA, claveNivel, resumirEstudio, type Estudio } from './estudio.ts';
-import type { MateriaId, NivelId } from './materias.ts';
+import { CLAVE_NIVEL, resumirEstudio, type Estudio } from './estudio.ts';
+import { MATERIA, type NivelId } from './materias.ts';
 
 export type { Estudio } from './estudio.ts';
 
@@ -23,10 +23,7 @@ export function useEstudio(): Estudio | undefined {
   return estudio;
 }
 
-export async function recordarNivel(materia: MateriaId, nivel: NivelId): Promise<void> {
-  await guardar('ajustes', { clave: CLAVE_MATERIA, valor: materia });
-  await guardar('ajustes', { clave: claveNivel(materia), valor: nivel });
-}
+export const recordarNivel = (nivel: NivelId): Promise<void> => guardar('ajustes', { clave: CLAVE_NIVEL, valor: nivel });
 
 export const leerLectura = (leccion: string): Promise<Lectura | undefined> => leer('lecturas', leccion);
 
@@ -37,9 +34,9 @@ export const guardarLectura = (lectura: Omit<Lectura, 'fecha'>): Promise<void> =
  * Guarda una respuesta de memoria. Devuelve `true` solo si con ella se completa la lección por primera vez.
  */
 export async function guardarRespuesta(ficha: FichaPublicada, pregunta: string, recordada: boolean): Promise<boolean> {
-  const { id: leccion, materia, publicada } = ficha;
+  const { id: leccion, publicada } = ficha;
   await guardar('recuerdos', {
-    id: idRecuerdo(leccion, pregunta), leccion, materia, recordada, fecha: new Date().toISOString(),
+    id: idRecuerdo(leccion, pregunta), leccion, materia: MATERIA.id, recordada, fecha: new Date().toISOString(),
   });
   const previa = await leerLectura(leccion);
   if (previa?.terminada) return false;

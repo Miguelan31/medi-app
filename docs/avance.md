@@ -13,7 +13,7 @@
 - Pull request B: sección Práctica ([fase 3](fase-3.md)).
 
 ## Hecho en la fase 2
-- Temario de las cuatro materias (179 lecciones previstas) y avance por nivel y por materia.
+- Temario de Ginecología (68 lecciones previstas) y avance por nivel.
 - Lección piloto "Ciclo menstrual", con 8 preguntas.
 - Pantalla de lectura, citas, punto de lectura, preguntas de memoria y repetición desde Repasar.
 
@@ -27,6 +27,6 @@
 1. [Fase 3](fase-3.md), pull request B: sección Práctica.
 2. Repetición espaciada con ts-fsrs en Repasar.
 3. Racha que perdona días.
-4. Contenido de las cuatro materias.
+4. Contenido de los tres niveles.
 
 Más adelante: modo oscuro.

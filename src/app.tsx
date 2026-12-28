@@ -7,7 +7,6 @@ import { Preguntas } from './features/leccion/Preguntas.tsx';
 import { Progreso } from './features/progreso/Progreso.tsx';
 import { Repasar } from './features/repasar/Repasar.tsx';
 import { Temario } from './features/temario/Temario.tsx';
-import { VistaMateria } from './features/temario/VistaMateria.tsx';
 import { useRuta, type Ruta } from './rutas.ts';
 import { AvisoActualizacion } from './ui/AvisoActualizacion.tsx';
 import { Boton } from './ui/Boton.tsx';
@@ -29,8 +28,7 @@ const Perdida = () => (
 function Pantalla({ ruta }: { ruta: Ruta }) {
   switch (ruta.seccion) {
     case 'hoy': return <Hoy />;
-    case 'temario': return <Temario />;
-    case 'materia': return <VistaMateria materia={ruta.materia} nivel={ruta.nivel} />;
+    case 'temario': return <Temario nivel={ruta.nivel} />;
     case 'leccion': return <Leccion ficha={ruta.leccion} />;
     case 'preguntas': return <Preguntas key="todas" ficha={ruta.leccion} />;
     case 'pendientes': return <Preguntas key="pendientes" ficha={ruta.leccion} soloPendientes />;
@@ -41,13 +39,9 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
   }
 }
 
-/** Identifica la pantalla: cambiar de nivel dentro de una materia no cuenta como pantalla nueva. */
-function clave(ruta: Ruta): string {
-  if (ruta.seccion === 'materia') return ruta.materia.id;
-  return 'leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion;
-}
+/** Identifica la pantalla: cambiar de nivel en el temario no cuenta como pantalla nueva. */
+const clave = (ruta: Ruta): string => ('leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion);
 const EN_LECCION = ['leccion', 'preguntas', 'pendientes'];
-const EN_TEMARIO = ['materia', ...EN_LECCION];
 
 export function App() {
   const ruta = useRuta();
@@ -70,7 +64,7 @@ export function App() {
     <div class={EN_LECCION.includes(ruta.seccion) ? 'marco marco-leccion' : 'marco'}>
       <div class="fondo" />
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
-      <Navegacion actual={EN_TEMARIO.includes(ruta.seccion) ? 'temario' : ruta.seccion} leyendo={ruta.seccion === 'leccion'} />
+      <Navegacion actual={EN_LECCION.includes(ruta.seccion) ? 'temario' : ruta.seccion} leyendo={ruta.seccion === 'leccion'} />
       <main ref={principal} tabIndex={-1}><div key={pantalla} class="pagina entra"><Pantalla ruta={ruta} /><PieAviso /></div></main>
       <AvisoActualizacion />
     </div>

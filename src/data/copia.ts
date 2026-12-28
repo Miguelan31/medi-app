@@ -1,6 +1,6 @@
 import type { Datos } from './bd.ts';
 import { VERSION, type Ajuste, type Lectura, type Recuerdo } from './esquema.ts';
-import { buscarMateria } from './materias.ts';
+import { MATERIA, RETIRADAS } from './materias.ts';
 
 /** Formato del archivo de copia. No cambies `tipo`: identifica copias antiguas. */
 export interface Copia extends Datos {
@@ -29,7 +29,7 @@ const esFecha = (v: unknown): v is string => esTexto(v) && !Number.isNaN(Date.pa
 
 const esRecuerdo = (v: unknown): v is Recuerdo =>
   esObjeto(v) && esTexto(v.id) && esTexto(v.leccion) && esTexto(v.materia) &&
-  buscarMateria(v.materia) !== undefined && typeof v.recordada === 'boolean' && esFecha(v.fecha);
+  (v.materia === MATERIA.id || RETIRADAS.includes(v.materia)) && typeof v.recordada === 'boolean' && esFecha(v.fecha);
 
 const esAjuste = (v: unknown): v is Ajuste =>
   esObjeto(v) && esTexto(v.clave) && typeof v.valor === 'string';
@@ -37,6 +37,16 @@ const esAjuste = (v: unknown): v is Ajuste =>
 const esLectura = (v: unknown): v is Lectura =>
   esObjeto(v) && esTexto(v.leccion) && esTexto(v.seccion) && typeof v.dentro === 'number' &&
   typeof v.terminada === 'boolean' && esFecha(v.fecha);
+
+/** Deja solo lo que sirve: una copia antigua puede traer datos de materias que la app ya no tiene. */
+function sinRetiradas({ recuerdos, ajustes, lecturas }: Datos): Datos {
+  const retiradas = new Set(recuerdos.filter((r) => RETIRADAS.includes(r.materia)).map((r) => r.leccion));
+  return {
+    recuerdos: recuerdos.filter((r) => !RETIRADAS.includes(r.materia)),
+    ajustes: ajustes.filter((a) => !RETIRADAS.some((id) => a.valor === id || a.clave === `nivel-${id}`)),
+    lecturas: lecturas.filter((l) => !retiradas.has(l.leccion)),
+  };
+}
 
 /** Lee y revisa un archivo de copia. Lanza un error con un mensaje para mostrar. */
 export function leerCopia(texto: string): Copia {
@@ -64,5 +74,5 @@ export function leerCopia(texto: string): Copia {
   ) {
     throw new Error('La copia está dañada o incompleta. Prueba con otro archivo.');
   }
-  return { tipo: TIPO, version: VERSION, creada, recuerdos, ajustes, lecturas };
+  return { tipo: TIPO, version: VERSION, creada, ...sinRetiradas({ recuerdos, ajustes, lecturas }) };
 }

@@ -8,7 +8,7 @@ import { useLeccion } from './useLeccion.ts';
 
 export function Leccion({ ficha }: { ficha: FichaPublicada }) {
   const estado = useLeccion(ficha);
-  const volver = { href: enlaces.materia(ficha.materia, ficha.nivel), texto: 'Volver al tomo' };
+  const volver = { href: enlaces.nivel(ficha.nivel), texto: 'Volver al temario' };
   const encabezado = (
     <>
       <p class="secundario">Lección {ficha.orden} · {nombreNivel(ficha.nivel)} · {ficha.publicada.minutos} min</p>

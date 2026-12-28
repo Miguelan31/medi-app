@@ -25,12 +25,13 @@ Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`s
 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
-- `recuerdos`: una fila por pregunta practicada. `ajustes`: última materia, último nivel y "Efecto vidrio".
+- `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel y "Efecto vidrio".
 - `lecturas` (versión 2): punto de lectura de cada lección y si se respondieron todas sus preguntas.
 - Lección completada: `terminada` guardada o todas sus preguntas respondidas, aunque alguna se fallara
   (`src/data/avance.ts`). No se pierde después. Se calcula con los datos de siempre, así que no necesitó migración.
 - Lecciones completadas y preguntas recordadas son medidas separadas.
 - La versión es el número de migraciones de `src/data/esquema.ts`. Se añaden al final; nunca se editan.
+- `materia` se conserva en `recuerdos` para no migrar. Lo de las materias retiradas (`RETIRADAS`) se ignora al importar.
 - Si cambia un almacén, `leerCopia` debe seguir aceptando las copias anteriores, con una prueba por versión.
 - Importar revisa el archivo, ofrece descargar lo actual y reemplaza todo en una sola transacción.
 

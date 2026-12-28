@@ -1,9 +1,8 @@
-export const MATERIAS = [
-  { id: 'ginecologia-obstetricia', nombre: 'Ginecología y Obstetricia', corto: 'Ginecología' },
-  { id: 'medicina-legal', nombre: 'Medicina legal', corto: 'Medicina legal' },
-  { id: 'etica-medica', nombre: 'Ética médica', corto: 'Ética médica' },
-  { id: 'historia-medicina', nombre: 'Historia de la medicina', corto: 'Historia' },
-] as const;
+/** La única materia. Su `id` está en la carpeta de contenido y en el progreso guardado: no lo cambies. */
+export const MATERIA = { id: 'ginecologia-obstetricia', nombre: 'Ginecología y Obstetricia' } as const;
+
+/** Materias que tuvo la app. Sus direcciones llevan al temario y las copias que las mencionan se importan sin ellas. */
+export const RETIRADAS: readonly string[] = ['medicina-legal', 'etica-medica', 'historia-medicina'];
 
 export const NIVELES = [
   { id: 'basico', nombre: 'Básico' },
@@ -11,12 +10,7 @@ export const NIVELES = [
   { id: 'avanzado', nombre: 'Avanzado' },
 ] as const;
 
-export type Materia = (typeof MATERIAS)[number];
-export type MateriaId = Materia['id'];
 export type NivelId = (typeof NIVELES)[number]['id'];
-
-export const buscarMateria = (id: string | undefined): Materia | undefined =>
-  MATERIAS.find((m) => m.id === id);
 
 export const nombreNivel = (id: NivelId): string => NIVELES.find((n) => n.id === id)?.nombre ?? id;
 

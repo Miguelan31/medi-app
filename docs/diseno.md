@@ -1,22 +1,22 @@
 # Diseño: dirección "Colección"
 
-Cada materia es un tomo encuadernado. Los valores exactos están en [`src/styles/tokens.css`](../src/styles/tokens.css);
+Cada nivel es un tomo encuadernado, en su tono de granate. Los valores exactos están en [`src/styles/tokens.css`](../src/styles/tokens.css);
 aquí solo se explican las reglas.
 
 ## Reglas
-- **Protagonista:** uno por pantalla. En Hoy, el tomo actual; los otros tres se ven por el lomo.
+- **Protagonista:** uno por pantalla. En Hoy, el tomo actual; los otros dos se ven por el lomo.
 - **Profundidad:** sale del tomo (lomo, bisagra, canto de hojas y una sombra).
-- **Color:** neutros y tinta para la interfaz. El color de materia va en su tomo, en el tinte del fondo y como acento.
-- **Fondo:** degradado fijo, sin desenfoque, con el tinte de la materia (`useTinte`). Lectura y preguntas usan color sólido.
+- **Color:** neutros y tinta para la interfaz. El granate va en los tomos (`data-nivel`), en el tinte del fondo y como acento.
+- **Fondo:** degradado fijo, sin desenfoque, con el tinte de la sección (`useTinte`). Lectura y preguntas usan color sólido.
 - **Vidrio:** solo en el menú, la barra de lectura, la barra de acción y las hojas. Máximo dos a la vez y nunca uno
   sobre otro. Las tarjetas son blancas translúcidas, sin desenfoque. El desenfoque no se anima.
 - **Vidrio sólido:** si el navegador no lo admite, si el sistema pide menos transparencia o más contraste, o si se apaga
   "Efecto vidrio" en Progreso. Su opacidad (86 %) es mayor que en Figma (62 %) para cumplir AA con cualquier fondo.
 - **Menú:** flota a 14 px del borde y reparte de 4 a 5 secciones. En la lectura se esconde al bajar y vuelve al subir o al
   final; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
-- **Dorado:** lecciones completadas del nivel abierto sobre las previstas. Cubre esa proporción del largo del dibujo, en
-  el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). Los lomos de Hoy
-  solo llevan relieve porque no hay sitio para ese texto.
+- **Dorado:** lecciones completadas de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
+  el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). En los
+  lomos de Hoy, abreviado: "3/23".
 - **Tramo nuevo:** se dibuja una vez, al completar la lección, en 800 ms. Sin animación si se pide reducir movimiento.
 - **Dibujos:** lienzo de 100 × 100 y trazo redondeado; en pequeño, menos trazos y más gruesos.
 - **Lectura:** 17 px en celular y 18 px en computador, unos 65 caracteres por línea, sobre fondo sólido.

@@ -1,5 +1,5 @@
 # Fase 3: gráficas interactivas y sección Práctica
-**Estado:** pull request A (diseño, dibujos y gráficas) en revisión. El B (Práctica) no empieza hasta que se apruebe el A.
+**Estado:** pull request A fusionado, y después un pulido (solo Ginecología, transiciones y gráficas más claras). El B (Práctica) no ha empezado.
 
 ## A. Diseño
 [Diseño elegido en Figma](https://www.figma.com/design/yedezrSt6jmeYnp9Gao5bZ?node-id=5-2), página "Diseño final". Abre solo el
@@ -20,7 +20,7 @@ Si algo rompe contraste, tamaño táctil o rendimiento, dilo antes de cambiarlo.
 - Contraste AA con cualquier contenido detrás. No se anima el desenfoque.
 
 **Dibujos y dorado**
-- Cuatro dibujos nuevos en `src/ui/dibujos.ts`; en pequeño, menos trazos y más gruesos. Al 100 %, marco dorado.
+- Dibujo nuevo en `src/ui/dibujos.ts`; en pequeño, menos trazos y más gruesos. Al 100 %, marco dorado.
 - El dorado mide lecciones completadas del nivel abierto sobre las previstas. Una lección se completa al abrirla y responder
   todas sus preguntas de memoria, aunque falle alguna, y no se pierde al fallar después.
 - Siempre con texto: "3 de 13 lecciones". El tramo nuevo se dibuja una vez, en menos de un segundo.
@@ -50,21 +50,20 @@ Queda en el menú entre Temario y Repasar: Hoy, Temario, Práctica, Repasar, Pro
 **Diferencia con Repasar, visible en la app:** en Práctica elijo yo el tema; en Repasar la app me trae lo que necesito recuperar.
 
 **Recorrido:**
-1. Elijo la materia: Ginecología y Obstetricia, Medicina legal, Ética médica o Historia de la medicina.
-2. Elijo nivel y uno o varios temas, o "Todos los disponibles". Los temas sin preguntas salen "En preparación".
-3. Elijo cuántas preguntas: 5, 10, 20 o Personalizado, que abre una hoja con botones − y +, deslizador y número editable, de 1
+1. Elijo nivel y uno o varios temas, o "Todos los disponibles". Los temas sin preguntas salen "En preparación".
+2. Elijo cuántas preguntas: 5, 10, 20 o Personalizado, que abre una hoja con botones − y +, deslizador y número editable, de 1
    al total disponible. Si hay menos que una opción, se desactiva y dice cuántas hay ("Hay 15 disponibles"). Recuerda la última
    elección.
-4. Respondo una por pantalla: elijo una opción y pulso "Comprobar", para evitar toques accidentales.
-5. **Si acierto:** lo confirma con una justificación breve.
+3. Respondo una por pantalla: elijo una opción y pulso "Comprobar", para evitar toques accidentales.
+4. **Si acierto:** lo confirma con una justificación breve.
    **Si fallo:** muestra mi respuesta, la correcta, por qué es correcta, por qué la mía no lo es, la fuente y un enlace a la parte exacta de la lección.
-6. Al final: aciertos, resultado por tema, lista de falladas con su justificación y botones "Repetir las falladas" y "Nueva práctica".
+5. Al final: aciertos, resultado por tema, lista de falladas con su justificación y botones "Repetir las falladas" y "Nueva práctica".
 
 **Reglas:**
 - Opciones en orden aleatorio. Las justificaciones nunca dicen "la opción A".
 - Tono respetuoso al fallar: sin sonidos, rojo a pantalla completa ni frases de reproche. Acierto y error se distinguen con icono y texto, además del color.
 - Si salgo a mitad, puedo continuar o descartar la práctica.
-- Las falladas pasan a Repasar. El dorado de la portada no cambia: mide lecciones completadas. Progreso muestra aparte "Aciertos en Práctica" por materia y tema.
+- Las falladas pasan a Repasar. El dorado de la portada no cambia: mide lecciones completadas. Progreso muestra aparte "Aciertos en Práctica" por nivel y tema.
 - Migración nueva de IndexedDB. La copia exportada incluye estos datos y las copias antiguas siguen sirviendo, con prueba.
 
 **Banco de preguntas:**

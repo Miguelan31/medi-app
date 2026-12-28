@@ -5,7 +5,6 @@ import { Icono } from '../Icono.tsx';
 import './lectura.css';
 
 interface Props {
-  materia: string;
   volver: { href: string; texto: string };
   titulo: string;
   encabezado: ComponentChildren;
@@ -17,12 +16,12 @@ interface Props {
 }
 
 /** Distribución de la pantalla de lectura. No conoce los datos ni cómo se guardan. */
-export function PlantillaLectura({ materia, volver, titulo, encabezado, indice, children, leido, texto }: Props) {
+export function PlantillaLectura({ volver, titulo, encabezado, indice, children, leido, texto }: Props) {
   const barra = useRef<HTMLDivElement>(null);
   useAlto(barra, '--alto-arriba');
   useTinte('solido');
   return (
-  <div class="lectura-pagina" data-materia={materia}>
+  <div class="lectura-pagina">
     <div ref={barra} class="lectura-barra vidrio">
       <a href={volver.href}><Icono nombre="atras" /><span class="lectura-volver">{volver.texto}</span></a>
       <span class="lectura-nombre" aria-hidden="true">{titulo}</span>

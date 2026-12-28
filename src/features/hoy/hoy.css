@@ -6,14 +6,14 @@
 .estante::after { content: ''; position: absolute; inset: auto 0 0; height: var(--e2); border-radius: 2px; background: var(--balda); }
 .estante-tomo { flex: 0 1 11rem; min-width: 0; margin-right: 10px; }
 .lomo {
-  flex: 0 1 44px; min-width: 44px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 13.9rem;
+  flex: 0 1 56px; min-width: 44px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 13.9rem;
   padding: var(--e4) 3px 10px 8px; overflow: hidden; background: linear-gradient(90deg, var(--lomo) 5px, var(--materia) 5px); color: var(--sobre-tomo);
-  border-radius: var(--r-lomo); font-size: 0.9375rem; font-weight: var(--peso-fuerte); text-decoration: none; transition: transform var(--rapido) var(--curva);
+  border-radius: var(--r-lomo); font-size: 1.0625rem; font-weight: var(--peso-fuerte); text-decoration: none; transition: transform var(--rapido) var(--curva);
 }
-.lomo:nth-of-type(2) { height: 12.75rem; }
-.lomo:nth-of-type(3) { height: 14.4rem; }
-.lomo span { flex: 0 1 auto; min-height: 0; writing-mode: vertical-rl; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lomo .dibujo { position: static; flex: none; width: 28px; }
+.lomo:nth-of-type(2) { height: 14.4rem; }
+.lomo-nombre { flex: 0 1 auto; min-height: 0; writing-mode: vertical-rl; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lomo .dibujo { position: static; flex: none; width: 34px; margin-top: auto; }
+.lomo-cuenta { margin-top: var(--e2); font-size: var(--t-pie); font-weight: var(--peso-medio); font-variant-numeric: tabular-nums; }
 .lomo .dibujo path { stroke-width: 5; }
 @media (hover: hover) { .lomo:hover { transform: translateY(-6px); } }
 .hoy-texto h2 { font-size: min(1.75rem, 12vw); font-weight: var(--peso-marca); }
@@ -33,7 +33,6 @@
   .hoy { grid-template-columns: minmax(0, 28rem) minmax(0, 1fr); }
   .estante { max-width: none; }
   .estante-tomo { flex-basis: 14.5rem; }
-  .lomo { flex-basis: 52px; height: 18rem; }
-  .lomo:nth-of-type(2) { height: 16.6rem; }
-  .lomo:nth-of-type(3) { height: 18.8rem; }
+  .lomo { flex-basis: 64px; height: 18rem; }
+  .lomo:nth-of-type(2) { height: 18.8rem; }
 }

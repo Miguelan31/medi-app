@@ -1,13 +1,12 @@
 import { temario } from 'virtual:temario';
 import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
 import type { Leccion } from './leccion.ts';
-import type { MateriaId, NivelId } from './materias.ts';
+import type { NivelId } from './materias.ts';
 
 export type { FichaLeccion, FichaPublicada } from './ficha.ts';
 export { estaPublicada, temario };
 
-export const leccionesDe = (materia: MateriaId, nivel?: NivelId): FichaLeccion[] =>
-  temario.filter((l) => l.materia === materia && (!nivel || l.nivel === nivel));
+export const leccionesDe = (nivel: NivelId): FichaLeccion[] => temario.filter((l) => l.nivel === nivel);
 
 export const buscarLeccion = (id: string | undefined): FichaPublicada | undefined =>
   temario.filter(estaPublicada).find((l) => l.id === id);

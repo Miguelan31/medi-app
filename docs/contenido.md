@@ -1,6 +1,6 @@
 # Contenido: formato y verificación
 
-Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con `leccion.md`, `preguntas.json` y, si hace falta, `graficas.json`. Las materias y niveles válidos están
+Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con `leccion.md`, `preguntas.json` y, si hace falta, `graficas.json`. La materia y los niveles válidos están
 en [`src/data/materias.ts`](../src/data/materias.ts).
 
 ## Temario
@@ -22,7 +22,7 @@ final las fuentes y las preguntas. Entre 10 y 14 minutos, términos definidos la
 ---
 id: nombre-de-la-carpeta
 titulo: Título de la lección
-materia: etica-medica
+materia: ginecologia-obstetricia
 nivel: basico
 orden: 1
 minutos: 8

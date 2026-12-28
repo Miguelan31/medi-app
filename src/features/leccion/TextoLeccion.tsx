@@ -31,7 +31,7 @@ export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
   const { secciones, fuentes, preguntas } = leccion;
   return (
     <>
-      <PlantillaLectura materia={ficha.materia} volver={volver} titulo={ficha.titulo}
+      <PlantillaLectura volver={volver} titulo={ficha.titulo}
         encabezado={encabezado} texto={texto} leido={leido}
         indice={<Indice apartados={[...secciones, ...FINALES]} activo={activo} alElegir={ir} />}>
         {secciones.map((s) => (

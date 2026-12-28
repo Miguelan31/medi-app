@@ -1,11 +1,10 @@
-import type { MateriaId } from './materias.ts';
-
 /** Una pregunta que ya se practicó al menos una vez. */
 export interface Recuerdo {
   /** `leccion/pregunta`, ver `idRecuerdo`. */
   id: string;
   leccion: string;
-  materia: MateriaId;
+  /** Siempre `MATERIA.id`. Se conserva para que sirvan los datos y las copias de versiones anteriores. */
+  materia: string;
   recordada: boolean;
   /** Fecha ISO del último repaso. */
   fecha: string;
