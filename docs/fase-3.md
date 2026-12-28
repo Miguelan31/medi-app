@@ -30,6 +30,7 @@ Si algo rompe contraste, tamaño táctil o rendimiento, dilo antes de cambiarlo.
 ## B. Gráficas avanzadas y fáciles de interpretar
 **Reglas para todas:**
 - El título dice la conclusión, no el tema: "La fase folicular es la que más varía", no "Duración de las fases".
+- Desde el pulido, el orden y la forma de cada gráfica están en [diseño](diseno.md); si algo de abajo difiere, vale aquello.
 - Primero una vista simple que se entienda en 5 segundos; el detalle aparece al tocar.
 - Debajo, dos textos cortos: "Cómo leerla" y "En la práctica" (para qué sirve al atender o interpretar un caso).
 - Etiquetas junto a cada elemento, no en una leyenda aparte. Nunca dependas solo del color.

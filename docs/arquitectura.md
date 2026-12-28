@@ -23,6 +23,11 @@ Las gráficas interactivas son datos (`graficas.json`), no código: `src/data/gr
 Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`src/features/leccion`) y apariencia
 (`src/ui/lectura` y `src/styles`). Para comparar diseños basta con cambiar la última.
 
+## Navegación
+`src/navegacion.ts` prepara la pantalla, la cambia dentro de una transición y devuelve la posición y el foco. El progreso y
+la lección abierta quedan en memoria para que la pantalla aparezca completa. Una hoja abierta añade una entrada al
+historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada desaparece.
+
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
 - `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel y "Efecto vidrio".
@@ -38,6 +43,12 @@ Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`s
 ## Instalación y actualización
 `vite-plugin-pwa` guarda la app para abrirla sin internet. Con una versión nueva aparece un aviso; la página
 solo se recarga al pulsar "Actualizar".
+
+## Prueba de estrés
+Con Playwright, sobre `npm run build`, 1.400 repeticiones: fuentes (400, con las cuatro formas de cerrar), secciones (400),
+lección y preguntas (100), gráficas (300) y toques rápidos (200); más 50 con "reducir movimiento" y 50 sin View Transitions.
+A 360 y 1280 px, con y sin vidrio, con CPU normal y a 4x. Tras cada una: consola, duplicados, opacidad, posición, foco, menú e
+historial; al final, memoria y nodos. El guion no se guarda: para repetirla, pide "la prueba de estrés de arquitectura.md".
 
 ## Decisiones
 

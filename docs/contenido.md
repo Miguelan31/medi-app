@@ -58,9 +58,13 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 
 Un objeto con una gráfica por `id`; los campos están en [`src/data/grafica.ts`](../src/data/grafica.ts) y el ejemplo en
 la lección molde. Todas llevan `titulo` (la conclusión, no el tema), `leer`, `practica` y `practicaRespaldo`.
+- `curvas`: `visibles` dice qué series se ven al empezar. Un caso con `comparar` muestra solo dos barras: la primera banda y la
+  de `referencia`, con la parte que cambia marcada con `resalta`.
+- `rangos`: con `ejemplos`, cada valor lleva su `frase`; sin ellos, `frase` y `fraseRespaldo`.
 
 **Regla principal:** cada estado, fase, rango y frase lleva `respaldo` con la `fuente` y la `seccion` exacta. Lo que no
-tenga respaldo no se muestra, y la gráfica lo dice. Si las curvas son un esquema, la nota también lo dice.
+tenga respaldo no se muestra, y la gráfica lo dice. Una curva termina donde termina su respaldo. Si es un
+esquema, `esquema: true` lo avisa junto al dibujo y la nota lo explica.
 
 | Para mostrar | Gráfica | Estado |
 | --- | --- | --- |

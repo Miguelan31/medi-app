@@ -20,10 +20,14 @@ aquí solo se explican las reglas.
 - **Tramo nuevo:** se dibuja una vez, al completar la lección, en 800 ms. Sin animación si se pide reducir movimiento.
 - **Dibujos:** lienzo de 100 × 100 y trazo redondeado; en pequeño, menos trazos y más gruesos.
 - **Lectura:** 17 px en celular y 18 px en computador, unos 65 caracteres por línea, sobre fondo sólido.
-- **Gráficas:** cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
+- **Gráficas:** una sola tarjeta: título, dibujo, frase, "En la práctica" y "Más detalles" cerrado. A 360 px, las tres
+  primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
 - **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos).
 - **Forma:** 3 px en el lomo, 14 px en el borde libre, 12 px en controles, 16 px en paneles, 28 px en lo que flota.
-- **Movimiento:** 150 o 240 ms, solo `transform` y `opacity`, salvo el trazo dorado. Se anula con "reducir movimiento".
+- **Movimiento:** de 150 a 280 ms, solo `transform` y `opacity`, salvo el trazo dorado y el alto de los desplegables.
+  Se anula con "reducir movimiento". Un toque a mitad de una animación la corta y se atiende.
+- **Cambio de pantalla:** la que sale y la que entra se mueven juntas (View Transitions o, si no hay, un fundido). El fondo,
+  el menú y las barras quedan fuera; el indicador del menú se desliza.
 - **No se usa:** emojis, confeti, vidrio fuera de los cuatro sitios de arriba ni sombras animadas.
 
 ## Componentes (`src/ui`)
@@ -42,7 +46,8 @@ aquí solo se explican las reglas.
 | `lectura/` | Plantilla de lectura, índice, citas, fuentes, pregunta y resumen, sin lógica de datos |
 | `lectura/graficas/` | Gráficas interactivas; se descargan solo al abrir una lección que las usa |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
-| `Dialogo` | Confirmar algo que reemplaza datos |
+| `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
+| `Desplegable` | Contenido que se abre bajo su título |
 
 ## Tamaños
 Cortes en `em`, para que respondan también al texto ampliado: 45 em (720 px) y 56,25 em (900 px) son los principales.
