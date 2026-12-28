@@ -10,7 +10,8 @@ function datosDeCaso(caso: Caso): Dato[] {
     [`${caso.id}, "${m.nombre}"`, m.respaldo],
     ...Object.entries(m.estados).map(([serie, e]): Dato => [`${caso.id}, "${m.nombre}", ${serie}`, e.respaldo]),
   ]);
-  return [...bandas, ...momentos];
+  const practica: Dato[] = caso.practica ? [[`${caso.id}, "En la práctica"`, caso.practicaRespaldo]] : [];
+  return [...bandas, ...momentos, ...practica];
 }
 
 export const datosDe = (g: Grafica): Dato[] => [
@@ -31,6 +32,7 @@ function revisarForma(g: Grafica): string[] {
   const series = new Set(g.series.map((s) => s.id));
   for (const caso of g.casos) {
     for (const id of Object.keys(caso.curvas)) if (!series.has(id)) p.push(`${caso.id}: la curva "${id}" no es una serie`);
+    if (caso.inicio && !caso.momentos.some((m) => m.nombre === caso.inicio)) p.push(`${caso.id}: el momento inicial "${caso.inicio}" no existe`);
     for (const m of caso.momentos) {
       for (const [id, { estado }] of Object.entries(m.estados)) {
         if (!caso.curvas[id]) p.push(`${caso.id}, "${m.nombre}": "${id}" tiene estado pero no curva`);

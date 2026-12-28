@@ -46,11 +46,21 @@ const Datos = ({ caso, series, fuentes }: { caso: Caso; series: Serie[]; fuentes
   </>
 );
 
+/** Los textos del caso sustituyen a los generales. */
+const textosDe = (g: GraficaCurvas, c: Caso): GraficaCurvas => ({
+  ...g,
+  titulo: c.titulo ?? g.titulo,
+  leer: c.leer ?? g.leer,
+  ...(c.practica && c.practicaRespaldo && { practica: c.practica, practicaRespaldo: c.practicaRespaldo }),
+});
+
+const pasoInicial = (c: Caso | undefined): number => Math.max(0, c?.momentos.findIndex((m) => m.nombre === c.inicio) ?? 0);
+
 /** Fases y curvas que se recorren momento a momento, con varios casos para comparar. */
 export function Curvas({ grafica, fuentes, alCitar }: Props) {
   const id = `g${useId()}`;
   const [elegido, setElegido] = useState(grafica.casos[0]?.id ?? '');
-  const [paso, setPaso] = useState(0);
+  const [paso, setPaso] = useState(() => pasoInicial(grafica.casos[0]));
   const [ocultas, setOcultas] = useState<string[]>([]);
   const caso = grafica.casos.find((c) => c.id === elegido);
   const momento = caso?.momentos[paso];
@@ -62,9 +72,9 @@ export function Curvas({ grafica, fuentes, alCitar }: Props) {
     setOcultas(ocultas.includes(serie) ? ocultas.filter((o) => o !== serie) : [...ocultas, serie]);
 
   return (
-    <Marco grafica={{ ...grafica, titulo: caso.titulo ?? grafica.titulo, leer: caso.leer ?? grafica.leer }} fuentes={fuentes} alCitar={alCitar} datos={<Datos caso={caso} series={conCurva} fuentes={fuentes} />}>
+    <Marco grafica={textosDe(grafica, caso)} fuentes={fuentes} alCitar={alCitar} datos={<Datos caso={caso} series={conCurva} fuentes={fuentes} />}>
       <Pestanas id={id} etiqueta="Tipo de ciclo" opciones={grafica.casos} activa={elegido}
-        alElegir={(nuevo) => { setElegido(nuevo); setPaso(0); }} />
+        alElegir={(nuevo) => { setElegido(nuevo); setPaso(pasoInicial(grafica.casos.find((c) => c.id === nuevo))); }} />
       <div id={`${id}-panel`} role="tabpanel" aria-labelledby={`${id}-${elegido}`} class="figura-panel">
         <LienzoCurvas caso={caso} series={conCurva} ocultas={ocultas} momento={momento} alElegir={setPaso} />
         <input type="range" class="deslizador" min="0" max={caso.momentos.length - 1} step="1" value={paso}

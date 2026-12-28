@@ -1,4 +1,4 @@
-import type { Banda, Caso, Momento, Serie } from '../../../data/grafica.ts';
+import type { Banda, Caso, Momento, Serie, Tramo } from '../../../data/grafica.ts';
 import { altura, trazar, type Punto } from './suave.ts';
 
 interface Props {
@@ -18,17 +18,22 @@ const PASO_BANDA = 50;
 const ALTO_PANEL = 104;
 const PASO_PANEL = 134;
 const CARACTER = 6.1;
+/** Lugar para el nombre de una fase que no cabe en su franja: se escribe debajo. */
+const RENGLON = 16;
 
 /** Bandas y curvas del caso, con una línea en el momento elegido. El texto equivalente está fuera del SVG. */
 export function LienzoCurvas({ caso, series, ocultas, momento, alElegir }: Props) {
   const ax = (x: number): number => MARGEN + (x / caso.fin) * (ANCHO - 2 * MARGEN);
+  const cabe = (t: Tramo): boolean => t.nombre.length * CARACTER < ax(t.hasta) - ax(t.desde);
+  const altoBanda = (b: Banda): number => PASO_BANDA + (b.tramos.every(cabe) ? 0 : RENGLON);
+  const sumar = (bs: Banda[]): number => bs.reduce((total, b) => total + altoBanda(b), 0);
   const paneles = [...new Set(series.map((s) => s.panel))];
-  const altoArriba = 14 + caso.arriba.length * PASO_BANDA;
+  const altoArriba = 14 + sumar(caso.arriba);
   const altoPaneles = paneles.length * PASO_PANEL;
-  const alto = altoArriba + altoPaneles + caso.abajo.length * PASO_BANDA;
+  const alto = altoArriba + altoPaneles + sumar(caso.abajo);
 
   // Una banda de comparación es de otro ciclo: las líneas de este terminan antes.
-  const altoLinea = alto - caso.abajo.filter((b) => b.referencia).length * PASO_BANDA;
+  const altoLinea = alto - sumar(caso.abajo.filter((b) => b.referencia));
 
   const elegir = (e: PointerEvent & { currentTarget: SVGSVGElement }): void => {
     const caja = e.currentTarget.getBoundingClientRect();
@@ -38,8 +43,8 @@ export function LienzoCurvas({ caso, series, ocultas, momento, alElegir }: Props
   };
 
   const bandas: [Banda, number][] = [
-    ...caso.arriba.map((b, i): [Banda, number] => [b, 14 + i * PASO_BANDA]),
-    ...caso.abajo.map((b, i): [Banda, number] => [b, altoArriba + altoPaneles + i * PASO_BANDA]),
+    ...caso.arriba.map((b, i): [Banda, number] => [b, 14 + sumar(caso.arriba.slice(0, i))]),
+    ...caso.abajo.map((b, i): [Banda, number] => [b, altoArriba + altoPaneles + sumar(caso.abajo.slice(0, i))]),
   ];
   const cajas = ([b, y]: [Banda, number]) => b.tramos.map((t) => (
     <rect key={b.titulo + t.nombre} class={`g-banda g-banda-${t.tono}`} x={ax(t.desde)} y={y + 19}
@@ -50,9 +55,9 @@ export function LienzoCurvas({ caso, series, ocultas, momento, alElegir }: Props
       <text class="g-titulo" x={MARGEN} y={y + 12}>{b.titulo}</text>
       {b.tramos.map((t) => {
         const ancho = ax(t.hasta) - ax(t.desde);
-        return t.nombre.length * CARACTER < ancho && (
-          <text key={t.nombre} class="g-fase" x={ax(t.desde) + ancho / 2} y={y + 35} text-anchor="middle">{t.nombre}</text>
-        );
+        return cabe(t)
+          ? <text key={t.nombre} class="g-fase" x={ax(t.desde) + ancho / 2} y={y + 35} text-anchor="middle">{t.nombre}</text>
+          : <text key={t.nombre} class="g-nota" x={ax(t.desde)} y={y + 57}>{t.nombre}</text>;
       })}
     </g>
   );

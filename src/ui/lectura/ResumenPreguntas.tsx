@@ -23,13 +23,14 @@ export function ResumenPreguntas({ portada, avance, total, pendientes, acciones 
           {avance}
         </div>
       </div>
+      {/* Antes de la lista: así se ve sin desplazar, haya las pendientes que haya. */}
+      <div class="acciones">{acciones}</div>
       {pendientes.length > 0 && (
         <div class="resumen-pendientes">
           <h3>Para repasar</h3>
           <ul class="lista">{pendientes.map((p) => <li key={p.id}>{p.pregunta}</li>)}</ul>
         </div>
       )}
-      <div class="acciones">{acciones}</div>
     </div>
   );
 }

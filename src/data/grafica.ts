@@ -59,9 +59,13 @@ export interface Trazado {
 }
 
 export interface Caso {
-  /** Conclusión y guía propias, si las generales no describen este caso. */
+  /** Textos propios, si los generales no describen este caso. */
   titulo?: string;
   leer?: string;
+  practica?: string;
+  practicaRespaldo?: Respaldo[];
+  /** Nombre del momento en que se abre. Sin él, el primero. */
+  inicio?: string;
   id: string;
   nombre: string;
   /** Dice si está a escala. */

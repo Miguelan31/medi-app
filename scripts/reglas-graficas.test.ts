@@ -10,9 +10,9 @@ const rangos = (cambio: object = {}) => ({
   tipo: 'rangos', titulo: 'T', leer: 'L', practica: 'P', practicaRespaldo: respaldo, unidad: 'días', nota: '',
   eje: { desde: 0, hasta: 10, marcas: [] }, rangos: [{ id: 'r', nombre: 'R', desde: 2, hasta: 8, detalle: '', respaldo, ...cambio }],
 });
-const curvas = (estados: object, puntos: object = { a: {} }) => ({
+const curvas = (estados: object, puntos: object = { a: {} }, caso: object = {}) => ({
   tipo: 'curvas', titulo: 'T', leer: 'L', practica: 'P', practicaRespaldo: respaldo, series: [{ id: 'a' }],
-  casos: [{ id: 'c', arriba: [], abajo: [], curvas: puntos, momentos: [{ x: 1, nombre: 'M', respaldo, estados }] }],
+  casos: [{ id: 'c', arriba: [], abajo: [], curvas: puntos, momentos: [{ x: 1, nombre: 'M', respaldo, estados }], ...caso }],
 });
 const revisar = (g: unknown, cuerpo = '![G](grafica:g)'): string =>
   revisarGraficas({ campos: { fuentes: 'guia-a' }, cuerpo, graficas: g && { g } } as unknown as Leccion).join('\n');
@@ -38,6 +38,12 @@ test('rechaza formas imposibles, gráficas ausentes y sin usar', () => {
   assert.match(revisar(rangos(), 'Texto'), /no aparece en el texto/);
   assert.match(revisar(undefined), /tiene errores/);
   assert.match(revisar(rangos(), '![G](grafica:g) ![H](grafica:h)'), /falta la gráfica "h"/);
+});
+
+test('los textos y el inicio de un caso también se revisan', () => {
+  assert.equal(revisar(curvas({}, {}, { inicio: 'M', practica: 'P', practicaRespaldo: respaldo })), '');
+  assert.match(revisar(curvas({}, {}, { practica: 'P' })), /necesita fuente y apartado/);
+  assert.match(revisar(curvas({}, {}, { inicio: 'X' })), /no existe/);
 });
 
 test('la gráfica llega a la lección como bloque', () => {

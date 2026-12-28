@@ -752,7 +752,8 @@
        }
       }
      }
-    ]
+    ],
+    "inicio": "Final de la fase folicular"
    },
    {
     "id": "ciclo-largo",
@@ -899,7 +900,18 @@
      }
     ],
     "titulo": "En los ciclos largos se alarga sobre todo la fase folicular",
-    "leer": "Compara las dos barras del ovario: la parte folicular cambia mucho más que la lútea. Desliza la línea para recorrer el ciclo."
+    "leer": "Compara las dos barras del ovario: la parte folicular cambia mucho más que la lútea. Desliza la línea para recorrer el ciclo.",
+    "practica": "En un ciclo largo, la ovulación suele llegar más tarde. Calcularla en el día 14 puede fallar.",
+    "practicaRespaldo": [
+     {
+      "fuente": "bull-2019",
+      "seccion": "Discussion"
+     },
+     {
+      "fuente": "bull-2019",
+      "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+     }
+    ]
    },
    {
     "id": "sin-ovulacion",
@@ -1044,7 +1056,14 @@
      }
     ],
     "titulo": "Sin ovulación, la progesterona no sube",
-    "leer": "Desliza la línea y compara la progesterona con la del ciclo de 28 días."
+    "leer": "Desliza la línea y compara la progesterona con la del ciclo de 28 días.",
+    "practica": "Tener sangrado no demuestra que hubo ovulación.",
+    "practicaRespaldo": [
+     {
+      "fuente": "statpearls-ciclo",
+      "seccion": "Pathophysiology: Anovulatory Cycles"
+     }
+    ]
    }
   ]
  },
