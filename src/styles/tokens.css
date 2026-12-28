@@ -56,9 +56,7 @@
   --serie-2: #17605a;
   --serie-3: #343a73;
   --serie-4: #8a5310;
-  --banda-1: #e9ebee;
-  --banda-2: #d5d8dd;
-  --banda-3: #ead9df;
+  --banda: #e9ebee;
 
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;

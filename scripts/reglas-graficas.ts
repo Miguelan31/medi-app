@@ -5,7 +5,7 @@ import { lista, type Leccion } from './lecciones.ts';
 type Dato = [nombre: string, respaldo: Respaldo[] | undefined];
 
 function datosDeCaso(caso: Caso): Dato[] {
-  const bandas = [...caso.arriba, ...caso.abajo].map((b: Banda): Dato => [`${caso.id}, fases "${b.titulo}"`, b.respaldo]);
+  const bandas = caso.bandas.map((b: Banda): Dato => [`${caso.id}, fases "${b.titulo}"`, b.respaldo]);
   const momentos = caso.momentos.flatMap((m): Dato[] => [
     [`${caso.id}, "${m.nombre}"`, m.respaldo],
     ...Object.entries(m.estados).map(([serie, e]): Dato => [`${caso.id}, "${m.nombre}", ${serie}`, e.respaldo]),
@@ -17,6 +17,7 @@ function datosDeCaso(caso: Caso): Dato[] {
 export const datosDe = (g: Grafica): Dato[] => [
   ['"En la práctica"', g.practicaRespaldo],
   ...(g.tipo === 'curvas' ? g.casos.flatMap(datosDeCaso) : g.rangos.map((r): Dato => [`rango "${r.nombre}"`, r.respaldo])),
+  ...(g.tipo === 'rangos' && g.frase ? [['la frase', g.fraseRespaldo] satisfies Dato] : []),
 ];
 
 function revisarForma(g: Grafica): string[] {
@@ -27,10 +28,14 @@ function revisarForma(g: Grafica): string[] {
       if (!(r.desde < r.hasta) || r.desde < g.eje.desde || r.hasta > g.eje.hasta) p.push(`el rango "${r.nombre}" no cabe en el eje`);
       if (r.promedio !== undefined && (r.promedio < r.desde || r.promedio > r.hasta)) p.push(`el promedio de "${r.nombre}" está fuera de su rango`);
     }
+    if (!g.frase && !g.ejemplos?.valores.length) p.push('falta "frase" o "ejemplos"');
+    for (const e of g.ejemplos?.valores ?? []) if (!e.frase) p.push(`al ejemplo ${e.valor} le falta "frase"`);
     return p;
   }
   const series = new Set(g.series.map((s) => s.id));
+  for (const id of g.visibles) if (!series.has(id)) p.push(`"visibles" nombra "${id}", que no es una serie`);
   for (const caso of g.casos) {
+    if (caso.comparar && !caso.bandas.slice(1).some((b) => b.referencia)) p.push(`${caso.id}: para comparar falta una banda de referencia`);
     for (const id of Object.keys(caso.curvas)) if (!series.has(id)) p.push(`${caso.id}: la curva "${id}" no es una serie`);
     if (caso.inicio && !caso.momentos.some((m) => m.nombre === caso.inicio)) p.push(`${caso.id}: el momento inicial "${caso.inicio}" no existe`);
     for (const m of caso.momentos) {

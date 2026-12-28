@@ -14,14 +14,22 @@ interface Comun {
   practicaRespaldo: Respaldo[];
 }
 
+const CORTOS = { baja: 'baja', ascenso: 'sube', alta: 'alta', descenso: 'cae' } as const;
 export const ESTADOS = { baja: 'Baja', ascenso: 'En ascenso', alta: 'Alta', descenso: 'En descenso' } as const;
 export type Estado = keyof typeof ESTADOS;
+
+/** Estado como se lee, en el género de la hormona. Sin respaldo no hay estado. */
+export function textoEstado(serie: Serie, estado: Estado | undefined, corto = false): string {
+  if (!estado) return corto ? 'sin dato' : 'sin dato en las fuentes consultadas';
+  const texto = corto ? CORTOS[estado] : ESTADOS[estado].toLowerCase();
+  return serie.masculino ? texto.replace(/a$/, 'o') : texto;
+}
 
 export interface Serie {
   id: string;
   nombre: string;
-  /** Panel donde se dibuja, por ejemplo la glándula que la produce. */
-  panel: string;
+  /** De dónde viene, por ejemplo la glándula que la produce. Se lee en los detalles. */
+  grupo: string;
   /** "Alto" y "Bajo" en lugar de "Alta" y "Baja". */
   masculino?: boolean;
   /** Color y trazo: del 1 al 4. */
@@ -32,11 +40,12 @@ export interface Tramo {
   nombre: string;
   desde: number;
   hasta: number;
-  tono: 1 | 2 | 3;
+  /** En una comparación, la parte que cambia. */
+  resalta?: true;
 }
 
 export interface Banda {
-  /** Es de otro ciclo y solo sirve para comparar. Va al final. */
+  /** Es de otro ciclo y solo sirve para comparar. */
   referencia?: true;
   titulo: string;
   tramos: Tramo[];
@@ -68,13 +77,16 @@ export interface Caso {
   inicio?: string;
   id: string;
   nombre: string;
-  /** Dice si está a escala. */
+  /** Dice si está a escala. Se lee en los detalles. */
   nota: string;
+  /** No está a escala: se avisa junto al dibujo. */
+  esquema?: true;
+  /** Solo dos barras: la primera banda y la de referencia, con la frase del momento inicial. */
+  comparar?: true;
   /** Valor de `x` en el borde derecho. */
   fin: number;
-  /** Bandas sobre las curvas y debajo de ellas. */
-  arriba: Banda[];
-  abajo: Banda[];
+  /** Línea de tiempo: una fila por banda. */
+  bandas: Banda[];
   curvas: Record<string, Trazado>;
   marca?: { x: number; nombre: string };
   momentos: Momento[];
@@ -83,6 +95,8 @@ export interface Caso {
 export interface GraficaCurvas extends Comun {
   tipo: 'curvas';
   series: Serie[];
+  /** Series que se ven al empezar, si el caso tiene varias. */
+  visibles: string[];
   casos: Caso[];
 }
 
@@ -103,8 +117,11 @@ export interface GraficaRangos extends Comun {
   /** Extremos y marcas del eje. */
   eje: { desde: number; hasta: number; marcas: number[] };
   rangos: Rango[];
-  /** Valores para comparar con cada rango. No son datos: son ejemplos elegidos. */
-  ejemplos?: { valores: number[]; pregunta: string; dentro: string; menor: string; mayor: string };
+  /** Valores para comparar con cada rango, con la frase que los explica. No son datos: son ejemplos elegidos. */
+  ejemplos?: { pregunta: string; valores: { valor: number; frase: string }[] };
+  /** Lo que se ve, si no hay ejemplos. */
+  frase?: string;
+  fraseRespaldo?: Respaldo[];
   nota: string;
 }
 

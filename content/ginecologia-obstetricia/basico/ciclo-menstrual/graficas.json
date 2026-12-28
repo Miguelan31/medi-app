@@ -2,7 +2,7 @@
  "ciclo": {
   "tipo": "curvas",
   "titulo": "El estradiol alto y sostenido dispara el ascenso de LH",
-  "leer": "Desliza la línea. Verás qué pasa a la vez en las hormonas, el ovario y el endometrio. Toca una hormona para ocultarla.",
+  "leer": "Arrastra sobre el dibujo o toca un punto. Verás qué pasa a la vez en las hormonas, el ovario y el endometrio. Toca una hormona para mostrarla u ocultarla.",
   "practica": "Una prueba de LH positiva anuncia la ovulación; no la confirma.",
   "practicaRespaldo": [
    {
@@ -14,31 +14,35 @@
     "seccion": "Discussion"
    }
   ],
+  "visibles": [
+   "estradiol",
+   "lh"
+  ],
   "series": [
    {
     "id": "lh",
     "nombre": "LH",
-    "panel": "Hormonas de la hipófisis",
-    "estilo": 3
+    "estilo": 3,
+    "grupo": "Hormonas de la hipófisis"
    },
    {
     "id": "fsh",
     "nombre": "FSH",
-    "panel": "Hormonas de la hipófisis",
-    "estilo": 4
+    "estilo": 4,
+    "grupo": "Hormonas de la hipófisis"
    },
    {
     "id": "estradiol",
     "nombre": "Estradiol",
-    "panel": "Hormonas del ovario",
     "masculino": true,
-    "estilo": 1
+    "estilo": 1,
+    "grupo": "Hormonas del ovario"
    },
    {
     "id": "progesterona",
     "nombre": "Progesterona",
-    "panel": "Hormonas del ovario",
-    "estilo": 2
+    "estilo": 2,
+    "grupo": "Hormonas del ovario"
    }
   ],
   "casos": [
@@ -46,22 +50,19 @@
     "id": "28-dias",
     "nombre": "28 días",
     "fin": 28,
-    "nota": "Esquema: no está a escala. Las alturas de las curvas no son mediciones. Cada estado compara a la hormona con ella misma, no con las demás.",
-    "arriba": [
+    "bandas": [
      {
       "titulo": "Ovario",
       "tramos": [
        {
         "nombre": "Folicular",
         "desde": 0,
-        "hasta": 14,
-        "tono": 1
+        "hasta": 14
        },
        {
         "nombre": "Lútea",
         "desde": 14,
-        "hasta": 28,
-        "tono": 2
+        "hasta": 28
        }
       ],
       "respaldo": [
@@ -78,29 +79,24 @@
         "seccion": "Hormonal Effects on the Reproductive Tract: Endometrium"
        }
       ]
-     }
-    ],
-    "abajo": [
+     },
      {
       "titulo": "Endometrio",
       "tramos": [
        {
         "nombre": "Menstrual",
         "desde": 0,
-        "hasta": 6,
-        "tono": 3
+        "hasta": 6
        },
        {
         "nombre": "Proliferativa",
         "desde": 6,
-        "hasta": 14,
-        "tono": 1
+        "hasta": 14
        },
        {
         "nombre": "Secretora",
         "desde": 14,
-        "hasta": 28,
-        "tono": 2
+        "hasta": 28
        }
       ],
       "respaldo": [
@@ -115,6 +111,8 @@
       ]
      }
     ],
+    "nota": "Esquema: no está a escala. Las alturas de las curvas no son mediciones. Cada estado compara a la hormona con ella misma, no con las demás.",
+    "esquema": true,
     "marca": {
      "x": 14,
      "nombre": "Ovulación"
@@ -161,16 +159,12 @@
        [
         21.5,
         0.06
-       ],
-       [
-        24,
-        0.04
        ]
       ],
       "etiqueta": {
-       "x": 12.1,
-       "nivel": 0.8,
-       "ancla": "end"
+       "x": 14.4,
+       "nivel": 0.82,
+       "ancla": "start"
       }
      },
      "fsh": {
@@ -759,8 +753,7 @@
     "id": "ciclo-largo",
     "nombre": "Ciclo largo",
     "fin": 39.7,
-    "nota": "Fases a escala: son los promedios de ciclos con ovulación de 36 a 50 días y de 28 días en el estudio de Bull. No dibujamos hormonas porque las fuentes no dan curvas propias de los ciclos largos.",
-    "arriba": [
+    "bandas": [
      {
       "titulo": "Ovario, ciclos de 36 a 50 días",
       "tramos": [
@@ -768,13 +761,12 @@
         "nombre": "Folicular: 26,8 días",
         "desde": 0,
         "hasta": 26.8,
-        "tono": 1
+        "resalta": true
        },
        {
         "nombre": "Lútea: 12,9",
         "desde": 26.8,
-        "hasta": 39.7,
-        "tono": 2
+        "hasta": 39.7
        }
       ],
       "respaldo": [
@@ -783,29 +775,24 @@
         "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
        }
       ]
-     }
-    ],
-    "abajo": [
+     },
      {
       "titulo": "Endometrio, ciclos de 36 a 50 días",
       "tramos": [
        {
         "nombre": "Menstrual",
         "desde": 0,
-        "hasta": 4.2,
-        "tono": 3
+        "hasta": 4.2
        },
        {
         "nombre": "Proliferativa",
         "desde": 4.2,
-        "hasta": 26.8,
-        "tono": 1
+        "hasta": 26.8
        },
        {
         "nombre": "Secretora",
         "desde": 26.8,
-        "hasta": 39.7,
-        "tono": 2
+        "hasta": 39.7
        }
       ],
       "respaldo": [
@@ -830,13 +817,12 @@
         "nombre": "Folicular: 15,4",
         "desde": 0,
         "hasta": 15.4,
-        "tono": 1
+        "resalta": true
        },
        {
         "nombre": "Lútea: 12,6",
         "desde": 15.4,
-        "hasta": 28,
-        "tono": 2
+        "hasta": 28
        }
       ],
       "respaldo": [
@@ -848,11 +834,9 @@
       "referencia": true
      }
     ],
+    "nota": "Fases a escala: son los promedios de ciclos con ovulación de 36 a 50 días y de 28 días en el estudio de Bull. No dibujamos hormonas porque las fuentes no dan curvas propias de los ciclos largos.",
+    "comparar": true,
     "curvas": {},
-    "marca": {
-     "x": 26.8,
-     "nombre": "Ovulación"
-    },
     "momentos": [
      {
       "x": 2.1,
@@ -869,7 +853,7 @@
      {
       "x": 15.5,
       "nombre": "Fase folicular",
-      "frase": "Es la que se alarga: 26,8 días en promedio, frente a 15,4 en los ciclos de 28 días.",
+      "frase": "La folicular es la que se alarga: 26,8 días en promedio, frente a 15,4 en los ciclos de 28 días.",
       "respaldo": [
        {
         "fuente": "bull-2019",
@@ -900,7 +884,7 @@
      }
     ],
     "titulo": "En los ciclos largos se alarga sobre todo la fase folicular",
-    "leer": "Compara las dos barras del ovario: la parte folicular cambia mucho más que la lútea. Desliza la línea para recorrer el ciclo.",
+    "leer": "Compara las dos barras del ovario: la parte folicular cambia mucho más que la lútea.",
     "practica": "En un ciclo largo, la ovulación suele llegar más tarde. Calcularla en el día 14 puede fallar.",
     "practicaRespaldo": [
      {
@@ -911,28 +895,26 @@
       "fuente": "bull-2019",
       "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
      }
-    ]
+    ],
+    "inicio": "Fase folicular"
    },
    {
     "id": "sin-ovulacion",
     "nombre": "Sin ovulación",
     "fin": 100,
-    "nota": "Esquema: no está a escala, porque estos ciclos no tienen una duración fija. Solo mostramos la progesterona: las fuentes no describen el nivel de las otras hormonas en este caso.",
-    "arriba": [
+    "bandas": [
      {
       "titulo": "Ovario",
       "tramos": [
        {
         "nombre": "Folicular",
         "desde": 0,
-        "hasta": 50,
-        "tono": 1
+        "hasta": 50
        },
        {
         "nombre": "Sin cuerpo lúteo",
         "desde": 50,
-        "hasta": 100,
-        "tono": 2
+        "hasta": 100
        }
       ],
       "respaldo": [
@@ -941,23 +923,19 @@
         "seccion": "Pathophysiology: Anovulatory Cycles"
        }
       ]
-     }
-    ],
-    "abajo": [
+     },
      {
       "titulo": "Endometrio",
       "tramos": [
        {
         "nombre": "Se engrosa",
         "desde": 0,
-        "hasta": 68,
-        "tono": 1
+        "hasta": 68
        },
        {
         "nombre": "Sangrado",
         "desde": 68,
-        "hasta": 100,
-        "tono": 3
+        "hasta": 100
        }
       ],
       "respaldo": [
@@ -968,6 +946,8 @@
       ]
      }
     ],
+    "nota": "Esquema: no está a escala, porque estos ciclos no tienen una duración fija. Solo mostramos la progesterona: las fuentes no describen el nivel de las otras hormonas en este caso.",
+    "esquema": true,
     "curvas": {
      "progesterona": {
       "puntos": [
@@ -1056,7 +1036,7 @@
      }
     ],
     "titulo": "Sin ovulación, la progesterona no sube",
-    "leer": "Desliza la línea y compara la progesterona con la del ciclo de 28 días.",
+    "leer": "Arrastra sobre el dibujo o toca un punto y compara la progesterona con la del ciclo de 28 días.",
     "practica": "Tener sangrado no demuestra que hubo ovulación.",
     "practicaRespaldo": [
      {
@@ -1081,9 +1061,20 @@
     30
    ]
   },
-  "leer": "Cada barra abarca el 95 % de los ciclos y el punto marca el promedio. Cuanto más larga es la barra, más varía la fase. Toca una fase para ver sus valores.",
+  "leer": "Cada barra abarca el 95 % de los ciclos y el punto marca el promedio. Cuanto más larga es la barra, más varía la fase.",
   "practica": "Si un ciclo se alarga o se acorta, suele ser porque cambió el día de la ovulación. Contar 14 días desde la menstruación no permite saber cuándo ovula una persona.",
   "practicaRespaldo": [
+   {
+    "fuente": "bull-2019",
+    "seccion": "Discussion"
+   }
+  ],
+  "frase": "En el 95 % de los ciclos, la folicular duró de 10 a 30 días y la lútea, de 7 a 17.",
+  "fraseRespaldo": [
+   {
+    "fuente": "bull-2019",
+    "seccion": "Abstract"
+   },
    {
     "fuente": "bull-2019",
     "seccion": "Discussion"
@@ -1189,16 +1180,25 @@
    }
   ],
   "ejemplos": {
-   "valores": [
-    22,
-    28,
-    37,
-    40
-   ],
    "pregunta": "Ciclo de ejemplo",
-   "dentro": "dentro del rango",
-   "menor": "más corto que el rango",
-   "mayor": "más largo que el rango"
+   "valores": [
+    {
+     "valor": 22,
+     "frase": "Con 22 días, el ciclo es más corto que el rango de FIGO, pero cae dentro del de otros textos."
+    },
+    {
+     "valor": 28,
+     "frase": "Con 28 días, el ciclo cae dentro de los dos rangos."
+    },
+    {
+     "valor": 37,
+     "frase": "Con 37 días, el ciclo cae dentro del rango de FIGO, pero es más largo que el de otros textos."
+    },
+    {
+     "valor": 40,
+     "frase": "Con 40 días, el ciclo es más largo que los dos rangos."
+    }
+   ]
   },
   "nota": "Los ciclos de 22, 28, 37 y 40 días son ejemplos, no casos reales."
  }
