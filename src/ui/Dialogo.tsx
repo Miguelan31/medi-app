@@ -16,6 +16,21 @@ interface Props {
 const animaciones = (e: Element): Promise<unknown> =>
   Promise.allSettled(e.getAnimations({ subtree: true }).map((a) => a.finished));
 
+/** Milisegundos en que un segundo toque, dado a la hoja que ya se iba, no quita el foco. */
+const DOBLE_TOQUE = 400;
+
+/** Devuelve el foco a donde estaba y lo sostiene un instante. */
+function devolverFoco(a: Element | null): void {
+  if (!(a instanceof HTMLElement)) return;
+  const enfocar = (): void => a.focus({ preventScroll: true });
+  const alPerderlo = (e: FocusEvent): void => {
+    if (!e.relatedTarget) setTimeout(() => { if (document.activeElement === document.body) enfocar(); });
+  };
+  enfocar();
+  a.addEventListener('blur', alPerderlo);
+  setTimeout(() => a.removeEventListener('blur', alPerderlo), DOBLE_TOQUE);
+}
+
 const fuera = (e: MouseEvent & { currentTarget: Element }): boolean => {
   const { left, right, top, bottom } = e.currentTarget.getBoundingClientRect();
   return e.target === e.currentTarget && (e.clientX < left || e.clientX > right || e.clientY < top || e.clientY > bottom);
@@ -56,7 +71,7 @@ export function Dialogo({ titulo, children, onCerrar, variante = 'centro' }: Pro
     const alCerrarse = (): void => {
       saliendo = true;
       historial ??= soltar();
-      if (anterior instanceof HTMLElement) anterior.focus({ preventScroll: true });
+      devolverFoco(anterior);
       terminar.current();
     };
     ventana.addEventListener('close', alCerrarse);
