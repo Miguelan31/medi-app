@@ -100,11 +100,15 @@
   --r-flotante: 28px;
   --r-menu-activo: 22px;
 
-  /* Movimiento: solo transform y opacity, salvo el trazo dorado nuevo */
+  /* Movimiento: solo transform y opacity, salvo el trazo dorado nuevo y el alto de los desplegables */
   --dibujar: 800ms;
   --rapido: 150ms;
   --normal: 240ms;
+  --abrir: 280ms;
+  --cerrar: 200ms;
+  --desplegar: 200ms;
   --curva: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --curva-salida: cubic-bezier(0.4, 0, 0.8, 0.4);
 }
 
 /* Tres tonos del granate, uno por tomo. Con texto blanco y con dorado cumplen AA. */

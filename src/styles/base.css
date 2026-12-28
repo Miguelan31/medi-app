@@ -1,6 +1,6 @@
 *, *::before, *::after { box-sizing: border-box; }
 html {
-  -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fondo);
+  -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fondo); scrollbar-gutter: stable;
   /* Lo que recibe el foco nunca queda detrás de una barra flotante. */
   scroll-padding: calc(var(--alto-arriba, 0px) + var(--e6)) 0 calc(var(--alto-flotante, 0px) + var(--e6));
 }

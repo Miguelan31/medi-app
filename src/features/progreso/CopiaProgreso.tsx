@@ -53,7 +53,6 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
     } catch {
       setMensaje({ texto: 'No pudimos importar la copia. Tu progreso anterior sigue igual.', error: true });
     }
-    setPendiente(undefined);
   };
 
   return (
@@ -70,7 +69,7 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
       <p role="status" class={`copia-estado${mensaje?.error ? ' copia-error' : ''}`}>{mensaje?.texto}</p>
       {pendiente && (
         <ConfirmarImportar {...pendiente} alDescargar={exportar} alReemplazar={importar}
-          alCancelar={() => setPendiente(undefined)} />
+          alCerrar={() => setPendiente(undefined)} />
       )}
     </section>
   );

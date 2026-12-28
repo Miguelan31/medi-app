@@ -56,8 +56,8 @@
 .indice-plegable { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-control); }
 .indice-plegable summary { display: flex; align-items: center; justify-content: space-between; min-height: var(--e12); padding: 0 var(--e4); font-weight: var(--peso-medio); cursor: pointer; list-style: none; }
 .indice-plegable summary::-webkit-details-marker { display: none; }
-.indice-plegable summary::after { content: ''; flex: none; width: 8px; height: 8px; margin: -4px 4px 0 0; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
-.indice-plegable[open] summary::after { transform: translateY(4px) rotate(225deg); }
+.indice-plegable summary::after { content: ''; flex: none; width: 8px; height: 8px; margin: -4px 4px 0 0; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform var(--desplegar) var(--curva); }
+.indice-plegable[open]:not([data-cerrando]) summary::after { transform: translateY(4px) rotate(225deg); }
 .indice-lista { margin: 0; padding: 0; list-style: none; }
 .indice-lista button {
   width: 100%; min-height: var(--tactil); padding: var(--e2) var(--e4); border: 0; background: none; text-align: left;

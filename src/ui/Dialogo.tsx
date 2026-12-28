@@ -1,29 +1,76 @@
 import type { ComponentChildren } from 'preact';
-import { useEffect, useRef } from 'preact/hooks';
+import { useLayoutEffect, useRef } from 'preact/hooks';
+import { cerrarConAtras } from './atras.ts';
 import './dialogo.css';
 
 interface Props {
   titulo: string;
-  children: ComponentChildren;
+  /** Recibe la función que cierra la ventana con su animación. */
+  children: (cerrar: () => void) => ComponentChildren;
+  /** Se llama cuando la ventana ya salió: es el momento de quitarla. */
   onCerrar: () => void;
   /** `hoja` sube desde abajo en celular: sirve para consultar algo sin salir de la lectura. */
   variante?: 'centro' | 'hoja';
 }
 
-/** Ventana modal nativa: el navegador retiene el foco y la cierra con Escape. */
+const animaciones = (e: Element): Promise<unknown> =>
+  Promise.allSettled(e.getAnimations({ subtree: true }).map((a) => a.finished));
+
+const fuera = (e: MouseEvent & { currentTarget: Element }): boolean => {
+  const { left, right, top, bottom } = e.currentTarget.getBoundingClientRect();
+  return e.target === e.currentTarget && (e.clientX < left || e.clientX > right || e.clientY < top || e.clientY > bottom);
+};
+
+/** Ventana modal nativa. Se cierra con su botón, tocando fuera, con Escape o con Atrás. */
 export function Dialogo({ titulo, children, onCerrar, variante = 'centro' }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
+  const cerrar = useRef<() => void>(() => undefined);
+  const terminar = useRef(onCerrar);
+  terminar.current = onCerrar;
+  const empezoFuera = useRef(false);
+
+  useLayoutEffect(() => {
+    const ventana = ref.current;
+    if (!ventana) return;
     const anterior = document.activeElement;
-    ref.current?.showModal();
-    return () => {
+    let saliendo = false;
+    ventana.showModal();
+    // Medirla fija el punto de partida de la animación.
+    ventana.getBoundingClientRect();
+    ventana.dataset.abierto = '';
+    void animaciones(ventana).then(() => {
+      if (!saliendo) ventana.dataset.quieto = '';
+    });
+    const soltar = cerrarConAtras(() => cerrar.current());
+    cerrar.current = () => {
+      if (saliendo) return;
+      saliendo = true;
+      soltar();
+      delete ventana.dataset.quieto;
+      delete ventana.dataset.abierto;
+      void animaciones(ventana).then(() => ventana.close());
+    };
+    // También llega aquí si el navegador la cierra por su cuenta.
+    const alCerrarse = (): void => {
+      saliendo = true;
+      soltar();
       if (anterior instanceof HTMLElement) anterior.focus({ preventScroll: true });
+      terminar.current();
+    };
+    ventana.addEventListener('close', alCerrarse);
+    return () => {
+      ventana.removeEventListener('close', alCerrarse);
+      soltar();
     };
   }, []);
+
   return (
-    <dialog ref={ref} class={`dialogo dialogo-${variante}${variante === 'hoja' ? ' vidrio' : ''} entra`} aria-labelledby="dialogo-titulo" onClose={onCerrar}>
+    <dialog ref={ref} class={`dialogo dialogo-${variante}${variante === 'hoja' ? ' vidrio' : ''}`} aria-labelledby="dialogo-titulo"
+      onCancel={(e) => { e.preventDefault(); cerrar.current(); }}
+      onPointerDown={(e) => { empezoFuera.current = fuera(e); }}
+      onClick={(e) => { if (empezoFuera.current && fuera(e)) cerrar.current(); }}>
       <h2 id="dialogo-titulo">{titulo}</h2>
-      {children}
+      {children(() => cerrar.current())}
     </dialog>
   );
 }

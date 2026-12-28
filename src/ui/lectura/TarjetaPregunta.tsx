@@ -2,6 +2,7 @@ import type { ComponentChildren } from 'preact';
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Fuente, Pregunta } from '../../data/leccion.ts';
 import { Boton } from '../Boton.tsx';
+import { Desplegable } from '../Desplegable.tsx';
 import { BarraAccion } from '../BarraAccion.tsx';
 import { ListaFuentes } from './ListaFuentes.tsx';
 import './preguntas.css';
@@ -38,10 +39,9 @@ export function TarjetaPregunta({ pregunta, posicion, fuentes, revelada, alRevel
           <h3 ref={respuesta} tabIndex={-1}>Respuesta</h3>
           <p class="tarjeta-clave">{pregunta.respuesta}</p>
           <p>{pregunta.explicacion}</p>
-          <details class="tarjeta-fuentes">
-            <summary>Fuentes</summary>
+          <Desplegable clase="tarjeta-fuentes" titulo="Fuentes">
             <ListaFuentes fuentes={fuentes} ids={pregunta.fuentes} />
-          </details>
+          </Desplegable>
         </div>
       ) : (
         <p class="secundario">Respóndela de memoria antes de ver la respuesta.</p>

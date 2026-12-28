@@ -48,8 +48,12 @@ export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
       {cita && (
         <Dialogo titulo={cita.length > 1 ? 'Fuentes de este dato' : 'Fuente de este dato'} variante="hoja"
           onCerrar={() => setCita(undefined)}>
-          <ListaFuentes fuentes={fuentes} ids={cita} />
-          <Boton variante="secundario" onClick={() => setCita(undefined)}>Seguir leyendo</Boton>
+          {(cerrar) => (
+            <>
+              <ListaFuentes fuentes={fuentes} ids={cita} />
+              <Boton variante="secundario" onClick={cerrar}>Seguir leyendo</Boton>
+            </>
+          )}
         </Dialogo>
       )}
     </>
