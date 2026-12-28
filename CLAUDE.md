@@ -13,6 +13,9 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 - No inventes contenido médico, porcentajes ni lecciones. Sigue [docs/contenido.md](docs/contenido.md).
 - Dependencia nueva: justifícala en una línea en [docs/arquitectura.md](docs/arquitectura.md).
 - Nunca subas claves, datos personales ni copias del progreso.
+- Antes de tocar animaciones, lee [docs/errores.md](docs/errores.md).
+- Revisa toda animación cuadro a cuadro, incluido su cierre.
+- Registra en `docs/errores.md` cada error nuevo.
 - Accesibilidad: contraste AA, 44 px táctiles, teclado completo y texto al 200 %.
 - Trabaja en una rama y abre un pull request. No lo fusiones.
 - Antes de entregar: `npm run comprobar` y actualizar `docs/avance.md`.
@@ -33,6 +36,8 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Cómo funciona una gráfica interactiva | `src/ui/lectura/graficas/` y `src/data/grafica.ts` |
 | Menú flotante, su indicador o una sección nueva | `src/ui/Navegacion.tsx` |
 | Animación al cambiar de pantalla | `src/styles/transiciones.css` y `src/ui/transicion.ts` |
+| Prueba cuadro a cuadro de las animaciones | `scripts/cuadros/` y `docs/errores.md` |
+| Estado presionado al tocar | `src/styles/base.css` y `--presionado` en tokens |
 | Posición y foco al ir y volver | `src/navegacion.ts` |
 | Hojas y ventanas, y Atrás con una abierta | `src/ui/Dialogo.tsx` y `src/ui/atras.ts` |
 | Secciones desplegables | `src/ui/Desplegable.tsx` |

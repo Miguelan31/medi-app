@@ -98,6 +98,9 @@
   --r-flotante: 28px;
   --r-menu-activo: 22px;
 
+  /* Opacidad de lo que se está tocando */
+  --presionado: 0.6;
+
   /* Movimiento: solo transform y opacity, salvo el trazo dorado nuevo y el alto de los desplegables */
   --dibujar: 800ms;
   --rapido: 150ms;

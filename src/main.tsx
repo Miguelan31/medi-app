@@ -12,5 +12,7 @@ import { iniciarNavegacion } from './navegacion.ts';
 const raiz = document.getElementById('app');
 void aplicarVidrio();
 vigilarBarra();
+// En iPhone, el estado presionado de CSS solo funciona si la página escucha los toques.
+addEventListener('touchstart', () => undefined, { passive: true });
 // `render` dibuja en el momento: la transición necesita la pantalla nueva ya lista.
 if (raiz) iniciarNavegacion((ruta) => render(<App ruta={ruta} />, raiz));

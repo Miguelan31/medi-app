@@ -18,7 +18,10 @@
 /* Se puede tocar otra sección sin esperar a que termine. */
 ::view-transition { pointer-events: none; }
 ::view-transition-group(*) { animation: none; }
-::view-transition-old(*), ::view-transition-new(*) { animation-duration: var(--normal); animation-timing-function: var(--curva); }
+/* `both` es imprescindible: sin él, lo que ya se fue reaparece un cuadro antes de que se retire la capa (docs/errores.md). */
+::view-transition-old(*), ::view-transition-new(*) {
+  animation-duration: var(--normal); animation-timing-function: var(--curva); animation-fill-mode: both;
+}
 ::view-transition-old(pagina), ::view-transition-new(pagina) { height: auto; }
 ::view-transition-old(pagina) { translate: 0 var(--desfase, 0px); }
 /* El menú es siempre el mismo: se ve en vivo, y con él su indicador. */
@@ -31,14 +34,18 @@
 [data-sentido='anterior'] { --viaje: -24px; }
 [data-sentido]:not([data-sentido='quieto'])::view-transition-old(pagina) { animation-name: irse; }
 [data-sentido]:not([data-sentido='quieto'])::view-transition-new(pagina) { animation-name: llegar; }
-/* Lo que sale se apaga un poco antes, para que los dos textos casi no se superpongan. */
-@keyframes irse { 60%, to { opacity: 0; } to { transform: translateX(calc(-1 * var(--viaje))); } }
-@keyframes llegar { from { opacity: 0; transform: translateX(var(--viaje)); } }
+/* Lo que sale se va en el primer tercio, a ritmo constante; lo que entra empieza cuando lo otro casi no se ve. */
+@keyframes irse {
+  /* La opacidad inicial va escrita: sin ninguna propiedad, el navegador ignora el ritmo de este tramo. */
+  from { opacity: 1; transform: translateX(0); animation-timing-function: linear; }
+  33%, to { opacity: 0; transform: translateX(calc(var(--viaje) / -3)); }
+}
+@keyframes llegar { from, 25% { opacity: 0; transform: translateX(var(--viaje)); } }
 
 /* `translate`, porque el navegador ya usa `transform` para colocar cada pieza. */
-[data-arriba='entra']::view-transition-group(arriba) { animation: bajar var(--normal) var(--curva); }
+[data-arriba='entra']::view-transition-group(arriba) { animation: bajar var(--normal) var(--curva) both; }
 [data-arriba='sale']::view-transition-group(arriba) { animation: bajar var(--normal) var(--curva) reverse both; }
-[data-abajo='entra']::view-transition-group(abajo) { animation: asomar var(--normal) var(--curva); }
+[data-abajo='entra']::view-transition-group(abajo) { animation: asomar var(--normal) var(--curva) both; }
 [data-abajo='sale']::view-transition-group(abajo) { animation: asomar var(--normal) var(--curva) reverse both; }
 [data-arriba]::view-transition-image-pair(arriba), [data-abajo]::view-transition-image-pair(abajo) { isolation: auto; }
 [data-arriba]::view-transition-old(arriba), [data-arriba]::view-transition-new(arriba),

@@ -3,6 +3,8 @@
 **Fase actual:** 3. Pulido antes de Práctica, listo para revisar. El pull request B (Práctica) no ha empezado.
 
 ## Hecho en el pulido
+- Corregido el destello al cambiar de apartado; la pantalla que sale se va antes de que entre la otra ([errores](errores.md)).
+- Al tocar, un estado presionado propio en lugar del recuadro azul de Android.
 - Solo Ginecología y Obstetricia: un tomo por nivel y el Temario directo. El progreso guardado se conserva.
 - Pantallas, hojas, desplegables y menú con transiciones que se pueden interrumpir. Atrás cierra la hoja abierta.
 - El fondo llega al borde derecho en computador, también con barras de desplazamiento clásicas.
