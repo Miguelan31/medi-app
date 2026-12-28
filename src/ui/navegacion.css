@@ -1,0 +1,45 @@
+.cabecera { background: var(--navegacion); border-bottom: 1px solid var(--borde); padding-top: env(safe-area-inset-top); }
+.cabecera-fila { display: flex; align-items: center; justify-content: space-between; padding: var(--e1) var(--e2) 0 var(--e4); }
+.marca {
+  display: inline-flex; align-items: center; gap: var(--e2); min-height: var(--tactil);
+  font-size: var(--t-h2); font-weight: var(--peso-marca); letter-spacing: -0.045em; text-decoration: none;
+}
+.aviso-medico { padding: 0 var(--e4) var(--e2); font-size: var(--t-pie); line-height: 1.35; color: var(--texto-2); }
+
+.nav-enlace {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  min-width: var(--tactil); min-height: var(--tactil);
+  color: var(--texto-2); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); text-decoration: none;
+}
+.nav-enlace[aria-current] { color: var(--texto); font-weight: var(--peso-fuerte); }
+/* La sección actual lleva un lomo, como el tomo que está fuera del estante. */
+.nav-enlace::before {
+  content: ''; position: absolute; background: var(--texto); border-radius: var(--r-lomo);
+  opacity: 0; transition: opacity var(--rapido) var(--curva);
+}
+.nav-enlace[aria-current]::before { opacity: 1; }
+.icono { flex: none; }
+
+@media (max-width: 56.24em) {
+  .secciones {
+    position: fixed; inset: auto 0 0; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr);
+    background: var(--navegacion); border-top: 1px solid var(--borde); padding-bottom: env(safe-area-inset-bottom);
+  }
+  .secciones .nav-enlace { flex-direction: column; gap: 2px; min-width: 0; padding: var(--e2) 0 var(--e1); font-size: min(var(--t-pie), 4.4vw); }
+  .secciones .nav-enlace::before { inset: 0 25% auto; height: 3px; }
+  .nav-buscar span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .nav-buscar::before { inset: auto 12px 4px; height: 3px; }
+}
+
+@media (min-width: 56.25em) {
+  .cabecera {
+    position: sticky; top: 0; height: 100dvh; overflow-y: auto; display: flex; flex-direction: column; gap: var(--e2);
+    padding: var(--e6) var(--e3); border: 0; border-right: 1px solid var(--borde);
+  }
+  .cabecera-fila { flex-direction: column; align-items: stretch; gap: var(--e6); padding: 0; }
+  .marca { padding-inline: var(--e3); }
+  .secciones { display: grid; gap: var(--e1); }
+  .nav-enlace { justify-content: flex-start; gap: var(--e3); padding-inline: var(--e3); }
+  .nav-enlace::before { inset: 10px auto 10px 0; width: 4px; }
+  .aviso-medico { margin-top: auto; padding: var(--e3); }
+}

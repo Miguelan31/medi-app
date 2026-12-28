@@ -1,0 +1,14 @@
+@keyframes entrar {
+  from { opacity: 0; transform: translateY(8px); }
+}
+@keyframes estampar {
+  from { opacity: 0; }
+}
+.entra { animation: entrar var(--normal) var(--curva); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

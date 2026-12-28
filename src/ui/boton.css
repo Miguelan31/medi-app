@@ -1,0 +1,25 @@
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--e12);
+  padding: var(--e3) var(--e6);
+  border: 1px solid transparent;
+  border-radius: var(--r-control);
+  background: none;
+  font-weight: var(--peso-fuerte);
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: transform var(--rapido) var(--curva);
+}
+.boton:active { transform: scale(0.97); }
+.boton:focus-visible { border-radius: var(--r-control); }
+.boton[aria-disabled='true'] { opacity: 0.6; cursor: progress; }
+.boton-principal { background: var(--accion); color: var(--sobre-accion); }
+.boton-secundario { background: var(--superficie); border-color: var(--borde-control); }
+.boton-texto { padding-inline: var(--e3); text-decoration: underline; text-underline-offset: 4px; }
+@media (hover: hover) {
+  .boton-principal:hover { background: var(--accion-activa); }
+  .boton-secundario:hover { background: var(--navegacion); }
+}
