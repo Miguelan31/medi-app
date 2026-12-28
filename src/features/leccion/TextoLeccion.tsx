@@ -31,7 +31,7 @@ export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
   const { secciones, fuentes, preguntas } = leccion;
   return (
     <>
-      <PlantillaLectura materia={ficha.materia} volver={volver} titulo={ficha.titulo}
+      <PlantillaLectura volver={volver} titulo={ficha.titulo}
         encabezado={encabezado} texto={texto} leido={leido}
         indice={<Indice apartados={[...secciones, ...FINALES]} activo={activo} alElegir={ir} />}>
         {secciones.map((s) => (
@@ -48,8 +48,12 @@ export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
       {cita && (
         <Dialogo titulo={cita.length > 1 ? 'Fuentes de este dato' : 'Fuente de este dato'} variante="hoja"
           onCerrar={() => setCita(undefined)}>
-          <ListaFuentes fuentes={fuentes} ids={cita} />
-          <Boton variante="secundario" onClick={() => setCita(undefined)}>Seguir leyendo</Boton>
+          {(cerrar) => (
+            <>
+              <ListaFuentes fuentes={fuentes} ids={cita} />
+              <Boton variante="secundario" onClick={cerrar}>Seguir leyendo</Boton>
+            </>
+          )}
         </Dialogo>
       )}
     </>

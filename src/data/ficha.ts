@@ -1,4 +1,4 @@
-import type { MateriaId, NivelId } from './materias.ts';
+import type { NivelId } from './materias.ts';
 
 /** Datos de una lección que ya se puede abrir. */
 export interface Publicada {
@@ -14,7 +14,6 @@ export interface Publicada {
 export interface FichaLeccion {
   id: string;
   titulo: string;
-  materia: MateriaId;
   nivel: NivelId;
   orden: number;
   publicada?: Publicada;

@@ -3,9 +3,14 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/vidrio.css';
 import './styles/movimiento.css';
+import './styles/transiciones.css';
 import { aplicarVidrio } from './data/vidrio.ts';
+import { vigilarBarra } from './ui/barra.ts';
 import { App } from './app.tsx';
+import { iniciarNavegacion } from './navegacion.ts';
 
 const raiz = document.getElementById('app');
 void aplicarVidrio();
-if (raiz) render(<App />, raiz);
+vigilarBarra();
+// `render` dibuja en el momento: la transición necesita la pantalla nueva ya lista.
+if (raiz) iniciarNavegacion((ruta) => render(<App ruta={ruta} />, raiz));

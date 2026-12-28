@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import { parte } from '../../data/avance.ts';
-import { MATERIAS, NIVELES } from '../../data/materias.ts';
+import { NIVELES } from '../../data/materias.ts';
 import { useEstudio, type Estudio } from '../../data/progreso.ts';
 import { useTinte } from '../../ui/flotante.ts';
 import { Medidor } from '../../ui/Medidor.tsx';
@@ -14,33 +14,31 @@ const Completadas = ({ estudio }: { estudio: Estudio }) => (
   <section class="progreso-grupo" aria-labelledby="completadas-titulo">
     <h2 id="completadas-titulo">Lecciones completadas</h2>
     <p class="secundario">Una lección se completa al responder todas sus preguntas, aunque falles alguna.</p>
-    <ul class="progreso-materias">
-      {MATERIAS.map((m) => (
-        <li key={m.id} class="panel progreso-fila" data-materia={m.id}>
-          <Portada materia={m} avance={parte(estudio.completadas(m.id, estudio.nivel(m.id)))} tamano="mini" />
-          <div class="progreso-texto">
-            <h3>{m.nombre}</h3>
-            <ul>{NIVELES.map((n) => <Medidor key={n.id} nombre={n.nombre} cuenta={estudio.completadas(m.id, n.id)} tono="dorado" />)}</ul>
-          </div>
-        </li>
-      ))}
+    <ul class="panel progreso-niveles">
+      {NIVELES.map((n) => {
+        const cuenta = estudio.completadas(n.id);
+        return (
+          <li key={n.id} class="progreso-fila">
+            <Portada nivel={n.id} avance={parte(cuenta)} tamano="mini" />
+            <Medidor nombre={n.nombre} cuenta={cuenta} tono="dorado" />
+          </li>
+        );
+      })}
     </ul>
   </section>
 );
 
 function Recordadas({ estudio }: { estudio: Estudio }) {
-  const conPreguntas = MATERIAS.filter((m) => estudio.recuerdo(m.id).total > 0);
+  const hay = estudio.recuerdo.total > 0;
   return (
     <section class="panel progreso-tarjeta" aria-labelledby="recordadas-titulo">
       <h2 id="recordadas-titulo">Preguntas recordadas</h2>
       <p class="secundario">
-        {conPreguntas.length > 0
+        {hay
           ? 'Se mide aparte: baja si olvidas una respuesta y sube cuando la recuperas.'
           : 'Aparecerán aquí cuando haya lecciones con preguntas.'}
       </p>
-      {conPreguntas.length > 0 && (
-        <ul>{conPreguntas.map((m) => <Medidor key={m.id} nombre={m.nombre} cuenta={estudio.recuerdo(m.id)} />)}</ul>
-      )}
+      {hay && <Medidor nombre="En todos los niveles" cuenta={estudio.recuerdo} />}
     </section>
   );
 }

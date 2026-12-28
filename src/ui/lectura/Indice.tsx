@@ -1,3 +1,5 @@
+import { Desplegable } from '../Desplegable.tsx';
+
 interface Apartado {
   id: string;
   titulo: string;
@@ -31,6 +33,6 @@ function Lista({ apartados, activo, alElegir }: Props) {
 export const Indice = (props: Props) => (
   <>
     <nav class="indice-lateral" aria-label="En esta lección"><p>En esta lección</p><Lista {...props} /></nav>
-    <details class="indice-plegable"><summary>En esta lección</summary><Lista {...props} /></details>
+    <Desplegable clase="indice-plegable" titulo="En esta lección"><Lista {...props} /></Desplegable>
   </>
 );

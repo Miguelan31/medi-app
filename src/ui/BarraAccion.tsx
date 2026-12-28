@@ -7,5 +7,5 @@ import './barra-accion.css';
 export function BarraAccion({ children }: { children: ComponentChildren }) {
   const barra = useRef<HTMLDivElement>(null);
   useAlto(barra, '--alto-flotante');
-  return <div ref={barra} class="barra-accion vidrio">{children}</div>;
+  return <div ref={barra} class="barra-accion vidrio" data-flota="abajo">{children}</div>;
 }

@@ -8,7 +8,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 - Un archivo, una responsabilidad; unas 200 líneas como máximo.
 - Una feature no importa archivos de otra. Lo compartido va en `src/ui` o `src/data`.
 - Colores, tamaños y tiempos salen de `src/styles/tokens.css`. Solo se anima `transform` y `opacity`
-  (única excepción: el trazo dorado nuevo de `src/ui/portada.css`).
+  (dos excepciones: el trazo dorado de `src/ui/portada.css` y el alto de `src/ui/Desplegable.tsx`).
 - IndexedDB se usa únicamente desde `src/data/bd.ts`. No edites una migración ya publicada: añade otra.
 - No inventes contenido médico, porcentajes ni lecciones. Sigue [docs/contenido.md](docs/contenido.md).
 - Dependencia nueva: justifícala en una línea en [docs/arquitectura.md](docs/arquitectura.md).
@@ -23,16 +23,21 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | --- | --- |
 | Nombre de la app o aviso médico | `src/config.ts` |
 | Color, tamaño, espacio, tiempo | `src/styles/tokens.css` |
-| Materias o niveles | `src/data/materias.ts` (y su color en tokens, su dibujo en `src/ui/dibujos.ts`) |
-| Títulos, orden o lecciones previstas | `content/<materia>/temario.md` |
-| Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/<materia>/<nivel>/<leccion>/` |
+| Niveles | `src/data/materias.ts` (y su tono en tokens) |
+| Títulos, orden o lecciones previstas | `content/ginecologia-obstetricia/temario.md` |
+| Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/ginecologia-obstetricia/<nivel>/<leccion>/` |
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
 | Punto de lectura, ronda de preguntas | `src/features/leccion/` |
 | Portada o dorado | `src/ui/Portada.tsx`, `src/ui/portada.css`, `src/ui/Dibujo.tsx` |
-| Trazos de un dibujo o su versión pequeña | `src/ui/dibujos.ts` |
+| Trazos del dibujo o su versión pequeña | `src/ui/dibujos.ts` |
 | Cómo funciona una gráfica interactiva | `src/ui/lectura/graficas/` y `src/data/grafica.ts` |
-| Menú flotante o una sección nueva | `src/ui/Navegacion.tsx` |
+| Menú flotante, su indicador o una sección nueva | `src/ui/Navegacion.tsx` |
+| Animación al cambiar de pantalla | `src/styles/transiciones.css` y `src/ui/transicion.ts` |
+| Posición y foco al ir y volver | `src/navegacion.ts` |
+| Hojas y ventanas, y Atrás con una abierta | `src/ui/Dialogo.tsx` y `src/ui/atras.ts` |
+| Secciones desplegables | `src/ui/Desplegable.tsx` |
 | Cuándo se esconde el menú, espacio inferior, tinte del fondo | `src/ui/flotante.ts` |
+| Espacio de la barra de desplazamiento | `src/ui/barra.ts` y `src/styles/base.css` |
 | Vidrio y su versión sólida | `src/styles/vidrio.css`, tokens y `src/data/vidrio.ts` |
 | Barra con el botón de las preguntas | `src/ui/BarraAccion.tsx` |
 | Direcciones | `src/ui/enlaces.ts` y `src/rutas.ts` |

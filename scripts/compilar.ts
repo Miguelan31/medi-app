@@ -2,7 +2,6 @@ import { createHash } from 'node:crypto';
 import type { FichaLeccion } from '../src/data/contenido.ts';
 import type { Grafica } from '../src/data/grafica.ts';
 import type { Fragmento, Fuente, Leccion as Compilada, Pregunta, Seccion } from '../src/data/leccion.ts';
-import type { MateriaId } from '../src/data/materias.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
 import { leerSecciones } from './markdown.ts';
 
@@ -40,9 +39,7 @@ export function compilar(
   const archivos: Salida['archivos'] = {};
   const temario = previstas.map((prevista): FichaLeccion => {
     const { id, titulo, orden } = prevista;
-    const ficha = {
-      id, titulo, orden, materia: prevista.materia as MateriaId, nivel: prevista.nivel ?? ('basico' as const),
-    };
+    const ficha = { id, titulo, orden, nivel: prevista.nivel ?? ('basico' as const) };
     const leccion = lecciones.find((l) => l.campos.id === id);
     const borrador = leccion?.campos.estado !== 'verificado';
     if (!leccion || (borrador && !conBorradores)) return ficha;

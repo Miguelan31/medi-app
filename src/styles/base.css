@@ -1,11 +1,13 @@
 *, *::before, *::after { box-sizing: border-box; }
 html {
   -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fondo);
+  /* Desde el borde derecho de la ventana hasta donde termina la página, se vea o no la barra de desplazamiento. */
+  --derecha: calc(100% - 100vw + var(--barra, 0px));
   /* Lo que recibe el foco nunca queda detrás de una barra flotante. */
   scroll-padding: calc(var(--alto-arriba, 0px) + var(--e6)) 0 calc(var(--alto-flotante, 0px) + var(--e6));
 }
 body {
-  margin: 0;
+  margin: 0; width: calc(100vw - var(--barra, 0px));
   color: var(--texto);
   font: var(--peso-normal) var(--t-cuerpo) / 1.5 var(--fuente);
   -webkit-font-smoothing: antialiased;

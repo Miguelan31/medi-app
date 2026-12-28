@@ -1,6 +1,7 @@
 import { useRef, useState } from 'preact/hooks';
-import { leerTodo, reemplazarTodo } from '../../data/bd.ts';
+import { leerTodo } from '../../data/bd.ts';
 import { crearCopia, leerCopia, nombreArchivo, type Copia } from '../../data/copia.ts';
+import { importarProgreso } from '../../data/progreso.ts';
 import { Boton } from '../../ui/Boton.tsx';
 import { ConfirmarImportar } from './ConfirmarImportar.tsx';
 import { descargar } from './descargar.ts';
@@ -46,13 +47,12 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
   const importar = async (): Promise<void> => {
     if (!pendiente) return;
     try {
-      await reemplazarTodo(pendiente.copia);
+      await importarProgreso(pendiente.copia);
       setMensaje({ texto: 'Progreso importado.' });
       alImportar();
     } catch {
       setMensaje({ texto: 'No pudimos importar la copia. Tu progreso anterior sigue igual.', error: true });
     }
-    setPendiente(undefined);
   };
 
   return (
@@ -69,7 +69,7 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
       <p role="status" class={`copia-estado${mensaje?.error ? ' copia-error' : ''}`}>{mensaje?.texto}</p>
       {pendiente && (
         <ConfirmarImportar {...pendiente} alDescargar={exportar} alReemplazar={importar}
-          alCancelar={() => setPendiente(undefined)} />
+          alCerrar={() => setPendiente(undefined)} />
       )}
     </section>
   );

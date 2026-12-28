@@ -1,4 +1,4 @@
-import { useRef } from 'preact/hooks';
+import { useLayoutEffect, useRef } from 'preact/hooks';
 import { AVISO_MEDICO, NOMBRE_APP } from '../config.ts';
 import { enlaces } from './enlaces.ts';
 import { useAlto, useBajando, useTeclado } from './flotante.ts';
@@ -13,6 +13,34 @@ const SECCIONES = [
   { id: 'progreso', nombre: 'Progreso' },
 ] as const;
 
+/** Lleva el indicador hasta el enlace de la sección abierta, también cuando cambia el tamaño del menú. */
+function useIndicador(menu: { current: HTMLElement | null }, actual: string) {
+  const indicador = useRef<HTMLSpanElement>(null);
+  useLayoutEffect(() => {
+    const nav = menu.current;
+    if (!nav) return;
+    const colocar = (): void => {
+      const marca = indicador.current;
+      const enlace = nav.parentElement?.querySelector<HTMLElement>('[aria-current]');
+      if (!marca) return;
+      // En celular, Buscar está arriba, fuera del menú: el indicador solo se apaga.
+      const alcanza = enlace && (nav.contains(enlace) || getComputedStyle(nav).position !== 'fixed');
+      marca.style.opacity = alcanza ? '1' : '0';
+      if (!alcanza) return;
+      // Medidas sin transformaciones: el menú puede estar a medio esconder.
+      const fuera = nav.contains(enlace) ? { x: 0, y: 0 } : { x: nav.offsetLeft, y: nav.offsetTop };
+      marca.style.width = `${enlace.offsetWidth}px`;
+      marca.style.height = `${enlace.offsetHeight}px`;
+      marca.style.transform = `translate(${enlace.offsetLeft - fuera.x}px, ${enlace.offsetTop - fuera.y}px)`;
+    };
+    colocar();
+    const observador = new ResizeObserver(colocar);
+    observador.observe(nav);
+    return () => observador.disconnect();
+  }, [actual]);
+  return indicador;
+}
+
 interface Props {
   actual: string;
   /** En la lectura, el menú se esconde al bajar. */
@@ -23,6 +51,7 @@ interface Props {
 export function Navegacion({ actual, leyendo }: Props) {
   const menu = useRef<HTMLElement>(null);
   useAlto(menu, '--alto-flotante');
+  const indicador = useIndicador(menu, actual);
   const bajando = useBajando(leyendo);
   const teclado = useTeclado();
   const marcar = (id: string) => (actual === id ? { 'aria-current': 'page' as const } : {});
@@ -35,6 +64,7 @@ export function Navegacion({ actual, leyendo }: Props) {
         </a>
       </div>
       <nav ref={menu} class={`secciones vidrio${bajando || teclado ? ' secciones-oculta' : ''}`} aria-label="Secciones">
+        <span ref={indicador} class="indicador" />
         {SECCIONES.map(({ id, nombre }) => (
           <a key={id} class="nav-enlace" href={enlaces[id]} {...marcar(id)}>
             <Icono nombre={id} /><span>{nombre}</span>

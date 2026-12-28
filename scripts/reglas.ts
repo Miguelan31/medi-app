@@ -1,4 +1,4 @@
-import { buscarMateria, esNivel } from '../src/data/materias.ts';
+import { esNivel, MATERIA } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
 import { revisarGraficas } from './reglas-graficas.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
@@ -88,7 +88,7 @@ function revisarIdentidad({ ruta, campos }: Leccion): string[] {
   const p: string[] = [];
   const [materia, nivel, id] = ruta;
   if (ruta.length !== 3) p.push('debe estar en content/<materia>/<nivel>/<leccion>/');
-  if (!buscarMateria(materia)) p.push(`la materia "${materia}" no existe`);
+  if (materia !== MATERIA.id) p.push(`la materia "${materia}" no existe`);
   if (!esNivel(nivel)) p.push(`el nivel "${nivel}" no existe`);
   if (campos.id !== id || campos.materia !== materia || campos.nivel !== nivel) {
     p.push('id, materia y nivel deben coincidir con las carpetas');
@@ -118,7 +118,7 @@ export function revisarTemario(temario: Prevista[]): string[] {
     const lugar = `${t.materia}/${t.nivel ?? '?'}`;
     const esperado = (ordenes.get(lugar) ?? 0) + 1;
     ordenes.set(lugar, esperado);
-    if (!buscarMateria(t.materia)) p.push('la materia no existe');
+    if (t.materia !== MATERIA.id) p.push('la materia no existe');
     if (!t.nivel) p.push('no está debajo de un nivel válido');
     if (!/^[a-z0-9-]+$/.test(t.id)) p.push('el id solo admite minúsculas, números y guiones');
     if (!t.titulo) p.push('falta el título');

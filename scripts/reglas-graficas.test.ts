@@ -7,12 +7,12 @@ import { revisarGraficas } from './reglas-graficas.ts';
 // Datos inventados para probar el validador: no son contenido médico.
 const respaldo = [{ fuente: 'guia-a', seccion: 'Apartado 1' }];
 const rangos = (cambio: object = {}) => ({
-  tipo: 'rangos', titulo: 'T', leer: 'L', practica: 'P', practicaRespaldo: respaldo, unidad: 'días', nota: '',
+  tipo: 'rangos', titulo: 'T', leer: 'L', practica: 'P', practicaRespaldo: respaldo, unidad: 'días', nota: '', frase: 'F', fraseRespaldo: respaldo,
   eje: { desde: 0, hasta: 10, marcas: [] }, rangos: [{ id: 'r', nombre: 'R', desde: 2, hasta: 8, detalle: '', respaldo, ...cambio }],
 });
 const curvas = (estados: object, puntos: object = { a: {} }, caso: object = {}) => ({
-  tipo: 'curvas', titulo: 'T', leer: 'L', practica: 'P', practicaRespaldo: respaldo, series: [{ id: 'a' }],
-  casos: [{ id: 'c', arriba: [], abajo: [], curvas: puntos, momentos: [{ x: 1, nombre: 'M', respaldo, estados }], ...caso }],
+  tipo: 'curvas', titulo: 'T', leer: 'L', practica: 'P', practicaRespaldo: respaldo, series: [{ id: 'a' }], visibles: ['a'],
+  casos: [{ id: 'c', bandas: [], curvas: puntos, momentos: [{ x: 1, nombre: 'M', respaldo, estados }], ...caso }],
 });
 const revisar = (g: unknown, cuerpo = '![G](grafica:g)'): string =>
   revisarGraficas({ campos: { fuentes: 'guia-a' }, cuerpo, graficas: g && { g } } as unknown as Leccion).join('\n');
@@ -44,6 +44,15 @@ test('los textos y el inicio de un caso también se revisan', () => {
   assert.equal(revisar(curvas({}, {}, { inicio: 'M', practica: 'P', practicaRespaldo: respaldo })), '');
   assert.match(revisar(curvas({}, {}, { practica: 'P' })), /necesita fuente y apartado/);
   assert.match(revisar(curvas({}, {}, { inicio: 'X' })), /no existe/);
+});
+
+test('cada gráfica explica lo que se ve', () => {
+  const con = (cambio: object): string => revisar({ ...rangos(), ...cambio });
+  assert.match(con({ frase: undefined }), /falta "frase"/);
+  assert.match(con({ fraseRespaldo: undefined }), /la frase necesita fuente/);
+  assert.match(con({ ejemplos: { pregunta: '', valores: [{ valor: 3 }] } }), /al ejemplo 3 le falta/);
+  assert.match(revisar({ ...curvas({}), visibles: ['z'] }), /no es una serie/);
+  assert.match(revisar(curvas({}, {}, { comparar: true })), /banda de referencia/);
 });
 
 test('la gráfica llega a la lección como bloque', () => {

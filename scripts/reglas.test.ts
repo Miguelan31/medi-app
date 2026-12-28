@@ -9,14 +9,14 @@ const FUENTES = leerFuentes(`| id | título | organización | año | oficial | e
 | guia-a | Guía A | Org | 2024 | no | https://example.org/a | |
 | guia-b | Guía B | Org | 2023 | no | https://example.org/b | |
 | norma-c | Norma C | Org | 2020 | sí | https://example.org/c | Leída |`);
-const TEMARIO = leerTemario('etica-medica', '## Básico\n1. prueba | Prueba\n2. otra | Otra: dos\n\n## Avanzado\n1. final | Final');
+const TEMARIO = leerTemario('ginecologia-obstetricia', '## Básico\n1. prueba | Prueba\n2. otra | Otra: dos\n\n## Avanzado\n1. final | Final');
 const HOY = new Date('2026-01-01T00:00:00Z');
 
 function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba [^guia-a].'): Leccion {
   return {
-    ruta: ['etica-medica', 'basico', 'prueba'],
+    ruta: ['ginecologia-obstetricia', 'basico', 'prueba'],
     campos: {
-      id: 'prueba', titulo: 'Prueba', materia: 'etica-medica', nivel: 'basico', orden: '1',
+      id: 'prueba', titulo: 'Prueba', materia: 'ginecologia-obstetricia', nivel: 'basico', orden: '1',
       minutos: '5', estado: 'verificado', revisado: '2025-12-01', fuentes: 'guia-a', ...campos,
     },
     cuerpo,
@@ -81,9 +81,9 @@ test('la lección debe coincidir con su temario', () => {
   assert.match(errores(leccion({ orden: '2', estado: 'borrador' })), /orden 1/);
   assert.match(errores(leccion({ titulo: 'Distinto' })), /la titula "Prueba"/);
   const fuera = leccion({ id: 'nueva' });
-  assert.match(errores({ ...fuera, ruta: ['etica-medica', 'basico', 'nueva'] }), /no está en el temario/);
+  assert.match(errores({ ...fuera, ruta: ['ginecologia-obstetricia', 'basico', 'nueva'] }), /no está en el temario/);
   const nivel = leccion({ nivel: 'avanzado' });
-  assert.match(errores({ ...nivel, ruta: ['etica-medica', 'avanzado', 'prueba'] }), /en el nivel "basico"/);
+  assert.match(errores({ ...nivel, ruta: ['ginecologia-obstetricia', 'avanzado', 'prueba'] }), /en el nivel "basico"/);
 });
 
 test('revisa ids, orden y niveles del temario', () => {
@@ -91,7 +91,7 @@ test('revisa ids, orden y niveles del temario', () => {
     ['basico', 1, 'Prueba'], ['basico', 2, 'Otra: dos'], ['avanzado', 1, 'Final'],
   ]);
   assert.deepEqual(revisarTemario(TEMARIO), []);
-  const malo = revisarTemario(leerTemario('etica-medica', '## Raro\n1. a | A\n## Básico\n1. a | A\n3. B |')).join();
+  const malo = revisarTemario(leerTemario('ginecologia-obstetricia', '## Raro\n1. a | A\n## Básico\n1. a | A\n3. B |')).join();
   for (const x of [/nivel válido/, /id repetido/, /debería ser 2/, /minúsculas/, /falta el título/]) assert.match(malo, x);
 });
 

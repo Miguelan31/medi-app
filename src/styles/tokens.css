@@ -35,10 +35,12 @@
   --vidrio-borde: rgb(255 255 255 / 0.9);
   --vidrio-desenfoque: blur(13px);
   --vidrio-texto: #3a404b;
-  --seccion: #7a1f3d;
+  --seccion: var(--materia);
   --seccion-fondo: rgb(122 31 61 / 0.1);
 
   /* Tomos */
+  --materia: #7a1f3d;
+  --lomo: #5a142b;
   --dorado: #f2c675;
   --dorado-barra: #a56a12;
   --sobre-tomo: #ffffff;
@@ -54,9 +56,7 @@
   --serie-2: #17605a;
   --serie-3: #343a73;
   --serie-4: #8a5310;
-  --banda-1: #e9ebee;
-  --banda-2: #d5d8dd;
-  --banda-3: #ead9df;
+  --banda: #e9ebee;
 
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
@@ -98,23 +98,25 @@
   --r-flotante: 28px;
   --r-menu-activo: 22px;
 
-  /* Movimiento: solo transform y opacity, salvo el trazo dorado nuevo */
+  /* Movimiento: solo transform y opacity, salvo el trazo dorado nuevo y el alto de los desplegables */
   --dibujar: 800ms;
   --rapido: 150ms;
   --normal: 240ms;
+  --abrir: 280ms;
+  --cerrar: 200ms;
+  --desplegar: 200ms;
   --curva: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --curva-salida: cubic-bezier(0.4, 0, 0.8, 0.4);
 }
 
-[data-materia='ginecologia-obstetricia'] { --materia: #7a1f3d; --lomo: #5a142b; }
-[data-materia='medicina-legal'] { --materia: #17434c; --lomo: #0d3038; }
-[data-materia='etica-medica'] { --materia: #343a73; --lomo: #252a58; }
-[data-materia='historia-medicina'] { --materia: #8a5310; --lomo: #693d08; }
+/* Tres tonos del granate, uno por tomo. Con texto blanco y con dorado cumplen AA. */
+[data-nivel='basico'] { --materia: #9a3152; --lomo: #78223e; }
+[data-nivel='intermedio'] { --materia: #7a1f3d; --lomo: #5a142b; }
+[data-nivel='avanzado'] { --materia: #4a0d22; --lomo: #300614; }
 
-/* El fondo de cada pantalla toma un tinte claro de su materia; lectura y preguntas, un color sólido. */
-[data-tinte='ginecologia-obstetricia'] { --tinte: #e9cbd6; }
-[data-tinte='medicina-legal'] { --tinte: #cbdfe1; }
-[data-tinte='etica-medica'] { --tinte: #d3d7ec; }
-[data-tinte='historia-medicina'], [data-tinte='progreso'] { --tinte: #eadcc4; }
+/* El fondo de cada pantalla toma un tinte claro; lectura y preguntas, un color sólido. */
+[data-tinte='materia'] { --tinte: #e9cbd6; }
+[data-tinte='progreso'] { --tinte: #eadcc4; }
 [data-tinte='solido'] { --tinte: var(--fondo); --fondo-final: var(--fondo); }
 
 /* Sin vidrio: por elección, por preferencia del sistema o porque el navegador no lo admite. */

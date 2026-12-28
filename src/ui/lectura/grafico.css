@@ -3,21 +3,24 @@
 .grafico figcaption { font-size: var(--t-etiqueta); line-height: 1.5; color: var(--texto-2); }
 .g-titulo { font-weight: var(--peso-fuerte); fill: var(--texto); }
 .g-nota { fill: var(--texto-2); }
-.g-fase { font-weight: var(--peso-medio); fill: var(--texto); }
+.g-fase { font-weight: var(--peso-medio); fill: var(--texto-2); }
+.g-fase-activa { fill: var(--sobre-tomo); }
 .g-etiqueta { font-weight: var(--peso-fuerte); }
 .g-titulo, .g-nota, .g-fase { font-size: 11.5px; }
-/* Halo: el texto se lee aunque lo cruce la línea del momento. */
+/* Halo: el texto va encima de la línea del momento y se lee aunque coincidan. */
 .g-titulo, .g-nota, .g-etiqueta { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
 .g-etiqueta { font-size: 12px; }
-.g-banda { stroke: var(--superficie); stroke-width: 1; }
-.g-banda-1 { fill: var(--banda-1); }
-.g-banda-2 { fill: var(--banda-2); }
-.g-banda-3 { fill: var(--banda-3); }
+.g-banda { fill: var(--banda); stroke: var(--superficie); stroke-width: 1.5; }
+.g-activa { fill: var(--materia); }
+.g-velo { fill: var(--superficie); opacity: 0.62; }
+.g-capa, .g-velo, .g-activa { transition: opacity var(--normal) var(--curva); }
+.g-oculta { opacity: 0; }
 .g-eje { stroke: var(--borde-control); stroke-width: 1; }
 .g-marca { stroke: var(--texto-2); stroke-width: 1; stroke-dasharray: 2 3; }
-.g-linea { transition: transform var(--rapido) var(--curva); }
-.g-linea path { stroke: var(--texto); stroke-width: 1.5; }
-.g-linea circle { fill: var(--texto); }
+.g-linea { stroke: var(--texto); stroke-width: 1.5; }
+.g-linea, .g-punto { transition: transform var(--normal) var(--curva); }
+.g-guia { fill: none; stroke: var(--borde-control); stroke-width: 1; }
+.g-guia-activa { stroke: var(--texto); stroke-width: 2; }
 .g-serie { fill: none; stroke-width: 2.25; stroke-linejoin: round; }
 .g-punto { stroke: var(--superficie); stroke-width: 1.5; }
 /* Cada serie tiene color y trazo propios. */
@@ -33,3 +36,7 @@
 .serie-punto-2 { fill: var(--serie-2); }
 .serie-punto-3 { fill: var(--serie-3); }
 .serie-punto-4 { fill: var(--serie-4); }
+.serie-borde-1 { --borde-serie: var(--serie-1); }
+.serie-borde-2 { --borde-serie: var(--serie-2); }
+.serie-borde-3 { --borde-serie: var(--serie-3); }
+.serie-borde-4 { --borde-serie: var(--serie-4); }

@@ -1,5 +1,5 @@
-import { parte } from '../../data/avance.ts';
-import { buscarMateria, MATERIAS, nombreNivel } from '../../data/materias.ts';
+import { parte, textoLecciones } from '../../data/avance.ts';
+import { NIVELES, nombreNivel } from '../../data/materias.ts';
 import { useEstudio, type Estudio } from '../../data/progreso.ts';
 import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
 import { Boton } from '../../ui/Boton.tsx';
@@ -24,26 +24,29 @@ const fechaDeHoy = (): string => {
   return texto.charAt(0).toUpperCase() + texto.slice(1);
 };
 
-/** El tomo actual sale del estante; los otros tres se ven por el lomo. */
+/** El tomo actual sale del estante; los otros dos se ven por el lomo. */
 function Contenido({ estudio }: { estudio: Estudio }) {
   const leccion = 'leccion' in estudio.hoy ? estudio.hoy.leccion : undefined;
-  const actual = buscarMateria(leccion?.materia) ?? estudio.materia;
-  const nivel = leccion?.nivel ?? estudio.nivel(actual.id);
-  const completadas = estudio.completadas(actual.id, nivel);
-  useTinte(actual.id);
+  const nivel = leccion?.nivel ?? estudio.nivel;
+  const completadas = estudio.completadas(nivel);
+  useTinte('materia');
   return (
     <>
       <div class="estante">
         <div class="estante-tomo entra">
-          <Portada materia={actual} avance={parte(completadas)} />
-          <span class="solo-lector">Tu tomo actual: {actual.nombre}</span>
+          <Portada nivel={nivel} avance={parte(completadas)} />
+          <span class="solo-lector">Tu tomo actual: {nombreNivel(nivel)}</span>
         </div>
-        {MATERIAS.filter((m) => m !== actual).map((m) => (
-          <a key={m.id} class="lomo" href={enlaces.materia(m.id)} data-materia={m.id} aria-label={m.nombre}>
-            <span>{m.corto}</span>
-            <Dibujo materia={m.id} avance={0} simple />
-          </a>
-        ))}
+        {NIVELES.filter((n) => n.id !== nivel).map((n) => {
+          const cuenta = estudio.completadas(n.id);
+          return (
+            <a key={n.id} class="lomo" href={enlaces.nivel(n.id)} data-nivel={n.id} aria-label={`${n.nombre}: ${textoLecciones(cuenta)}`}>
+              <span class="lomo-nombre">{n.nombre}</span>
+              <Dibujo avance={parte(cuenta)} simple />
+              <span class="lomo-cuenta">{cuenta.hechas}/{cuenta.total}</span>
+            </a>
+          );
+        })}
       </div>
       <div class="hoy-texto pila-corta">
         <AvanceNivel completadas={completadas} nivel={nombreNivel(nivel)} />

@@ -1,6 +1,12 @@
 # Avance
 
-**Fase actual:** 3. Pull request A (diseño, dibujos y gráficas) listo para revisar. El B (Práctica) no ha empezado.
+**Fase actual:** 3. Pulido antes de Práctica, listo para revisar. El pull request B (Práctica) no ha empezado.
+
+## Hecho en el pulido
+- Solo Ginecología y Obstetricia: un tomo por nivel y el Temario directo. El progreso guardado se conserva.
+- Pantallas, hojas, desplegables y menú con transiciones que se pueden interrumpir. Atrás cierra la hoja abierta.
+- El fondo llega al borde derecho en computador, también con barras de desplazamiento clásicas.
+- Cada gráfica en una sola tarjeta. La curva de LH termina en el último momento con respaldo.
 
 ## Hecho en la fase 3, pull request A
 - Menú, barras y hojas flotantes con vidrio, su versión sólida y la opción "Efecto vidrio".
@@ -9,11 +15,11 @@
 - Tres gráficas interactivas en "Ciclo menstrual", con fuente y apartado de cada dato. La lección quedó `verificado`.
 
 ## Pendiente de la fase 3
-- Probar el vidrio y el teclado en pantalla en un celular real, y las gráficas con un lector de pantalla.
+- Probar las transiciones, el vidrio y el teclado en pantalla en un celular real, y las gráficas con un lector de pantalla.
 - Pull request B: sección Práctica ([fase 3](fase-3.md)).
 
 ## Hecho en la fase 2
-- Temario de las cuatro materias (179 lecciones previstas) y avance por nivel y por materia.
+- Temario de Ginecología (68 lecciones previstas) y avance por nivel.
 - Lección piloto "Ciclo menstrual", con 8 preguntas.
 - Pantalla de lectura, citas, punto de lectura, preguntas de memoria y repetición desde Repasar.
 
@@ -27,6 +33,6 @@
 1. [Fase 3](fase-3.md), pull request B: sección Práctica.
 2. Repetición espaciada con ts-fsrs en Repasar.
 3. Racha que perdona días.
-4. Contenido de las cuatro materias.
+4. Contenido de los tres niveles.
 
 Más adelante: modo oscuro.

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { registerSW } from 'virtual:pwa-register';
 import { Boton } from './Boton.tsx';
+import { suavizar } from './transicion.ts';
 import './aviso-actualizacion.css';
 
 const UNA_HORA = 3_600_000;
@@ -18,7 +19,7 @@ export function AvisoActualizacion() {
     let ultima = Date.now();
     actualizar.current = registerSW({
       immediate: true,
-      onNeedRefresh: () => setHayNueva(true),
+      onNeedRefresh: () => suavizar(() => setHayNueva(true)),
       // Otra pestaña pudo activar la versión nueva: aquí se espera a que el usuario lo pida.
       onNeedReload: () => {
         if (pidioActualizar.current) location.reload();
@@ -50,7 +51,7 @@ export function AvisoActualizacion() {
           <p>Hay una versión nueva.</p>
           <div class="acciones">
             <Boton ocupado={ocupado} onClick={alPulsar}>{ocupado ? 'Actualizando…' : 'Actualizar'}</Boton>
-            <Boton variante="texto" onClick={() => setHayNueva(false)}>Después</Boton>
+            <Boton variante="texto" onClick={() => suavizar(() => setHayNueva(false))}>Después</Boton>
           </div>
         </div>
       )}

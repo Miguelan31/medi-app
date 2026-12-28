@@ -3,8 +3,16 @@
   background: var(--vidrio); border: 1px solid var(--vidrio-borde); border-radius: var(--r-flotante); box-shadow: var(--sombra-flotante);
   -webkit-backdrop-filter: var(--vidrio-desenfoque); backdrop-filter: var(--vidrio-desenfoque);
 }
-/* Con una hoja abierta, lo que queda detrás deja de ser vidrio. */
-:root:has(dialog[open]) .vidrio:not(dialog) { background: var(--superficie); -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* Con una hoja abierta, lo que queda detrás deja de ser vidrio: primero lo cubre un fondo sólido, poco a poco, y
+   solo entonces se quita el desenfoque. Así no hay un cambio brusco de color. */
+@media (max-width: 56.24em) {
+  .vidrio:not(dialog)::before {
+    content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--superficie); opacity: 0;
+    transition: opacity var(--cerrar) var(--curva-salida);
+  }
+  :root:has(dialog[data-abierto]) .vidrio:not(dialog)::before { opacity: 1; transition-duration: var(--abrir); }
+  :root:has(dialog[data-quieto]) .vidrio:not(dialog) { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
 
 /* Degradado fijo detrás de todo: es una capa propia y no se repinta al desplazar. */
-.fondo { position: fixed; inset: 0; z-index: -1; background: linear-gradient(var(--tinte), var(--fondo) 55%, var(--fondo-final)); pointer-events: none; }
+.fondo { position: fixed; inset: 0; width: 100vw; z-index: -1; background: linear-gradient(var(--tinte), var(--fondo) 55%, var(--fondo-final)); pointer-events: none; }

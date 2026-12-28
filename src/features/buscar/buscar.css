@@ -5,5 +5,3 @@
   border: 1px solid var(--borde-control); border-radius: var(--r-control); appearance: none;
 }
 .buscar input:focus-visible { border-radius: var(--r-control); }
-.buscar-materia { display: flex; align-items: center; gap: var(--e4); padding: var(--e3) var(--e4); text-decoration: none; }
-@media (hover: hover) { .buscar-materia:hover strong { text-decoration: underline; text-underline-offset: 4px; } }

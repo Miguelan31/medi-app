@@ -1,0 +1,2 @@
+/* Excepción aprobada: aquí se anima el alto, para que lo de abajo se desplace en lugar de saltar. */
+[data-moviendo] > .desplegable-caja { overflow: hidden; transition: height var(--desplegar) var(--curva); }

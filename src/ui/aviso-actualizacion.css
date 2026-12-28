@@ -1,8 +1,8 @@
-.zona-aviso { position: fixed; z-index: 3; right: var(--e4); left: var(--e4); bottom: calc(var(--alto-flotante, 5rem) + 2 * var(--margen-flotante) + env(safe-area-inset-bottom)); pointer-events: none; }
+.zona-aviso { position: fixed; z-index: 3; right: calc(var(--derecha) + var(--e4)); left: var(--e4); bottom: calc(var(--alto-flotante, 5rem) + 2 * var(--margen-flotante) + env(safe-area-inset-bottom)); pointer-events: none; }
 .aviso-actualizacion {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e2) var(--e6);
   width: fit-content; max-width: 100%; margin-left: auto; padding: var(--e3) var(--e3) var(--e3) var(--e4);
   background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-panel);
   box-shadow: var(--sombra-flotante); font-weight: var(--peso-medio); pointer-events: auto;
 }
-@media (min-width: 56.25em) { .zona-aviso { right: var(--e6); bottom: var(--e6); } }
+@media (min-width: 56.25em) { .zona-aviso { right: calc(var(--derecha) + var(--e6)); bottom: var(--e6); } }

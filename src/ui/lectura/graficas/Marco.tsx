@@ -1,10 +1,8 @@
 import type { ComponentChildren } from 'preact';
 import type { Grafica, Respaldo } from '../../../data/grafica.ts';
 import type { Fuente } from '../../../data/leccion.ts';
+import { Desplegable } from '../../Desplegable.tsx';
 import type { AlCitar } from '../Texto.tsx';
-
-/** Quita repetidas y ordena por su número en la lista de fuentes. */
-export const idsDe = (respaldo: Respaldo[]): string[] => [...new Set(respaldo.map((r) => r.fuente))];
 
 interface CitaProps {
   respaldo: Respaldo[];
@@ -12,9 +10,9 @@ interface CitaProps {
   alCitar: AlCitar;
 }
 
-/** Botón con los números de las fuentes de un dato. */
+/** Botón con los números de las fuentes de un dato, sin repetir y en orden. */
 export function Citar({ respaldo, fuentes, alCitar }: CitaProps) {
-  const ids = idsDe(respaldo);
+  const ids = [...new Set(respaldo.map((r) => r.fuente))];
   const numeros = ids.map((id) => fuentes.findIndex((f) => f.id === id) + 1).sort((a, b) => a - b).join(', ');
   return (
     <button type="button" class="cita" onClick={() => alCitar(ids)} aria-label={`Ver ${ids.length > 1 ? 'fuentes' : 'fuente'} ${numeros}`}>
@@ -24,33 +22,40 @@ export function Citar({ respaldo, fuentes, alCitar }: CitaProps) {
 }
 
 interface Props {
-  grafica: Grafica;
+  textos: Pick<Grafica, 'titulo' | 'leer' | 'practica' | 'practicaRespaldo'>;
+  nota: string;
   fuentes: Fuente[];
   alCitar: AlCitar;
+  /** El dibujo y sus controles. */
   children: ComponentChildren;
+  /** Explica lo que se ve ahora mismo. */
+  frase: { texto: string; respaldo: Respaldo[] };
   /** Los mismos datos en texto, con su fuente y apartado. */
   datos: ComponentChildren;
 }
 
-/** Tarjeta común: conclusión, gráfica, cómo leerla, para qué sirve y los datos en texto. */
-export const Marco = ({ grafica, fuentes, alCitar, children, datos }: Props) => (
-  <figure class="figura">
-    <div class="panel-solido figura-tarjeta">
-      <figcaption>{grafica.titulo}</figcaption>
-      {children}
-      <details class="figura-datos"><summary>Ver los datos y sus fuentes</summary>{datos}</details>
-    </div>
-    <div class="figura-notas">
-      <p class="panel-solido"><strong>Cómo leerla</strong>{grafica.leer}</p>
-      <p class="panel-solido">
-        <strong>En la práctica</strong>
-        <span>{grafica.practica} <Citar respaldo={grafica.practicaRespaldo} fuentes={fuentes} alCitar={alCitar} /></span>
-      </p>
-    </div>
+/** Una sola tarjeta, siempre en este orden: conclusión, dibujo, qué se ve, para qué sirve y, cerrado, lo demás. */
+export const Marco = ({ textos, nota, fuentes, alCitar, children, frase, datos }: Props) => (
+  <figure class="figura panel-solido">
+    <figcaption>{textos.titulo}</figcaption>
+    {children}
+    <p class="figura-frase">{frase.texto} <Citar respaldo={frase.respaldo} fuentes={fuentes} alCitar={alCitar} /></p>
+    <p class="figura-practica">
+      <strong>En la práctica</strong>
+      <span>{textos.practica} <Citar respaldo={textos.practicaRespaldo} fuentes={fuentes} alCitar={alCitar} /></span>
+    </p>
+    <Desplegable clase="figura-detalles" titulo="Más detalles">
+      <h4>Cómo leerla</h4>
+      <p>{textos.leer}</p>
+      <h4>Notas</h4>
+      <p>{nota}</p>
+      <h4>Datos y fuentes</h4>
+      {datos}
+    </Desplegable>
   </figure>
 );
 
-/** "Título de la fuente: apartado", para la lista de datos. */
+/** "Número y organización de la fuente, apartado", para la lista de datos. */
 export const Apartados = ({ respaldo, fuentes }: { respaldo: Respaldo[]; fuentes: Fuente[] }) => (
   <span class="secundario">
     {respaldo.map((r) => `${fuentes.findIndex((f) => f.id === r.fuente) + 1}. ${fuentes.find((f) => f.id === r.fuente)?.organizacion.split(',')[0] ?? ''}, ${r.seccion}`).join(' · ')}

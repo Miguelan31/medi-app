@@ -2,10 +2,18 @@
   width: min(30rem, calc(100vw - 2 * var(--e4))); max-height: calc(100dvh - 2 * var(--e4)); overflow-y: auto;
   padding: var(--e6); border: 0; border-radius: var(--r-panel);
   background: var(--superficie); color: var(--texto); box-shadow: var(--sombra-flotante);
+  overscroll-behavior: contain; opacity: 0; transform: translateY(var(--e6));
+  transition: transform var(--cerrar) var(--curva-salida), opacity var(--cerrar) var(--curva-salida);
 }
+.dialogo[data-abierto] { opacity: 1; transform: none; transition-duration: var(--abrir); transition-timing-function: var(--curva); }
 .dialogo.vidrio { background: var(--vidrio); border: 1px solid var(--vidrio-borde); border-radius: var(--r-flotante); }
 .dialogo[open] { display: grid; gap: var(--e4); }
-.dialogo::backdrop { background: var(--velo); }
+.dialogo::backdrop { background: var(--velo); opacity: 0; transition: opacity var(--cerrar) var(--curva-salida); }
+.dialogo[data-abierto]::backdrop { opacity: 1; transition-duration: var(--abrir); transition-timing-function: var(--curva); }
+/* Lo que hay detrás no se desplaza; el ancho de la barra de desplazamiento se conserva en base.css. */
+:root:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 37.4em) {
   .dialogo-hoja { width: calc(100% - 2 * var(--margen-flotante)); max-width: none; margin: auto auto calc(var(--margen-flotante) + env(safe-area-inset-bottom)); }
+  /* Sube entera y sin transparencia: así el vidrio no cambia de color por el camino. */
+  .dialogo-hoja:not([data-abierto]) { opacity: 1; transform: translateY(calc(100% + 2 * var(--margen-flotante) + env(safe-area-inset-bottom))); }
 }

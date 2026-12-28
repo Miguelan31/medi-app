@@ -35,10 +35,10 @@ export function Propuesta({ hoy }: { hoy: Estudio['hoy'] }) {
     );
     case 'sin-lecciones': return (
       <>
-        <h2>Conoce tu colección</h2>
+        <h2>Conoce el temario</h2>
         <p class="secundario">
-          Las lecciones se publicarán cuando sus fuentes estén verificadas. Mientras llegan, recorre las cuatro
-          materias y sus niveles.
+          Las lecciones se publicarán cuando sus fuentes estén verificadas. Mientras llegan, recorre sus tres
+          niveles.
         </p>
         <Boton href={enlaces.temario}>Abrir el temario</Boton>
       </>
