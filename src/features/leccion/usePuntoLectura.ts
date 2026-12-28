@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
-import { guardarLectura, leerLectura } from '../../data/progreso.ts';
+import { useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { guardarLectura, lecturaEnMemoria, prepararProgreso } from '../../data/progreso.ts';
 
 const ESPERA_GUARDAR = 400;
 
@@ -8,7 +8,8 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
   const [activo, setActivo] = useState<string>();
   const terminada = useRef(false);
 
-  useEffect(() => {
+  // Antes de mostrarse, para que la lección aparezca ya en su punto.
+  useLayoutEffect(() => {
     const hoja = texto.current;
     if (!hoja) return;
     const apartados = [...hoja.querySelectorAll<HTMLElement>('[data-seccion]')];
@@ -44,9 +45,9 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
       if (espera !== undefined) guardar();
     };
 
-    const empezar = async (): Promise<void> => {
-      const [previa] = await Promise.all([leerLectura(id).catch(() => undefined), document.fonts.ready]);
+    const empezar = (): void => {
       if (!vivo) return;
+      const previa = lecturaEnMemoria(id)?.lectura;
       terminada.current = previa?.terminada ?? false;
       const destino = apartados.find((a) => a.dataset.seccion === previa?.seccion);
       // Una lección terminada se abre desde el principio.
@@ -58,7 +59,8 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
       addEventListener('scroll', alMover, { passive: true });
       addEventListener('pagehide', alOcultar);
     };
-    void empezar();
+    if (lecturaEnMemoria(id) && document.fonts.status === 'loaded') empezar();
+    else void Promise.all([prepararProgreso(), document.fonts.ready]).then(empezar);
     return () => {
       vivo = false;
       alOcultar();

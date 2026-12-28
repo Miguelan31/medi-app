@@ -1,5 +1,4 @@
-import { useEffect, useRef } from 'preact/hooks';
-import { NOMBRE_APP } from './config.ts';
+import { useRef } from 'preact/hooks';
 import { Buscar } from './features/buscar/Buscar.tsx';
 import { Hoy } from './features/hoy/Hoy.tsx';
 import { Leccion } from './features/leccion/Leccion.tsx';
@@ -7,7 +6,8 @@ import { Preguntas } from './features/leccion/Preguntas.tsx';
 import { Progreso } from './features/progreso/Progreso.tsx';
 import { Repasar } from './features/repasar/Repasar.tsx';
 import { Temario } from './features/temario/Temario.tsx';
-import { useRuta, type Ruta } from './rutas.ts';
+import { clave } from './navegacion.ts';
+import type { Ruta } from './rutas.ts';
 import { AvisoActualizacion } from './ui/AvisoActualizacion.tsx';
 import { Boton } from './ui/Boton.tsx';
 import { enlaces } from './ui/enlaces.ts';
@@ -39,33 +39,17 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
   }
 }
 
-/** Identifica la pantalla: cambiar de nivel en el temario no cuenta como pantalla nueva. */
-const clave = (ruta: Ruta): string => ('leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion);
 const EN_LECCION = ['leccion', 'preguntas', 'pendientes'];
 
-export function App() {
-  const ruta = useRuta();
+export function App({ ruta }: { ruta: Ruta }) {
   const principal = useRef<HTMLElement>(null);
-  const primera = useRef(true);
-  const pantalla = clave(ruta);
-
-  // Al cambiar de pantalla, el lector de pantalla y el teclado empiezan en su título.
-  useEffect(() => {
-    const titulo = principal.current?.querySelector('h1');
-    document.title = pantalla === 'hoy' ? NOMBRE_APP : `${titulo?.textContent ?? ''} | ${NOMBRE_APP}`;
-    if (!primera.current) {
-      scrollTo(0, 0);
-      titulo?.focus({ preventScroll: true });
-    }
-    primera.current = false;
-  }, [pantalla]);
-
+  const enLeccion = EN_LECCION.includes(ruta.seccion);
   return (
-    <div class={EN_LECCION.includes(ruta.seccion) ? 'marco marco-leccion' : 'marco'}>
+    <div class={enLeccion ? 'marco marco-leccion' : 'marco'}>
       <div class="fondo" />
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
-      <Navegacion actual={EN_LECCION.includes(ruta.seccion) ? 'temario' : ruta.seccion} leyendo={ruta.seccion === 'leccion'} />
-      <main ref={principal} tabIndex={-1}><div key={pantalla} class="pagina entra"><Pantalla ruta={ruta} /><PieAviso /></div></main>
+      <Navegacion actual={enLeccion ? 'temario' : ruta.seccion} leyendo={ruta.seccion === 'leccion'} />
+      <main ref={principal} tabIndex={-1}><div key={clave(ruta)} class="pagina entra"><Pantalla ruta={ruta} /><PieAviso /></div></main>
       <AvisoActualizacion />
     </div>
   );

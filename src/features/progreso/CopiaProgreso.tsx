@@ -1,6 +1,7 @@
 import { useRef, useState } from 'preact/hooks';
-import { leerTodo, reemplazarTodo } from '../../data/bd.ts';
+import { leerTodo } from '../../data/bd.ts';
 import { crearCopia, leerCopia, nombreArchivo, type Copia } from '../../data/copia.ts';
+import { importarProgreso } from '../../data/progreso.ts';
 import { Boton } from '../../ui/Boton.tsx';
 import { ConfirmarImportar } from './ConfirmarImportar.tsx';
 import { descargar } from './descargar.ts';
@@ -46,7 +47,7 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
   const importar = async (): Promise<void> => {
     if (!pendiente) return;
     try {
-      await reemplazarTodo(pendiente.copia);
+      await importarProgreso(pendiente.copia);
       setMensaje({ texto: 'Progreso importado.' });
       alImportar();
     } catch {

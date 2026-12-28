@@ -12,12 +12,23 @@ export const buscarLeccion = (id: string | undefined): FichaPublicada | undefine
   temario.filter(estaPublicada).find((l) => l.id === id);
 
 const CACHE = 'lecciones';
+const abiertas = new Map<string, Leccion>();
+
+/** La lección, si ya se abrió desde que se inició la app. */
+export const leccionAbierta = (ficha: FichaPublicada): Leccion | undefined => abiertas.get(ficha.id);
+
+export async function cargarLeccion(ficha: FichaPublicada): Promise<Leccion> {
+  const leccion = abiertas.get(ficha.id) ?? (await descargar(ficha));
+  abiertas.set(ficha.id, leccion);
+  return leccion;
+}
+
 
 /**
  * Descarga la lección al abrirla y la guarda para usarla sin internet.
  * Si hay una versión nueva pero no hay conexión, sirve la última guardada.
  */
-export async function cargarLeccion({ id, publicada }: FichaPublicada): Promise<Leccion> {
+async function descargar({ id, publicada }: FichaPublicada): Promise<Leccion> {
   const url = new URL(import.meta.env.BASE_URL + publicada.archivo, location.origin).href;
   const cache = 'caches' in globalThis ? await caches.open(CACHE).catch(() => undefined) : undefined;
   const guardada = await cache?.match(url);

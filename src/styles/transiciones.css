@@ -1,0 +1,45 @@
+/* Cambios de pantalla. La dirección la decide src/navegacion.ts; aquí solo está su aspecto. */
+
+/* Cada pieza fija va aparte: así la página se mueve y el fondo y el menú se quedan quietos. */
+.pagina { view-transition-name: pagina; }
+.zona-aviso { view-transition-name: aviso; }
+@media (max-width: 56.24em) {
+  .cabecera-fila { view-transition-name: marca; }
+  .secciones { view-transition-name: menu; }
+  .lectura-barra { view-transition-name: arriba; }
+  .barra-accion { view-transition-name: abajo; }
+  /* La captura no incluye el desenfoque: se repone con el mismo valor para que el vidrio no cambie de color. */
+  ::view-transition-group(menu), ::view-transition-group(arriba), ::view-transition-group(abajo) {
+    border-radius: var(--r-flotante); -webkit-backdrop-filter: var(--vidrio-desenfoque); backdrop-filter: var(--vidrio-desenfoque);
+  }
+}
+@media (min-width: 56.25em) { .cabecera { view-transition-name: menu; } }
+
+/* Se puede tocar otra sección sin esperar a que termine. */
+::view-transition { pointer-events: none; }
+::view-transition-group(*) { animation: none; }
+::view-transition-old(*), ::view-transition-new(*) { animation-duration: var(--normal); animation-timing-function: var(--curva); }
+::view-transition-old(pagina), ::view-transition-new(pagina) { height: auto; }
+::view-transition-old(pagina) { translate: 0 var(--desfase, 0px); }
+/* El menú es siempre el mismo: se ve en vivo, y con él su indicador. */
+::view-transition-old(menu) { display: none; }
+::view-transition-new(menu) { animation: none; }
+
+[data-sentido='adelante'] { --viaje: 48px; }
+[data-sentido='atras'] { --viaje: -48px; }
+[data-sentido='siguiente'] { --viaje: 24px; }
+[data-sentido='anterior'] { --viaje: -24px; }
+[data-sentido]:not([data-sentido='quieto'])::view-transition-old(pagina) { animation-name: irse; }
+[data-sentido]:not([data-sentido='quieto'])::view-transition-new(pagina) { animation-name: llegar; }
+/* Lo que sale se apaga un poco antes, para que los dos textos casi no se superpongan. */
+@keyframes irse { 60%, to { opacity: 0; } to { transform: translateX(calc(-1 * var(--viaje))); } }
+@keyframes llegar { from { opacity: 0; transform: translateX(var(--viaje)); } }
+
+/* `translate`, porque el navegador ya usa `transform` para colocar cada pieza. */
+[data-arriba='entra']::view-transition-group(arriba) { animation: bajar var(--normal) var(--curva); }
+[data-arriba='sale']::view-transition-group(arriba) { animation: bajar var(--normal) var(--curva) reverse both; }
+[data-abajo='entra']::view-transition-group(abajo) { animation: asomar var(--normal) var(--curva); }
+[data-abajo='sale']::view-transition-group(abajo) { animation: asomar var(--normal) var(--curva) reverse both; }
+[data-arriba]::view-transition-image-pair(arriba), [data-abajo]::view-transition-image-pair(abajo) { isolation: auto; }
+[data-arriba]::view-transition-old(arriba), [data-arriba]::view-transition-new(arriba),
+[data-abajo]::view-transition-old(abajo), [data-abajo]::view-transition-new(abajo) { animation: none; }

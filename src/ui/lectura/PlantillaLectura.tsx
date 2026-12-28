@@ -22,7 +22,7 @@ export function PlantillaLectura({ volver, titulo, encabezado, indice, children,
   useTinte('solido');
   return (
   <div class="lectura-pagina">
-    <div ref={barra} class="lectura-barra vidrio">
+    <div ref={barra} class="lectura-barra vidrio" data-flota="arriba">
       <a href={volver.href}><Icono nombre="atras" /><span class="lectura-volver">{volver.texto}</span></a>
       <span class="lectura-nombre" aria-hidden="true">{titulo}</span>
       <span ref={leido} class="lectura-leido" aria-hidden="true">0 %</span>

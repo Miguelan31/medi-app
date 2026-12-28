@@ -3,6 +3,7 @@ import type { FichaPublicada } from '../../data/contenido.ts';
 import type { Leccion, Pregunta } from '../../data/leccion.ts';
 import { guardarRespuesta } from '../../data/progreso.ts';
 import { TarjetaPregunta } from '../../ui/lectura/TarjetaPregunta.tsx';
+import { suavizar } from '../../ui/transicion.ts';
 import { Resultado } from './Resultado.tsx';
 
 interface Props {
@@ -37,9 +38,13 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
     try {
       if (await guardarRespuesta(ficha, pregunta.id, recordada)) setCompletada(true);
       setFallo(false);
-      if (!recordada) setPendientes([...pendientes, pregunta]);
-      setRevelada(false);
-      setPosicion(posicion + 1);
+      suavizar(() => {
+        if (!recordada) setPendientes([...pendientes, pregunta]);
+        setRevelada(false);
+        setPosicion(posicion + 1);
+        setGuardando(false);
+      });
+      return;
     } catch {
       setFallo(true);
     }
@@ -49,12 +54,12 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
   if (!pregunta) {
     return (
       <Resultado ficha={ficha} total={preguntas.length} pendientes={pendientes} completada={completada}
-        alRepetir={() => empezar(pendientes.length ? pendientes : leccion.preguntas)} />
+        alRepetir={() => suavizar(() => empezar(pendientes.length ? pendientes : leccion.preguntas))} />
     );
   }
   return (
     <TarjetaPregunta pregunta={pregunta} posicion={`Pregunta ${posicion + 1} de ${preguntas.length}`}
-      fuentes={leccion.fuentes} revelada={revelada} alRevelar={() => setRevelada(true)}
+      fuentes={leccion.fuentes} revelada={revelada} alRevelar={() => suavizar(() => setRevelada(true))}
       alValorar={(r) => void valorar(r)}
       aviso={fallo && (
         <p role="alert" class="tarjeta-error">No pudimos guardar tu respuesta en este dispositivo. Vuelve a intentarlo.</p>

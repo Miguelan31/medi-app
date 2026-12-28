@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'preact/hooks';
 import { buscarLeccion, type FichaPublicada } from './data/contenido.ts';
 import { esNivel, MATERIA, RETIRADAS, type NivelId } from './data/materias.ts';
 
@@ -23,14 +22,4 @@ export function leerRuta(hash: string): Ruta {
   if (leccion && (nivel === 'preguntas' || nivel === 'pendientes')) return { seccion: nivel, leccion };
   const simple = (['hoy', 'repasar', 'progreso', 'buscar'] as const).find((s) => s === seccion);
   return simple && !id ? { seccion: simple } : { seccion: 'perdida' };
-}
-
-export function useRuta(): Ruta {
-  const [ruta, setRuta] = useState(() => leerRuta(location.hash));
-  useEffect(() => {
-    const alCambiar = (): void => setRuta(leerRuta(location.hash));
-    addEventListener('hashchange', alCambiar);
-    return () => removeEventListener('hashchange', alCambiar);
-  }, []);
-  return ruta;
 }

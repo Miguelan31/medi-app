@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'preact/hooks';
 import { idRecuerdo } from './avance.ts';
-import { guardar, leer, leerTodo, type Datos } from './bd.ts';
+import { guardar, leerTodo, reemplazarTodo, type Datos } from './bd.ts';
 import { temario, type FichaPublicada } from './contenido.ts';
-import type { Lectura } from './esquema.ts';
+import type { Ajuste, Lectura, Recuerdo } from './esquema.ts';
 import { CLAVE_NIVEL, resumirEstudio, type Estudio } from './estudio.ts';
 import { MATERIA, type NivelId } from './materias.ts';
 
@@ -10,38 +10,70 @@ export type { Estudio } from './estudio.ts';
 
 const VACIO: Datos = { recuerdos: [], ajustes: [], lecturas: [] };
 
+/** Lo último leído o guardado: con ello cada pantalla aparece completa desde el primer momento. */
+let memoria: Datos | undefined;
+
+async function releer(): Promise<Datos> {
+  return (memoria = await leerTodo().catch(() => memoria ?? VACIO));
+}
+
+/** Deja los datos listos antes de mostrar una pantalla. */
+export async function prepararProgreso(): Promise<void> {
+  if (!memoria) await releer();
+}
+
+export async function importarProgreso(datos: Datos): Promise<void> {
+  await reemplazarTodo(datos);
+  await releer();
+}
+
+const cambiar = <T>(filas: T[], nueva: T, igual: (f: T) => boolean): T[] => [...filas.filter((f) => !igual(f)), nueva];
+
+async function guardarAjuste(ajuste: Ajuste): Promise<void> {
+  await guardar('ajustes', ajuste);
+  if (memoria) memoria = { ...memoria, ajustes: cambiar(memoria.ajustes, ajuste, (a) => a.clave === ajuste.clave) };
+}
+
+async function guardarRecuerdo(recuerdo: Recuerdo): Promise<void> {
+  await guardar('recuerdos', recuerdo);
+  if (memoria) memoria = { ...memoria, recuerdos: cambiar(memoria.recuerdos, recuerdo, (r) => r.id === recuerdo.id) };
+}
+
 /** Es `undefined` mientras se lee. Sin acceso a los datos, la app sigue sirviendo para leer. */
 export function useEstudio(): Estudio | undefined {
-  const [estudio, setEstudio] = useState<Estudio>();
+  const [estudio, setEstudio] = useState(() => memoria && resumirEstudio(temario, memoria));
   useEffect(() => {
     let activo = true;
-    void leerTodo()
-      .catch(() => VACIO)
-      .then((datos) => activo && setEstudio(resumirEstudio(temario, datos)));
+    void releer().then((datos) => activo && setEstudio(resumirEstudio(temario, datos)));
     return () => void (activo = false);
   }, []);
   return estudio;
 }
 
-export const recordarNivel = (nivel: NivelId): Promise<void> => guardar('ajustes', { clave: CLAVE_NIVEL, valor: nivel });
+export const recordarNivel = (nivel: NivelId): Promise<void> => guardarAjuste({ clave: CLAVE_NIVEL, valor: nivel });
 
-export const leerLectura = (leccion: string): Promise<Lectura | undefined> => leer('lecturas', leccion);
+/** Punto guardado, si los datos ya están en memoria. */
+export const lecturaEnMemoria = (leccion: string): { lectura: Lectura | undefined } | undefined =>
+  memoria && { lectura: memoria.lecturas.find((l) => l.leccion === leccion) };
 
-export const guardarLectura = (lectura: Omit<Lectura, 'fecha'>): Promise<void> =>
-  guardar('lecturas', { ...lectura, fecha: new Date().toISOString() });
+export async function guardarLectura(datos: Omit<Lectura, 'fecha'>): Promise<void> {
+  const lectura = { ...datos, fecha: new Date().toISOString() };
+  await guardar('lecturas', lectura);
+  if (memoria) memoria = { ...memoria, lecturas: cambiar(memoria.lecturas, lectura, (l) => l.leccion === lectura.leccion) };
+}
 
 /**
  * Guarda una respuesta de memoria. Devuelve `true` solo si con ella se completa la lección por primera vez.
  */
 export async function guardarRespuesta(ficha: FichaPublicada, pregunta: string, recordada: boolean): Promise<boolean> {
   const { id: leccion, publicada } = ficha;
-  await guardar('recuerdos', {
+  await guardarRecuerdo({
     id: idRecuerdo(leccion, pregunta), leccion, materia: MATERIA.id, recordada, fecha: new Date().toISOString(),
   });
-  const previa = await leerLectura(leccion);
+  const { recuerdos, lecturas } = await releer();
+  const previa = lecturas.find((l) => l.leccion === leccion);
   if (previa?.terminada) return false;
-  const respuestas = await Promise.all(publicada.preguntas.map((p) => leer('recuerdos', idRecuerdo(leccion, p))));
-  if (respuestas.includes(undefined)) return false;
+  if (publicada.preguntas.some((p) => !recuerdos.some((r) => r.id === idRecuerdo(leccion, p)))) return false;
   await guardarLectura({ leccion, seccion: previa?.seccion ?? 'preguntas', dentro: previa?.dentro ?? 0, terminada: true });
   return true;
 }
