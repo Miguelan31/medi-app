@@ -1,0 +1,7 @@
+.dialogo {
+  width: min(30rem, calc(100vw - 2 * var(--e4))); max-height: calc(100dvh - 2 * var(--e4)); overflow-y: auto;
+  padding: var(--e6); border: 0; border-radius: var(--r-panel);
+  background: var(--superficie); color: var(--texto); box-shadow: var(--sombra-flotante);
+}
+.dialogo[open] { display: grid; gap: var(--e4); }
+.dialogo::backdrop { background: var(--velo); }

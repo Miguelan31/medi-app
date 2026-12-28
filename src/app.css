@@ -1,0 +1,12 @@
+.marco { min-height: 100dvh; }
+.pagina { max-width: var(--ancho-pagina); margin-inline: auto; padding: var(--e6) var(--e4) calc(6rem + env(safe-area-inset-bottom)); }
+.saltar {
+  position: fixed; z-index: 4; top: var(--e2); left: var(--e2); min-height: var(--tactil); padding: 0 var(--e4);
+  border: 0; border-radius: var(--r-control); background: var(--accion); color: var(--sobre-accion); transform: translateY(-200%);
+}
+.saltar:focus { transform: none; }
+@media (min-width: 45em) { .pagina { padding-inline: var(--e8); } }
+@media (min-width: 56.25em) {
+  .marco { display: grid; grid-template-columns: var(--ancho-menu) minmax(0, 1fr); }
+  .pagina { padding: var(--e12); }
+}

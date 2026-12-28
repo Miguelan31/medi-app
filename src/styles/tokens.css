@@ -1,0 +1,75 @@
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('../fuentes/schibsted-grotesk.woff2') format('woff2');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+/* Colores semánticos: el modo oscuro solo tendrá que redefinir este bloque. */
+:root {
+  color-scheme: light;
+  --fondo: #e9ebee;
+  --superficie: #ffffff;
+  --navegacion: #f7f8f9;
+  --borde: #d5d8dd;
+  --borde-control: #7b828e;
+  --texto: #15181e;
+  --texto-2: #555b66;
+  --accion: #15181e;
+  --accion-activa: #333944;
+  --sobre-accion: #ffffff;
+  --error: #a3231b;
+  --velo: rgb(21 24 30 / 0.5);
+
+  /* Tomos */
+  --dorado: #f0c98a;
+  --sobre-tomo: #ffffff;
+  --relieve: rgb(255 255 255 / 0.3);
+  --bisagra: rgb(0 0 0 / 0.22);
+  --hojas: #f7f8f9;
+  --sombra-tomo: 0 1px 2px rgb(21 24 30 / 0.2), 0 12px 24px -8px rgb(21 24 30 / 0.32);
+  --sombra-flotante: 0 8px 32px rgb(21 24 30 / 0.2);
+
+  /* Tipografía: roles fijos */
+  --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
+  --t-pie: 0.75rem;
+  --t-etiqueta: 0.875rem;
+  --t-cuerpo: 1rem;
+  --t-h2: 1.25rem;
+  --t-h1: min(1.75rem, 13vw);
+  --t-portada: min(2.5rem, 13vw);
+  --peso-normal: 400;
+  --peso-medio: 500;
+  --peso-fuerte: 700;
+  --peso-marca: 800;
+  --compacto: -0.03em;
+
+  /* Espacio, en múltiplos de 4 */
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 16px;
+  --e6: 24px;
+  --e8: 32px;
+  --e12: 48px;
+  --tactil: 44px;
+  --ancho-menu: 13.125rem;
+  --ancho-lectura: 34rem;
+  --ancho-pagina: 68rem;
+
+  /* Forma */
+  --r-lomo: 4px;
+  --r-borde-libre: 14px;
+  --r-control: 12px;
+  --r-panel: 16px;
+
+  /* Movimiento: solo transform y opacity */
+  --rapido: 150ms;
+  --normal: 240ms;
+  --curva: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-materia='ginecologia-obstetricia'] { --materia: #7a1f3d; --lomo: #5a142b; }
+[data-materia='medicina-legal'] { --materia: #17434c; --lomo: #0d3038; }
+[data-materia='etica-medica'] { --materia: #343a73; --lomo: #252a58; }
+[data-materia='historia-medicina'] { --materia: #8a5310; --lomo: #693d08; }

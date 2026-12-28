@@ -1,0 +1,43 @@
+import { defineConfig } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
+import { indiceLecciones } from './scripts/indice-lecciones.ts';
+import { DESCRIPCION, NOMBRE_APP } from './src/config.ts';
+
+/** Debe ser igual al nombre del repositorio, porque así es la dirección en GitHub Pages. */
+const BASE = '/medi-app/';
+const COLOR_NAVEGACION = '#F7F8F9';
+
+export default defineConfig({
+  base: BASE,
+  plugins: [
+    indiceLecciones(process.env.CARPETA_CONTENIDO),
+    {
+      name: 'nombre-app',
+      transformIndexHtml: (html) =>
+        html
+          .replaceAll('%NOMBRE_APP%', NOMBRE_APP)
+          .replaceAll('%DESCRIPCION%', DESCRIPCION)
+          .replaceAll('%COLOR_NAVEGACION%', COLOR_NAVEGACION),
+    },
+    VitePWA({
+      registerType: 'prompt',
+      injectRegister: false,
+      workbox: { globPatterns: ['**/*.{js,css,html,woff2,svg,png}'] },
+      manifest: {
+        name: NOMBRE_APP,
+        short_name: NOMBRE_APP,
+        description: DESCRIPCION,
+        lang: 'es',
+        display: 'standalone',
+        background_color: '#E9EBEE',
+        theme_color: COLOR_NAVEGACION,
+        icons: [
+          { src: 'icono-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icono-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'icono-adaptable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          { src: 'icono-un-color.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'monochrome' },
+        ],
+      },
+    }),
+  ],
+});
