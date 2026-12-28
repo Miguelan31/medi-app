@@ -15,4 +15,4 @@
 }
 
 /* Degradado fijo detrás de todo: es una capa propia y no se repinta al desplazar. */
-.fondo { position: fixed; inset: 0; z-index: -1; background: linear-gradient(var(--tinte), var(--fondo) 55%, var(--fondo-final)); pointer-events: none; }
+.fondo { position: fixed; inset: 0; width: 100vw; z-index: -1; background: linear-gradient(var(--tinte), var(--fondo) 55%, var(--fondo-final)); pointer-events: none; }

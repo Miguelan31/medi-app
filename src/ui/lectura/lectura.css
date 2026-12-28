@@ -6,7 +6,7 @@
 @media (max-width: 56.24em) {
   .lectura-barra {
     position: fixed; z-index: 2; top: calc(var(--margen-flotante) + env(safe-area-inset-top)); left: calc(var(--margen-flotante) + env(safe-area-inset-left));
-    right: calc(var(--margen-flotante) + env(safe-area-inset-right)); max-width: 42rem; margin-inline: auto; padding: 0 var(--e4) 0 var(--e1);
+    right: calc(var(--derecha) + var(--margen-flotante) + env(safe-area-inset-right)); max-width: 42rem; margin-inline: auto; padding: 0 var(--e4) 0 var(--e1);
   }
   .lectura-volver { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }

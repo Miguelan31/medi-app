@@ -8,6 +8,7 @@ aquí solo se explican las reglas.
 - **Profundidad:** sale del tomo (lomo, bisagra, canto de hojas y una sombra).
 - **Color:** neutros y tinta para la interfaz. El granate va en los tomos (`data-nivel`), en el tinte del fondo y como acento.
 - **Fondo:** degradado fijo, sin desenfoque, con el tinte de la sección (`useTinte`). Lectura y preguntas usan color sólido.
+  Llega siempre al borde; el contenido reserva el ancho de la barra de desplazamiento (`--barra`) y por eso no salta.
 - **Vidrio:** solo en el menú, la barra de lectura, la barra de acción y las hojas. Máximo dos a la vez y nunca uno
   sobre otro. Las tarjetas son blancas translúcidas, sin desenfoque. El desenfoque no se anima.
 - **Vidrio sólido:** si el navegador no lo admite, si el sistema pide menos transparencia o más contraste, o si se apaga

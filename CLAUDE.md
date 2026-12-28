@@ -37,6 +37,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Hojas y ventanas, y Atrás con una abierta | `src/ui/Dialogo.tsx` y `src/ui/atras.ts` |
 | Secciones desplegables | `src/ui/Desplegable.tsx` |
 | Cuándo se esconde el menú, espacio inferior, tinte del fondo | `src/ui/flotante.ts` |
+| Espacio de la barra de desplazamiento | `src/ui/barra.ts` y `src/styles/base.css` |
 | Vidrio y su versión sólida | `src/styles/vidrio.css`, tokens y `src/data/vidrio.ts` |
 | Barra con el botón de las preguntas | `src/ui/BarraAccion.tsx` |
 | Direcciones | `src/ui/enlaces.ts` y `src/rutas.ts` |

@@ -5,6 +5,7 @@
 ## Hecho en el pulido
 - Solo Ginecología y Obstetricia: un tomo por nivel y el Temario directo. El progreso guardado se conserva.
 - Pantallas, hojas, desplegables y menú con transiciones que se pueden interrumpir. Atrás cierra la hoja abierta.
+- El fondo llega al borde derecho en computador, también con barras de desplazamiento clásicas.
 - Cada gráfica en una sola tarjeta. La curva de LH termina en el último momento con respaldo.
 
 ## Hecho en la fase 3, pull request A

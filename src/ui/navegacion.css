@@ -27,7 +27,7 @@
 
   /* Reparte de 4 a 5 secciones en una fila; con el texto muy ampliado pasa a dos sin cortar nombres. */
   .secciones {
-    position: fixed; z-index: 2; left: calc(var(--margen-flotante) + env(safe-area-inset-left)); right: calc(var(--margen-flotante) + env(safe-area-inset-right));
+    position: fixed; z-index: 2; left: calc(var(--margen-flotante) + env(safe-area-inset-left)); right: calc(var(--derecha) + var(--margen-flotante) + env(safe-area-inset-right));
     bottom: calc(var(--margen-flotante) + env(safe-area-inset-bottom)); max-width: 30rem; margin-inline: auto; padding: 5px;
     display: grid; grid-template-columns: repeat(auto-fit, minmax(3.3rem, 1fr)); transition: transform var(--normal) var(--curva);
   }

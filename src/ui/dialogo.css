@@ -10,7 +10,7 @@
 .dialogo[open] { display: grid; gap: var(--e4); }
 .dialogo::backdrop { background: var(--velo); opacity: 0; transition: opacity var(--cerrar) var(--curva-salida); }
 .dialogo[data-abierto]::backdrop { opacity: 1; transition-duration: var(--abrir); transition-timing-function: var(--curva); }
-/* Lo que hay detrás no se desplaza; el hueco de la barra de desplazamiento se conserva en base.css. */
+/* Lo que hay detrás no se desplaza; el ancho de la barra de desplazamiento se conserva en base.css. */
 :root:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 37.4em) {
   .dialogo-hoja { width: calc(100% - 2 * var(--margen-flotante)); max-width: none; margin: auto auto calc(var(--margen-flotante) + env(safe-area-inset-bottom)); }
