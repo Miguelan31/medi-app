@@ -1,0 +1,10 @@
+.progreso { max-width: 42rem; }
+.progreso-fila { display: flex; align-items: center; gap: var(--e4); padding: var(--e3) var(--e4); }
+.progreso-fila .tomo { flex: none; }
+.progreso-texto { display: grid; min-width: 0; font-size: var(--t-etiqueta); overflow-wrap: break-word; }
+.progreso-texto strong { font-size: var(--t-cuerpo); }
+.copia { padding: var(--e6) var(--e4); display: grid; gap: var(--e4); }
+.copia-estado:empty { display: none; }
+.copia-estado { font-weight: var(--peso-medio); }
+.copia-error { color: var(--error); }
+@media (max-width: 29.9em) { .copia .boton, .dialogo .boton { width: 100%; } }

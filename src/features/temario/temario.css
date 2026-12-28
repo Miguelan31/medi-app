@@ -1,0 +1,6 @@
+.coleccion { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(8.75rem, 100%), 1fr)); gap: var(--e6) var(--e4); }
+.coleccion-tomo { display: grid; font-size: var(--t-etiqueta); line-height: 1.35; text-decoration: none; overflow-wrap: break-word; }
+.coleccion-tomo .tomo { margin-bottom: var(--e3); transition: transform var(--rapido) var(--curva); }
+.coleccion-nombre { font-size: var(--t-cuerpo); font-weight: var(--peso-fuerte); }
+@media (hover: hover) { .coleccion-tomo:hover .tomo { transform: translateY(-4px); } }
+@media (min-width: 43.75em) { .coleccion { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--e6); } }
