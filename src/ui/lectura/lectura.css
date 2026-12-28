@@ -1,16 +1,29 @@
 .lectura-pagina { display: grid; gap: var(--e4); }
-.lectura-barra { position: fixed; z-index: 2; inset: 0 0 auto; height: 3px; pointer-events: none; }
-.lectura-barra div { height: 100%; background: var(--materia); transform: scaleX(0); transform-origin: left; }
-.hoja {
-  display: grid; gap: var(--e12); margin-inline: calc(-1 * var(--e4)); padding: var(--e6) var(--e4) var(--e8);
-  background: var(--superficie); border-block: 1px solid var(--borde); font-size: var(--t-lectura); line-height: 1.65;
+.lectura-barra { display: flex; align-items: center; gap: var(--e2); }
+.lectura-barra a { display: inline-flex; align-items: center; justify-content: center; min-width: var(--tactil); min-height: var(--tactil); font-weight: var(--peso-medio); text-underline-offset: 4px; }
+.lectura-nombre { flex: 1; min-width: 0; font-weight: var(--peso-fuerte); line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lectura-leido { flex: none; font-size: 0.9375rem; font-weight: var(--peso-medio); font-variant-numeric: tabular-nums; color: var(--texto-2); }
+@media (max-width: 56.24em) {
+  .lectura-barra {
+    position: fixed; z-index: 2; top: calc(var(--margen-flotante) + env(safe-area-inset-top)); left: calc(var(--margen-flotante) + env(safe-area-inset-left));
+    right: calc(var(--margen-flotante) + env(safe-area-inset-right)); max-width: 42rem; margin-inline: auto; padding: 0 var(--e4) 0 var(--e1);
+  }
+  .lectura-volver { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
+@media (min-width: 56.25em) {
+  /* En computador va en su sitio: el menú lateral ya flota. */
+  .lectura-barra { background: none; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .lectura-barra a { margin-left: calc(-1 * var(--e2)); padding-right: var(--e2); }
+  .lectura-nombre, .lectura-leido { display: none; }
+}
+/* Fondo sólido, sin tarjeta: el texto va directo sobre la página. */
+.hoja { display: grid; gap: var(--e12); font-size: var(--t-lectura); line-height: 1.65; }
 .hoja > * { width: 100%; max-width: var(--ancho-texto); margin-inline: auto; min-width: 0; }
 .hoja-encabezado { display: grid; gap: var(--e2); }
 .hoja-encabezado p { font-size: var(--t-etiqueta); }
 .hoja .etiqueta-borrador { justify-self: start; padding: var(--e1) var(--e3); border: 1px solid var(--borde-control); border-radius: var(--r-control); font-weight: var(--peso-medio); }
 .apartado { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e4); overflow-wrap: anywhere; }
-.apartado h2 { font-size: min(1.5rem, 11vw); scroll-margin-top: var(--e8); }
+.apartado h2 { font-size: min(1.5rem, 11vw); }
 .apartado h2:focus { outline: none; }
 .apartado h3 { margin: var(--e3) 0 0; font-size: 1.125em; line-height: 1.3; font-weight: var(--peso-fuerte); }
 .apartado strong { font-weight: var(--peso-fuerte); }
@@ -19,7 +32,7 @@
 
 /* Cita: número pequeño con un área táctil de 44 px. */
 .cita {
-  position: relative; margin: 0 0 0 2px; padding: 0 var(--e1); border: 0; border-radius: var(--r-lomo); background: var(--fondo);
+  position: relative; margin: 0 0 0 2px; padding: 0 var(--e1); border: 0; border-radius: var(--r-lomo); background: var(--superficie);
   color: var(--materia); font-size: 0.72em; font-weight: var(--peso-fuerte); line-height: 1.5; vertical-align: 0.3em; white-space: nowrap;
 }
 /* Con letra muy ampliada, una palabra larga y su cita sí pueden separarse. */
@@ -38,7 +51,8 @@
 .fuente-numero { min-width: 1.25em; padding-top: 0.75em; font-weight: var(--peso-fuerte); }
 
 .indice-lateral { display: none; }
-.lectura-indice { grid-row: 2; }
+.lectura-barra { order: -2; }
+.lectura-indice { order: -1; }
 .indice-plegable { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-control); }
 .indice-plegable summary { display: flex; align-items: center; justify-content: space-between; min-height: var(--e12); padding: 0 var(--e4); font-weight: var(--peso-medio); cursor: pointer; list-style: none; }
 .indice-plegable summary::-webkit-details-marker { display: none; }
@@ -61,10 +75,9 @@
   .tabla td { margin-top: var(--e2); }
   .tabla-etiqueta { display: block; font-size: var(--t-etiqueta); color: var(--texto-2); }
 }
-@media (min-width: 45em) { .hoja { margin-inline: 0; padding: var(--e12); border: 1px solid var(--borde); border-radius: var(--r-panel); } }
 @media (min-width: 68.75em) {
   .lectura-pagina { grid-template-columns: minmax(0, 1fr) var(--ancho-indice); gap: var(--e4) var(--e8); }
-  .lectura-volver { grid-column: 1 / -1; }
+  .lectura-barra { grid-column: 1 / -1; }
   .lectura-indice { grid-row: 2; grid-column: 2; }
   .hoja { grid-row: 2; grid-column: 1; }
   .indice-plegable { display: none; }

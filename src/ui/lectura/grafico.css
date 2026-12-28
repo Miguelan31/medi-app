@@ -1,21 +1,35 @@
 .grafico { margin: 0; display: grid; gap: var(--e3); }
 .grafico svg { display: block; width: 100%; max-width: 32rem; margin-inline: auto; font-family: var(--fuente); overflow: visible; }
 .grafico figcaption { font-size: var(--t-etiqueta); line-height: 1.5; color: var(--texto-2); }
-.g-titulo { font-size: 12px; font-weight: var(--peso-fuerte); fill: var(--texto); }
-.g-nota { font-size: 12px; fill: var(--texto-2); }
-.g-fase { font-size: 11.5px; font-weight: var(--peso-medio); fill: var(--texto); text-anchor: middle; }
-.g-etiqueta { font-size: 13px; font-weight: var(--peso-fuerte); }
-.g-banda-a { fill: var(--banda-1); }
-.g-banda-b { fill: var(--banda-2); }
-.g-banda-c { fill: var(--banda-3); }
+.g-titulo { font-weight: var(--peso-fuerte); fill: var(--texto); }
+.g-nota { fill: var(--texto-2); }
+.g-fase { font-weight: var(--peso-medio); fill: var(--texto); }
+.g-etiqueta { font-weight: var(--peso-fuerte); }
+.g-titulo, .g-nota, .g-fase { font-size: 11.5px; }
+/* Halo: el texto se lee aunque lo cruce la línea del momento. */
+.g-titulo, .g-nota, .g-etiqueta { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
+.g-etiqueta { font-size: 12px; }
+.g-banda { stroke: var(--superficie); stroke-width: 1; }
+.g-banda-1 { fill: var(--banda-1); }
+.g-banda-2 { fill: var(--banda-2); }
+.g-banda-3 { fill: var(--banda-3); }
 .g-eje { stroke: var(--borde-control); stroke-width: 1; }
-.g-ovulacion { stroke: var(--texto-2); stroke-width: 1; stroke-dasharray: 2 3; }
-.g-serie { fill: none; stroke-width: 2.5; stroke-linejoin: round; }
-path.g-lh { stroke: var(--serie-3); }
-path.g-fsh { stroke: var(--serie-4); stroke-dasharray: 2 4; stroke-linecap: round; }
-path.g-estradiol { stroke: var(--serie-1); }
-path.g-progesterona { stroke: var(--serie-2); stroke-dasharray: 10 4; }
-text.g-lh { fill: var(--serie-3); }
-text.g-fsh { fill: var(--serie-4); }
-text.g-estradiol { fill: var(--serie-1); }
-text.g-progesterona { fill: var(--serie-2); }
+.g-marca { stroke: var(--texto-2); stroke-width: 1; stroke-dasharray: 2 3; }
+.g-linea { transition: transform var(--rapido) var(--curva); }
+.g-linea path { stroke: var(--texto); stroke-width: 1.5; }
+.g-linea circle { fill: var(--texto); }
+.g-serie { fill: none; stroke-width: 2.25; stroke-linejoin: round; }
+.g-punto { stroke: var(--superficie); stroke-width: 1.5; }
+/* Cada serie tiene color y trazo propios. */
+.serie-1 { stroke: var(--serie-1); }
+.serie-2 { stroke: var(--serie-2); stroke-dasharray: 10 4; }
+.serie-3 { stroke: var(--serie-3); }
+.serie-4 { stroke: var(--serie-4); stroke-dasharray: 2 4; stroke-linecap: round; }
+.serie-texto-1 { fill: var(--serie-1); color: var(--serie-1); }
+.serie-texto-2 { fill: var(--serie-2); color: var(--serie-2); }
+.serie-texto-3 { fill: var(--serie-3); color: var(--serie-3); }
+.serie-texto-4 { fill: var(--serie-4); color: var(--serie-4); }
+.serie-punto-1 { fill: var(--serie-1); }
+.serie-punto-2 { fill: var(--serie-2); }
+.serie-punto-3 { fill: var(--serie-3); }
+.serie-punto-4 { fill: var(--serie-4); }

@@ -8,7 +8,7 @@ import { useLeccion } from './useLeccion.ts';
 
 export function Leccion({ ficha }: { ficha: FichaPublicada }) {
   const estado = useLeccion(ficha);
-  const volver = <a class="volver" href={enlaces.materia(ficha.materia, ficha.nivel)}>Volver al tomo</a>;
+  const volver = { href: enlaces.materia(ficha.materia, ficha.nivel), texto: 'Volver al tomo' };
   const encabezado = (
     <>
       <p class="secundario">Lección {ficha.orden} · {nombreNivel(ficha.nivel)} · {ficha.publicada.minutos} min</p>
@@ -19,5 +19,5 @@ export function Leccion({ ficha }: { ficha: FichaPublicada }) {
   if (estado.fase === 'lista') {
     return <TextoLeccion ficha={ficha} leccion={estado.leccion} volver={volver} encabezado={encabezado} />;
   }
-  return <div class="pila">{volver}{encabezado}<SinLeccion error={estado.fase === 'error'} reintentar={estado.reintentar} /></div>;
+  return <div class="pila"><a class="volver" href={volver.href}>{volver.texto}</a>{encabezado}<SinLeccion error={estado.fase === 'error'} reintentar={estado.reintentar} /></div>;
 }

@@ -1,0 +1,10 @@
+/* Solo menú, barra de lectura, barra de acción y hojas. Máximo dos a la vez; nunca uno sobre otro. */
+.vidrio {
+  background: var(--vidrio); border: 1px solid var(--vidrio-borde); border-radius: var(--r-flotante); box-shadow: var(--sombra-flotante);
+  -webkit-backdrop-filter: var(--vidrio-desenfoque); backdrop-filter: var(--vidrio-desenfoque);
+}
+/* Con una hoja abierta, lo que queda detrás deja de ser vidrio. */
+:root:has(dialog[open]) .vidrio:not(dialog) { background: var(--superficie); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* Degradado fijo detrás de todo: es una capa propia y no se repinta al desplazar. */
+.fondo { position: fixed; inset: 0; z-index: -1; background: linear-gradient(var(--tinte), var(--fondo) 55%, var(--fondo-final)); pointer-events: none; }

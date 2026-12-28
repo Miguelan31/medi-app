@@ -1,3 +1,5 @@
+import type { Grafica } from './grafica.ts';
+
 /** Estructura de una lección ya convertida. No contiene nada sobre su apariencia. */
 export type Fragmento = string | { fuerte: string } | { citas: string[] };
 
@@ -6,7 +8,8 @@ export type Bloque =
   | { tipo: 'subtitulo'; texto: string }
   | { tipo: 'lista'; ordenada: boolean; puntos: Fragmento[][] }
   | { tipo: 'tabla'; cabecera: Fragmento[][]; filas: Fragmento[][][] }
-  | { tipo: 'grafico'; svg: string; pie: string };
+  | { tipo: 'grafico'; svg: string; pie: string }
+  | { tipo: 'interactiva'; grafica: Grafica };
 
 export interface Seccion {
   id: string;

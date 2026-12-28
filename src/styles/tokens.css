@@ -11,6 +11,7 @@
   --fondo: #e9ebee;
   --superficie: #ffffff;
   --navegacion: #f7f8f9;
+  --suave: #edeff2;
   --borde: #d5d8dd;
   --borde-control: #7b828e;
   --texto: #15181e;
@@ -19,20 +20,38 @@
   --accion-activa: #333944;
   --sobre-accion: #ffffff;
   --error: #a3231b;
+  --exito: #1d5c38;
+  --dorado-texto: #6f4a00;
   --velo: rgb(21 24 30 / 0.5);
 
+  /* Fondo: degradado fijo con el tinte de la sección */
+  --tinte: #dfe3ea;
+  --fondo-final: #dfe3ea;
+  --tarjeta: rgb(255 255 255 / 0.66);
+  --tarjeta-borde: rgb(255 255 255 / 0.9);
+
+  /* Vidrio: la opacidad asegura contraste AA con cualquier contenido detrás */
+  --vidrio: rgb(255 255 255 / 0.86);
+  --vidrio-borde: rgb(255 255 255 / 0.9);
+  --vidrio-desenfoque: blur(13px);
+  --vidrio-texto: #3a404b;
+  --seccion: #7a1f3d;
+  --seccion-fondo: rgb(122 31 61 / 0.1);
+
   /* Tomos */
-  --dorado: #f0c98a;
+  --dorado: #f2c675;
+  --dorado-barra: #a56a12;
   --sobre-tomo: #ffffff;
-  --relieve: rgb(255 255 255 / 0.3);
+  --relieve: 0.3;
   --bisagra: rgb(0 0 0 / 0.22);
+  --balda: rgb(150 158 170 / 0.4);
   --hojas: #f7f8f9;
-  --sombra-tomo: 0 1px 2px rgb(21 24 30 / 0.2), 0 12px 24px -8px rgb(21 24 30 / 0.32);
-  --sombra-flotante: 0 8px 32px rgb(21 24 30 / 0.2);
+  --sombra-tomo: 0 1px 2px rgb(21 24 30 / 0.2), 0 12px 22px -6px rgb(13 20 26 / 0.32);
+  --sombra-flotante: 0 10px 28px rgb(13 20 26 / 0.16);
 
   /* Gráficos: cada serie se distingue también por su trazo */
   --serie-1: #7a1f3d;
-  --serie-2: #17434c;
+  --serie-2: #17605a;
   --serie-3: #343a73;
   --serie-4: #8a5310;
   --banda-1: #e9ebee;
@@ -46,7 +65,7 @@
   --t-cuerpo: 1rem;
   --t-lectura: 1.0625rem;
   --t-h2: 1.25rem;
-  --t-h1: min(1.75rem, 13vw);
+  --t-h1: min(2rem, 13vw);
   --t-portada: min(2.5rem, 13vw);
   --peso-normal: 400;
   --peso-medio: 500;
@@ -61,21 +80,26 @@
   --e4: 16px;
   --e6: 24px;
   --e8: 32px;
+  --e5: 20px;
   --e12: 48px;
+  --margen-flotante: 14px;
   --tactil: 44px;
-  --ancho-menu: 13.125rem;
+  --ancho-menu: 13.75rem;
   --ancho-lectura: 34rem;
   --ancho-texto: 36rem;
   --ancho-indice: 13rem;
   --ancho-pagina: 68rem;
 
   /* Forma */
-  --r-lomo: 4px;
+  --r-lomo: 3px;
   --r-borde-libre: 14px;
   --r-control: 12px;
   --r-panel: 16px;
+  --r-flotante: 28px;
+  --r-menu-activo: 22px;
 
-  /* Movimiento: solo transform y opacity */
+  /* Movimiento: solo transform y opacity, salvo el trazo dorado nuevo */
+  --dibujar: 800ms;
   --rapido: 150ms;
   --normal: 240ms;
   --curva: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -85,5 +109,27 @@
 [data-materia='medicina-legal'] { --materia: #17434c; --lomo: #0d3038; }
 [data-materia='etica-medica'] { --materia: #343a73; --lomo: #252a58; }
 [data-materia='historia-medicina'] { --materia: #8a5310; --lomo: #693d08; }
+
+/* El fondo de cada pantalla toma un tinte claro de su materia; lectura y preguntas, un color sólido. */
+[data-tinte='ginecologia-obstetricia'] { --tinte: #e9cbd6; }
+[data-tinte='medicina-legal'] { --tinte: #cbdfe1; }
+[data-tinte='etica-medica'] { --tinte: #d3d7ec; }
+[data-tinte='historia-medicina'], [data-tinte='progreso'] { --tinte: #eadcc4; }
+[data-tinte='solido'] { --tinte: var(--fondo); --fondo-final: var(--fondo); }
+
+/* Sin vidrio: por elección, por preferencia del sistema o porque el navegador no lo admite. */
+[data-vidrio='no'] { --vidrio: #ffffff; --vidrio-borde: #d5d8dd; --vidrio-desenfoque: none; --tarjeta: #ffffff; --tarjeta-borde: #d5d8dd; }
+@media (prefers-reduced-transparency: reduce) {
+  :root { --vidrio: #ffffff; --vidrio-borde: #d5d8dd; --vidrio-desenfoque: none; --tarjeta: #ffffff; --tarjeta-borde: #d5d8dd; }
+}
+@media (prefers-contrast: more) {
+  :root {
+    --vidrio: #ffffff; --vidrio-borde: #15181e; --vidrio-desenfoque: none; --tarjeta: #ffffff; --tarjeta-borde: #555b66;
+    --vidrio-texto: #15181e; --texto-2: #333944; --borde: #7b828e;
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --vidrio: #ffffff; --vidrio-borde: #d5d8dd; }
+}
 
 @media (min-width: 56.25em) { :root { --t-lectura: 1.125rem; } }

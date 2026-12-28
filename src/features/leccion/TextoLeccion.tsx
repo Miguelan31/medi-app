@@ -14,7 +14,7 @@ import { usePuntoLectura } from './usePuntoLectura.ts';
 interface Props {
   ficha: FichaPublicada;
   leccion: Leccion;
-  volver: ComponentChildren;
+  volver: { href: string; texto: string };
   encabezado: ComponentChildren;
 }
 
@@ -25,13 +25,14 @@ const FINALES = [
 
 export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
   const texto = useRef<HTMLElement>(null);
-  const barra = useRef<HTMLDivElement>(null);
+  const leido = useRef<HTMLSpanElement>(null);
   const [cita, setCita] = useState<string[]>();
-  const { activo, ir } = usePuntoLectura(ficha.id, texto, barra);
+  const { activo, ir } = usePuntoLectura(ficha.id, texto, leido);
   const { secciones, fuentes, preguntas } = leccion;
   return (
     <>
-      <PlantillaLectura materia={ficha.materia} volver={volver} encabezado={encabezado} texto={texto} barra={barra}
+      <PlantillaLectura materia={ficha.materia} volver={volver} titulo={ficha.titulo}
+        encabezado={encabezado} texto={texto} leido={leido}
         indice={<Indice apartados={[...secciones, ...FINALES]} activo={activo} alElegir={ir} />}>
         {secciones.map((s) => (
           <Apartado key={s.id} id={s.id} titulo={s.titulo}>
@@ -40,7 +41,7 @@ export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
         ))}
         <Apartado id="fuentes" titulo="Fuentes"><ListaFuentes fuentes={fuentes} /></Apartado>
         <Apartado id="preguntas" titulo="Comprueba lo que recuerdas">
-          <p>Son {preguntas.length} preguntas para responder de memoria. Lo que recuerdes se estampa en la portada.</p>
+          <p>Son {preguntas.length} preguntas para responder de memoria. Al responderlas todas completas la lección y su tramo del dibujo se vuelve dorado.</p>
           <div><Boton href={enlaces.preguntas(ficha.id)}>Responder las preguntas</Boton></div>
         </Apartado>
       </PlantillaLectura>

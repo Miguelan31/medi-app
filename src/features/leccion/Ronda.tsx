@@ -1,7 +1,7 @@
 import { useState } from 'preact/hooks';
 import type { FichaPublicada } from '../../data/contenido.ts';
 import type { Leccion, Pregunta } from '../../data/leccion.ts';
-import { guardarRespuesta, marcarTerminada } from '../../data/progreso.ts';
+import { guardarRespuesta } from '../../data/progreso.ts';
 import { TarjetaPregunta } from '../../ui/lectura/TarjetaPregunta.tsx';
 import { Resultado } from './Resultado.tsx';
 
@@ -19,6 +19,8 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
   const [revelada, setRevelada] = useState(false);
   const [pendientes, setPendientes] = useState<Pregunta[]>([]);
   const [guardando, setGuardando] = useState(false);
+  /** Con esta ronda se completó la lección por primera vez: su tramo dorado se dibuja al final. */
+  const [completada, setCompletada] = useState(false);
   const [fallo, setFallo] = useState(false);
   const pregunta = preguntas[posicion];
 
@@ -26,15 +28,14 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
     setPreguntas(nuevas);
     setPosicion(0);
     setPendientes([]);
+    setCompletada(false);
   };
 
   const valorar = async (recordada: boolean): Promise<void> => {
     if (!pregunta || guardando) return;
     setGuardando(true);
     try {
-      await guardarRespuesta(ficha, pregunta.id, recordada);
-      const esUltima = posicion === preguntas.length - 1;
-      if (esUltima && preguntas.length === leccion.preguntas.length) await marcarTerminada(ficha.id);
+      if (await guardarRespuesta(ficha, pregunta.id, recordada)) setCompletada(true);
       setFallo(false);
       if (!recordada) setPendientes([...pendientes, pregunta]);
       setRevelada(false);
@@ -47,7 +48,7 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
 
   if (!pregunta) {
     return (
-      <Resultado ficha={ficha} total={preguntas.length} pendientes={pendientes}
+      <Resultado ficha={ficha} total={preguntas.length} pendientes={pendientes} completada={completada}
         alRepetir={() => empezar(pendientes.length ? pendientes : leccion.preguntas)} />
     );
   }

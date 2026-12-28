@@ -4,6 +4,7 @@ import { Boton } from '../../ui/Boton.tsx';
 import { enlaces } from '../../ui/enlaces.ts';
 import { EstadoVacio } from '../../ui/EstadoVacio.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
+import { useTinte } from '../../ui/flotante.ts';
 import { Ronda } from './Ronda.tsx';
 import { SinLeccion } from './SinLeccion.tsx';
 import { useLeccion } from './useLeccion.ts';
@@ -17,6 +18,7 @@ interface Props {
 export function Preguntas({ ficha, soloPendientes = false }: Props) {
   const estado = useLeccion(ficha);
   const estudio = useEstudio();
+  useTinte('solido');
   const contenido = () => {
     if (estado.fase !== 'lista') return <SinLeccion error={estado.fase === 'error'} reintentar={estado.reintentar} />;
     if (!estudio) return null;

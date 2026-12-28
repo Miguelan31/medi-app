@@ -7,7 +7,7 @@ import { leerFragmentos, leerSecciones } from './markdown.ts';
 const TEMARIO = leerTemario('etica-medica', '## Básico\n1. a | A\n2. b | B');
 const leccion = (id: string, estado: string): Leccion => ({
   ruta: [], campos: { id, estado, minutos: '5', fuentes: 'x' }, cuerpo: '## Uno\n\nSECRETO',
-  preguntas: [{ id: 'p1' }], graficos: {},
+  preguntas: [{ id: 'p1' }], graficos: {}, graficas: {},
 });
 
 test('un borrador nunca llega a la app publicada', () => {

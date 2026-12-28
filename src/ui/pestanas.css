@@ -1,0 +1,11 @@
+.pestanas { display: flex; flex-wrap: wrap; }
+.pestanas button {
+  position: relative; flex: 1 0 auto; min-height: var(--e12); padding: 0 var(--e2); border: 0; background: none;
+  color: var(--texto-2); font-weight: var(--peso-medio); border-bottom: 1px solid var(--borde);
+}
+.pestanas button::after {
+  content: ''; position: absolute; inset: auto 0 -1px; height: 3px; background: var(--materia, var(--texto)); border-radius: var(--r-lomo);
+  opacity: 0; transition: opacity var(--rapido) var(--curva);
+}
+.pestanas [aria-selected='true'] { color: var(--texto); font-weight: var(--peso-fuerte); }
+.pestanas [aria-selected='true']::after { opacity: 1; }

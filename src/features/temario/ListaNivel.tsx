@@ -20,7 +20,10 @@ export function ListaNivel({ lecciones, estudio }: { lecciones: FichaLeccion[]; 
                 sabidas > 0 && `recuerdas ${sabidas} de ${l.publicada.preguntas.length}`,
                 l.publicada.borrador && 'borrador',
               ].filter(Boolean).join(' · ');
-              return <FilaLeccion key={l.id} leccion={l} href={enlaces.leccion(l.id)} detalle={detalle} />;
+              return (
+                <FilaLeccion key={l.id} leccion={l} href={enlaces.leccion(l.id)} detalle={detalle}
+                  estado={estudio?.estadoLeccion(l)} />
+              );
             })}
           </ul>
         </section>

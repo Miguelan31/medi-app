@@ -1,4 +1,4 @@
-.zona-aviso { position: fixed; z-index: 3; right: var(--e4); left: var(--e4); bottom: calc(5rem + env(safe-area-inset-bottom)); pointer-events: none; }
+.zona-aviso { position: fixed; z-index: 3; right: var(--e4); left: var(--e4); bottom: calc(var(--alto-flotante, 5rem) + 2 * var(--margen-flotante) + env(safe-area-inset-bottom)); pointer-events: none; }
 .aviso-actualizacion {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e2) var(--e6);
   width: fit-content; max-width: 100%; margin-left: auto; padding: var(--e3) var(--e3) var(--e3) var(--e4);

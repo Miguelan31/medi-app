@@ -6,7 +6,6 @@
 .tarjeta-respuesta { display: grid; gap: var(--e3); width: 100%; padding-top: var(--e4); border-top: 1px solid var(--borde); font-size: var(--t-lectura); }
 .tarjeta-clave { font-weight: var(--peso-medio); }
 .tarjeta-fuentes summary { display: inline-flex; align-items: center; min-height: var(--tactil); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-.tarjeta-valorar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr)); gap: var(--e3); }
 .tarjeta-error { color: var(--error); font-weight: var(--peso-medio); }
 .resumen-inicio { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e4); }
 .resumen-portada { width: 7rem; }

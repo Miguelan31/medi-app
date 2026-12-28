@@ -1,3 +1,4 @@
+import type { Grafica } from '../src/data/grafica.ts';
 import type { Bloque, Fragmento, Seccion } from '../src/data/leccion.ts';
 
 /** Convierte el Markdown de una lección en su estructura. Admite solo lo descrito en docs/contenido.md. */
@@ -16,10 +17,15 @@ export function leerFragmentos(texto: string): Fragmento[] {
 const celdas = (linea: string): Fragmento[][] =>
   linea.replaceAll('{critico}', '').trim().replace(/^\||\|$/g, '').split('|').map(leerFragmentos);
 
-function leerBloque(texto: string, graficos: Record<string, string>): Bloque {
+/** `![Descripción](grafica:id)` inserta una gráfica interactiva de graficas.json. */
+export const GRAFICA = /^!\[[^\]]*\]\(grafica:([^)]+)\)$/;
+
+function leerBloque(texto: string, graficos: Record<string, string>, graficas: Record<string, Grafica>): Bloque {
   const lineas = texto.split('\n');
   const [primera = '', , ...resto] = lineas;
   if (primera.startsWith('### ')) return { tipo: 'subtitulo', texto: primera.slice(4).trim() };
+  const interactiva = graficas[GRAFICA.exec(texto)?.[1] ?? ''];
+  if (interactiva) return { tipo: 'interactiva', grafica: interactiva };
   const grafico = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(texto);
   if (grafico) return { tipo: 'grafico', pie: grafico[1] ?? '', svg: graficos[grafico[2] ?? ''] ?? '' };
   if (primera.startsWith('|')) return { tipo: 'tabla', cabecera: celdas(primera), filas: resto.map(celdas) };
@@ -33,7 +39,9 @@ function leerBloque(texto: string, graficos: Record<string, string>): Bloque {
 const crearId = (titulo: string): string =>
   titulo.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-export function leerSecciones(markdown: string, graficos: Record<string, string> = {}): Seccion[] {
+export function leerSecciones(
+  markdown: string, graficos: Record<string, string> = {}, graficas: Record<string, Grafica> = {},
+): Seccion[] {
   return markdown
     .replaceAll('\r', '')
     .split(/^## /m)
@@ -44,7 +52,7 @@ export function leerSecciones(markdown: string, graficos: Record<string, string>
       return {
         id: crearId(titulo),
         titulo: titulo.trim(),
-        bloques: bloques.map((b) => leerBloque(b, graficos)),
+        bloques: bloques.map((b) => leerBloque(b, graficos, graficas)),
       };
     });
 }

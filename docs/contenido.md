@@ -1,6 +1,6 @@
 # Contenido: formato y verificación
 
-Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con dos archivos. Las materias y niveles válidos están
+Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con `leccion.md`, `preguntas.json` y, si hace falta, `graficas.json`. Las materias y niveles válidos están
 en [`src/data/materias.ts`](../src/data/materias.ts).
 
 ## Temario
@@ -40,6 +40,7 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 - Se admite: `##` apartado, `###` subtítulo, párrafos, listas `-` y `1.`, tablas, `**negrita**` y gráficos.
 - Gráfico: `![Pie visible](archivo.svg)`, con el SVG en la misma carpeta. Debe ser propio, llevar `<title>` y `<desc>`,
   usar las clases `g-*` de `src/ui/lectura/grafico.css` y leerse a 360 px.
+- Gráfica interactiva: `![Descripción](grafica:id)`, con ese `id` en `graficas.json`.
 - `[^id]` enlaza la fuente. `{critico}` marca el párrafo o punto que contiene un dato crítico.
 
 ## preguntas.json
@@ -52,6 +53,25 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 ```
 
 `tipo` es `comprension` o `aplicacion`. El molde usa 5 y 3. No cambies el `id` de una pregunta publicada.
+
+## graficas.json
+
+Un objeto con una gráfica por `id`; los campos están en [`src/data/grafica.ts`](../src/data/grafica.ts) y el ejemplo en
+la lección molde. Todas llevan `titulo` (la conclusión, no el tema), `leer`, `practica` y `practicaRespaldo`.
+
+**Regla principal:** cada estado, fase, rango y frase lleva `respaldo` con la `fuente` y la `seccion` exacta. Lo que no
+tenga respaldo no se muestra, y la gráfica lo dice. Si las curvas son un esquema, la nota también lo dice.
+
+| Para mostrar | Gráfica | Estado |
+| --- | --- | --- |
+| Algo que cambia en el tiempo, por momentos | `curvas` | Disponible |
+| Valores normales o cuánto varía algo | `rangos` | Disponible |
+| Hechos o etapas en orden | Línea de tiempo | Crear cuando una lección la necesite |
+| Qué hacer según el caso | Algoritmo de decisión | Crear cuando una lección la necesite |
+| Diferencias entre dos o más cuadros | Tabla de comparación | Usar una tabla |
+| Dónde está una estructura | Esquema anatómico | SVG propio en la carpeta |
+
+No pongas una gráfica si una frase o una tabla lo explica igual de bien.
 
 ## Reglas de verificación
 1. Cada afirmación importante enlaza su fuente.
@@ -66,7 +86,7 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 
 ## Qué comprueba el validador
 `npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; lugar distinto
-al del temario; gráficos ausentes; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
+al del temario; gráficos ausentes; datos de una gráfica sin fuente y apartado; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
 cifras o leyes sin marcar, también en las respuestas; o preguntas
 incompletas. A los borradores solo les avisa, salvo que fallen la carpeta, el `id` o el `estado`.
 

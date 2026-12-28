@@ -1,55 +1,34 @@
-/* El tomo escala con el ancho que le dé su contenedor. */
+/* El tomo escala con el ancho que le dé su contenedor. Medidas del libro de Figma: 210 × 277. */
 .tomo {
-  display: block;
-  position: relative;
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  container-type: inline-size;
+  display: block; position: relative; width: 100%; aspect-ratio: 210 / 277; container-type: inline-size; overflow: hidden;
   border-radius: var(--r-lomo) var(--r-borde-libre) var(--r-borde-libre) var(--r-lomo);
-  box-shadow: var(--sombra-tomo);
-  background: var(--lomo);
+  background: linear-gradient(90deg, var(--lomo) 10%, var(--materia) 10%); color: var(--sobre-tomo); box-shadow: var(--sombra-tomo);
 }
-/* Canto de hojas: asoma por la derecha y por debajo de la cubierta. */
-.tomo::before {
-  content: '';
-  position: absolute;
-  inset: 4px 2px 3px 8px;
-  border-radius: 0 calc(var(--r-borde-libre) - 2px) calc(var(--r-borde-libre) - 2px) 0;
-  background: var(--hojas);
-}
-.cubierta {
-  position: absolute;
-  inset: 0 5px 7px 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 4cqi;
-  padding: 10cqi 8cqi 8cqi 19cqi;
-  border-radius: var(--r-lomo) var(--r-borde-libre) var(--r-borde-libre) var(--r-lomo);
-  background: var(--materia);
-  color: var(--sobre-tomo);
-  overflow: hidden;
-}
-.cubierta::before {
-  content: '';
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 11cqi;
-  background: var(--lomo);
-  border-right: 1px solid var(--bisagra);
-}
+/* Canto de las hojas. */
+.tomo::after { content: ''; position: absolute; inset: auto 1.5cqi 1.5cqi 10cqi; height: max(1px, 1cqi); background: var(--hojas); }
+.dibujo { position: absolute; top: 9cqi; left: 22cqi; width: 66cqi; overflow: visible; }
+.dibujo path { fill: none; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+/* Opacidad de grupo: así los cruces de trazos no se ven más claros. */
+.relieve { stroke: var(--sobre-tomo); opacity: var(--relieve); }
+.dibujo .estampa { stroke: var(--dorado); }
 .rotulo {
-  font-size: 10.5cqi;
-  font-weight: var(--peso-fuerte);
-  line-height: 1.1;
+  position: absolute; inset: auto 6cqi 9cqi 18cqi; font-size: 10.5cqi; font-weight: var(--peso-fuerte); line-height: 1.18;
   letter-spacing: var(--compacto);
 }
-.dibujo { display: block; width: 100%; min-height: 0; flex: 0 1 auto; overflow: visible; }
-.dibujo path { fill: none; stroke-width: 2.25; stroke-linecap: round; }
-.relieve { stroke: var(--relieve); }
-.dibujo .estampa { stroke: var(--dorado); stroke-linecap: butt; animation: estampar var(--normal) var(--curva); }
+.marco-dorado {
+  position: absolute; inset: 3.8cqi 4.8cqi 6.7cqi 13.8cqi; border: max(1px, 0.7cqi) solid var(--dorado);
+  border-radius: 1cqi 4.3cqi 4.3cqi 1cqi;
+}
+.tomo-sin-rotulo .dibujo { top: 50%; transform: translateY(-50%); }
 
-.tomo-mini { width: var(--e12); --r-borde-libre: 8px; }
-.tomo-mini::before { display: none; }
-.tomo-mini .cubierta { inset: 0; justify-content: center; }
+.tomo-mini { width: 3.25rem; --r-borde-libre: 6px; --r-lomo: 2px; }
 .tomo-mini .dibujo path { stroke-width: 5; }
+
+/* Única animación que no es transform ni opacity: el trazo dorado nuevo, una sola vez (docs/diseno.md). */
+.estampa-nueva { animation: dibujar linear backwards; }
+.marco-nuevo { animation: aparecer var(--normal) var(--curva) var(--dibujar) backwards; }
+@keyframes dibujar {
+  0% { opacity: var(--visible); stroke-dasharray: var(--inicio) 200; }
+  1% { opacity: 1; }
+  100% { opacity: 1; stroke-dasharray: var(--fin) 200; }
+}

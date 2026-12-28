@@ -1,29 +1,41 @@
 import type { ComponentChildren, Ref } from 'preact';
+import { useRef } from 'preact/hooks';
+import { useAlto, useTinte } from '../flotante.ts';
+import { Icono } from '../Icono.tsx';
 import './lectura.css';
 
 interface Props {
   materia: string;
-  volver: ComponentChildren;
+  volver: { href: string; texto: string };
+  titulo: string;
   encabezado: ComponentChildren;
   indice: ComponentChildren;
   children: ComponentChildren;
-  /** Barra de avance: quien la usa mueve su `scaleX`. */
-  barra: Ref<HTMLDivElement>;
+  /** Muestra cuánto se ha leído: quien la usa escribe el porcentaje. */
+  leido: Ref<HTMLSpanElement>;
   texto: Ref<HTMLElement>;
 }
 
 /** Distribución de la pantalla de lectura. No conoce los datos ni cómo se guardan. */
-export const PlantillaLectura = ({ materia, volver, encabezado, indice, children, barra, texto }: Props) => (
+export function PlantillaLectura({ materia, volver, titulo, encabezado, indice, children, leido, texto }: Props) {
+  const barra = useRef<HTMLDivElement>(null);
+  useAlto(barra, '--alto-arriba');
+  useTinte('solido');
+  return (
   <div class="lectura-pagina" data-materia={materia}>
-    <div class="lectura-barra" aria-hidden="true"><div ref={barra} /></div>
-    <div class="lectura-volver">{volver}</div>
+    <div ref={barra} class="lectura-barra vidrio">
+      <a href={volver.href}><Icono nombre="atras" /><span class="lectura-volver">{volver.texto}</span></a>
+      <span class="lectura-nombre" aria-hidden="true">{titulo}</span>
+      <span ref={leido} class="lectura-leido" aria-hidden="true">0 %</span>
+    </div>
     <article ref={texto} class="hoja">
       <header class="hoja-encabezado">{encabezado}</header>
       {children}
     </article>
     <div class="lectura-indice">{indice}</div>
   </div>
-);
+  );
+}
 
 interface ApartadoProps {
   id: string;

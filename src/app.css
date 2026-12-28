@@ -1,12 +1,20 @@
 .marco { min-height: 100dvh; }
-.pagina { max-width: var(--ancho-pagina); margin-inline: auto; padding: var(--e6) var(--e4) calc(6rem + env(safe-area-inset-bottom)); }
+/* El espacio inferior sigue el alto real del menú o de la barra de acción. */
+.pagina {
+  max-width: var(--ancho-pagina); margin-inline: auto;
+  padding: var(--e3) var(--e5) calc(var(--alto-flotante, 5rem) + 2 * var(--margen-flotante) + var(--e4) + env(safe-area-inset-bottom));
+}
 .saltar {
   position: fixed; z-index: 4; top: var(--e2); left: var(--e2); min-height: var(--tactil); padding: 0 var(--e4);
   border: 0; border-radius: var(--r-control); background: var(--accion); color: var(--sobre-accion); transform: translateY(-200%);
 }
 .saltar:focus { transform: none; }
+@media (max-width: 56.24em) {
+  .marco-leccion .cabecera-fila { display: none; }
+  .marco-leccion .pagina { padding-top: calc(var(--alto-arriba, 0px) + var(--margen-flotante) + var(--e3)); }
+}
 @media (min-width: 45em) { .pagina { padding-inline: var(--e8); } }
 @media (min-width: 56.25em) {
-  .marco { display: grid; grid-template-columns: var(--ancho-menu) minmax(0, 1fr); }
-  .pagina { padding: var(--e12); }
+  .marco { display: grid; grid-template-columns: calc(var(--ancho-menu) + var(--e4)) minmax(0, 1fr); }
+  .pagina { padding: var(--e12) var(--e12) var(--e12); }
 }

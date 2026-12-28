@@ -1,0 +1,1205 @@
+{
+ "ciclo": {
+  "tipo": "curvas",
+  "titulo": "El estradiol alto y sostenido dispara el ascenso de LH",
+  "leer": "Desliza la línea. Verás qué pasa a la vez en las hormonas, el ovario y el endometrio. Toca una hormona para ocultarla.",
+  "practica": "Una prueba de LH positiva anuncia la ovulación; no la confirma.",
+  "practicaRespaldo": [
+   {
+    "fuente": "statpearls-ovulacion",
+    "seccion": "Related Testing"
+   },
+   {
+    "fuente": "bull-2019",
+    "seccion": "Discussion"
+   }
+  ],
+  "series": [
+   {
+    "id": "lh",
+    "nombre": "LH",
+    "panel": "Hormonas de la hipófisis",
+    "estilo": 3
+   },
+   {
+    "id": "fsh",
+    "nombre": "FSH",
+    "panel": "Hormonas de la hipófisis",
+    "estilo": 4
+   },
+   {
+    "id": "estradiol",
+    "nombre": "Estradiol",
+    "panel": "Hormonas del ovario",
+    "masculino": true,
+    "estilo": 1
+   },
+   {
+    "id": "progesterona",
+    "nombre": "Progesterona",
+    "panel": "Hormonas del ovario",
+    "estilo": 2
+   }
+  ],
+  "casos": [
+   {
+    "id": "28-dias",
+    "nombre": "28 días",
+    "fin": 28,
+    "nota": "Esquema: no está a escala. Las alturas de las curvas no son mediciones. Cada estado compara a la hormona con ella misma, no con las demás.",
+    "arriba": [
+     {
+      "titulo": "Ovario",
+      "tramos": [
+       {
+        "nombre": "Folicular",
+        "desde": 0,
+        "hasta": 14,
+        "tono": 1
+       },
+       {
+        "nombre": "Lútea",
+        "desde": 14,
+        "hasta": 28,
+        "tono": 2
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Introduction: The Ovarian and Endometrial Cycles"
+       },
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Mechanism"
+       },
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "Hormonal Effects on the Reproductive Tract: Endometrium"
+       }
+      ]
+     }
+    ],
+    "abajo": [
+     {
+      "titulo": "Endometrio",
+      "tramos": [
+       {
+        "nombre": "Menstrual",
+        "desde": 0,
+        "hasta": 6,
+        "tono": 3
+       },
+       {
+        "nombre": "Proliferativa",
+        "desde": 6,
+        "hasta": 14,
+        "tono": 1
+       },
+       {
+        "nombre": "Secretora",
+        "desde": 14,
+        "hasta": 28,
+        "tono": 2
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Introduction: The Ovarian and Endometrial Cycles"
+       },
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Mechanism"
+       }
+      ]
+     }
+    ],
+    "marca": {
+     "x": 14,
+     "nombre": "Ovulación"
+    },
+    "curvas": {
+     "lh": {
+      "puntos": [
+       [
+        0,
+        0.05
+       ],
+       [
+        5,
+        0.06
+       ],
+       [
+        7.5,
+        0.09
+       ],
+       [
+        10.5,
+        0.13
+       ],
+       [
+        12,
+        0.25
+       ],
+       [
+        13.2,
+        1
+       ],
+       [
+        14.2,
+        0.45
+       ],
+       [
+        15.5,
+        0.13
+       ],
+       [
+        18,
+        0.09
+       ],
+       [
+        21.5,
+        0.06
+       ],
+       [
+        24,
+        0.04
+       ]
+      ],
+      "etiqueta": {
+       "x": 12.1,
+       "nivel": 0.8,
+       "ancla": "end"
+      }
+     },
+     "fsh": {
+      "puntos": [
+       [
+        0,
+        0.33
+       ],
+       [
+        2,
+        0.34
+       ],
+       [
+        7.5,
+        0.17
+       ],
+       [
+        11,
+        0.1
+       ],
+       [
+        12,
+        0.17
+       ],
+       [
+        13.2,
+        0.46
+       ],
+       [
+        14.2,
+        0.28
+       ],
+       [
+        15.5,
+        0.14
+       ],
+       [
+        18,
+        0.1
+       ],
+       [
+        21.5,
+        0.06
+       ],
+       [
+        23.5,
+        0.04
+       ],
+       [
+        26,
+        0.16
+       ],
+       [
+        28,
+        0.33
+       ]
+      ],
+      "etiqueta": {
+       "x": 0,
+       "nivel": 0.5,
+       "ancla": "start"
+      }
+     },
+     "estradiol": {
+      "puntos": [
+       [
+        0,
+        0.06
+       ],
+       [
+        4,
+        0.08
+       ],
+       [
+        7.5,
+        0.24
+       ],
+       [
+        10,
+        0.62
+       ],
+       [
+        12,
+        0.97
+       ],
+       [
+        13.2,
+        0.6
+       ],
+       [
+        15.2,
+        0.28
+       ],
+       [
+        16.5,
+        0.24
+       ],
+       [
+        19,
+        0.45
+       ],
+       [
+        21.5,
+        0.6
+       ],
+       [
+        24,
+        0.42
+       ],
+       [
+        26,
+        0.2
+       ],
+       [
+        28,
+        0.07
+       ]
+      ],
+      "etiqueta": {
+       "x": 9.3,
+       "nivel": 0.8,
+       "ancla": "end"
+      }
+     },
+     "progesterona": {
+      "puntos": [
+       [
+        0,
+        0.03
+       ],
+       [
+        9,
+        0.03
+       ],
+       [
+        12,
+        0.06
+       ],
+       [
+        13.2,
+        0.1
+       ],
+       [
+        15.2,
+        0.25
+       ],
+       [
+        18.5,
+        0.72
+       ],
+       [
+        21.5,
+        0.95
+       ],
+       [
+        24,
+        0.68
+       ],
+       [
+        26,
+        0.3
+       ],
+       [
+        28,
+        0.05
+       ]
+      ],
+      "etiqueta": {
+       "x": 28,
+       "nivel": 1.1,
+       "ancla": "end"
+      }
+     }
+    },
+    "momentos": [
+     {
+      "x": 1.5,
+      "nombre": "Menstruación",
+      "frase": "Empieza el ciclo. El endometrio se desprende y varios folículos comienzan a crecer.",
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Mechanism"
+       },
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "The Follicular Phase"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "alta",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase"
+         }
+        ]
+       },
+       "lh": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Follicular phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Follicular phase"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 7.5,
+      "nombre": "Mitad de la fase folicular",
+      "frase": "Un folículo toma la delantera. Su estradiol reconstruye el endometrio y frena la FSH.",
+      "respaldo": [
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "The Follicular Phase"
+       },
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Mechanism"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Follicular phase"
+         }
+        ]
+       },
+       "lh": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Luteal Phase"
+         },
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase, tabla 1"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 12,
+      "nombre": "Final de la fase folicular",
+      "frase": "El estradiol alto y sostenido pasa de freno a acelerador: empieza la descarga de LH.",
+      "respaldo": [
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "The Follicular Phase"
+       },
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "Ovulation"
+       },
+       {
+        "fuente": "msd-endocrino",
+        "seccion": "Menstrual Cycle: Ovulatory phase"
+       },
+       {
+        "fuente": "statpearls-ovulacion",
+        "seccion": "Mechanism"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Ovulatory phase"
+         }
+        ]
+       },
+       "lh": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Ovulation"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Ovulatory phase"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "alta",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Ovulatory phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Ovulatory phase"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 13.2,
+      "nombre": "Pico de LH",
+      "frase": "La LH llega a su punto más alto. La ovulación ocurre unas horas después.",
+      "respaldo": [
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "Ovulation"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "alta",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Ovulation"
+         }
+        ]
+       },
+       "lh": {
+        "estado": "alta",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Ovulation"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Ovulation"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Ovulatory phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Ovulatory phase"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 15.2,
+      "nombre": "Después de la ovulación",
+      "frase": "El resto del folículo se convierte en cuerpo lúteo y empieza la fase secretora.",
+      "respaldo": [
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "Luteal Phase"
+       },
+       {
+        "fuente": "msd-endocrino",
+        "seccion": "Cyclic Changes in Other Reproductive Organs: Endometrium"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       },
+       "lh": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Ovulation"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Luteal Phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Hormonal Effects on the Reproductive Tract: Cervix"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 21.5,
+      "nombre": "Mitad de la fase lútea",
+      "frase": "El cuerpo lúteo está en su máximo. El estradiol alcanza su segundo ascenso, menor que el primero.",
+      "respaldo": [
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "Luteal Phase"
+       },
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "The Follicular Phase, tabla 1"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       },
+       "lh": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "alta",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Luteal Phase"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "alta",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Luteal Phase"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 26,
+      "nombre": "Final de la fase lútea",
+      "frase": "Sin embarazo, el cuerpo lúteo se apaga. Al caer la progesterona llegará la menstruación.",
+      "respaldo": [
+       {
+        "fuente": "endotext-ciclo",
+        "seccion": "Menstruation"
+       },
+       {
+        "fuente": "msd-endocrino",
+        "seccion": "Menstrual Cycle: Luteal phase"
+       }
+      ],
+      "estados": {
+       "fsh": {
+        "estado": "ascenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "The Follicular Phase"
+         }
+        ]
+       },
+       "estradiol": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Menstruation"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       },
+       "progesterona": {
+        "estado": "descenso",
+        "respaldo": [
+         {
+          "fuente": "endotext-ciclo",
+          "seccion": "Menstruation"
+         },
+         {
+          "fuente": "msd-endocrino",
+          "seccion": "Menstrual Cycle: Luteal phase"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "inicio": "Final de la fase folicular"
+   },
+   {
+    "id": "ciclo-largo",
+    "nombre": "Ciclo largo",
+    "fin": 39.7,
+    "nota": "Fases a escala: son los promedios de ciclos con ovulación de 36 a 50 días y de 28 días en el estudio de Bull. No dibujamos hormonas porque las fuentes no dan curvas propias de los ciclos largos.",
+    "arriba": [
+     {
+      "titulo": "Ovario, ciclos de 36 a 50 días",
+      "tramos": [
+       {
+        "nombre": "Folicular: 26,8 días",
+        "desde": 0,
+        "hasta": 26.8,
+        "tono": 1
+       },
+       {
+        "nombre": "Lútea: 12,9",
+        "desde": 26.8,
+        "hasta": 39.7,
+        "tono": 2
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "bull-2019",
+        "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+       }
+      ]
+     }
+    ],
+    "abajo": [
+     {
+      "titulo": "Endometrio, ciclos de 36 a 50 días",
+      "tramos": [
+       {
+        "nombre": "Menstrual",
+        "desde": 0,
+        "hasta": 4.2,
+        "tono": 3
+       },
+       {
+        "nombre": "Proliferativa",
+        "desde": 4.2,
+        "hasta": 26.8,
+        "tono": 1
+       },
+       {
+        "nombre": "Secretora",
+        "desde": 26.8,
+        "hasta": 39.7,
+        "tono": 2
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Introduction: The Ovarian and Endometrial Cycles"
+       },
+       {
+        "fuente": "bull-2019",
+        "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+       },
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Mechanism"
+       }
+      ]
+     },
+     {
+      "titulo": "Ovario, ciclos de 28 días",
+      "tramos": [
+       {
+        "nombre": "Folicular: 15,4",
+        "desde": 0,
+        "hasta": 15.4,
+        "tono": 1
+       },
+       {
+        "nombre": "Lútea: 12,6",
+        "desde": 15.4,
+        "hasta": 28,
+        "tono": 2
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "bull-2019",
+        "seccion": "Results: Cycle characteristics by cycle length"
+       }
+      ],
+      "referencia": true
+     }
+    ],
+    "curvas": {},
+    "marca": {
+     "x": 26.8,
+     "nombre": "Ovulación"
+    },
+    "momentos": [
+     {
+      "x": 2.1,
+      "nombre": "Menstruación",
+      "frase": "El sangrado duró en promedio 4,2 días, muy cerca de los 4,0 del conjunto de los ciclos.",
+      "respaldo": [
+       {
+        "fuente": "bull-2019",
+        "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+       }
+      ],
+      "estados": {}
+     },
+     {
+      "x": 15.5,
+      "nombre": "Fase folicular",
+      "frase": "Es la que se alarga: 26,8 días en promedio, frente a 15,4 en los ciclos de 28 días.",
+      "respaldo": [
+       {
+        "fuente": "bull-2019",
+        "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+       },
+       {
+        "fuente": "bull-2019",
+        "seccion": "Discussion"
+       }
+      ],
+      "estados": {}
+     },
+     {
+      "x": 33.2,
+      "nombre": "Fase lútea",
+      "frase": "Casi no cambia: 12,9 días en promedio, frente a 12,6 en los ciclos de 28 días.",
+      "respaldo": [
+       {
+        "fuente": "bull-2019",
+        "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+       },
+       {
+        "fuente": "bull-2019",
+        "seccion": "Discussion"
+       }
+      ],
+      "estados": {}
+     }
+    ],
+    "titulo": "En los ciclos largos se alarga sobre todo la fase folicular",
+    "leer": "Compara las dos barras del ovario: la parte folicular cambia mucho más que la lútea. Desliza la línea para recorrer el ciclo.",
+    "practica": "En un ciclo largo, la ovulación suele llegar más tarde. Calcularla en el día 14 puede fallar.",
+    "practicaRespaldo": [
+     {
+      "fuente": "bull-2019",
+      "seccion": "Discussion"
+     },
+     {
+      "fuente": "bull-2019",
+      "seccion": "Results: Cycle characteristics by cycle length, tabla 1"
+     }
+    ]
+   },
+   {
+    "id": "sin-ovulacion",
+    "nombre": "Sin ovulación",
+    "fin": 100,
+    "nota": "Esquema: no está a escala, porque estos ciclos no tienen una duración fija. Solo mostramos la progesterona: las fuentes no describen el nivel de las otras hormonas en este caso.",
+    "arriba": [
+     {
+      "titulo": "Ovario",
+      "tramos": [
+       {
+        "nombre": "Folicular",
+        "desde": 0,
+        "hasta": 50,
+        "tono": 1
+       },
+       {
+        "nombre": "Sin cuerpo lúteo",
+        "desde": 50,
+        "hasta": 100,
+        "tono": 2
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Pathophysiology: Anovulatory Cycles"
+       }
+      ]
+     }
+    ],
+    "abajo": [
+     {
+      "titulo": "Endometrio",
+      "tramos": [
+       {
+        "nombre": "Se engrosa",
+        "desde": 0,
+        "hasta": 68,
+        "tono": 1
+       },
+       {
+        "nombre": "Sangrado",
+        "desde": 68,
+        "hasta": 100,
+        "tono": 3
+       }
+      ],
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Pathophysiology: Anovulatory Cycles"
+       }
+      ]
+     }
+    ],
+    "curvas": {
+     "progesterona": {
+      "puntos": [
+       [
+        0,
+        0.05
+       ],
+       [
+        100,
+        0.05
+       ]
+      ],
+      "etiqueta": {
+       "x": 100,
+       "nivel": 0.2,
+       "ancla": "end"
+      }
+     }
+    },
+    "momentos": [
+     {
+      "x": 25,
+      "nombre": "No hay ovulación",
+      "frase": "Los folículos crecen, pero al final de la fase folicular no hay ovulación.",
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Pathophysiology: Anovulatory Cycles"
+       }
+      ],
+      "estados": {
+       "progesterona": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "statpearls-ciclo",
+          "seccion": "Pathophysiology: Anovulatory Cycles"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 58,
+      "nombre": "Falta el cuerpo lúteo",
+      "frase": "Sin cuerpo lúteo casi no hay progesterona. El endometrio sigue engrosándose por el estrógeno.",
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Pathophysiology: Anovulatory Cycles"
+       }
+      ],
+      "estados": {
+       "progesterona": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "statpearls-ciclo",
+          "seccion": "Pathophysiology: Anovulatory Cycles"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "x": 84,
+      "nombre": "Sangrado irregular",
+      "frase": "El endometrio se desprende sin la señal de la progesterona: el sangrado llega a intervalos irregulares y puede ser escaso o abundante.",
+      "respaldo": [
+       {
+        "fuente": "statpearls-ciclo",
+        "seccion": "Pathophysiology: Anovulatory Cycles"
+       }
+      ],
+      "estados": {
+       "progesterona": {
+        "estado": "baja",
+        "respaldo": [
+         {
+          "fuente": "statpearls-ciclo",
+          "seccion": "Pathophysiology: Anovulatory Cycles"
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "titulo": "Sin ovulación, la progesterona no sube",
+    "leer": "Desliza la línea y compara la progesterona con la del ciclo de 28 días.",
+    "practica": "Tener sangrado no demuestra que hubo ovulación.",
+    "practicaRespaldo": [
+     {
+      "fuente": "statpearls-ciclo",
+      "seccion": "Pathophysiology: Anovulatory Cycles"
+     }
+    ]
+   }
+  ]
+ },
+ "fases": {
+  "tipo": "rangos",
+  "titulo": "La fase folicular es la que más varía",
+  "unidad": "días",
+  "eje": {
+   "desde": 0,
+   "hasta": 32,
+   "marcas": [
+    0,
+    10,
+    20,
+    30
+   ]
+  },
+  "leer": "Cada barra abarca el 95 % de los ciclos y el punto marca el promedio. Cuanto más larga es la barra, más varía la fase. Toca una fase para ver sus valores.",
+  "practica": "Si un ciclo se alarga o se acorta, suele ser porque cambió el día de la ovulación. Contar 14 días desde la menstruación no permite saber cuándo ovula una persona.",
+  "practicaRespaldo": [
+   {
+    "fuente": "bull-2019",
+    "seccion": "Discussion"
+   }
+  ],
+  "rangos": [
+   {
+    "id": "folicular",
+    "nombre": "Fase folicular",
+    "desde": 10,
+    "hasta": 30,
+    "promedio": 16.9,
+    "detalle": "Promedio de 16,9 días. El 95 % estuvo entre 10 y 30 días.",
+    "respaldo": [
+     {
+      "fuente": "bull-2019",
+      "seccion": "Abstract"
+     },
+     {
+      "fuente": "bull-2019",
+      "seccion": "Discussion"
+     }
+    ]
+   },
+   {
+    "id": "lutea",
+    "nombre": "Fase lútea",
+    "desde": 7,
+    "hasta": 17,
+    "promedio": 12.4,
+    "detalle": "Promedio de 12,4 días. El 95 % estuvo entre 7 y 17 días.",
+    "respaldo": [
+     {
+      "fuente": "bull-2019",
+      "seccion": "Abstract"
+     }
+    ]
+   }
+  ],
+  "nota": "Datos de 612 613 ciclos con ovulación de usuarias de una app, que pueden no representar a toda la población (Bull, 2019)."
+ },
+ "rangos": {
+  "tipo": "rangos",
+  "titulo": "Un mismo ciclo puede ser normal en un rango y no en el otro",
+  "unidad": "días",
+  "eje": {
+   "desde": 18,
+   "hasta": 42,
+   "marcas": [
+    20,
+    25,
+    30,
+    35,
+    40
+   ]
+  },
+  "leer": "Cada barra es un rango normal. Elige un ciclo de ejemplo y mira si la línea cae dentro o fuera de cada barra.",
+  "practica": "Al decir que un ciclo es normal, corto o largo, di también qué rango usas. Esta app usa el de FIGO.",
+  "practicaRespaldo": [
+   {
+    "fuente": "jain-2023-figo",
+    "seccion": "FIGO System 1: Frequency"
+   },
+   {
+    "fuente": "msd-parametros",
+    "seccion": "Tabla, fila Frequency"
+   }
+  ],
+  "rangos": [
+   {
+    "id": "figo",
+    "nombre": "FIGO: 24 a 38 días",
+    "desde": 24,
+    "hasta": 38,
+    "detalle": "Menos de 24 días es frecuente; más de 38, infrecuente.",
+    "respaldo": [
+     {
+      "fuente": "jain-2023-figo",
+      "seccion": "FIGO System 1: Frequency"
+     },
+     {
+      "fuente": "msd-parametros",
+      "seccion": "Tabla, fila Frequency"
+     }
+    ]
+   },
+   {
+    "id": "otros",
+    "nombre": "Otros textos: 21 a 35 días",
+    "desde": 21,
+    "hasta": 35,
+    "detalle": "Endotext usa 21 y 35 días como límites; Bull trató como normales los de 21 a 35.",
+    "respaldo": [
+     {
+      "fuente": "endotext-ciclo",
+      "seccion": "Abstract"
+     },
+     {
+      "fuente": "bull-2019",
+      "seccion": "Methods: Study design"
+     }
+    ]
+   }
+  ],
+  "ejemplos": {
+   "valores": [
+    22,
+    28,
+    37,
+    40
+   ],
+   "pregunta": "Ciclo de ejemplo",
+   "dentro": "dentro del rango",
+   "menor": "más corto que el rango",
+   "mayor": "más largo que el rango"
+  },
+  "nota": "Los ciclos de 22, 28, 37 y 40 días son ejemplos, no casos reales."
+ }
+}

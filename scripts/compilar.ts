@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import type { FichaLeccion } from '../src/data/contenido.ts';
+import type { Grafica } from '../src/data/grafica.ts';
 import type { Fragmento, Fuente, Leccion as Compilada, Pregunta, Seccion } from '../src/data/leccion.ts';
 import type { MateriaId } from '../src/data/materias.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
@@ -20,7 +21,7 @@ function fragmentos(secciones: Seccion[]): Fragmento[] {
 }
 
 function compilarLeccion(leccion: Leccion, fuentes: Fuente[]): Compilada {
-  const secciones = leerSecciones(leccion.cuerpo, leccion.graficos);
+  const secciones = leerSecciones(leccion.cuerpo, leccion.graficos, leccion.graficas as Record<string, Grafica>);
   // Las fuentes se numeran en el orden en que aparecen en el texto.
   const citadas = fragmentos(secciones).flatMap((f) => (typeof f === 'object' && 'citas' in f ? f.citas : []));
   const orden = [...new Set([...citadas, ...lista(leccion.campos.fuentes)])];
