@@ -18,4 +18,6 @@ export type NivelId = (typeof NIVELES)[number]['id'];
 export const buscarMateria = (id: string | undefined): Materia | undefined =>
   MATERIAS.find((m) => m.id === id);
 
+export const nombreNivel = (id: NivelId): string => NIVELES.find((n) => n.id === id)?.nombre ?? id;
+
 export const esNivel = (id: string | undefined): id is NivelId => NIVELES.some((n) => n.id === id);

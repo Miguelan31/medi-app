@@ -1,5 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
+import type { Fuente } from '../src/data/leccion.ts';
+import { NIVELES, type NivelId } from '../src/data/materias.ts';
 
 /** Lectura de `content/` y del registro de fuentes. No decide si algo es válido. */
 export interface Leccion {
@@ -9,12 +11,16 @@ export interface Leccion {
   cuerpo: string;
   /** Contenido de preguntas.json, o `undefined` si falta o no se puede leer. */
   preguntas: unknown;
+  /** Archivos SVG de la carpeta, por nombre. */
+  graficos: Record<string, string>;
 }
-export interface Fuente {
+/** Lección prevista en content/<materia>/temario.md. */
+export interface Prevista {
   id: string;
-  anio: string;
-  oficial: boolean;
-  enlace: string;
+  titulo: string;
+  materia: string;
+  nivel: NivelId | undefined;
+  orden: number;
 }
 
 export function leerFrontmatter(texto: string): Pick<Leccion, 'campos' | 'cuerpo'> {
@@ -38,6 +44,30 @@ function leerPreguntas(archivo: string): unknown {
   }
 }
 
+function leerGraficos(carpeta: string): Record<string, string> {
+  const nombres = readdirSync(carpeta).filter((n) => n.endsWith('.svg'));
+  return Object.fromEntries(nombres.map((n) => [n, readFileSync(join(carpeta, n), 'utf8').trim()]));
+}
+
+/** Lee `## Nivel` y sus puntos `1. id | Título`. */
+export function leerTemario(materia: string, markdown: string): Prevista[] {
+  let nivel: NivelId | undefined;
+  return markdown.split(/\r?\n/).flatMap((linea) => {
+    const titulo = /^##\s+(.+?)\s*$/.exec(linea)?.[1];
+    if (titulo) nivel = NIVELES.find((n) => n.nombre === titulo)?.id;
+    const [, orden, id = '', nombre = ''] = /^(\d+)\.\s*([^|]*?)\s*(?:\|\s*(.*?)\s*)?$/.exec(linea) ?? [];
+    return orden ? [{ id, titulo: nombre, materia, nivel, orden: Number(orden) }] : [];
+  });
+}
+
+export function leerTemarios(carpeta: string): Prevista[] {
+  if (!existsSync(carpeta)) return [];
+  return readdirSync(carpeta).flatMap((materia) => {
+    const archivo = join(carpeta, materia, 'temario.md');
+    return existsSync(archivo) ? leerTemario(materia, readFileSync(archivo, 'utf8')) : [];
+  });
+}
+
 export function leerLecciones(carpeta: string): Leccion[] {
   if (!existsSync(carpeta)) return [];
   return readdirSync(carpeta, { recursive: true, withFileTypes: true })
@@ -46,18 +76,19 @@ export function leerLecciones(carpeta: string): Leccion[] {
       ruta: relative(carpeta, e.parentPath).split(sep),
       ...leerFrontmatter(readFileSync(join(e.parentPath, e.name), 'utf8')),
       preguntas: leerPreguntas(join(e.parentPath, 'preguntas.json')),
+      graficos: leerGraficos(e.parentPath),
     }))
     .sort((a, b) => a.ruta.join('/').localeCompare(b.ruta.join('/')));
 }
 
-/** Lee la tabla de docs/fuentes.md: id | título | organización | año | oficial | enlace. */
+/** Lee la tabla de docs/fuentes.md: id | título | organización | año | oficial | enlace | nota. */
 export function leerFuentes(markdown: string): Fuente[] {
   return markdown
     .split(/\r?\n/)
     .filter((l) => l.startsWith('|'))
     .map((l) => l.split('|').slice(1, -1).map((c) => c.trim()))
-    .filter((c) => c.length === 6 && c[0] !== 'id' && !/^:?-+:?$/.test(c[0] ?? ''))
-    .map(([id = '', , , anio = '', oficial = '', enlace = '']) => ({
-      id, anio, oficial: /^s[ií]$/i.test(oficial), enlace,
+    .filter((c) => c.length === 7 && c[0] !== 'id' && !/^:?-+:?$/.test(c[0] ?? ''))
+    .map(([id = '', titulo = '', organizacion = '', anio = '', oficial = '', enlace = '', nota = '']) => ({
+      id, titulo, organizacion, anio, oficial: /^s[ií]$/i.test(oficial), enlace, nota,
     }));
 }

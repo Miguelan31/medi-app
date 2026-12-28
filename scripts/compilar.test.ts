@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { compilar } from './compilar.ts';
+import { leerTemario, type Leccion } from './lecciones.ts';
+import { leerFragmentos, leerSecciones } from './markdown.ts';
+
+const TEMARIO = leerTemario('etica-medica', '## Básico\n1. a | A\n2. b | B');
+const leccion = (id: string, estado: string): Leccion => ({
+  ruta: [], campos: { id, estado, minutos: '5', fuentes: 'x' }, cuerpo: '## Uno\n\nSECRETO',
+  preguntas: [{ id: 'p1' }], graficos: {},
+});
+
+test('un borrador nunca llega a la app publicada', () => {
+  const lecciones = [leccion('a', 'borrador'), leccion('b', 'verificado')];
+  const publicada = compilar(TEMARIO, lecciones, []);
+  assert.deepEqual(publicada.temario.map((l) => Boolean(l.publicada)), [false, true]);
+  assert.equal(Object.keys(publicada.archivos).length, 1);
+  const local = compilar(TEMARIO, lecciones, [], true);
+  assert.deepEqual(local.temario.map((l) => l.publicada?.borrador), [true, false]);
+});
+
+test('agrupa citas seguidas y quita la marca de dato crítico', () => {
+  assert.deepEqual(leerFragmentos('El **ciclo** dura [^a][^b]. Fin {critico}'), [
+    'El ', { fuerte: 'ciclo' }, ' dura', { citas: ['a', 'b'] }, '. Fin',
+  ]);
+});
+
+test('convierte cada tipo de bloque', () => {
+  const texto = '## 1. Título\n\nPárrafo\nseguido\n\n### Sub\n\n- a\n- b\n\n1. c\n\n| X | Y |\n| - | - |\n| 1 | 2 [^a] {critico} |\n\n![Pie](g.svg)';
+  const [seccion] = leerSecciones(texto, { 'g.svg': '<svg/>' });
+  assert.equal(seccion?.id, '1-titulo');
+  assert.deepEqual(seccion?.bloques.map((b) => b.tipo), ['parrafo', 'subtitulo', 'lista', 'lista', 'tabla', 'grafico']);
+  const tabla = seccion?.bloques[4];
+  assert.deepEqual(tabla?.tipo === 'tabla' && tabla.filas, [[['1'], ['2', { citas: ['a'] }]]]);
+});

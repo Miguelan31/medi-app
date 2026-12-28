@@ -1,14 +1,15 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { leerFrontmatter, leerFuentes, type Leccion } from './lecciones.ts';
-import { validar } from './reglas.ts';
+import { leerFrontmatter, leerFuentes, leerTemario, type Leccion } from './lecciones.ts';
+import { revisarTemario, validar } from './reglas.ts';
 
 // Textos inventados para probar el validador: no son contenido médico.
-const FUENTES = leerFuentes(`| id | título | organización | año | oficial | enlace |
-| --- | --- | --- | --- | --- | --- |
-| guia-a | Guía A | Org | 2024 | no | https://example.org/a |
-| guia-b | Guía B | Org | 2023 | no | https://example.org/b |
-| norma-c | Norma C | Org | 2020 | sí | https://example.org/c |`);
+const FUENTES = leerFuentes(`| id | título | organización | año | oficial | enlace | nota |
+| --- | --- | --- | --- | --- | --- | --- |
+| guia-a | Guía A | Org | 2024 | no | https://example.org/a | |
+| guia-b | Guía B | Org | 2023 | no | https://example.org/b | |
+| norma-c | Norma C | Org | 2020 | sí | https://example.org/c | Leída |`);
+const TEMARIO = leerTemario('etica-medica', '## Básico\n1. prueba | Prueba\n2. otra | Otra: dos\n\n## Avanzado\n1. final | Final');
 const HOY = new Date('2026-01-01T00:00:00Z');
 
 function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba [^guia-a].'): Leccion {
@@ -19,10 +20,11 @@ function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba 
       minutos: '5', estado: 'verificado', revisado: '2025-12-01', fuentes: 'guia-a', ...campos,
     },
     cuerpo,
-    preguntas: [{ id: 'p1', pregunta: '¿?', respuesta: 'Sí', fuentes: ['guia-a'] }],
+    preguntas: [{ id: 'p1', tipo: 'comprension', pregunta: '¿?', respuesta: 'Sí', explicacion: 'Porque sí', fuentes: ['guia-a'] }],
+    graficos: {},
   };
 }
-const errores = (l: Leccion): string => validar([l], FUENTES, HOY).errores.join('\n');
+const errores = (l: Leccion): string => validar([l], TEMARIO, FUENTES, HOY).errores.join('\n');
 
 test('acepta una lección verificada completa', () => assert.equal(errores(leccion()), ''));
 
@@ -33,7 +35,7 @@ test('falla si a una verificada le falta cualquier campo', () => {
 });
 
 test('a un borrador incompleto solo le avisa', () => {
-  const { errores: e, avisos } = validar([leccion({ estado: 'borrador', fuentes: '', revisado: '' })], FUENTES, HOY);
+  const { errores: e, avisos } = validar([leccion({ estado: 'borrador', fuentes: '', revisado: '' })], TEMARIO, FUENTES, HOY);
   assert.deepEqual(e, []);
   assert.ok(avisos.length > 0);
 });
@@ -70,9 +72,38 @@ test('las carpetas y el estado mandan también en borradores', () => {
 });
 
 test('rechaza ids repetidos y preguntas incompletas', () => {
-  assert.match(validar([leccion(), leccion()], FUENTES, HOY).errores.join(), /ya lo usa/);
+  assert.match(validar([leccion(), leccion()], TEMARIO, FUENTES, HOY).errores.join(), /ya lo usa/);
   assert.match(errores({ ...leccion(), preguntas: [{ id: 'p1' }] }), /falta "respuesta"/);
   assert.match(errores({ ...leccion(), preguntas: undefined }), /preguntas\.json/);
+});
+
+test('la lección debe coincidir con su temario', () => {
+  assert.match(errores(leccion({ orden: '2', estado: 'borrador' })), /orden 1/);
+  assert.match(errores(leccion({ titulo: 'Distinto' })), /la titula "Prueba"/);
+  const fuera = leccion({ id: 'nueva' });
+  assert.match(errores({ ...fuera, ruta: ['etica-medica', 'basico', 'nueva'] }), /no está en el temario/);
+  const nivel = leccion({ nivel: 'avanzado' });
+  assert.match(errores({ ...nivel, ruta: ['etica-medica', 'avanzado', 'prueba'] }), /en el nivel "basico"/);
+});
+
+test('revisa ids, orden y niveles del temario', () => {
+  assert.deepEqual(TEMARIO.map((t) => [t.nivel, t.orden, t.titulo]), [
+    ['basico', 1, 'Prueba'], ['basico', 2, 'Otra: dos'], ['avanzado', 1, 'Final'],
+  ]);
+  assert.deepEqual(revisarTemario(TEMARIO), []);
+  const malo = revisarTemario(leerTemario('etica-medica', '## Raro\n1. a | A\n## Básico\n1. a | A\n3. B |')).join();
+  for (const x of [/nivel válido/, /id repetido/, /debería ser 2/, /minúsculas/, /falta el título/]) assert.match(malo, x);
+});
+
+test('las cifras de las respuestas también exigen dos fuentes', () => {
+  const [q] = leccion().preguntas as [object];
+  assert.match(errores({ ...leccion(), preguntas: [{ ...q, respuesta: 'Dura 5 días' }] }), /dato crítico/);
+});
+
+test('avisa si falta un gráfico', () => {
+  const l = leccion({}, 'Texto [^guia-a].\n\n![Pie](curvas.svg)');
+  assert.match(errores(l), /falta el gráfico/);
+  assert.equal(errores({ ...l, graficos: { 'curvas.svg': '<svg/>' } }), '');
 });
 
 test('lee el encabezado con dos puntos dentro del valor', () => {

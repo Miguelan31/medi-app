@@ -1,5 +1,5 @@
 import type { Datos } from './bd.ts';
-import { VERSION, type Ajuste, type Recuerdo } from './esquema.ts';
+import { VERSION, type Ajuste, type Lectura, type Recuerdo } from './esquema.ts';
 import { buscarMateria } from './materias.ts';
 
 /** Formato del archivo de copia. No cambies `tipo`: identifica copias antiguas. */
@@ -17,6 +17,7 @@ export const crearCopia = (datos: Datos, ahora = new Date()): Copia => ({
   creada: ahora.toISOString(),
   recuerdos: datos.recuerdos,
   ajustes: datos.ajustes,
+  lecturas: datos.lecturas,
 });
 
 export const nombreArchivo = (copia: Copia): string => `${TIPO}-${copia.creada.slice(0, 10)}.json`;
@@ -32,6 +33,10 @@ const esRecuerdo = (v: unknown): v is Recuerdo =>
 
 const esAjuste = (v: unknown): v is Ajuste =>
   esObjeto(v) && esTexto(v.clave) && typeof v.valor === 'string';
+
+const esLectura = (v: unknown): v is Lectura =>
+  esObjeto(v) && esTexto(v.leccion) && esTexto(v.seccion) && typeof v.dentro === 'number' &&
+  typeof v.terminada === 'boolean' && esFecha(v.fecha);
 
 /** Lee y revisa un archivo de copia. Lanza un error con un mensaje para mostrar. */
 export function leerCopia(texto: string): Copia {
@@ -51,11 +56,13 @@ export function leerCopia(texto: string): Copia {
     throw new Error('La copia es de una versión más nueva. Actualiza la app y vuelve a intentarlo.');
   }
   const { recuerdos, ajustes, creada } = datos;
+  // La versión 1 no guardaba el punto de lectura.
+  const lecturas = datos.version === 1 ? [] : datos.lecturas;
   if (
-    !esFecha(creada) || !Array.isArray(recuerdos) || !Array.isArray(ajustes) ||
-    !recuerdos.every(esRecuerdo) || !ajustes.every(esAjuste)
+    !esFecha(creada) || !Array.isArray(recuerdos) || !Array.isArray(ajustes) || !Array.isArray(lecturas) ||
+    !recuerdos.every(esRecuerdo) || !ajustes.every(esAjuste) || !lecturas.every(esLectura)
   ) {
     throw new Error('La copia está dañada o incompleta. Prueba con otro archivo.');
   }
-  return { tipo: TIPO, version: datos.version as number, creada, recuerdos, ajustes };
+  return { tipo: TIPO, version: VERSION, creada, recuerdos, ajustes, lecturas };
 }
