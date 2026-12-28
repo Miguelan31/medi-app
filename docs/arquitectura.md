@@ -3,20 +3,30 @@
 ## Estructura
 - `src/features/`: una carpeta por sección; no se importan entre sí.
 - `src/ui/`: componentes compartidos. `src/data/`: datos y contenido. `src/styles/`: tokens, base y movimiento.
-- `scripts/`: validador, índice de lecciones y control de peso.
+- `scripts/`: validador, conversión de lecciones y control de peso.
+- `content/<materia>/temario.md`: lecciones previstas.
 - `content/<materia>/<nivel>/<leccion>/`: lecciones ([formato](contenido.md)).
 
 El índice "si cambias X, edita Y" está en [CLAUDE.md](../CLAUDE.md).
 
 ## Contenido
-Al compilar, `scripts/indice-lecciones.ts` crea una lista con las fichas de las lecciones **verificadas**. Los
-borradores nunca entran en la app. El texto de cada lección se cargará al abrirla (fase 2).
+Al compilar, `scripts/compilar.ts` une el temario con las lecciones **verificadas** y convierte cada una en un archivo
+JSON con su estructura (`src/data/leccion.ts`). La app solo recibe la lista; el texto se descarga al abrir la lección
+y queda guardado para usarla sin internet.
+
+Los borradores solo se ven con `npm run dev`. `VER_BORRADORES=1` los incluye en una compilación local de prueba; la
+publicación no usa esa opción.
+
+Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`src/features/leccion`) y apariencia
+(`src/ui/lectura` y `src/styles`). Para comparar diseños basta con cambiar la última.
 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
-- `recuerdos`: una fila por pregunta practicada. `ajustes`: pares clave y valor, como la última materia abierta.
+- `recuerdos`: una fila por pregunta practicada. `ajustes`: última materia y último nivel abiertos.
+- `lecturas` (versión 2): punto de lectura de cada lección y si se respondieron todas sus preguntas.
+- Avance: cada lección prevista pesa igual y aporta la proporción de sus preguntas recordadas (`src/data/avance.ts`).
 - La versión es el número de migraciones de `src/data/esquema.ts`. Se añaden al final; nunca se editan.
-- Si cambia un almacén, `leerCopia` debe seguir aceptando las copias de versiones anteriores.
+- Si cambia un almacén, `leerCopia` debe seguir aceptando las copias anteriores, con una prueba por versión.
 - Importar revisa el archivo, ofrece descargar lo actual y reemplaza todo en una sola transacción.
 
 ## Instalación y actualización
@@ -30,6 +40,7 @@ solo se recarga al pulsar "Actualizar".
 | Rutas con `#` | GitHub Pages no admite rutas propias de la app |
 | Base `/medi-app/` | Debe ser igual al nombre del repositorio; si cambia, edita `vite.config.ts` |
 | `vite-plugin-pwa` con `workbox-build` y `workbox-window` | Guarda y actualiza archivos de forma fiable; las dos últimas las exige la primera |
+| Conversión propia de Markdown | Admite solo lo que usan las lecciones, ocurre al compilar y evita una dependencia |
 | `@types/node` | Tipos para los scripts; no llega a la app |
 | Sin `@preact/preset-vite` | Vite ya compila Preact; evita instalar Babel |
 | Pruebas con `node --test` | Viene con Node; no añade dependencias |

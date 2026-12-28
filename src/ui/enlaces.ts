@@ -7,5 +7,7 @@ export const enlaces = {
   repasar: '#/repasar',
   progreso: '#/progreso',
   buscar: '#/buscar',
+  leccion: (id: string): string => `#/leccion/${id}`,
+  preguntas: (id: string): string => `#/leccion/${id}/preguntas`,
   materia: (id: MateriaId, nivel?: NivelId): string => `#/temario/${id}${nivel ? `/${nivel}` : ''}`,
 };

@@ -2,6 +2,10 @@
 .progreso-fila { display: flex; align-items: center; gap: var(--e4); padding: var(--e3) var(--e4); }
 .progreso-fila .tomo { flex: none; }
 .progreso-texto { display: grid; min-width: 0; font-size: var(--t-etiqueta); overflow-wrap: break-word; }
+
+.progreso-niveles { display: flex; flex-wrap: wrap; gap: 0 var(--e4); }
+.progreso-total { flex-basis: 100%; }
+.progreso-total .secundario { color: var(--texto); font-weight: var(--peso-medio); }
 .progreso-texto strong { font-size: var(--t-cuerpo); }
 .copia { padding: var(--e6) var(--e4); display: grid; gap: var(--e4); }
 .copia-estado:empty { display: none; }

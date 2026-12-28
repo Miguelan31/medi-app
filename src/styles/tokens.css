@@ -30,11 +30,21 @@
   --sombra-tomo: 0 1px 2px rgb(21 24 30 / 0.2), 0 12px 24px -8px rgb(21 24 30 / 0.32);
   --sombra-flotante: 0 8px 32px rgb(21 24 30 / 0.2);
 
+  /* Gráficos: cada serie se distingue también por su trazo */
+  --serie-1: #7a1f3d;
+  --serie-2: #17434c;
+  --serie-3: #343a73;
+  --serie-4: #8a5310;
+  --banda-1: #e9ebee;
+  --banda-2: #d5d8dd;
+  --banda-3: #ead9df;
+
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
   --t-pie: 0.75rem;
   --t-etiqueta: 0.875rem;
   --t-cuerpo: 1rem;
+  --t-lectura: 1.0625rem;
   --t-h2: 1.25rem;
   --t-h1: min(1.75rem, 13vw);
   --t-portada: min(2.5rem, 13vw);
@@ -55,6 +65,8 @@
   --tactil: 44px;
   --ancho-menu: 13.125rem;
   --ancho-lectura: 34rem;
+  --ancho-texto: 36rem;
+  --ancho-indice: 13rem;
   --ancho-pagina: 68rem;
 
   /* Forma */
@@ -73,3 +85,5 @@
 [data-materia='medicina-legal'] { --materia: #17434c; --lomo: #0d3038; }
 [data-materia='etica-medica'] { --materia: #343a73; --lomo: #252a58; }
 [data-materia='historia-medicina'] { --materia: #8a5310; --lomo: #693d08; }
+
+@media (min-width: 56.25em) { :root { --t-lectura: 1.125rem; } }

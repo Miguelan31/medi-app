@@ -1,0 +1,35 @@
+import type { ComponentChildren } from 'preact';
+import { useEffect, useRef } from 'preact/hooks';
+import type { Pregunta } from '../../data/leccion.ts';
+import './preguntas.css';
+
+interface Props {
+  portada: ComponentChildren;
+  avance: ComponentChildren;
+  total: number;
+  pendientes: Pregunta[];
+  acciones: ComponentChildren;
+}
+
+export function ResumenPreguntas({ portada, avance, total, pendientes, acciones }: Props) {
+  const titulo = useRef<HTMLHeadingElement>(null);
+  useEffect(() => titulo.current?.focus(), []);
+  return (
+    <div class="panel tarjeta entra">
+      <div class="resumen-inicio">
+        <div class="resumen-portada">{portada}</div>
+        <div>
+          <h2 ref={titulo} tabIndex={-1}>Recordaste {total - pendientes.length} de {total}</h2>
+          {avance}
+        </div>
+      </div>
+      {pendientes.length > 0 && (
+        <div class="resumen-pendientes">
+          <h3>Para repasar</h3>
+          <ul class="lista">{pendientes.map((p) => <li key={p.id}>{p.pregunta}</li>)}</ul>
+        </div>
+      )}
+      <div class="acciones">{acciones}</div>
+    </div>
+  );
+}

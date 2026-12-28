@@ -28,4 +28,5 @@ h1:focus, main:focus { outline: none; }
 .pila-corta { display: grid; gap: var(--e2); justify-items: start; align-content: start; }
 .lectura { max-width: var(--ancho-lectura); }
 .panel { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-panel); }
+.volver { justify-self: start; display: inline-flex; align-items: center; min-height: var(--tactil); font-weight: var(--peso-medio); text-underline-offset: 4px; }
 .acciones { display: flex; flex-wrap: wrap; gap: var(--e3); }

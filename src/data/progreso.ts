@@ -84,3 +84,9 @@ export const guardarRespuesta = (leccion: FichaPublicada, pregunta: string, reco
     recordada,
     fecha: new Date().toISOString(),
   });
+
+/** Se llama al responder todas las preguntas: la lección deja de aparecer como empezada. */
+export async function marcarTerminada(leccion: string): Promise<void> {
+  const previa = await leerLectura(leccion);
+  await guardarLectura({ leccion, seccion: previa?.seccion ?? 'preguntas', dentro: previa?.dentro ?? 0, terminada: true });
+}

@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
-import { lecciones } from '../../data/contenido.ts';
-import { buscarMateria, MATERIAS } from '../../data/materias.ts';
+import { temario, type FichaLeccion } from '../../data/contenido.ts';
+import { buscarMateria, MATERIAS, nombreNivel } from '../../data/materias.ts';
 import { enlaces } from '../../ui/enlaces.ts';
 import { FilaLeccion } from '../../ui/FilaLeccion.tsx';
 import { Portada } from '../../ui/Portada.tsx';
@@ -8,10 +8,17 @@ import { TituloPagina } from '../../ui/TituloPagina.tsx';
 import { coincide } from './coincide.ts';
 import './buscar.css';
 
+const describir = (l: FichaLeccion): string =>
+  [
+    buscarMateria(l.materia)?.corto,
+    nombreNivel(l.nivel),
+    l.publicada ? `${l.publicada.minutos} min` : 'En preparación',
+  ].join(' · ');
+
 export function Buscar() {
   const [texto, setTexto] = useState('');
   const materias = MATERIAS.filter((m) => coincide(m.nombre, texto));
-  const halladas = texto.trim() ? lecciones.filter((l) => coincide(l.titulo, texto)) : [];
+  const halladas = texto.trim() ? temario.filter((l) => coincide(l.titulo, texto)) : [];
   const total = materias.length + halladas.length;
   return (
     <div class="pila buscar">
@@ -36,8 +43,8 @@ export function Buscar() {
             </li>
           ))}
           {halladas.map((l) => (
-            <FilaLeccion key={l.id} leccion={l} href={enlaces.materia(l.materia, l.nivel)}
-              detalle={buscarMateria(l.materia)?.corto ?? ''} />
+            <FilaLeccion key={l.id} leccion={l} detalle={describir(l)}
+              href={l.publicada && enlaces.leccion(l.id)} />
           ))}
         </ul>
       )}
