@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dev-dist/
+*.local
+.env*
+.DS_Store
+# Copias del progreso personal: nunca se suben
+medi-app-progreso*.json
+*.tsbuildinfo
