@@ -17,14 +17,19 @@ y queda guardado para usarla sin internet.
 Los borradores solo se ven con `npm run dev`. `VER_BORRADORES=1` los incluye en una compilación local de prueba; la
 publicación no usa esa opción.
 
+Las gráficas interactivas son datos (`graficas.json`), no código: `src/data/grafica.ts` define su forma y
+`scripts/reglas-graficas.ts` impide compilar un dato sin fuente y apartado.
+
 Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`src/features/leccion`) y apariencia
 (`src/ui/lectura` y `src/styles`). Para comparar diseños basta con cambiar la última.
 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
-- `recuerdos`: una fila por pregunta practicada. `ajustes`: última materia y último nivel abiertos.
+- `recuerdos`: una fila por pregunta practicada. `ajustes`: última materia, último nivel y "Efecto vidrio".
 - `lecturas` (versión 2): punto de lectura de cada lección y si se respondieron todas sus preguntas.
-- Avance: cada lección prevista pesa igual y aporta la proporción de sus preguntas recordadas (`src/data/avance.ts`).
+- Lección completada: `terminada` guardada o todas sus preguntas respondidas, aunque alguna se fallara
+  (`src/data/avance.ts`). No se pierde después. Se calcula con los datos de siempre, así que no necesitó migración.
+- Lecciones completadas y preguntas recordadas son medidas separadas.
 - La versión es el número de migraciones de `src/data/esquema.ts`. Se añaden al final; nunca se editan.
 - Si cambia un almacén, `leerCopia` debe seguir aceptando las copias anteriores, con una prueba por versión.
 - Importar revisa el archivo, ofrece descargar lo actual y reemplaza todo en una sola transacción.
@@ -43,5 +48,6 @@ solo se recarga al pulsar "Actualizar".
 | Conversión propia de Markdown | Admite solo lo que usan las lecciones, ocurre al compilar y evita una dependencia |
 | `@types/node` | Tipos para los scripts; no llega a la app |
 | Sin `@preact/preset-vite` | Vite ya compila Preact; evita instalar Babel |
+| Gráficas propias en SVG | Dos piezas pequeñas que se descargan aparte; evita una librería |
 | Pruebas con `node --test` | Viene con Node; no añade dependencias |
 | JavaScript inicial menor de 100 KB | Lo comprueba `npm run peso` en cada publicación |

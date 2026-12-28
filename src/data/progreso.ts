@@ -33,17 +33,18 @@ export const leerLectura = (leccion: string): Promise<Lectura | undefined> => le
 export const guardarLectura = (lectura: Omit<Lectura, 'fecha'>): Promise<void> =>
   guardar('lecturas', { ...lectura, fecha: new Date().toISOString() });
 
-export const guardarRespuesta = (leccion: FichaPublicada, pregunta: string, recordada: boolean): Promise<void> =>
-  guardar('recuerdos', {
-    id: idRecuerdo(leccion.id, pregunta),
-    leccion: leccion.id,
-    materia: leccion.materia,
-    recordada,
-    fecha: new Date().toISOString(),
+/**
+ * Guarda una respuesta de memoria. Devuelve `true` solo si con ella se completa la lección por primera vez.
+ */
+export async function guardarRespuesta(ficha: FichaPublicada, pregunta: string, recordada: boolean): Promise<boolean> {
+  const { id: leccion, materia, publicada } = ficha;
+  await guardar('recuerdos', {
+    id: idRecuerdo(leccion, pregunta), leccion, materia, recordada, fecha: new Date().toISOString(),
   });
-
-/** Se llama al responder todas las preguntas: la lección deja de aparecer como empezada. */
-export async function marcarTerminada(leccion: string): Promise<void> {
   const previa = await leerLectura(leccion);
+  if (previa?.terminada) return false;
+  const respuestas = await Promise.all(publicada.preguntas.map((p) => leer('recuerdos', idRecuerdo(leccion, p))));
+  if (respuestas.includes(undefined)) return false;
   await guardarLectura({ leccion, seccion: previa?.seccion ?? 'preguntas', dentro: previa?.dentro ?? 0, terminada: true });
+  return true;
 }

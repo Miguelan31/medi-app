@@ -1,3 +1,4 @@
+import { parte } from '../../data/avance.ts';
 import { MATERIAS, nombreNivel } from '../../data/materias.ts';
 import { useEstudio } from '../../data/progreso.ts';
 import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
@@ -12,18 +13,18 @@ export function Temario() {
     <div class="pila">
       <div class="pila-corta">
         <TituloPagina>Temario</TituloPagina>
-        <p class="secundario lectura">Cuatro tomos, cada uno en tres niveles. El dorado de cada portada muestra lo que recuerdas del último nivel que abriste.</p>
+        <p class="secundario lectura">Cuatro tomos, cada uno en tres niveles. Cada lección que completas vuelve dorado un tramo del dibujo del nivel que tienes abierto.</p>
       </div>
       <ul class="coleccion">
         {MATERIAS.map((m) => {
           const nivel = estudio?.nivel(m.id) ?? 'basico';
-          const avance = estudio?.avance(m.id, nivel);
+          const completadas = estudio?.completadas(m.id, nivel);
           return (
             <li key={m.id}>
               <a class="coleccion-tomo" href={enlaces.materia(m.id, nivel)}>
-                <Portada materia={m} avance={avance} />
+                <Portada materia={m} avance={completadas && parte(completadas)} />
                 <span class="coleccion-nombre">{m.nombre}</span>
-                {estudio && <AvanceNivel nombre={nombreNivel(nivel)} avance={avance} />}
+                {completadas && <AvanceNivel completadas={completadas} nivel={nombreNivel(nivel)} />}
               </a>
             </li>
           );

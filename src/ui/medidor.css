@@ -1,0 +1,7 @@
+.medidor { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--e2); font-size: var(--t-etiqueta); }
+.medidor-nombre { flex: none; max-width: 100%; min-width: 5.6em; color: var(--texto-2); }
+.medidor-barra { flex: 1 1 2.5rem; height: 7px; border-radius: 4px; background: var(--borde); overflow: hidden; }
+.medidor-barra span { display: block; height: 100%; border-radius: 4px; }
+.medidor-dato { flex: none; min-width: 4.2em; text-align: right; font-weight: var(--peso-fuerte); font-variant-numeric: tabular-nums; }
+.medidor-dorado { background: var(--dorado-barra); }
+.medidor-tinta { background: var(--materia, var(--texto)); }

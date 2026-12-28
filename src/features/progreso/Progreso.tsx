@@ -1,44 +1,64 @@
 import { useState } from 'preact/hooks';
+import { parte } from '../../data/avance.ts';
 import { MATERIAS, NIVELES } from '../../data/materias.ts';
-import { useEstudio } from '../../data/progreso.ts';
-import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
+import { useEstudio, type Estudio } from '../../data/progreso.ts';
+import { useTinte } from '../../ui/flotante.ts';
+import { Medidor } from '../../ui/Medidor.tsx';
 import { Portada } from '../../ui/Portada.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
 import { CopiaProgreso } from './CopiaProgreso.tsx';
+import { EfectoVidrio } from './EfectoVidrio.tsx';
 import './progreso.css';
 
-function Materias() {
-  const estudio = useEstudio();
-  return (
-    <ul class="panel lista">
+const Completadas = ({ estudio }: { estudio: Estudio }) => (
+  <section class="progreso-grupo" aria-labelledby="completadas-titulo">
+    <h2 id="completadas-titulo">Lecciones completadas</h2>
+    <p class="secundario">Una lección se completa al responder todas sus preguntas, aunque falles alguna.</p>
+    <ul class="progreso-materias">
       {MATERIAS.map((m) => (
-        <li key={m.id} class="progreso-fila">
-          <Portada materia={m} avance={estudio?.avance(m.id, estudio.nivel(m.id))} tamano="mini" />
+        <li key={m.id} class="panel progreso-fila" data-materia={m.id}>
+          <Portada materia={m} avance={parte(estudio.completadas(m.id, estudio.nivel(m.id)))} tamano="mini" />
           <div class="progreso-texto">
-            <strong>{m.nombre}</strong>
-            {estudio && (
-              <ul class="progreso-niveles">
-                {NIVELES.map((n) => <li key={n.id}><AvanceNivel nombre={n.nombre} avance={estudio.avance(m.id, n.id)} /></li>)}
-                <li class="progreso-total"><AvanceNivel nombre="Toda la materia" avance={estudio.avance(m.id)} /></li>
-              </ul>
-            )}
+            <h3>{m.nombre}</h3>
+            <ul>{NIVELES.map((n) => <Medidor key={n.id} nombre={n.nombre} cuenta={estudio.completadas(m.id, n.id)} tono="dorado" />)}</ul>
           </div>
         </li>
       ))}
     </ul>
+  </section>
+);
+
+function Recordadas({ estudio }: { estudio: Estudio }) {
+  const conPreguntas = MATERIAS.filter((m) => estudio.recuerdo(m.id).total > 0);
+  return (
+    <section class="panel progreso-tarjeta" aria-labelledby="recordadas-titulo">
+      <h2 id="recordadas-titulo">Preguntas recordadas</h2>
+      <p class="secundario">
+        {conPreguntas.length > 0
+          ? 'Se mide aparte: baja si olvidas una respuesta y sube cuando la recuperas.'
+          : 'Aparecerán aquí cuando haya lecciones con preguntas.'}
+      </p>
+      {conPreguntas.length > 0 && (
+        <ul>{conPreguntas.map((m) => <Medidor key={m.id} nombre={m.nombre} cuenta={estudio.recuerdo(m.id)} />)}</ul>
+      )}
+    </section>
   );
+}
+
+function Resumen() {
+  const estudio = useEstudio();
+  return estudio ? <><Completadas estudio={estudio} /><Recordadas estudio={estudio} /></> : null;
 }
 
 export function Progreso() {
   // Al importar una copia, la clave nueva obliga a leer otra vez los datos.
   const [lectura, setLectura] = useState(0);
+  useTinte('progreso');
   return (
-    <div class="pila progreso">
-      <div class="pila-corta">
-        <TituloPagina>Progreso</TituloPagina>
-        <p class="secundario">Aquí cuenta lo que recuerdas al responder, no las lecciones que abres. Todas las lecciones previstas pesan igual.</p>
-      </div>
-      <Materias key={lectura} />
+    <div class="progreso">
+      <TituloPagina>Progreso</TituloPagina>
+      <Resumen key={lectura} />
+      <EfectoVidrio key={`vidrio-${lectura}`} />
       <CopiaProgreso alImportar={() => setLectura((n) => n + 1)} />
     </div>
   );

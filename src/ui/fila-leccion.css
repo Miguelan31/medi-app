@@ -6,6 +6,9 @@
 .fila-orden { min-width: 1.5em; font-weight: var(--peso-fuerte); font-variant-numeric: tabular-nums; color: var(--texto-2); }
 .fila-texto { display: grid; min-width: 0; overflow-wrap: anywhere; font-size: var(--t-etiqueta); }
 .fila-titulo { font-size: var(--t-cuerpo); font-weight: var(--peso-fuerte); line-height: 1.3; }
+.fila-estado { flex: none; margin-left: auto; font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.fila-completada { color: var(--exito); }
+@media (max-width: 18em) { .fila { flex-wrap: wrap; } .fila-estado { margin-left: 0; } }
 @media (hover: hover) { a.fila:hover .fila-titulo { text-decoration: underline; text-underline-offset: 4px; } }
 /* Previstas: más compactas y sin peso, para leer de corrido listas de más de 30. */
 .fila-prevista { align-items: baseline; padding-block: var(--e2); min-height: 0; }

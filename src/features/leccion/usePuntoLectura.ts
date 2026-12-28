@@ -3,8 +3,8 @@ import { guardarLectura, leerLectura } from '../../data/progreso.ts';
 
 const ESPERA_GUARDAR = 400;
 
-/** Sigue el apartado que se lee, mueve la barra, guarda el punto y lo recupera al volver. */
-export function usePuntoLectura(id: string, texto: { current: HTMLElement | null }, barra: { current: HTMLElement | null }) {
+/** Sigue el apartado que se lee, escribe el porcentaje leído, guarda el punto y lo recupera al volver. */
+export function usePuntoLectura(id: string, texto: { current: HTMLElement | null }, leido: { current: HTMLElement | null }) {
   const [activo, setActivo] = useState<string>();
   const terminada = useRef(false);
 
@@ -23,7 +23,7 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
       cuadro = 0;
       const caja = hoja.getBoundingClientRect();
       const parte = Math.min(1, Math.max(0, -caja.top / Math.max(1, caja.height - innerHeight)));
-      if (barra.current) barra.current.style.transform = `scaleX(${parte})`;
+      if (leido.current) leido.current.textContent = `${Math.round(parte * 100)}\u00a0%`;
       const actual = apartados.findLast((a) => a.getBoundingClientRect().top <= linea()) ?? apartados[0];
       if (!actual?.dataset.seccion) return;
       const { top, height } = actual.getBoundingClientRect();

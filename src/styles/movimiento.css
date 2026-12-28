@@ -1,10 +1,12 @@
 @keyframes entrar {
   from { opacity: 0; transform: translateY(8px); }
 }
-@keyframes estampar {
+@keyframes aparecer {
   from { opacity: 0; }
 }
 .entra { animation: entrar var(--normal) var(--curva); }
+/* Solo opacidad: un transform en la página descolocaría las barras fijas que contiene. */
+.pagina.entra { animation-name: aparecer; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

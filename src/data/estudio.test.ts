@@ -36,6 +36,15 @@ test('Hoy: al terminar todo lo disponible, está al día', () => {
   assert.equal(r.estado, 'al-dia');
 });
 
+test('separa lecciones completadas y preguntas recordadas', () => {
+  const datos = { ajustes: [], lecturas: [leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
+  const e = resumirEstudio(temario, datos);
+  assert.deepEqual(e.completadas('etica-medica', 'basico'), { hechas: 1, total: 3 });
+  assert.deepEqual(e.recuerdo('etica-medica'), { hechas: 1, total: 4 });
+  assert.equal(e.porRepasar, 1);
+  assert.deepEqual(temario.map(e.estadoLeccion), ['completada', 'en-curso', undefined]);
+});
+
 test('Hoy: solo invita a conocer la colección si no hay lecciones publicadas', () => {
   assert.equal(hoy({ lecturas: [leida('a', false)] }, [ficha('c', 3, false)]).estado, 'sin-lecciones');
 });

@@ -1,5 +1,6 @@
 import { buscarMateria, esNivel } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
+import { revisarGraficas } from './reglas-graficas.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
 
 /** Reglas explicadas en docs/contenido.md. Cada función devuelve los problemas encontrados. */
@@ -38,7 +39,7 @@ function revisarTexto({ campos, cuerpo, graficos }: Leccion, fuentes: Map<string
   const bloques = cuerpo.split(/\r?\n\s*\r?\n|\r?\n(?=\s*(?:[-*]|\d+\.|\|)\s*)/).map((b) => b.trim());
   if (!bloques.some((b) => b && !b.startsWith('#'))) p.push('la lección no tiene texto');
   for (const [, nombre = ''] of cuerpo.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
-    if (!graficos[nombre]) p.push(`falta el gráfico "${nombre}"`);
+    if (!nombre.startsWith('grafica:') && !graficos[nombre]) p.push(`falta el gráfico "${nombre}"`);
   }
   for (const bloque of bloques) {
     const citas = new Set([...bloque.matchAll(/\[\^([^\]]+)\]/g)].map((m) => m[1] ?? ''));
@@ -161,6 +162,7 @@ export function validar(lecciones: Leccion[], temario: Prevista[], fuentes: Fuen
     const problemas = [
       ...revisarCampos(leccion, hoy),
       ...revisarTexto(leccion, registro),
+      ...revisarGraficas(leccion),
       ...revisarPreguntas(leccion, registro),
     ].map(conRuta);
     // A un borrador le puede faltar todo lo demás: solo se avisa.

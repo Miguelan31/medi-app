@@ -2,6 +2,7 @@ import type { ComponentChildren } from 'preact';
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Fuente, Pregunta } from '../../data/leccion.ts';
 import { Boton } from '../Boton.tsx';
+import { BarraAccion } from '../BarraAccion.tsx';
 import { ListaFuentes } from './ListaFuentes.tsx';
 import './preguntas.css';
 
@@ -29,7 +30,7 @@ export function TarjetaPregunta({ pregunta, posicion, fuentes, revelada, alRevel
   }, [pregunta.id, revelada]);
 
   return (
-    <div class="panel tarjeta">
+    <div class="panel-solido tarjeta">
       <p class="secundario">{posicion} · {TIPOS[pregunta.tipo]}</p>
       <h2 ref={enunciado} tabIndex={-1}>{pregunta.pregunta}</h2>
       {revelada ? (
@@ -41,18 +42,17 @@ export function TarjetaPregunta({ pregunta, posicion, fuentes, revelada, alRevel
             <summary>Fuentes</summary>
             <ListaFuentes fuentes={fuentes} ids={pregunta.fuentes} />
           </details>
-          <div class="tarjeta-valorar">
-            <Boton variante="secundario" onClick={() => alValorar(false)}>No la recordé</Boton>
-            <Boton variante="secundario" onClick={() => alValorar(true)}>La recordé</Boton>
-          </div>
         </div>
       ) : (
-        <>
-          <p class="secundario">Respóndela de memoria antes de ver la respuesta.</p>
-          <Boton onClick={alRevelar}>Ver respuesta</Boton>
-        </>
+        <p class="secundario">Respóndela de memoria antes de ver la respuesta.</p>
       )}
       {aviso}
+      {revelada ? (
+        <BarraAccion>
+          <Boton variante="secundario" onClick={() => alValorar(false)}>No la recordé</Boton>
+          <Boton variante="secundario" onClick={() => alValorar(true)}>La recordé</Boton>
+        </BarraAccion>
+      ) : <BarraAccion><Boton onClick={alRevelar}>Ver respuesta</Boton></BarraAccion>}
     </div>
   );
 }

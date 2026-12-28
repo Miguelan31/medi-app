@@ -11,6 +11,8 @@ export interface Leccion {
   cuerpo: string;
   /** Contenido de preguntas.json, o `undefined` si falta o no se puede leer. */
   preguntas: unknown;
+  /** Contenido de graficas.json, `{}` si no existe o `undefined` si no se puede leer. */
+  graficas: unknown;
   /** Archivos SVG de la carpeta, por nombre. */
   graficos: Record<string, string>;
 }
@@ -36,7 +38,7 @@ export function leerFrontmatter(texto: string): Pick<Leccion, 'campos' | 'cuerpo
 export const lista = (valor: string | undefined): string[] =>
   (valor ?? '').split(',').map((v) => v.trim()).filter(Boolean);
 
-function leerPreguntas(archivo: string): unknown {
+function leerJson(archivo: string): unknown {
   try {
     return JSON.parse(readFileSync(archivo, 'utf8'));
   } catch {
@@ -75,7 +77,8 @@ export function leerLecciones(carpeta: string): Leccion[] {
     .map((e) => ({
       ruta: relative(carpeta, e.parentPath).split(sep),
       ...leerFrontmatter(readFileSync(join(e.parentPath, e.name), 'utf8')),
-      preguntas: leerPreguntas(join(e.parentPath, 'preguntas.json')),
+      preguntas: leerJson(join(e.parentPath, 'preguntas.json')),
+      graficas: existsSync(join(e.parentPath, 'graficas.json')) ? leerJson(join(e.parentPath, 'graficas.json')) : {},
       graficos: leerGraficos(e.parentPath),
     }))
     .sort((a, b) => a.ruta.join('/').localeCompare(b.ruta.join('/')));

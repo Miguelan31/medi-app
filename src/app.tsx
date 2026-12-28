@@ -13,7 +13,7 @@ import { AvisoActualizacion } from './ui/AvisoActualizacion.tsx';
 import { Boton } from './ui/Boton.tsx';
 import { enlaces } from './ui/enlaces.ts';
 import { EstadoVacio } from './ui/EstadoVacio.tsx';
-import { Navegacion } from './ui/Navegacion.tsx';
+import { Navegacion, PieAviso } from './ui/Navegacion.tsx';
 import { TituloPagina } from './ui/TituloPagina.tsx';
 import './app.css';
 
@@ -46,7 +46,8 @@ function clave(ruta: Ruta): string {
   if (ruta.seccion === 'materia') return ruta.materia.id;
   return 'leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion;
 }
-const EN_TEMARIO = ['materia', 'leccion', 'preguntas', 'pendientes'];
+const EN_LECCION = ['leccion', 'preguntas', 'pendientes'];
+const EN_TEMARIO = ['materia', ...EN_LECCION];
 
 export function App() {
   const ruta = useRuta();
@@ -66,10 +67,11 @@ export function App() {
   }, [pantalla]);
 
   return (
-    <div class="marco">
+    <div class={EN_LECCION.includes(ruta.seccion) ? 'marco marco-leccion' : 'marco'}>
+      <div class="fondo" />
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
-      <Navegacion actual={EN_TEMARIO.includes(ruta.seccion) ? 'temario' : ruta.seccion} />
-      <main ref={principal} tabIndex={-1}><div key={pantalla} class="pagina entra"><Pantalla ruta={ruta} /></div></main>
+      <Navegacion actual={EN_TEMARIO.includes(ruta.seccion) ? 'temario' : ruta.seccion} leyendo={ruta.seccion === 'leccion'} />
+      <main ref={principal} tabIndex={-1}><div key={pantalla} class="pagina entra"><Pantalla ruta={ruta} /><PieAviso /></div></main>
       <AvisoActualizacion />
     </div>
   );

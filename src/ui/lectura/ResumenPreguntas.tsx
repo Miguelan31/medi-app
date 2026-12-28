@@ -15,7 +15,7 @@ export function ResumenPreguntas({ portada, avance, total, pendientes, acciones 
   const titulo = useRef<HTMLHeadingElement>(null);
   useLayoutEffect(() => titulo.current?.focus(), []);
   return (
-    <div class="panel tarjeta entra">
+    <div class="panel-solido tarjeta entra">
       <div class="resumen-inicio">
         <div class="resumen-portada">{portada}</div>
         <div>

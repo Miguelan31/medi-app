@@ -21,7 +21,7 @@ export function Dialogo({ titulo, children, onCerrar, variante = 'centro' }: Pro
     };
   }, []);
   return (
-    <dialog ref={ref} class={`dialogo dialogo-${variante} entra`} aria-labelledby="dialogo-titulo" onClose={onCerrar}>
+    <dialog ref={ref} class={`dialogo dialogo-${variante}${variante === 'hoja' ? ' vidrio' : ''} entra`} aria-labelledby="dialogo-titulo" onClose={onCerrar}>
       <h2 id="dialogo-titulo">{titulo}</h2>
       {children}
     </dialog>

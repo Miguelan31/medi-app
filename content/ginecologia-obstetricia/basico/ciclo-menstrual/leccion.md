@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 4
 minutos: 12
-estado: borrador
+estado: verificado
 revisado: 2026-12-28
 fuentes: jain-2023-figo, msd-parametros, msd-endocrino, endotext-ciclo, statpearls-ciclo, statpearls-ovulacion, bull-2019, henry-2024
 ---
@@ -65,8 +65,6 @@ El endometrio sigue las órdenes del ovario. Por eso conviene estudiar los dos c
 
 La menstruación marca el comienzo del ciclo, pero es la consecuencia del anterior: ocurre porque terminó el efecto de la progesterona [^jain-2023-figo][^endotext-ciclo]. Mientras aún se desprende tejido, el estradiol de los folículos nuevos ya empieza a reparar la superficie [^endotext-ciclo].
 
-![Esquema: no está a escala. Niveles relativos de las cuatro hormonas y fases del ovario y del endometrio. El ancho de las fases es un ejemplo, no una regla.](curvas.svg)
-
 ## Qué hace cada hormona
 
 - **FSH:** hace crecer los folículos y activa en ellos la **aromatasa**, la enzima que convierte andrógenos en estrógenos [^endotext-ciclo][^statpearls-ciclo].
@@ -84,6 +82,8 @@ La **retroalimentación** es el efecto de una hormona sobre las glándulas que o
 **Positiva, el acelerador.** Cuando el folículo dominante mantiene el estradiol alto durante unos 2 días, el efecto se invierte: en lugar de frenar, provoca la descarga de LH, con un ascenso menor de FSH [^endotext-ciclo][^statpearls-ovulacion][^msd-endocrino]. {critico}
 
 Este cambio de freno a acelerador es el punto clave del ciclo. Permite que el propio folículo avise de que está maduro.
+
+![El ciclo, momento a momento](grafica:ciclo)
 
 ## Parámetros normales según FIGO
 
@@ -107,6 +107,8 @@ El sangrado entre menstruaciones regulares se considera anormal [^jain-2023-figo
 
 Un ciclo de 37 días es normal con el primer criterio y largo con el segundo [^jain-2023-figo][^endotext-ciclo]. Por eso, al dar un valor, conviene decir de dónde sale. {critico}
 
+![Dos rangos de duración](grafica:rangos)
+
 Con el volumen pasa algo parecido. En investigación se usa un límite de 80 mL por ciclo, pero en la consulta importa cómo afecta el sangrado a la vida de la persona [^statpearls-ciclo][^endotext-ciclo]. {critico}
 
 ## Errores frecuentes
@@ -116,6 +118,8 @@ Con el volumen pasa algo parecido. En investigación se usa un límite de 80 mL 
 **"Se ovula el día 14."** Es una aproximación para un ciclo de 28 días [^statpearls-ciclo][^statpearls-ovulacion]. En un estudio de más de 600 000 ciclos, la fase folicular duró en promedio 16,9 días y varió mucho entre ciclos [^bull-2019][^henry-2024]. {critico}
 
 **"La fase lútea dura siempre 14 días."** Varios textos la describen como casi constante, con 14 días [^endotext-ciclo][^msd-endocrino]. Los estudios muestran otra cosa: cambia menos que la folicular, pero cambia. En ese estudio de más de 600 000 ciclos, el promedio fue de 12,4 días y el 95 % de los ciclos estuvo entre 7 y 17; otra muestra, citada en su introducción, encontró de 7 a 19 días en ciclos de 28 [^bull-2019]. También puede variar de un ciclo a otro en la misma persona [^henry-2024]. {critico}
+
+![Duración de cada fase](grafica:fases)
 
 **"Si hay sangrado, hubo ovulación."** No siempre. Un ciclo puede ser **anovulatorio**, es decir, sin ovulación. Sin cuerpo lúteo falta progesterona, y el endometrio puede desprenderse de forma irregular. Es común poco después de la primera menstruación y cerca de la menopausia [^statpearls-ciclo][^endotext-ciclo].
 
