@@ -4,8 +4,8 @@ const NADA = 0.02;
 /** Cambio de opacidad que ya se nota si va en sentido contrario. */
 const NOTA = 0.05;
 const PIXEL = 1;
-/** Viaje más corto de una pantalla. Una animación cortada recorre menos, y no por eso salta. */
-const VIAJE = 24;
+/** Viaje de cada pantalla, como en transiciones.css. Una animación cortada recorre menos, y no por eso salta. */
+const viaje = (sentido) => (sentido === 'adelante' || sentido === 'atras' ? 48 : 24);
 /** Lo máximo que puede avanzar una pieza en un cuadro normal, y por milisegundo si el cuadro se alargó. */
 const SALTO = 0.6;
 const SALTO_MS = 0.03;
@@ -28,7 +28,7 @@ function recorrido(nombre, puntos, margen, total) {
   return fallos;
 }
 
-function capa(nombre, parte, puntos) {
+function capa(nombre, parte, puntos, minimo) {
   const fallos = [];
   let extremo = puntos[0].v;
   puntos.forEach((p, i) => {
@@ -47,7 +47,7 @@ function capa(nombre, parte, puntos) {
   for (const eje of ['x', 'y']) {
     const valores = visibles.map((p) => p[eje]);
     const total = Math.max(...valores) - Math.min(...valores);
-    if (total > PIXEL) fallos.push(...recorrido(`${nombre}: posición`, visibles.map((p) => ({ t: p.t, n: p[eje] })), PIXEL, Math.max(total, VIAJE)));
+    if (total > PIXEL) fallos.push(...recorrido(`${nombre}: posición`, visibles.map((p) => ({ t: p.t, n: p[eje] })), PIXEL, Math.max(total, minimo)));
   }
   return fallos;
 }
@@ -62,7 +62,7 @@ function pantalla(reg) {
       if (!puntos.length) continue;
       const ultimo = puntos.at(-1);
       // Una barra que sale no tiene capa nueva: su grupo entero se va.
-      fallos.push(...capa(nombre, parte, puntos));
+      fallos.push(...capa(nombre, parte, puntos, viaje(sentido)));
       if (cortada) continue;
       if (parte === 'old' && ultimo.v > NADA) fallos.push(`${nombre}: el último cuadro aún muestra lo que salía`);
       if (parte === 'new' && ultimo.v < 1 - NADA) fallos.push(`${nombre}: el último cuadro no está completo`);
@@ -92,12 +92,13 @@ function pantalla(reg) {
 
 function hoja({ cuadros, alQuitar: q, despues }) {
   const fallos = [];
+  const alturas = [...cuadros, q].map((c) => c.y);
+  const total = Math.max(...alturas) - Math.min(...alturas);
   for (const abierto of [true, false]) {
     const fase = [...cuadros.filter((c) => c.abierto === abierto), ...(abierto ? [] : [q])];
     for (const [clave, margen] of [['v', NOTA], ['velo', NOTA], ['solido', NOTA], ['y', PIXEL]]) {
       const puntos = fase.filter((c) => c[clave] !== undefined).map((c) => ({ t: c.t, n: c[clave] }));
-      const valores = puntos.map((p) => p.n);
-      fallos.push(...recorrido(`hoja: ${clave}`, puntos, margen, clave === 'y' ? Math.max(...valores) - Math.min(...valores) : 1));
+      fallos.push(...recorrido(`hoja: ${clave}`, puntos, margen, clave === 'y' ? total : 1));
     }
   }
   const lista = cuadros.find((c) => c.quieto);
