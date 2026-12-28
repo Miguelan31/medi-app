@@ -34,6 +34,7 @@ export function Dialogo({ titulo, children, onCerrar, variante = 'centro' }: Pro
     if (!ventana) return;
     const anterior = document.activeElement;
     let saliendo = false;
+    let historial: Promise<void> | undefined;
     ventana.showModal();
     // Medirla fija el punto de partida de la animación.
     ventana.getBoundingClientRect();
@@ -45,22 +46,23 @@ export function Dialogo({ titulo, children, onCerrar, variante = 'centro' }: Pro
     cerrar.current = () => {
       if (saliendo) return;
       saliendo = true;
-      soltar();
+      historial = soltar();
       delete ventana.dataset.quieto;
       delete ventana.dataset.abierto;
-      void animaciones(ventana).then(() => ventana.close());
+      // Sigue siendo modal hasta que el historial está en su sitio: así ningún toque se cruza con él.
+      void Promise.all([animaciones(ventana), historial]).then(() => ventana.close());
     };
     // También llega aquí si el navegador la cierra por su cuenta.
     const alCerrarse = (): void => {
       saliendo = true;
-      soltar();
+      historial ??= soltar();
       if (anterior instanceof HTMLElement) anterior.focus({ preventScroll: true });
       terminar.current();
     };
     ventana.addEventListener('close', alCerrarse);
     return () => {
       ventana.removeEventListener('close', alCerrarse);
-      soltar();
+      if (!historial) void soltar();
     };
   }, []);
 
