@@ -1,5 +1,5 @@
 import type { ComponentChildren } from 'preact';
-import { useEffect, useRef } from 'preact/hooks';
+import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Pregunta } from '../../data/leccion.ts';
 import './preguntas.css';
 
@@ -13,7 +13,7 @@ interface Props {
 
 export function ResumenPreguntas({ portada, avance, total, pendientes, acciones }: Props) {
   const titulo = useRef<HTMLHeadingElement>(null);
-  useEffect(() => titulo.current?.focus(), []);
+  useLayoutEffect(() => titulo.current?.focus(), []);
   return (
     <div class="panel tarjeta entra">
       <div class="resumen-inicio">

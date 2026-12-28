@@ -1,5 +1,5 @@
 import type { ComponentChildren } from 'preact';
-import { useEffect, useRef } from 'preact/hooks';
+import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Fuente, Pregunta } from '../../data/leccion.ts';
 import { Boton } from '../Boton.tsx';
 import { ListaFuentes } from './ListaFuentes.tsx';
@@ -23,7 +23,7 @@ export function TarjetaPregunta({ pregunta, posicion, fuentes, revelada, alRevel
   const respuesta = useRef<HTMLHeadingElement>(null);
   const primera = useRef(true);
   // El foco sigue al contenido nuevo, salvo al abrir la pantalla, que empieza en su título.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!primera.current) (revelada ? respuesta : enunciado).current?.focus();
     primera.current = false;
   }, [pregunta.id, revelada]);
