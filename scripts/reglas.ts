@@ -1,0 +1,131 @@
+import { buscarMateria, esNivel } from '../src/data/materias.ts';
+import { lista, type Fuente, type Leccion } from './lecciones.ts';
+
+/** Reglas explicadas en docs/contenido.md. Cada función devuelve los problemas encontrados. */
+const OBLIGATORIOS = ['id', 'titulo', 'materia', 'nivel', 'orden', 'minutos', 'estado', 'revisado', 'fuentes'];
+const MARCA = '{critico}';
+/** Pistas de cifra clínica, dosis o ley: obligan a marcar el párrafo como crítico. */
+const PARECE_CRITICO =
+  /\d\s*(?:%|mg|g|kg|mcg|µg|ml|l|ui|mmhg|cm|mm|semanas?|d[ií]as?|horas?|años?)(?![\p{L}\d])|(?<!\p{L})(?:ley|decreto|resoluci[oó]n|art[ií]culo|sentencia)\s+[\p{L}.°-]{0,3}\s*\d/iu;
+
+const esEnteroPositivo = (v: string | undefined): boolean => /^[1-9]\d*$/.test(v ?? '');
+
+function fechaValida(v: string | undefined, hoy: Date): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(v ?? '')) return false;
+  const fecha = new Date(`${v}T00:00:00Z`);
+  // Comparar el texto evita fechas imposibles, como 31 de febrero.
+  return !Number.isNaN(fecha.getTime()) && fecha.toISOString().startsWith(v ?? '') && fecha <= hoy;
+}
+
+function revisarCampos({ campos }: Leccion, hoy: Date): string[] {
+  const p = OBLIGATORIOS.filter((c) => !campos[c]).map((c) => `falta el campo "${c}"`);
+  for (const c of ['orden', 'minutos']) {
+    if (campos[c] && !esEnteroPositivo(campos[c])) p.push(`"${c}" debe ser un número entero mayor que cero`);
+  }
+  if (campos.revisado && !fechaValida(campos.revisado, hoy)) {
+    p.push('"revisado" debe ser una fecha real, no futura, con formato AAAA-MM-DD');
+  }
+  return p;
+}
+
+function revisarTexto({ campos, cuerpo }: Leccion, fuentes: Map<string, Fuente>): string[] {
+  const p: string[] = [];
+  const declaradas = new Set(lista(campos.fuentes));
+  const usadas = new Set<string>();
+  for (const id of declaradas) if (!fuentes.has(id)) p.push(`la fuente "${id}" no está en docs/fuentes.md`);
+
+  const bloques = cuerpo.split(/\r?\n\s*\r?\n|\r?\n(?=\s*(?:[-*]|\d+\.|\|)\s*)/).map((b) => b.trim());
+  if (!bloques.some((b) => b && !b.startsWith('#'))) p.push('la lección no tiene texto');
+  for (const bloque of bloques) {
+    const citas = new Set([...bloque.matchAll(/\[\^([^\]]+)\]/g)].map((m) => m[1] ?? ''));
+    for (const id of citas) {
+      usadas.add(id);
+      if (!declaradas.has(id)) p.push(`se cita "${id}" pero no está en el campo "fuentes"`);
+    }
+    const inicio = `"${bloque.slice(0, 50)}"`;
+    if (bloque.includes(MARCA)) {
+      const oficial = [...citas].some((id) => fuentes.get(id)?.oficial);
+      if (citas.size < 2 && !oficial) p.push(`dato crítico sin dos fuentes ni norma oficial: ${inicio}`);
+    } else if (PARECE_CRITICO.test(bloque.replace(/\[\^[^\]]+\]/g, ''))) {
+      p.push(`parece una cifra, dosis o ley sin marcar con ${MARCA}: ${inicio}`);
+    }
+  }
+  for (const id of declaradas) if (!usadas.has(id)) p.push(`la fuente "${id}" no se cita en el texto`);
+  return p;
+}
+
+function revisarPreguntas({ campos, preguntas }: Leccion): string[] {
+  if (!Array.isArray(preguntas) || preguntas.length === 0) return ['preguntas.json falta, está vacío o tiene errores'];
+  const declaradas = lista(campos.fuentes);
+  const ids = new Set<unknown>();
+  const p: string[] = [];
+  preguntas.forEach((q: Record<string, unknown> | null, i) => {
+    const n = `pregunta ${i + 1}`;
+    for (const c of ['id', 'pregunta', 'respuesta']) {
+      if (typeof q?.[c] !== 'string' || !q[c]) p.push(`${n}: falta "${c}"`);
+    }
+    if (q?.id && ids.has(q.id)) p.push(`${n}: el id "${String(q.id)}" está repetido`);
+    ids.add(q?.id);
+    const citas = q?.fuentes;
+    if (!Array.isArray(citas) || !citas.length || citas.some((f) => !declaradas.includes(String(f)))) {
+      p.push(`${n}: necesita "fuentes" que estén en la lección`);
+    }
+  });
+  return p;
+}
+
+/** Problemas que impiden saber qué lección es: fallan también en borradores. */
+function revisarIdentidad({ ruta, campos }: Leccion): string[] {
+  const p: string[] = [];
+  const [materia, nivel, id] = ruta;
+  if (ruta.length !== 3) p.push('debe estar en content/<materia>/<nivel>/<leccion>/');
+  if (!buscarMateria(materia)) p.push(`la materia "${materia}" no existe`);
+  if (!esNivel(nivel)) p.push(`el nivel "${nivel}" no existe`);
+  if (campos.id !== id || campos.materia !== materia || campos.nivel !== nivel) {
+    p.push('id, materia y nivel deben coincidir con las carpetas');
+  }
+  if (campos.estado !== 'borrador' && campos.estado !== 'verificado') {
+    p.push('"estado" debe ser borrador o verificado');
+  }
+  return p;
+}
+
+export function revisarFuentes(fuentes: Fuente[]): string[] {
+  const vistos = new Set<string>();
+  return fuentes.flatMap((f) => {
+    const p: string[] = [];
+    if (!/^[a-z0-9-]+$/.test(f.id)) p.push(`fuente "${f.id}": el id solo admite minúsculas, números y guiones`);
+    if (vistos.has(f.id)) p.push(`fuente "${f.id}": id repetido`);
+    if (!/^\d{4}$/.test(f.anio)) p.push(`fuente "${f.id}": falta el año`);
+    if (!URL.canParse(f.enlace) || !/^https?:/.test(f.enlace)) p.push(`fuente "${f.id}": enlace no válido`);
+    vistos.add(f.id);
+    return p;
+  });
+}
+
+export interface Informe {
+  errores: string[];
+  avisos: string[];
+}
+
+export function validar(lecciones: Leccion[], fuentes: Fuente[], hoy = new Date()): Informe {
+  const errores = revisarFuentes(fuentes);
+  const avisos: string[] = [];
+  const registro = new Map(fuentes.map((f) => [f.id, f]));
+  const ids = new Set<string>();
+  for (const leccion of lecciones) {
+    const conRuta = (p: string): string => `${leccion.ruta.join('/')}: ${p}`;
+    const { id = '', estado } = leccion.campos;
+    errores.push(...revisarIdentidad(leccion).map(conRuta));
+    if (id && ids.has(id)) errores.push(conRuta(`el id "${id}" ya lo usa otra lección`));
+    ids.add(id);
+    const problemas = [
+      ...revisarCampos(leccion, hoy),
+      ...revisarTexto(leccion, registro),
+      ...revisarPreguntas(leccion),
+    ].map(conRuta);
+    // A un borrador le puede faltar todo lo demás: solo se avisa.
+    (estado === 'verificado' ? errores : avisos).push(...problemas);
+  }
+  return { errores, avisos };
+}

@@ -1,0 +1,30 @@
+{
+  "name": "medi-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "tipos": "tsc --noEmit",
+    "test": "node --test \"scripts/**/*.test.ts\" \"src/**/*.test.ts\"",
+    "validar": "node scripts/validar-contenido.ts",
+    "build": "vite build",
+    "peso": "node scripts/peso.ts",
+    "preview": "vite preview",
+    "comprobar": "npm run tipos && npm test && npm run validar && npm run build && npm run peso"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "workbox-build": "^7.4.1",
+    "workbox-window": "^7.4.1"
+  }
+}
