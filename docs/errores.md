@@ -2,6 +2,14 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## Dibujo bajo en las portadas sin rótulo (diciembre de 2026)
+- **Qué se vio:** en Temario y Progreso, el dibujo quedaba más cerca del borde inferior (a 360 px, 71 px arriba y 54 abajo).
+- **Causa:** los trazos no están en el centro de su lienzo de 100 × 100. Al centrar el lienzo, el dibujo quedaba bajo.
+- **Arreglo:** el encuadre del SVG (`ENCUADRE`, en `src/ui/dibujos.ts`) se ajusta a los trazos. Hoy compensa su posición y no cambia.
+- **Por qué no se detectó:** se comprobaba la posición del SVG, no la de lo dibujado.
+- **Qué lo evita:** `src/ui/dibujos.test.ts`, dentro de `npm test`. En el navegador, `npm run build && node scripts/centrado.js`
+  mide los trazos en Hoy, Temario y Progreso.
+
 ## Destello al cambiar de apartado (diciembre de 2026)
 - **Qué se vio:** al terminar cada cambio de pantalla, la anterior reaparecía entera durante un cuadro.
 - **Causa:** `::view-transition-group(*) { animation: none; }` deja `animation-fill-mode` en `none`, y las capas `old` y `new`

@@ -3,31 +3,20 @@
  * Uso: npm run build && node scripts/cuadros/recorrer.js [carpeta] [repeticiones, de 0 a 1]
  * Necesita Playwright y Chromium instalados en el equipo; no son dependencias de la app.
  */
-import { existsSync, readFileSync } from 'node:fs';
-import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import { availableParallelism } from 'node:os';
-import { extname, join } from 'node:path';
 import { juzgar } from './juzgar.js';
 import { medidor } from './medidor.js';
+import { servir } from './servidor.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const [carpeta = 'dist', escala = '1'] = process.argv.slice(2);
-const BASE = '/medi-app/';
-const TIPOS = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json' };
 const COMBINACIONES = [360, 1280].flatMap((ancho) => [1, 4].flatMap((cpu) => [true, false].map((vidrio) => ({ ancho, cpu, vidrio }))));
 /** Veces por combinación: en total, 304 apartados, 104 lecciones, 104 fuentes y 104 gráficas y pestañas. */
 const veces = (n) => Math.max(1, Math.round(n * Number(escala)));
 const TOTAL = { apartados: veces(38), leccion: veces(13), fuentes: veces(13), graficas: veces(13) };
 
-const servidor = createServer((pide, da) => {
-  const ruta = new URL(pide.url, 'http://x').pathname.replace(BASE, '/');
-  const archivo = join(carpeta, ruta === '/' ? 'index.html' : ruta);
-  if (!existsSync(archivo)) return void da.writeHead(404).end();
-  da.setHeader('content-type', TIPOS[extname(archivo)] ?? 'application/octet-stream').end(readFileSync(archivo));
-});
-await new Promise((listo) => servidor.listen(0, listo));
-const direccion = `http://localhost:${servidor.address().port}${BASE}`;
+const { servidor, direccion } = await servir(carpeta);
 const cuenta = {};
 const motivos = {};
 const errores = [];
