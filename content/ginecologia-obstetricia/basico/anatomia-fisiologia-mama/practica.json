@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 34 años tiene un bulto nuevo en la axila. Alguien le dijo que no hace falta estudiarlo, porque la mama llega hasta ahí. ¿Qué es correcto?",
           "opciones": [
@@ -73,7 +72,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 28 años nota desde hace años que, antes de la menstruación, se le hinchan a la vez las mamas y una zona de la axila. ¿Qué estructura normal puede explicarlo?",
           "opciones": [
@@ -107,7 +105,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué explorar solo la parte redondeada de la mama puede dejar tejido mamario sin revisar?",
           "opciones": [
@@ -136,7 +133,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante dice: \"En la axila no hay tejido de la mama, solo ganglios\". ¿Qué olvida?",
           "opciones": [
@@ -202,7 +198,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 57 años tiene un bulto en la mama que está fijo y no se desliza sobre el músculo. ¿Qué plano, normalmente libre, puede estar afectado?",
           "opciones": [
@@ -235,7 +230,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En el examen de una mujer de 30 años, la mama se desliza con facilidad sobre el pectoral. ¿Qué indica?",
           "opciones": [
@@ -268,7 +262,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden siguen las capas, desde la piel hacia el tórax?",
           "opciones": [
@@ -297,7 +290,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué papel distinto tienen los ligamentos de Cooper y el espacio retromamario?",
           "opciones": [
@@ -368,7 +360,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años amamanta. Consulta porque sale poca leche: sus alvéolos están llenos, pero la leche no pasa a los conductos. ¿Qué células no están haciendo su trabajo?",
           "opciones": [
@@ -397,7 +388,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años consulta por dificultades para amamantar. Sus células mioepiteliales se contraen bien, pero los lactocitos trabajan poco. ¿Qué esperas?",
           "opciones": [
@@ -426,7 +416,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se reparten el trabajo las dos células del alvéolo?",
           "opciones": [
@@ -455,7 +444,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una sustancia impide que se contraigan las células mioepiteliales. ¿Qué paso falla primero?",
           "opciones": [
@@ -468,7 +456,7 @@
             {
               "id": "b",
               "texto": "La fabricación de la leche, no su salida",
-              "porque": "Los lactocitos no dependen de esa contracción para fabricarla."
+              "porque": "Los lactocitos pueden seguir fabricándola. Si la mama no se vacía, después también producirá menos, pero lo primero que falla es la salida."
             },
             {
               "id": "c",
@@ -522,7 +510,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años que amamanta se hizo una ecografía. No se ven depósitos de leche bajo la areola y teme no tener dónde guardarla. ¿Qué es correcto?",
           "opciones": [
@@ -551,7 +538,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 35 años que amamanta le cuentan 9 conductos principales en una mama. Un libro clásico dice que son de 15 a 20. ¿Cómo lo interpretas?",
           "opciones": [
@@ -580,7 +566,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué difieren la descripción clásica y el estudio con ecografía de 2005 sobre los conductos bajo la areola?",
           "opciones": [
@@ -614,7 +599,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué conviene ser prudente con el estudio con ecografía de 2005?",
           "opciones": [
@@ -683,7 +667,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 61 años tiene un hoyuelo nuevo en la piel de la mama, sin hinchazón alrededor. Si la causa es un cáncer, ¿qué está ocurriendo?",
           "opciones": [
@@ -712,7 +695,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 55 años con cáncer de mama tiene la piel hinchada y con aspecto de cáscara de naranja. ¿Qué circulación está obstruida?",
           "opciones": [
@@ -741,7 +723,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En un cáncer de mama, ¿qué distingue el mecanismo del hoyuelo del de la piel de naranja?",
           "opciones": [
@@ -770,7 +751,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"La piel de naranja aparece porque se aflojan los ligamentos de Cooper\". ¿Cómo lo corriges?",
           "opciones": [
@@ -840,7 +820,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 66 años nota que las dos mamas han descendido poco a poco con los años, sin bultos ni cambios en la piel. ¿Qué lo explica mejor?",
           "opciones": [
@@ -869,7 +848,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 59 años tiene las mamas algo caídas y teme que un tumor le esté retrayendo los ligamentos de Cooper. ¿Qué signo produciría esa retracción?",
           "opciones": [
@@ -902,7 +880,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Entre qué dos puntos se extienden los ligamentos que sostienen la mama?",
           "opciones": [
@@ -935,7 +912,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué efecto tiene en la mama que los ligamentos de Cooper se aflojen y qué efecto, que se retraigan?",
           "opciones": [
@@ -1005,7 +981,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 52 años tiene un tumor en la mitad interna de la mama. En la axila no se palpa nada. ¿Basta eso para decir que no hay ganglios afectados?",
           "opciones": [
@@ -1034,7 +1009,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 63 años tiene un tumor en la mitad interna de la mama derecha y un ganglio afectado junto al esternón, en el lado izquierdo. ¿Cómo puede ser?",
           "opciones": [
@@ -1063,7 +1037,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se reparte la linfa de la mama entre sus dos caminos principales?",
           "opciones": [
@@ -1096,7 +1069,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Los ganglios mamarios internos, junto al esternón, están afectados por un cáncer de mama. ¿De qué zona reciben la linfa sobre todo?",
           "opciones": [
@@ -1163,7 +1135,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En el examen de una mujer de 48 años, vista de frente, hay una lesión a las 10 en la mama izquierda. ¿En qué cuadrante está?",
           "opciones": [
@@ -1192,7 +1163,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la historia de una mujer de 39 años solo está escrito: \"lesión a las 10, vista de frente\". ¿Por qué no se puede ubicar el cuadrante?",
           "opciones": [
@@ -1221,7 +1191,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Al describir los cuadrantes de la mama, ¿qué significan \"externo\" e \"interno\"?",
           "opciones": [
@@ -1250,7 +1219,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una lesión está en el cuadrante superior externo de la mama izquierda. Vista de frente, ¿a qué hora del reloj puede corresponder?",
           "opciones": [
@@ -1317,7 +1285,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 50 años se revisa las mamas, pero se salta la parte de arriba hacia la axila porque \"siempre es más gruesa\". ¿Por qué importa esa zona?",
           "opciones": [
@@ -1346,7 +1313,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 46 años consulta porque nota más tejido en la parte superior externa de ambas mamas que en el resto, igual en los dos lados y sin un bulto. ¿Qué rasgo anatómico puede explicarlo?",
           "opciones": [
@@ -1375,7 +1341,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "El cáncer aparece más a menudo en el cuadrante superior externo. ¿Se puede restar importancia a un bulto nuevo en otro cuadrante?",
           "opciones": [
@@ -1404,7 +1369,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Hacia dónde queda la zona de la mama con más tejido y más casos de cáncer?",
           "opciones": [
@@ -1471,7 +1435,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 64 años, sin menstruación desde hace años, tiene un bulto nuevo en la mama. Cree que es la hinchazón de antes de la regla. ¿Qué le explicas?",
           "opciones": [
@@ -1505,7 +1468,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 60 años le comparan las imágenes de la mama con las de antes de la menopausia. Ahora se ve menos glándula. ¿Qué cambio esperas que la acompañe?",
           "opciones": [
@@ -1534,7 +1496,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se reduce la glándula de la mama después de la menopausia?",
           "opciones": [
@@ -1563,7 +1524,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué se oponen los cambios de la mama en el embarazo y tras la menopausia?",
           "opciones": [
@@ -1636,7 +1596,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años tuvo un parto hace unos días. No le ha llegado la leche abundante y se descubre que quedó un resto de placenta en el útero. ¿Qué relación puede haber?",
           "opciones": [
@@ -1665,7 +1624,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 25 años con un embarazo avanzado tiene la prolactina alta y pregunta por qué no le sale leche abundante. ¿Qué lo explica?",
           "opciones": [
@@ -1698,7 +1656,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cambio hormonal inicia la producción abundante de leche tras el parto?",
           "opciones": [
@@ -1727,7 +1684,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"En el embarazo no hay leche abundante porque falta prolactina\". ¿Qué es lo correcto?",
           "opciones": [
@@ -1793,7 +1749,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años perdió la sensibilidad del pezón tras una cirugía. ¿Por qué podría dificultarse la salida de la leche al amamantar?",
           "opciones": [
@@ -1826,7 +1781,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 31 años consulta por dificultades para amamantar. Tiene dañada la hipófisis posterior. La anterior funciona bien. ¿Qué esperas?",
           "opciones": [
@@ -1859,7 +1813,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué hormona está bien emparejada con su efecto en la lactancia?",
           "opciones": [
@@ -1892,7 +1845,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden sigue el reflejo que expulsa la leche?",
           "opciones": [
@@ -1958,7 +1910,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 33 años toma un antipsicótico. Le sale leche y ha dejado de menstruar. No está embarazada ni amamanta. ¿Qué une los dos síntomas?",
           "opciones": [
@@ -1987,7 +1938,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 40 años tiene salida de leche y la prolactina alta. No está embarazada ni amamanta. ¿Qué dato de su medicación lo explicaría mejor?",
           "opciones": [
@@ -2016,7 +1966,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué efecto tiene la dopamina del hipotálamo sobre la prolactina?",
           "opciones": [
@@ -2045,7 +1994,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué tienen en común la succión del bebé y un medicamento que bloquea la dopamina?",
           "opciones": [
@@ -2112,7 +2060,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años, en los primeros días tras el parto, desecha el líquido espeso que le sale porque \"todavía no es leche\". ¿Qué deja de recibir su bebé?",
           "opciones": [
@@ -2141,7 +2088,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 36 años consulta en los primeros días tras el parto porque le sale muy poco líquido, y es espeso. Pregunta si eso significa que no podrá amamantar. ¿Qué es correcto?",
           "opciones": [
@@ -2170,7 +2116,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia al calostro de la leche que llega después?",
           "opciones": [
@@ -2199,7 +2144,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué orden aparecen los tipos de leche después del parto?",
           "opciones": [
@@ -2265,7 +2209,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 25 años consulta porque sus dos pezones están hacia dentro. Han sido así desde siempre y no han cambiado. ¿Cómo se interpreta?",
           "opciones": [
@@ -2298,7 +2241,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 49 años nota que un pezón se le ha hundido hace poco. No le duele y su hermana los tiene invertidos desde siempre, así que no le da importancia. ¿Qué le dices?",
           "opciones": [
@@ -2327,7 +2269,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Ante un pezón invertido, ¿qué pregunta ayuda más a decidir si hay que estudiarlo?",
           "opciones": [
@@ -2356,7 +2297,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estos hallazgos de la mama debe estudiarse?",
           "opciones": [

@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 62 años necesita una sonda vesical. La sonda entró por el orificio que está justo por delante del ano y no sale orina. ¿Dónde está y hacia dónde hay que buscar la uretra?",
           "opciones": [
@@ -72,7 +71,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 70 años le están colocando una sonda vesical. La primera quedó por error en la vagina y se dejó allí como señal. ¿Dónde se prueba con la segunda?",
           "opciones": [
@@ -105,7 +103,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden siguen estas estructuras de la vulva, de adelante hacia atrás?",
           "opciones": [
@@ -134,7 +131,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien dice: \"La orina y la menstruación salen por el mismo orificio\". ¿Cómo lo corriges?",
           "opciones": [
@@ -201,7 +197,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años tiene un bulto doloroso pegado a un lado de la uretra, claramente por delante de la vagina. ¿Por qué no encaja con la glándula de Bartholin?",
           "opciones": [
@@ -230,7 +225,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años tiene un quiste que tapa un conducto abierto entre el himen y el labio menor. ¿Qué se está reteniendo?",
           "opciones": [
@@ -259,7 +253,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia de posición hay entre las glándulas de Bartholin y las de Skene?",
           "opciones": [
@@ -288,7 +281,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Se inflama una glándula de Bartholin. ¿Dónde esperas el bulto?",
           "opciones": [
@@ -354,7 +346,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 24 años tiene dolor en el clítoris después de un golpe. El glande se ve normal. ¿Basta eso para descartar una lesión del órgano?",
           "opciones": [
@@ -383,7 +374,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años nota que, con la excitación, se hincha el tejido profundo a los lados de la vagina, lejos del glande del clítoris. ¿Qué lo explica?",
           "opciones": [
@@ -412,7 +402,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué partes del clítoris quedan ocultas?",
           "opciones": [
@@ -441,7 +430,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un texto describe el clítoris como \"un punto pequeño y superficial\". ¿Qué le falta?",
           "opciones": [
@@ -508,7 +496,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 33 años tiene dolor pélvico y líquido acumulado entre el útero y el recto. En el tacto vaginal, ¿dónde quedan los dedos más cerca de ese líquido?",
           "opciones": [
@@ -537,7 +524,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 40 años le introducen una aguja a través del fórnix posterior. Al atravesar la pared de la vagina, ¿a qué espacio llega?",
           "opciones": [
@@ -566,7 +552,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué hace especial al fórnix posterior frente al anterior?",
           "opciones": [
@@ -595,7 +580,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Para llegar al líquido del fondo de saco de Douglas no se usa el fórnix anterior. ¿Por qué?",
           "opciones": [
@@ -662,7 +646,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 58 años tiene un abultamiento en la pared posterior de la vagina que aumenta al pujar. ¿Qué órgano es más probable que esté descendiendo?",
           "opciones": [
@@ -691,7 +674,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 64 años consulta porque nota un bulto en la vagina. En la exploración se comprueba que la vejiga desciende hacia la vagina. ¿Qué parte de la vagina está debilitada?",
           "opciones": [
@@ -720,7 +702,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué una pared vaginal anterior débil deja descender la vejiga y no el recto?",
           "opciones": [
@@ -754,7 +735,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante dice: \"Todo abultamiento de la vagina es la vejiga\". ¿Qué debe mirar para no equivocarse?",
           "opciones": [
@@ -820,7 +800,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 22 años se hace duchas vaginales con frecuencia y consulta por infecciones repetidas. ¿Qué relación puede haber?",
           "opciones": [
@@ -849,7 +828,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 31 años sin molestias quiere empezar con duchas vaginales, porque leyó que en la vagina hay bacterias. ¿Qué es correcto?",
           "opciones": [
@@ -878,7 +856,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se protege la vagina de los microbios dañinos?",
           "opciones": [
@@ -907,7 +884,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Algo reduce mucho los lactobacilos de la vagina. ¿Qué esperas?",
           "opciones": [
@@ -974,7 +950,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 36 años con menstruaciones normales teme que perder tejido del útero cada mes le deje cicatrices. ¿Qué le explicas?",
           "opciones": [
@@ -1003,7 +978,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 34 años le hicieron un raspado del útero. Después, sus menstruaciones siguieron como antes. ¿Qué sugiere sobre la capa basal del endometrio?",
           "opciones": [
@@ -1032,7 +1006,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia hay entre perder la capa funcional y dañar la basal?",
           "opciones": [
@@ -1061,7 +1034,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si un endometrio pierde su capa basal, ¿qué deja de ser posible?",
           "opciones": [
@@ -1127,7 +1099,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 38 años recoge el resultado de su tamización. La muestra solo tiene células de la parte externa del cuello y no incluye la zona de transformación. ¿Qué problema tiene?",
           "opciones": [
@@ -1150,13 +1121,12 @@
             {
               "id": "d",
               "texto": "Ninguno: la parte externa es la importante",
-              "porque": "Se concentran donde un epitelio se transforma en el otro."
+              "porque": "Las lesiones se concentran donde un epitelio se transforma en el otro, no en la parte externa."
             }
           ]
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años acude a su tamización. Toma anticonceptivos hormonales y tiene un ectropión: el epitelio cilíndrico asoma al ectocérvix. ¿Qué pasa con el límite entre los dos epitelios, que la tamización debe incluir?",
           "opciones": [
@@ -1189,7 +1159,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué ocurre en la zona de transformación del cuello uterino?",
           "opciones": [
@@ -1218,7 +1187,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"Para la tamización sirve una muestra de cualquier punto del cuello\". ¿Qué le respondes?",
           "opciones": [
@@ -1284,7 +1252,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "El informe de una mujer de 45 años dice que todo el útero se inclina hacia delante respecto a la vagina, y que el cuerpo y el cuello están alineados. ¿Cómo se resume?",
           "opciones": [
@@ -1313,7 +1280,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 30 años le van a introducir un instrumento en el útero. Solo se anotó cómo se inclina el útero respecto a la vagina. ¿Qué ángulo falta conocer?",
           "opciones": [
@@ -1346,7 +1312,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué describe la versión del útero?",
           "opciones": [
@@ -1375,7 +1340,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Dos úteros tienen la misma versión, pero distinta flexión. ¿Qué cambia entre ellos?",
           "opciones": [
@@ -1442,7 +1406,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 32 años con el útero en retroversión le van a hacer un legrado. ¿Por qué importa saberlo antes?",
           "opciones": [
@@ -1475,7 +1438,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 28 años tiene el útero en retroversión y dolor en las relaciones. Su hermana tiene la misma posición y ninguna molestia. ¿Qué es correcto?",
           "opciones": [
@@ -1504,7 +1466,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Hacia dónde se inclina un útero en retroversión y cuál es la posición más frecuente?",
           "opciones": [
@@ -1533,7 +1494,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante escribe: \"Retroversión: el útero ha descendido\". ¿Qué confunde?",
           "opciones": [
@@ -1600,7 +1560,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años tiene las trompas dañadas y transportan mal el embrión. Si queda embarazada, ¿qué riesgo se explica por ese daño?",
           "opciones": [
@@ -1629,7 +1588,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 33 años tiene un embarazo en la parte más ancha de la trompa. ¿Qué ocurre habitualmente en ese mismo tramo?",
           "opciones": [
@@ -1658,7 +1616,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué parte de la trompa coincide con el sitio más frecuente del embarazo ectópico?",
           "opciones": [
@@ -1687,7 +1644,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "La fecundación suele ocurrir en la ampolla. ¿Qué camino sigue después el embrión?",
           "opciones": [
@@ -1753,7 +1709,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 31 años busca un embarazo. Los cilios de sus trompas baten mal, pero el músculo de la trompa se contrae bien. ¿Qué paso se afecta más?",
           "opciones": [
@@ -1782,7 +1737,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 36 años busca un embarazo. Pregunta cómo entra el ovocito en la trompa si el ovario no está pegado a ella. ¿Qué es correcto?",
           "opciones": [
@@ -1815,7 +1769,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se reparten el trabajo el músculo y los cilios de la trompa?",
           "opciones": [
@@ -1844,7 +1797,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Cerca de la ovulación aumentan los estrógenos. ¿Qué efecto tienen en la trompa?",
           "opciones": [
@@ -1911,7 +1863,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años tiene un dolor pélvico intenso y repentino. Su ovario ha girado sobre sus ligamentos. ¿Por qué peligra su riego?",
           "opciones": [
@@ -1945,7 +1896,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En una cirugía de una mujer de 50 años se corta el ligamento propio del ovario y se conserva el suspensorio. ¿Qué pasa con los vasos ováricos y por qué?",
           "opciones": [
@@ -1974,7 +1924,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué une cada ligamento del ovario?",
           "opciones": [
@@ -2003,7 +1952,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"Para cortar el riego del ovario basta con ligar su ligamento propio\". ¿Qué olvida?",
           "opciones": [
@@ -2070,7 +2018,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En una cirugía de una mujer de 47 años se ligan las arterias uterinas cerca del cuello. El ovario sigue recibiendo sangre de su propia arteria. ¿Por qué?",
           "opciones": [
@@ -2099,7 +2046,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En una mujer de 55 años hay que localizar el origen de la arteria ovárica. En la pelvis solo se encuentra su tramo final. ¿Dónde hay que buscarlo?",
           "opciones": [
@@ -2128,7 +2074,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué rasgo del ovario adulto revela que se formó en el abdomen?",
           "opciones": [
@@ -2157,7 +2102,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Los vasos ováricos llegan desde arriba, por el suspensorio, y no desde el útero. ¿Qué lo explica?",
           "opciones": [
@@ -2223,7 +2167,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 35 años tiene una infección que ha subido a los órganos de la pelvis y se ha formado pus. ¿Dónde tiende a juntarse?",
           "opciones": [
@@ -2252,7 +2195,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años sin dolor se hace una ecografía mientras menstrúa. Se ve una pequeña cantidad de líquido detrás del útero. ¿Qué interpretación es adecuada?",
           "opciones": [
@@ -2281,7 +2223,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué ver líquido en el fondo de saco de Douglas no basta para diagnosticar una enfermedad?",
           "opciones": [
@@ -2310,7 +2251,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué se diferencian los dos fondos de saco que forma el peritoneo junto al útero?",
           "opciones": [
