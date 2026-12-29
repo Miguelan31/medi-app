@@ -14,7 +14,8 @@
   /* En computador va en su sitio: el menú lateral ya flota. */
   .lectura-barra { background: none; border: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
   .lectura-barra a { margin-left: calc(-1 * var(--e2)); padding-right: var(--e2); }
-  .lectura-nombre, .lectura-leido { display: none; }
+  .lectura-nombre, .lectura-leido:not([data-completado]) { display: none; }
+  .lectura-leido { margin-left: auto; }
 }
 /* Fondo sólido, sin tarjeta: el texto va directo sobre la página. */
 .hoja { display: grid; gap: var(--e12); overflow-wrap: anywhere; font-size: var(--t-lectura); line-height: 1.65; }

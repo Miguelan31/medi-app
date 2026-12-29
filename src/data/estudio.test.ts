@@ -37,7 +37,7 @@ test('Hoy: al terminar todo lo disponible, está al día', () => {
 });
 
 test('separa lecciones completadas y preguntas recordadas', () => {
-  const datos = { ajustes: [], intentos: [], sesiones: [], lecturas: [leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
+  const datos = { ajustes: [], intentos: [], sesiones: [], lecturas: [leida('a', true), leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
   const e = resumirEstudio(temario, datos);
   assert.deepEqual(e.completadas('basico'), { hechas: 1, total: 3 });
   assert.deepEqual(e.recuerdo, { hechas: 1, total: 4 });

@@ -24,7 +24,7 @@ export interface Estudio {
   nivel: NivelId;
   /** Lecciones completadas sobre las previstas: es lo que vuelve dorado el dibujo. */
   completadas: (nivel: NivelId) => Cuenta;
-  /** `en-curso`: se abrió y aún no se respondieron todas sus preguntas. */
+  /** `en-curso`: se abrió y aún no se leyó hasta el 100 %. */
   estadoLeccion: (leccion: FichaLeccion) => 'completada' | 'en-curso' | undefined;
   /** Preguntas recordadas sobre las disponibles. */
   recuerdo: Cuenta;
@@ -48,7 +48,7 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
   const vistas = new Set(recuerdos.map((r) => r.id));
   const empezadas = new Set(lecturas.map((l) => l.leccion));
   const publicadas = temario.filter(estaPublicada);
-  const completas = leccionesCompletadas(temario, lecturas, recuerdos);
+  const completas = leccionesCompletadas(temario, lecturas);
   const nuevas = publicadas.filter((l) => !empezadas.has(l.id));
   const abiertas = lecturas.filter((l) => !completas.has(l.leccion)).sort((a, b) => b.fecha.localeCompare(a.fecha));
   const pendientes = (l: FichaPublicada): string[] =>

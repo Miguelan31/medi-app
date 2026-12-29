@@ -40,6 +40,10 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Pantallas de Práctica | `src/features/practica/` |
 | Cómo se arma una práctica, cantidad, falladas y aciertos | `src/data/practica.ts` y `src/data/sesion.ts` |
 | Gráfica dentro de una pregunta | `src/ui/lectura/graficas/FiguraPregunta.tsx` |
+| Ilustración de un tema | `content/.../<leccion>/<id>.svg` y `.webp`, `docs/ilustraciones/` y `docs/contenido.md` |
+| Cómo se ve o se carga una ilustración | `src/ui/lectura/Ilustracion.tsx` e `ilustracion.css` |
+| "Tema completado" al final del texto | `src/features/leccion/TemaCompletado.tsx` |
+| Impresión | `src/styles/imprimir.css` (el modo oscuro es solo de pantalla en tokens) |
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
 | Punto de lectura, ronda de preguntas, paso a la siguiente lección | `src/features/leccion/` |
 | Fila plegable de fuentes | `src/ui/lectura/FuentesPlegables.tsx` |
@@ -59,7 +63,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Barra con el botón de las preguntas | `src/ui/BarraAccion.tsx` |
 | Direcciones | `src/ui/enlaces.ts` y `src/rutas.ts` |
 | Pantalla nueva | `src/features/<nombre>/` y `src/app.tsx` |
-| Qué cuenta como lección completada | `src/data/avance.ts` |
+| Qué cuenta como tema completado | `src/data/avance.ts` y `src/features/leccion/usePuntoLectura.ts` |
 | Qué propone Hoy | `src/data/estudio.ts` y `src/features/hoy/Propuesta.tsx` |
 | Datos guardados | `src/data/esquema.ts` (migración) y `src/data/copia.ts` (formato de copia) |
 | Exportar o importar | `src/features/progreso/` |

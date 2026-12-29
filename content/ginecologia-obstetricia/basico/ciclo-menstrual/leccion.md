@@ -34,6 +34,8 @@ El control depende del **eje hipotálamo-hipófisis-ovario**, una cadena de tres
 
 ## Qué ocurre en el ovario
 
+![Lo que pasa en el ovario durante un ciclo, de izquierda a derecha. Sin escala.](ilustracion:ciclo-ovario)
+
 ### Fase folicular
 
 Empieza el día 1 y termina con la ovulación. Un **folículo** es un pequeño saco del ovario que contiene un **ovocito**, la célula que puede ser fecundada [^endotext-ciclo][^statpearls-ovulacion].
@@ -56,6 +58,8 @@ Si hay embarazo, la **gonadotropina coriónica humana** (hCG), la hormona que mi
 ## Qué ocurre en el endometrio
 
 El endometrio sigue las órdenes del ovario. Por eso conviene estudiar los dos calendarios juntos.
+
+![El endometrio durante el mismo ciclo. Sin escala.](ilustracion:ciclo-endometrio)
 
 | Endometrio | Qué le pasa | Ovario al mismo tiempo |
 | --- | --- | --- |

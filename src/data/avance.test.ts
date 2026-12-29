@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { idRecuerdo, leccionesCompletadas, parte, textoLecciones } from './avance.ts';
+import { conservarCompletados, estaCompletado, idRecuerdo, leccionesCompletadas, parte, porcentaje, seCompleta, textoLecciones } from './avance.ts';
 import type { Recuerdo } from './esquema.ts';
 import type { FichaLeccion } from './ficha.ts';
 
@@ -13,24 +13,40 @@ const recuerdo = (leccion: string, pregunta: string, recordada = true): Recuerdo
 });
 const lectura = (leccion: string, terminada: boolean) => ({ leccion, seccion: 's', dentro: 0, terminada, fecha: '2026-01-01' });
 const temario = [ficha('a', ['1', '2']), ficha('b'), ficha('c', [])];
-const completadas = (...datos: [Parameters<typeof leccionesCompletadas>[1], Recuerdo[]]) =>
-  [...leccionesCompletadas(temario, ...datos)];
+const completadas = (lecturas: Parameters<typeof leccionesCompletadas>[1]) => [...leccionesCompletadas(temario, lecturas)];
 
-test('se completa al responder todas sus preguntas, aunque alguna se falle', () => {
-  assert.deepEqual(completadas([], [recuerdo('a', '1')]), []);
-  assert.deepEqual(completadas([], [recuerdo('a', '1'), recuerdo('a', '2', false)]), ['a']);
+test('llegar al 100 % completa; el 99 % no', () => {
+  assert.equal(porcentaje(990, 1000), 99);
+  assert.equal(porcentaje(994, 1000), 99);
+  assert.equal(porcentaje(1000, 1000), 100);
+  assert.equal(porcentaje(1300, 1000), 100);
+  assert.equal(porcentaje(-5, 1000), 0);
+  assert.equal(seCompleta(99, false), false);
+  assert.equal(seCompleta(100, false), true);
 });
 
-test('abrirla no basta y sin preguntas no se completa sola', () => {
-  assert.deepEqual(completadas([lectura('a', false), lectura('c', false)], []), []);
+test('una consulta desde Práctica no completa', () => assert.equal(seCompleta(100, true), false));
+
+test('abrirlo no basta', () => assert.deepEqual(completadas([lectura('a', false), lectura('c', false)]), []));
+
+test('lo completado con la regla anterior se conserva, sin perder el punto de lectura', () => {
+  const todas = [recuerdo('a', '1'), recuerdo('a', '2', false)];
+  assert.deepEqual(conservarCompletados(temario, [], [recuerdo('a', '1')]), []);
+  assert.deepEqual(completadas(conservarCompletados(temario, [], todas)), ['a']);
+  assert.deepEqual(conservarCompletados(temario, [lectura('a', false)], todas), [lectura('a', true)]);
+  assert.deepEqual(conservarCompletados(temario, [lectura('a', true)], todas), []);
 });
 
-test('una lección completada no se pierde al fallar ni al añadir preguntas', () => {
-  assert.deepEqual(completadas([lectura('a', true)], [recuerdo('a', '1', false)]), ['a']);
+test('el dorado sube una sola vez por tema', () => {
+  const dorado = (lecturas: Parameters<typeof completadas>[0]) => completadas(lecturas).length;
+  assert.equal(estaCompletado([lectura('a', false)], 'a'), false);
+  assert.equal(estaCompletado([lectura('a', true)], 'a'), true);
+  assert.equal(dorado([lectura('a', true)]), 1);
+  assert.equal(dorado([lectura('a', true), lectura('a', true)]), 1);
 });
 
-test('ignora lecciones que ya no están en el temario', () => {
-  assert.deepEqual(completadas([lectura('vieja', true)], [recuerdo('vieja', '1')]), []);
+test('ignora temas que ya no están en el temario', () => {
+  assert.deepEqual(completadas([lectura('vieja', true)]), []);
 });
 
 test('el texto acompaña a la parte dorada', () => {

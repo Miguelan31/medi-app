@@ -1,5 +1,6 @@
 import type { Bloque, Fragmento, Fuente } from '../../data/leccion.ts';
 import { FiguraDiferida } from './graficas/FiguraDiferida.tsx';
+import { Ilustracion } from './Ilustracion.tsx';
 import { Texto, type AlCitar } from './Texto.tsx';
 import './grafico.css';
 
@@ -29,6 +30,7 @@ export function Bloques({ bloques, fuentes, alCitar }: Props) {
               <figcaption>{b.pie}</figcaption>
             </figure>
           );
+          case 'ilustracion': return <Ilustracion key={i} svg={b.svg} pie={b.pie} />;
           case 'interactiva': return <FiguraDiferida key={i} grafica={b.grafica} fuentes={fuentes} alCitar={alCitar} />;
           case 'tabla': return (
             // Los roles se declaran porque en celular cada fila se apila y el navegador deja de verla como tabla.

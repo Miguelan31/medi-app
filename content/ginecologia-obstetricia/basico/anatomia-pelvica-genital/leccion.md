@@ -31,13 +31,13 @@ Comparada con la masculina, la pelvis femenina suele ser más ancha, con un estr
 
 De adelante hacia atrás, el orden dentro de la pelvis menor es siempre el mismo: **vejiga, útero y recto** [^sp-cavidad-pelvica][^sp-utero]. Si recuerdas ese orden, puedes deducir casi todas las relaciones de esta lección.
 
-![Corte de perfil, con el frente a la izquierda. La línea discontinua es el peritoneo, que baja entre los órganos y forma dos fondos de saco. Esquema sin escala.](perfil.svg)
+![La pelvis en un corte de perfil, con el frente a la izquierda. Sin escala.](ilustracion:pelvis)
 
 ## Vulva
 
 La **vulva** es el conjunto de los genitales externos. Incluye el monte del pubis, los labios, el clítoris, el vestíbulo y sus glándulas [^sp-genitales-externos][^openstax-27-2]. No es sinónimo de vagina: la vagina es el conducto interno que se abre en la vulva.
 
-![La vulva vista de frente, con los labios separados. Arriba está el pubis y abajo el ano. Esquema sin escala.](vulva.svg)
+![La vulva vista de frente, con los labios separados. Sin escala.](ilustracion:vulva)
 
 ### Estructura y función de la vulva
 
@@ -56,6 +56,8 @@ Es la superficie lisa que queda entre los labios menores. Allí se abren, de ade
 - **Glándulas de Bartholin** o vestibulares mayores: están a los lados y algo por detrás del orificio vaginal, y lubrican [^sp-genitales-externos][^sp-bartholin]. Cada una vacía por un conducto que se abre entre el himen y el labio menor [^sp-bartholin].
 - **Glándulas de Skene**: están a los lados de la uretra. Su función exacta no se conoce del todo [^sp-genitales-externos].
 
+![El vestíbulo de cerca: lo que se abre entre los labios menores. Sin escala.](ilustracion:vestibulo)
+
 El **himen** es una membrana delgada que rodea solo en parte el orificio vaginal. Es incompleto desde el nacimiento, porque la menstruación y las secreciones tienen que salir [^openstax-27-2].
 
 ### Utilidad clínica de la vulva
@@ -72,6 +74,8 @@ El **himen** es una membrana delgada que rodea solo en parte el orificio vaginal
 La **vagina** es un conducto muscular y elástico que va del vestíbulo al cuello uterino [^openstax-27-2][^sp-genitales-internos]. Su longitud varía entre personas y también entre textos: StatPearls da unos 6 cm en la pared anterior y 8 cm en la posterior, y OpenStax, unos 10 cm [^sp-genitales-internos][^openstax-27-2]. {critico}
 
 La pared anterior es más corta porque el cuello uterino entra inclinado por ella [^sp-genitales-internos]. Alrededor del cuello queda un surco, el **fórnix**, con una parte anterior, una posterior y dos laterales. La **posterior es la más profunda** [^sp-genitales-internos].
+
+![La vagina abierta por delante. El fórnix es el surco que rodea al cuello. Sin escala.](ilustracion:vagina)
 
 La pared tiene tres capas [^openstax-27-2]:
 
@@ -108,9 +112,11 @@ En la edad reproductiva, sin embarazo, mide unos 7 a 8 cm de largo y 5 cm de anc
 
 La proporción entre las partes cambia con las hormonas. En la niñez, el cuello es más largo que el cuerpo; en la edad reproductiva predomina el cuerpo, y tras la menopausia el cuerpo vuelve a reducirse [^sp-utero]. Es un reflejo del estímulo hormonal: cuando falta, el útero se atrofia [^sp-utero].
 
-![Útero y anexos vistos de frente. El lado derecho del dibujo muestra la trompa abierta. Esquema sin escala.](utero.svg)
+![Útero, trompas y ovarios vistos de frente. A la derecha del dibujo están abiertos. Sin escala.](ilustracion:utero)
 
 ### Capas
+
+![Las capas del útero, de fuera hacia dentro. Sin escala.](ilustracion:capas-del-utero)
 
 | Capa | De qué está hecha | Por qué importa |
 | --- | --- | --- |
@@ -123,6 +129,8 @@ La diferencia entre las dos capas del endometrio tiene una consecuencia práctic
 ### El cuello, una frontera entre dos epitelios
 
 El **conducto endocervical** comunica la cavidad del útero con la vagina. Está revestido por **epitelio cilíndrico**, que produce moco. La parte que asoma en la vagina, el **ectocérvix**, tiene **epitelio escamoso**, más resistente [^sp-reproduccion-femenina][^sp-ectropion].
+
+![El cuello abierto y, abajo, sus dos epitelios al microscopio. Sin escala.](ilustracion:cuello-uterino)
 
 La región donde un epitelio se transforma en el otro es la **zona de transformación**. Allí aparece la mayoría de las lesiones precursoras y del cáncer de cuello uterino; por eso la muestra de tamización debe incluirla [^sp-reproduccion-femenina].
 
@@ -137,11 +145,15 @@ Se describe con dos ángulos distintos [^sp-utero]:
 
 Lo más frecuente es que el útero se incline hacia delante sobre la vejiga, en **anteversión** y **anteflexión** [^sp-utero][^sp-ligamento-ancho]. Si se inclina hacia el recto, está en **retroversión**, que es una variante anatómica frecuente [^sp-genitales-internos][^sp-utero].
 
+![Las dos posiciones más habituales, de perfil y con el frente a la izquierda. Sin escala.](ilustracion:posicion-del-utero)
+
 **Utilidad clínica:** antes de introducir un instrumento en el útero hay que saber hacia dónde se inclina. La retroversión es uno de los factores de riesgo de perforación en un legrado [^sp-legrado].
 
 ## Trompas uterinas
 
 Son dos conductos que unen el útero con la vecindad del ovario. Van por el borde superior del ligamento ancho [^sp-trompa]. Desde el útero hacia fuera tienen cuatro partes [^sp-trompa][^sp-genitales-internos]:
+
+![La trompa abierta, desde el útero hasta el ovario. Sin escala.](ilustracion:trompa)
 
 | Parte | Rasgo | Dato para recordar |
 | --- | --- | --- |
@@ -172,6 +184,8 @@ De fuera hacia dentro tienen [^sp-ovario]:
 2. **Túnica albugínea**, una cubierta de colágeno.
 3. **Corteza**, donde están los **folículos**, los sacos que contienen los ovocitos.
 4. **Médula**, con tejido laxo y los vasos principales.
+
+![El ovario por dentro. Sin escala.](ilustracion:ovario)
 
 ### Relaciones del ovario
 
@@ -205,6 +219,8 @@ No todos los "ligamentos" sostienen. Algunos son tejido fibroso resistente y otr
 | **Redondo** | Del útero, por el conducto inguinal, al labio mayor [^sp-ligamento-ancho][^openstax-27-2] | Ayuda a mantener la anteversión [^sp-ligamento-ancho] |
 | **Ancho** | Pliegue de peritoneo del útero a la pared lateral [^sp-ligamento-ancho] | Envuelve y lleva vasos; sostén secundario [^sp-ligamento-ancho] |
 
+![Lo que sostiene y lo que envuelve, visto de frente. Sin escala.](ilustracion:ligamentos)
+
 Aquí las fuentes no coinciden: OpenStax llama al ligamento ancho uno de los soportes principales, y los capítulos de StatPearls, secundario [^openstax-27-2][^sp-ligamento-ancho]. La lección sigue a los segundos, que se dedican a estos ligamentos y explican el motivo: es un pliegue de peritoneo, no una banda fibrosa.
 
 Por debajo de todo, los **músculos del suelo pélvico** sirven de base [^sp-ligamento-cardinal]. Se detallan, junto con la irrigación y los nervios, en [Irrigación, inervación y suelo pélvico](leccion:irrigacion-inervacion-suelo-pelvico).
@@ -213,7 +229,11 @@ Por debajo de todo, los **músculos del suelo pélvico** sirven de base [^sp-lig
 
 **Los fondos de saco.** El peritoneo baja entre los órganos y forma dos bolsillos. El **vesicouterino** queda entre la vejiga y el útero. El **rectouterino** o **de Douglas** queda entre el útero y el recto. En el de Douglas tiende a acumularse el líquido de la pelvis: una pequeña cantidad es normal al ovular o menstruar, pero también puede juntarse allí el pus de un absceso [^sp-cavidad-pelvica].
 
+![El peritoneo, la línea clara, baja entre los órganos y forma dos fondos de saco. Sin escala.](ilustracion:fondos-de-saco)
+
 **El uréter y la arteria uterina.** Cerca del cuello, la arteria uterina cruza **por delante y por encima** del uréter, que lleva la orina a la vejiga. Se recuerda como "el agua pasa bajo el puente" [^sp-arteria-uterina][^sp-genitales-internos]. Al ligar la arteria en una **histerectomía**, la extirpación del útero, el uréter puede lesionarse si no se identifica [^sp-arteria-uterina].
+
+!["El agua pasa bajo el puente": el uréter cruza por debajo de la arteria uterina. Sin escala.](ilustracion:ureter-arteria-uterina)
 
 ## Errores frecuentes
 

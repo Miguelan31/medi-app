@@ -20,7 +20,7 @@ fuentes: openstax-17-3, openstax-27-2, endotext-gnrh, endotext-ovario, endotext-
 
 El **eje** es una cadena de mando con respuesta. El hipotálamo ordena, la hipófisis transmite y el ovario ejecuta: madura un ovocito y fabrica hormonas. Esas hormonas vuelven al cerebro e informan de lo que ocurre, y el cerebro ajusta la orden [^openstax-27-2][^msd-endocrino]. Si entiendes quién frena a quién, puedes deducir qué hormona subirá o bajará cuando falle cada nivel.
 
-![El eje y sus señales. Línea continua: estimula. Línea discontinua: frena.](eje.svg)
+![El eje y sus señales. Línea continua: estimula. Línea discontinua: frena. La inhibina frena solo la FSH. Sin escala.](ilustracion:eje)
 
 ## Los tres niveles
 
@@ -36,6 +36,8 @@ La **hipófisis** es una glándula del tamaño de un fríjol, alojada en un huec
 
 - **Anterior:** fabrica sus propias hormonas, entre ellas la **FSH**, la **LH** y la **prolactina** [^openstax-17-3].
 - **Posterior:** es una prolongación del hipotálamo. No fabrica: guarda y libera **oxitocina** y hormona antidiurética [^openstax-17-3].
+
+![El hipotálamo y la hipófisis de perfil, con el frente a la izquierda. La hipófisis descansa en un hueco del hueso, la silla turca. Sin escala.](ilustracion:hipofisis)
 
 La FSH y la LH se llaman **gonadotropinas** porque actúan sobre las **gónadas**, los ovarios o los testículos. Las produce el mismo tipo de célula, el **gonadotropo** [^msd-endocrino][^sp-lh].
 
@@ -81,7 +83,7 @@ En el folículo, el trabajo se reparte. Es la teoría de **dos células, dos gon
 2. La androstenediona pasa a la **granulosa** [^endotext-ovario][^endotext-ciclo].
 3. La **FSH** activa en la granulosa la **aromatasa**, la enzima que convierte ese andrógeno en estrógeno [^endotext-ovario][^sp-fsh].
 
-![Dos células, dos gonadotropinas: la teca fabrica el andrógeno y la granulosa lo convierte en estradiol.](dos-celulas.svg)
+![Dos células, dos gonadotropinas: la teca fabrica el andrógeno y la granulosa lo convierte en estradiol. Sin escala.](ilustracion:dos-celulas)
 
 **Por qué es útil:** muestra que un ovario necesita las dos gonadotropinas para fabricar estradiol. También ayuda a entender el **síndrome de ovario poliquístico**: los pulsos rápidos favorecen la LH, la teca produce muchos andrógenos y la granulosa no alcanza a convertirlos [^sp-fsh]. Se estudia en [Síndrome de ovario poliquístico](leccion:sindrome-ovario-poliquistico).
 

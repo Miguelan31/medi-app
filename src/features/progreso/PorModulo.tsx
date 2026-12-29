@@ -10,7 +10,7 @@ export const PorModulo = ({ modulos }: Pick<Estudio, 'modulos'>) => modulos.leng
     {modulos.map((m) => (
       <div key={m.modulo} class="progreso-aciertos">
         <h3>{nombreModulo(m.modulo)}</h3>
-        <Medidor nombre="Lecciones completadas" cuenta={m.completadas} tono="dorado" />
+        <Medidor nombre="Temas completados" cuenta={m.completadas} tono="dorado" />
         {m.aciertos.total > 0 && <Medidor nombre="Aciertos en Práctica" cuenta={m.aciertos} />}
       </div>
     ))}

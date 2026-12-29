@@ -15,8 +15,8 @@ import './progreso.css';
 
 const Completadas = ({ estudio }: { estudio: Estudio }) => (
   <section class="progreso-grupo" aria-labelledby="completadas-titulo">
-    <h2 id="completadas-titulo">Lecciones completadas</h2>
-    <p class="secundario">Una lección se completa al responder todas sus preguntas, aunque falles alguna.</p>
+    <h2 id="completadas-titulo">Temas completados</h2>
+    <p class="secundario">Un tema queda completado al leerlo hasta el 100 %. Las preguntas sirven de repaso.</p>
     <ul class="panel progreso-niveles">
       {NIVELES.map((n) => {
         const cuenta = estudio.completadas(n.id);

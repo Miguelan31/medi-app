@@ -136,7 +136,7 @@ En Colombia se sigue la norma colombiana.
 3. **Pezón y areola** [^sp-examen-mama].
 4. **Ganglios** de la axila y por encima de la clavícula [^sp-examen-mama].
 
-![Tres recorridos para palpar toda la mama. Lo importante es usar siempre el mismo. Esquema sin escala.](palpacion.svg)
+![Tres recorridos para palpar toda la mama. Lo importante es usar siempre el mismo. Sin escala.](ilustracion:palpacion-mama)
 
 De un bulto se anota la ubicación por cuadrante u hora del reloj, el tamaño, la forma, la consistencia, la movilidad y si duele [^sp-examen-mama]. La anatomía está en [Anatomía y fisiología de la mama](leccion:anatomia-fisiologia-mama).
 
@@ -175,7 +175,7 @@ El **espéculo** separa las paredes de la vagina para ver el cuello. El de Peder
 4. Observa color, forma, lesiones, flujo y sangrado. Toma las muestras necesarias [^sp-examen-pelvico].
 5. Al retirarlo, suelta las hojas despacio, sin pellizcar el cuello, y mira las paredes. Sale cerrado [^sp-examen-pelvico].
 
-![El espéculo abierto deja ver el cuello uterino. Corte de perfil, con el frente a la izquierda. Esquema sin escala.](especulo.svg)
+![El espéculo abierto deja ver el cuello uterino. Corte de perfil, con el frente a la izquierda. Sin escala.](ilustracion:especulo)
 
 **Si no ves el cuello**, retíralo un poco, cambia la dirección y vuelve a abrir. La posición del útero ayuda: si está en anteversión, el cuello mira hacia atrás; si está en retroversión, hacia delante [^sp-examen-pelvico].
 
@@ -185,7 +185,7 @@ El **espéculo** separa las paredes de la vagina para ver el cuello. El de Peder
 
 Una mano examina desde la vagina y la otra desde el abdomen, para sentir el útero y los anexos **entre las dos** [^sp-examen-pelvico].
 
-![Tacto bimanual: el útero queda entre los dedos de la vagina y la mano del abdomen. Corte de perfil, con el frente a la izquierda. Esquema sin escala.](bimanual.svg)
+![El útero queda entre los dedos de la vagina y la mano del abdomen. Corte de perfil, con el frente a la izquierda. Sin escala.](ilustracion:tacto-bimanual)
 
 1. Introduce el índice y el medio, lubricados, con presión hacia atrás. El pulgar no debe apoyarse en la uretra ni en el clítoris [^sp-examen-pelvico].
 2. **Cuello**: posición, consistencia, movilidad y si duele al moverlo.

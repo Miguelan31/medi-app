@@ -20,8 +20,6 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
   const [revelada, setRevelada] = useState(false);
   const [pendientes, setPendientes] = useState<Pregunta[]>([]);
   const [guardando, setGuardando] = useState(false);
-  /** Con esta ronda se completó la lección por primera vez: su tramo dorado se dibuja al final. */
-  const [completada, setCompletada] = useState(false);
   const [fallo, setFallo] = useState(false);
   const pregunta = preguntas[posicion];
 
@@ -29,14 +27,13 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
     setPreguntas(nuevas);
     setPosicion(0);
     setPendientes([]);
-    setCompletada(false);
   };
 
   const valorar = async (recordada: boolean): Promise<void> => {
     if (!pregunta || guardando) return;
     setGuardando(true);
     try {
-      if (await guardarRespuesta(ficha, pregunta.id, recordada)) setCompletada(true);
+      await guardarRespuesta(ficha.id, pregunta.id, recordada);
       setFallo(false);
       suavizar(() => {
         if (!recordada) setPendientes([...pendientes, pregunta]);
@@ -53,7 +50,7 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
 
   if (!pregunta) {
     return (
-      <Resultado ficha={ficha} total={preguntas.length} pendientes={pendientes} completada={completada}
+      <Resultado ficha={ficha} total={preguntas.length} pendientes={pendientes}
         alRepetir={() => suavizar(() => empezar(pendientes.length ? pendientes : leccion.preguntas))} />
     );
   }

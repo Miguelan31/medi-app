@@ -1,7 +1,7 @@
 import type { FichaLeccion } from '../data/contenido.ts';
 import './fila-leccion.css';
 
-const ESTADOS = { completada: 'Completada', 'en-curso': 'En curso', siguiente: 'Siguiente' } as const;
+const ESTADOS = { completada: 'Completado', 'en-curso': 'En curso', siguiente: 'Siguiente' } as const;
 
 interface Props {
   leccion: FichaLeccion;

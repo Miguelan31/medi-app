@@ -18,10 +18,16 @@ aquí solo se explican las reglas.
   "Efecto vidrio" en Progreso. Su opacidad (88 % en claro y 90 % en oscuro) es mayor que en Figma (62 %) para cumplir AA con cualquier fondo.
 - **Menú:** flota a 14 px del borde y reparte sus cinco secciones. En la lectura se esconde al bajar y vuelve al subir o al
   final; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
-- **Dorado:** lecciones completadas de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
+- **Dorado:** temas completados de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
   el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). En los
   lomos de Hoy, abreviado: "3/23".
-- **Tramo nuevo:** se dibuja una vez, al completar la lección, en 800 ms. Sin animación si se pide reducir movimiento.
+- **Tema completado:** un tema queda completado al leerlo hasta el 100 %, salvo como consulta desde Práctica, y nunca deja de estarlo.
+  Las preguntas son repaso. Al completarse, entre el texto y las fuentes aparece "Tema completado" con la portada de su nivel, en un
+  sitio reservado que no mueve la lectura. Al volver queda solo la línea y la barra dice "Completado".
+- **Tramo nuevo:** se dibuja una vez, en "Tema completado" y cuando ya se ve, en 800 ms. Sin animación si se pide reducir movimiento.
+- **Ilustraciones:** las pintadas van solo dentro de los temas, sin tarjeta ni marco, a 440 px como máximo. Las portadas y los lomos
+  conservan siempre el ícono sencillo de línea, que se vuelve dorado con los temas completados.
+- **Papel:** sin menú ni barras, siempre con los colores claros y sin partir figuras (`src/styles/imprimir.css`).
 - **Dibujos:** lienzo de 100 × 100 y trazo redondeado; en pequeño, menos trazos y más gruesos.
 - **Lectura:** 17 px en celular y 18 px en computador, unos 65 caracteres por línea, sobre fondo sólido.
 - **Final de la lección:** "Fuentes · 20" plegada, "Comprueba lo que recuerdas" con el botón principal y una fila discreta con la
@@ -55,6 +61,7 @@ aquí solo se explican las reglas.
 | `Pestanas` | Pestañas con flechas, Inicio y Fin |
 | `BarraAccion` | Botón principal de una pregunta; en celular sustituye al menú |
 | `lectura/` | Plantilla de lectura, índice, citas, fuentes, pregunta y resumen, sin lógica de datos |
+| `lectura/Ilustracion` | Figura fija de un tema: el dibujo se carga al acercarse y su espacio está reservado |
 | `lectura/graficas/` | Gráficas interactivas; se descargan solo al abrir una lección que las usa |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
@@ -117,6 +124,7 @@ se mide sin desenfoque y con texto, tomos y colores de gráfica detrás. Las opa
 | serie-4 / superficie y fondo | 4,5 | 5,77 | 7,59 |
 | serie-4 / su tejido | 3 | 4,89 | 5,32 |
 | texto / tejido de serie-4 | 4,5 | 12,03 | 8,40 |
+| dibujo-freno / fondo de lectura | 3 | 3,71 | 3,83 |
 | texto / vidrio, con contenido detrás | 4,5 | 11,98 | 8,97 |
 | texto-2 / vidrio, con contenido detrás | 4,5 | 5,90 | 5,85 |
 | vidrio-texto / vidrio, con contenido detrás | 4,5 | 7,07 | 6,79 |

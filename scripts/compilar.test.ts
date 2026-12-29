@@ -7,7 +7,7 @@ import { leerFragmentos, leerSecciones } from './markdown.ts';
 const TEMARIO = leerTemario('ginecologia-obstetricia', '## Básico\n1. a | A\n2. b | B');
 const leccion = (id: string, estado: string): Leccion => ({
   ruta: [], campos: { id, estado, minutos: '5', fuentes: 'x' }, cuerpo: '## Uno\n\nSECRETO',
-  preguntas: [{ id: 'p1' }], graficos: {}, graficas: {}, practica: null,
+  preguntas: [{ id: 'p1' }], graficos: {}, imagenes: {}, graficas: {}, practica: null,
 });
 
 test('un borrador nunca llega a la app publicada', () => {
@@ -36,6 +36,17 @@ test('agrupa citas seguidas y quita la marca de dato crítico', () => {
 
 test('convierte los enlaces a otras lecciones', () => {
   assert.deepEqual(leerFragmentos('Ver [el ciclo](leccion:ciclo-menstrual) [^a].'), ['Ver ', { texto: 'el ciclo', enlace: 'ciclo-menstrual' }, { citas: ['a'] }, '.']);
+});
+
+test('la ilustración sale con la ruta definitiva de su dibujo, que se copia aparte', () => {
+  const l: Leccion = {
+    ...leccion('b', 'verificado'), cuerpo: '## Uno\n\n![Pie](ilustracion:utero)',
+    graficos: { 'utero.svg': '<svg><image href="utero.webp"/></svg>' }, imagenes: { 'utero.webp': { origen: 'x/utero.webp', peso: 1, huella: 'abc' } },
+  };
+  const { archivos, imagenes } = compilar(TEMARIO, [l], []);
+  assert.deepEqual(imagenes, { 'ilustraciones/b-utero.abc.webp': 'x/utero.webp' });
+  const { secciones } = JSON.parse(Object.values(archivos)[0] ?? '');
+  assert.deepEqual(secciones[0].bloques, [{ tipo: 'ilustracion', pie: 'Pie', svg: '<svg><image data-href="ilustraciones/b-utero.abc.webp"/></svg>' }]);
 });
 
 test('convierte cada tipo de bloque', () => {

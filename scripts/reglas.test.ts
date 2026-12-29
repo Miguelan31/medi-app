@@ -22,7 +22,7 @@ function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba 
     },
     cuerpo,
     preguntas: [{ id: 'p1', tipo: 'comprension', pregunta: '¿?', respuesta: 'Sí', explicacion: 'Porque sí', fuentes: ['guia-a'] }],
-    graficos: {}, graficas: {}, practica: null,
+    graficos: {}, imagenes: {}, graficas: {}, practica: null,
   };
 }
 const errores = (l: Leccion): string => validar([l], TEMARIO, FUENTES, HOY).errores.join('\n');
@@ -105,6 +105,19 @@ test('avisa si falta un gráfico', () => {
   const l = leccion({}, 'Texto [^guia-a].\n\n![Pie](curvas.svg)');
   assert.match(errores(l), /falta el gráfico/);
   assert.equal(errores({ ...l, graficos: { 'curvas.svg': '<svg/>' } }), '');
+});
+
+test('una ilustración necesita sus dos archivos y pesar 300 KB o menos', () => {
+  const l = leccion({}, 'Texto [^guia-a].\n\n![Pie "con comillas"](ilustracion:utero)');
+  const con = (svg?: string, peso?: number): string => errores({
+    ...l, graficos: svg ? { 'utero.svg': svg } : {}, imagenes: peso ? { 'utero.webp': { origen: '', peso, huella: '' } } : {},
+  });
+  const svg = '<svg><title>Útero</title><image href="utero.webp"/></svg>';
+  assert.equal(con(svg, 300 * 1024), '');
+  assert.match(con(svg, 300 * 1024 + 1), /pasa de 300 KB/);
+  assert.match(con(svg), /falta "utero.webp"/);
+  assert.match(con(undefined, 1), /falta "utero.svg"/);
+  assert.match(con(svg.replace('Útero', ''), 1), /necesita <title>/);
 });
 
 test('lee el encabezado con dos puntos dentro del valor', () => {

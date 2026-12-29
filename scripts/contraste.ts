@@ -56,6 +56,7 @@ export function medirPaleta(p: Paleta, tintes: string[]): Medida[] {
   medir('dorado-barra', 'cualquier fondo de página', 3, paginas);
   // `borde` es la barra vacía normal; `suave`, la de "más contraste".
   for (const barra of ['dorado-barra', 'marca']) medir(barra, 'barra vacía', 3, [solido('borde'), solido('suave')]);
+  medir('dibujo-freno', 'fondo de lectura', 3, [solido('fondo')]);
   for (const s of ['serie-1', 'serie-2', 'serie-3', 'serie-4']) {
     medir(s, 'superficie y fondo', 4.5, lisos);
     // El tejido es la serie al 16 % sobre la superficie: así lo pinta grafico.css.

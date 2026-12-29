@@ -37,7 +37,7 @@ export function Temario({ nivel: pedido, modulo }: Props) {
         <TituloPagina>Temario</TituloPagina>
         <p>{MATERIA.nombre}</p>
         {completadas && <AvanceNivel completadas={completadas} nivel={nombreNivel(nivel)} />}
-        <p class="secundario">El dibujo se vuelve dorado con cada lección que completas.</p>
+        <p class="secundario">El dibujo se vuelve dorado con cada tema completado.</p>
       </div>
       {nivel && (
         <div class="album-lecciones">

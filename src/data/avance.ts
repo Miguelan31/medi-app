@@ -10,17 +10,36 @@ export interface Cuenta {
   total: number;
 }
 
+/** Porcentaje leído que muestra la barra: `avanzado` de los `recorrido` píxeles que hay hasta el final del texto. */
+export const porcentaje = (avanzado: number, recorrido: number): number =>
+  Math.round(100 * Math.min(1, Math.max(0, avanzado / Math.max(1, recorrido))));
+
+/** Un tema se completa al leerlo hasta el 100 %. Abierto como consulta desde Práctica no cuenta. */
+export const seCompleta = (leido: number, consulta: boolean): boolean => leido >= 100 && !consulta;
+
+export const estaCompletado = (lecturas: Lectura[], leccion: string): boolean =>
+  lecturas.some((l) => l.leccion === leccion && l.terminada);
+
+/** Temas completados. `terminada` queda guardado y no se quita nunca: responder o fallar preguntas no lo cambia. */
+export function leccionesCompletadas(temario: FichaLeccion[], lecturas: Lectura[]): Set<string> {
+  return new Set(temario.filter((l) => estaCompletado(lecturas, l.id)).map((l) => l.id));
+}
+
+/** Ajuste que indica que ya se conservó lo completado con la regla anterior. */
+export const CLAVE_REGLA = 'completado-al-leer';
+
 /**
- * Lecciones completadas: se abrieron y se respondieron todas sus preguntas, aunque alguna se fallara.
- * `terminada` queda guardado, así que fallar después o añadir preguntas no quita una lección completada.
+ * Antes un tema se completaba al responder todas sus preguntas. Devuelve las lecturas que faltan por marcar para que
+ * ninguno lo pierda. Se hace una sola vez, también con una copia antigua.
  */
-export function leccionesCompletadas(temario: FichaLeccion[], lecturas: Lectura[], recuerdos: Recuerdo[]): Set<string> {
-  const terminadas = new Set(lecturas.filter((l) => l.terminada).map((l) => l.leccion));
-  const respondidas = new Set(recuerdos.map((r) => r.id));
-  return new Set(temario.filter(({ id, publicada }) =>
-    terminadas.has(id) ||
-    (publicada && publicada.preguntas.length > 0 && publicada.preguntas.every((p) => respondidas.has(idRecuerdo(id, p)))),
-  ).map((l) => l.id));
+export function conservarCompletados(temario: FichaLeccion[], lecturas: Lectura[], recuerdos: Recuerdo[]): Lectura[] {
+  const fechas = new Map(recuerdos.map((r) => [r.id, r.fecha]));
+  return temario.flatMap(({ id, publicada }) => {
+    const previa = lecturas.find((l) => l.leccion === id);
+    const respuestas = publicada?.preguntas.map((p) => fechas.get(idRecuerdo(id, p))) ?? [];
+    if (previa?.terminada || !respuestas.length || !respuestas.every((f) => f !== undefined)) return [];
+    return [{ seccion: 'preguntas', dentro: 0, fecha: respuestas.toSorted().at(-1) ?? '', ...previa, leccion: id, terminada: true }];
+  });
 }
 
 /** Parte dorada del dibujo, de 0 a 1. */

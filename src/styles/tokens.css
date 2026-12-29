@@ -59,6 +59,9 @@
   --serie-3: #3f4590;
   --serie-4: #8a5310;
   --banda: #f6e6d9;
+  /* Sobre las ilustraciones, que no cambian con el modo */
+  --dibujo-tinta: #381932;
+  --dibujo-freno: #c2606c;
 
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
@@ -91,6 +94,9 @@
   --ancho-texto: 36rem;
   --ancho-indice: 13rem;
   --ancho-pagina: 68rem;
+  --ancho-ilustracion: 440px;
+  --ancho-completado: 4.5rem;
+  --alto-completado: 6rem;
 
   /* Forma */
   --r-lomo: 3px;
@@ -119,7 +125,9 @@
 [data-nivel='intermedio'] { --materia: #5b2b51; --lomo: #472040; }
 [data-nivel='avanzado'] { --materia: #80466f; --lomo: #6a385c; }
 
-/* Modo oscuro. `data-tema` siempre está resuelto: lo pone src/arranque.js antes del primer dibujo. */
+/* Modo oscuro. `data-tema` siempre está resuelto: lo pone src/arranque.js antes del primer dibujo.
+   Solo en pantalla: en papel siempre se usan los colores claros. */
+@media screen {
 [data-tema='oscuro'] {
   color-scheme: dark;
   --fondo: #381932;
@@ -162,16 +170,21 @@
   --serie-3: #bcc1fa;
   --serie-4: #f0bc7a;
   --banda: #573250;
+  --dibujo-tinta: #381932;
+  --dibujo-freno: #c2606c;
 }
 [data-tema='oscuro'] [data-nivel='basico'] { --materia: #fff3e6; --lomo: #e6d3c4; }
 [data-tema='oscuro'] [data-nivel='intermedio'] { --materia: #ebd9cc; --lomo: #d0bbae; }
 [data-tema='oscuro'] [data-nivel='avanzado'] { --materia: #d5bfb6; --lomo: #b9a29a; }
+}
 
 /* El fondo de cada pantalla toma un tinte; lectura y preguntas, un color sólido. */
 [data-tinte='materia'] { --tinte: #ebd5d3; }
 [data-tinte='progreso'] { --tinte: #f3ddb4; }
+@media screen {
 [data-tema='oscuro'][data-tinte='materia'] { --tinte: #4b2743; }
 [data-tema='oscuro'][data-tinte='progreso'] { --tinte: #4f3338; }
+}
 :root[data-tinte='solido'] { --tinte: var(--fondo); --fondo-final: var(--fondo); }
 
 /* Sin vidrio: por elección, por preferencia del sistema o porque el navegador no lo admite. Sirve para los dos modos. */

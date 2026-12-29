@@ -40,6 +40,8 @@ El ovocito vive cerca de un día después de la ovulación [^openstax-28-1]. Los
 4. **Bloqueo.** Primero cambia la carga eléctrica de la membrana, casi de inmediato. Después, la **reacción cortical** endurece la zona pelúcida [^openstax-28-1]. Así no entra otro espermatozoide.
 5. **Fin de la meiosis.** El ovocito completa su segunda división y expulsa otro cuerpo polar. Se forma el **cigoto**, con 46 cromosomas, 23 de cada progenitor [^openstax-28-1].
 
+![El encuentro: las fimbrias captan el ovocito y la fecundación ocurre en la parte externa de la trompa. Sin escala.](ilustracion:fecundacion)
+
 El bloqueo importa: si entran dos espermatozoides, el embrión queda con tres juegos de cromosomas, algo incompatible con la vida [^openstax-28-1]. Ese es también el origen de la **mola parcial**, que verás más abajo.
 
 La formación del ovocito y del espermatozoide está en [Embriología del aparato genital](leccion:embriologia-aparato-genital).
@@ -48,7 +50,7 @@ La formación del ovocito y del espermatozoide está en [Embriología del aparat
 
 La **segmentación** es una serie de divisiones rápidas mientras el embrión recorre la trompa. Hay más células, pero el conjunto no crece: el citoplasma del cigoto se reparte [^openstax-28-2]. Sigue encerrado en la zona pelúcida.
 
-![El recorrido de la primera semana, desde el ovario hasta el endometrio. Días contados desde la fecundación. Esquema sin escala.](recorrido.svg)
+![La primera semana, desde el ovario hasta el endometrio. Días contados desde la fecundación. Sin escala.](ilustracion:primera-semana)
 
 - **Mórula**: masa compacta de unas 16 células. Llega al útero hacia el día 3 o 4 [^openstax-28-2][^sp-fisiologia-placenta].
 - **Blastocisto**: esfera con una cavidad de líquido, entre el día 4 y el 5 [^sp-fisiologia-placenta][^sp-embriologia-semana-1]. Ya tiene dos grupos de células: la **masa celular interna**, que será el embrión, y el **trofoblasto**, que formará la placenta [^openstax-28-2].
@@ -64,6 +66,8 @@ El trofoblasto se separa en dos capas:
 
 - **Citotrofoblasto**: la capa interna, de células separadas [^sp-fisiologia-placenta].
 - **Sincitiotrofoblasto**: la externa, una masa con muchos núcleos que invade el endometrio [^openstax-28-2][^sp-fisiologia-placenta].
+
+![El embrión hacia la segunda semana, hundiéndose en el endometrio. Sin escala.](ilustracion:implantacion)
 
 El endometrio también responde: sus células se transforman en **decidua**, que nutre al embrión al principio [^openstax-28-2] y pone límite a la invasión [^sp-embriologia-placenta]. Recuerda ese freno: cuando falta, aparece el espectro acreto.
 
@@ -105,13 +109,15 @@ De cada capa salen tejidos distintos [^openstax-28-2]:
 2. El trofoblasto invade las **arterias espirales** del endometrio y las mantiene abiertas, para que el flujo no dependa de que la madre contraiga sus vasos [^sp-embriologia-semanas-2-3].
 3. La sangre materna sale de esas arterias y baña las vellosidades [^sp-embriologia-placenta]. El lugar donde ocurre se llama **espacio intervelloso**.
 
-![Un corte de la placenta: la sangre materna, en rojo, baña las vellosidades; los vasos fetales, en azul, van por dentro. Esquema sin escala.](placenta.svg)
+![Corte de la placenta, con el lado de la madre arriba y el del feto abajo. Sin escala.](ilustracion:placenta)
 
 Tiene, entonces, dos partes: la **fetal**, que viene del corion, y la **materna**, que es la **decidua basal** [^openstax-28-2][^sp-placenta-anormal].
 
 ### Por qué no se mezclan las sangres
 
 La sangre fetal va siempre **dentro** de los vasos de la vellosidad y la materna va **fuera**. Entre las dos queda una barrera delgada, la **membrana placentaria** [^sp-placenta-anormal]. A medida que avanza el embarazo, las vellosidades se ramifican y se adelgazan, y el intercambio aumenta [^openstax-28-2].
+
+![La sangre materna baña las vellosidades por fuera. La fetal va siempre dentro de sus vasos. Sin escala.](ilustracion:vellosidades)
 
 | Cómo pasa | Qué pasa |
 | --- | --- |
@@ -140,6 +146,8 @@ Son cuatro [^openstax-28-2]:
 - **Saco vitelino**: aporta nutrientes al principio y es fuente de células sanguíneas y germinales.
 - **Alantoides**: participa en la vejiga y en el cordón.
 
+![El embrión dentro de sus membranas, hacia la octava semana. Sin escala.](ilustracion:membranas)
+
 El saco amniótico crece más rápido que el coriónico, hasta que amnios y corion se unen en una sola **membrana amniocorial** [^sp-embriologia-placenta]. Esa es la "bolsa" que se rompe en el parto.
 
 **De dónde sale el líquido.** Al comienzo es sobre todo un filtrado del plasma materno. Después, la fuente principal es la orina fetal, y sale sobre todo porque el feto lo traga [^openstax-28-2][^sp-liquido-amniotico]. De ahí se deduce mucho:
@@ -149,7 +157,7 @@ El saco amniótico crece más rápido que el coriónico, hasta que amnios y cori
 
 ## Alteraciones de la placenta y las membranas
 
-![Tres alteraciones de la placenta comparadas con la normal. Esquema sin escala.](alteraciones.svg)
+![Tres alteraciones de la placenta comparadas con la normal. Sin escala.](ilustracion:alteraciones-placenta)
 
 | Alteración | Qué falla | Pista |
 | --- | --- | --- |

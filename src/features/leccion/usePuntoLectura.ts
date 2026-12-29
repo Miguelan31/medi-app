@@ -1,6 +1,10 @@
 import { useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { abrirYa } from '../../ui/Desplegable.tsx';
-import { guardarLectura, lecturaEnMemoria, prepararProgreso } from '../../data/progreso.ts';
+import { porcentaje, seCompleta } from '../../data/avance.ts';
+import { completarLectura, guardarLectura, lecturaEnMemoria, prepararProgreso } from '../../data/progreso.ts';
+
+/** `antes`: ya estaba completado al abrir. `ahora`: se completó en esta lectura, por primera vez. */
+export type Completado = 'no' | 'antes' | 'ahora';
 
 const ESPERA_GUARDAR = 400;
 
@@ -15,11 +19,12 @@ function llevar(titulo: Element): HTMLElement {
 
 /**
  * Sigue el apartado que se lee, escribe el porcentaje leído, guarda el punto y lo recupera al volver.
- * Con `parte` es una consulta desde Práctica: abre ahí y no cambia el punto guardado.
+ * Al llegar al 100 % completa el tema. Con `parte` es una consulta desde Práctica: abre ahí y no guarda ni completa.
  */
 export function usePuntoLectura(id: string, texto: { current: HTMLElement | null }, leido: { current: HTMLElement | null }, parte?: string) {
   const [activo, setActivo] = useState<string>();
   const terminada = useRef(false);
+  const [completado, setCompletado] = useState<Completado>('no');
 
   // Antes de mostrarse, para que la lección aparezca ya en su punto.
   useLayoutEffect(() => {
@@ -38,13 +43,30 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
     const medir = (): void => {
       cuadro = 0;
       const caja = hoja.getBoundingClientRect();
-      const parte = Math.min(1, Math.max(0, -caja.top / Math.max(1, final.getBoundingClientRect().bottom - caja.top - innerHeight)));
-      if (leido.current) leido.current.textContent = `${Math.round(parte * 100)}\u00a0%`;
+      const leidoYa = porcentaje(-caja.top, final.getBoundingClientRect().bottom - caja.top - innerHeight);
+      if (leido.current && !terminada.current) leido.current.textContent = `${leidoYa}\u00a0%`;
       const actual = apartados.findLast((a) => a.getBoundingClientRect().top <= linea()) ?? apartados[0];
       if (!actual?.dataset.seccion) return;
       const { top, height } = actual.getBoundingClientRect();
       punto = { seccion: actual.dataset.seccion, dentro: Math.min(1, Math.max(0, (linea() - top) / height)) };
       setActivo(punto.seccion);
+      if (!terminada.current && seCompleta(leidoYa, parte !== undefined)) completar(punto);
+    };
+    const marcar = (cuando: Completado): void => {
+      terminada.current = cuando !== 'no';
+      setCompletado(cuando);
+      if (leido.current && terminada.current) {
+        leido.current.textContent = 'Completado';
+        leido.current.dataset.completado = '';
+      }
+    };
+    /** Se guarda en el momento, sin esperar a salir. Si falla, se intenta otra vez al seguir leyendo. */
+    const completar = (lugar: { seccion: string; dentro: number }): void => {
+      terminada.current = true;
+      completarLectura({ leccion: id, ...lugar }).then(
+        (primera) => vivo && marcar(primera ? 'ahora' : 'antes'),
+        () => void (terminada.current = false),
+      );
     };
     const guardar = (): void => {
       clearTimeout(espera);
@@ -63,7 +85,7 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
     const empezar = (): void => {
       if (!vivo) return;
       const previa = lecturaEnMemoria(id)?.lectura;
-      terminada.current = previa?.terminada ?? false;
+      marcar(previa?.terminada ? 'antes' : 'no');
       const destino = apartados.find((a) => a.dataset.seccion === previa?.seccion);
       // Una lección terminada se abre desde el principio.
       const consulta = parte && hoja.querySelector(`[data-parte="${CSS.escape(parte)}"], [data-seccion="${CSS.escape(parte)}"] h2`);
@@ -91,5 +113,5 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
     const titulo = texto.current?.querySelector<HTMLElement>(`[data-seccion="${seccion}"] h2`);
     if (titulo) llevar(titulo).focus({ preventScroll: true });
   };
-  return { activo, ir };
+  return { activo, ir, completado };
 }

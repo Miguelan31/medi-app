@@ -11,6 +11,7 @@ import { FuentesPlegables } from '../../ui/lectura/FuentesPlegables.tsx';
 import { ListaFuentes } from '../../ui/lectura/ListaFuentes.tsx';
 import { Apartado, PlantillaLectura } from '../../ui/lectura/PlantillaLectura.tsx';
 import { SiguienteLeccion } from './SiguienteLeccion.tsx';
+import { TemaCompletado } from './TemaCompletado.tsx';
 import { usePuntoLectura } from './usePuntoLectura.ts';
 
 interface Props {
@@ -34,7 +35,7 @@ export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Prop
   const texto = useRef<HTMLElement>(null);
   const leido = useRef<HTMLSpanElement>(null);
   const [cita, setCita] = useState<string[]>();
-  const { activo, ir } = usePuntoLectura(ficha.id, texto, leido, parte);
+  const { activo, ir, completado } = usePuntoLectura(ficha.id, texto, leido, parte);
   const { secciones, fuentes, preguntas } = leccion;
   return (
     <>
@@ -46,6 +47,7 @@ export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Prop
             <Bloques bloques={s.bloques} fuentes={fuentes} alCitar={setCita} />
           </Apartado>
         ))}
+        <TemaCompletado ficha={ficha} completado={completado} consulta={parte !== undefined} />
         <section class="apartado" data-seccion="fuentes">
           <FuentesPlegables cantidad={fuentes.length} titulo="h2" abierto={abiertas.has(ficha.id)}
             alCambiar={(abierto) => void (abierto ? abiertas.add(ficha.id) : abiertas.delete(ficha.id))}>
@@ -53,7 +55,7 @@ export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Prop
           </FuentesPlegables>
         </section>
         <Apartado id="preguntas" titulo="Comprueba lo que recuerdas">
-          <p>Son {preguntas.length} preguntas para responder de memoria. Al responderlas todas completas la lección y su tramo del dibujo se vuelve dorado.</p>
+          <p>Son {preguntas.length} preguntas para responder de memoria. Sirven de repaso: hazlas cuando quieras. El tema queda completado al leerlo hasta el 100 %.</p>
           <div><Boton href={enlaces.preguntas(ficha.id)}>Responder las preguntas</Boton></div>
         </Apartado>
         <SiguienteLeccion ficha={ficha} />

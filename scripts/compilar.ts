@@ -10,7 +10,19 @@ export interface Salida {
   temario: FichaLeccion[];
   /** Contenido de cada lección, por ruta de archivo. */
   archivos: Record<string, string>;
+  /** Dibujos que se copian tal cual: ruta en la app y archivo de origen. */
+  imagenes: Record<string, string>;
 }
+
+/** Ruta de un dibujo en la app, relativa a la página. */
+const rutaImagen = (leccion: string, id: string, huella: string): string => `ilustraciones/${leccion}-${id}.${huella}.webp`;
+
+/** Cada ilustración con la ruta definitiva de su dibujo, por su nombre en el Markdown. */
+const ilustraciones = ({ campos, graficos, imagenes }: Leccion): Record<string, string> =>
+  Object.fromEntries(Object.entries(imagenes).map(([nombre, { huella }]) => {
+    const id = nombre.replace(/\.webp$/, '');
+    return [`ilustracion:${id}`, (graficos[`${id}.svg`] ?? '').replace(`href="${nombre}"`, `data-href="${rutaImagen(campos.id ?? '', id, huella)}"`)];
+  }));
 
 function fragmentos(secciones: Seccion[]): Fragmento[] {
   return secciones.flatMap((s) => s.bloques).flatMap((b) => {
@@ -21,7 +33,7 @@ function fragmentos(secciones: Seccion[]): Fragmento[] {
 }
 
 function compilarLeccion(leccion: Leccion, fuentes: Fuente[]): Compilada {
-  const secciones = leerSecciones(leccion.cuerpo, leccion.graficos, leccion.graficas as Record<string, Grafica>);
+  const secciones = leerSecciones(leccion.cuerpo, { ...leccion.graficos, ...ilustraciones(leccion) }, leccion.graficas as Record<string, Grafica>);
   // Las fuentes se numeran en el orden en que aparecen en el texto.
   const citadas = fragmentos(secciones).flatMap((f) => (typeof f === 'object' && 'citas' in f ? f.citas : []));
   const orden = [...new Set([...citadas, ...lista(leccion.campos.fuentes)])];
@@ -47,6 +59,7 @@ export function compilar(
   previstas: Prevista[], lecciones: Leccion[], fuentes: Fuente[], conBorradores = false,
 ): Salida {
   const archivos: Salida['archivos'] = {};
+  const imagenes: Salida['imagenes'] = {};
   const temario = previstas.map((prevista): FichaLeccion => {
     const { id, titulo, orden } = prevista;
     const ficha = { id, titulo, orden, nivel: prevista.nivel ?? ('basico' as const), modulo: prevista.modulo ?? ('anatomia-fisiologia' as const) };
@@ -54,6 +67,7 @@ export function compilar(
     const borrador = leccion?.campos.estado !== 'verificado';
     if (!leccion || (borrador && !conBorradores)) return ficha;
     const compilada = compilarLeccion(leccion, fuentes);
+    for (const [nombre, { origen, huella }] of Object.entries(leccion.imagenes)) imagenes[rutaImagen(id, nombre.replace(/\.webp$/, ''), huella)] = origen;
     const guardar = (carpeta: string, datos: unknown): string => {
       const texto = JSON.stringify(datos);
       const archivo = `${carpeta}/${id}.${createHash('sha256').update(texto).digest('hex').slice(0, 8)}.json`;
@@ -70,5 +84,5 @@ export function compilar(
     const practica = { preguntas: listo.preguntas.map((p) => p.id), archivo: guardar('practica', listo), borrador: banco.estado !== 'verificado' };
     return { ...ficha, publicada, practica };
   });
-  return { temario, archivos };
+  return { temario, archivos, imagenes };
 }

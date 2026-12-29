@@ -29,7 +29,7 @@ export function Propuesta({ hoy }: { hoy: Estudio['hoy'] }) {
     case 'al-dia': return (
       <>
         <h2>Estás al día</h2>
-        <p class="secundario">Terminaste las lecciones disponibles y recordaste todas sus preguntas.</p>
+        <p class="secundario">Tienes completados todos los temas disponibles y ninguna pregunta pendiente.</p>
         <Boton href={enlaces.repasar}>Repetir preguntas</Boton>
       </>
     );

@@ -1,7 +1,15 @@
 # Avance
 
-**Fase actual:** fuentes desplegables y paso a la siguiente lección, en un pull request sin fusionar. La marca y el modo oscuro (pull request 11) ya están fusionados.
+**Fase actual:** ilustraciones dentro de los temas y tema completado al 100 %, en un pull request sin fusionar. Las fuentes desplegables (pull request 12) ya están fusionadas.
 **Después:** el motor de estudio. No empezar sin encargo.
+
+## Hecho en ilustraciones y tema completado
+- 37 ilustraciones fijas en las siete lecciones. Reemplazan a los esquemas; las gráficas interactivas siguen. Se ven sin conexión.
+- Un tema queda completado al leerlo hasta el 100 %. Las preguntas pasan a ser repaso. Lo que ya estaba completado se conserva,
+  también al importar una copia antigua.
+- "Tema completado" con el dorado de su nivel, una sola vez.
+- Impresión con colores claros, sin menú ni barras y con las figuras enteras.
+- **Ilustraciones pendientes:** ninguna en las siete lecciones publicadas.
 
 ## Hecho en fuentes desplegables y siguiente lección
 - "Fuentes" plegada al final de las siete lecciones, con su número. Recuerda si estaba abierta mientras la app siga abierta.

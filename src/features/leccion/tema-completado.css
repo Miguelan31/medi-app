@@ -1,0 +1,11 @@
+/* El alto está reservado desde el principio: aparecer no mueve la lectura. */
+.tema-completado { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e4); min-height: var(--alto-completado); }
+.tema-completado .tomo { flex: none; width: var(--ancho-completado); }
+.tema-completado > div { flex: 1 1 11rem; }
+/* Con letra muy ampliada, el texto baja bajo la portada. */
+@media (max-width: 18em) { .tema-completado { min-height: 13rem; } }
+.tema-completado > * { animation: aparecer var(--normal) var(--curva); }
+.tema-completado-titulo, .tema-completado-linea { font-weight: var(--peso-fuerte); }
+.tema-completado-titulo { font-size: var(--t-h2); line-height: 1.3; }
+.tema-completado-linea { padding-block: var(--e3); }
+@media print { .tema-completado { display: none; } }

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
-import { idRecuerdo } from './avance.ts';
+import { CLAVE_REGLA, conservarCompletados, estaCompletado, idRecuerdo } from './avance.ts';
 import { borrar, guardar, guardarPaso, leerTodo, reemplazarTodo, type Datos } from './bd.ts';
-import { temario, type FichaPublicada } from './contenido.ts';
+import { temario } from './contenido.ts';
 import type { Ajuste, Intento, Lectura, Recuerdo, Sesion } from './esquema.ts';
 import { CLAVE_NIVEL, CLAVE_PRACTICA, resumirEstudio, type Estudio } from './estudio.ts';
 import { MATERIA, type NivelId } from './materias.ts';
@@ -15,7 +15,22 @@ const VACIO: Datos = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], s
 let memoria: Datos | undefined;
 
 async function releer(): Promise<Datos> {
-  return (memoria = await leerTodo().catch(() => memoria ?? VACIO));
+  const leidos = await leerTodo().catch(() => undefined);
+  memoria = leidos ?? memoria ?? VACIO;
+  if (leidos && !leidos.ajustes.some((a) => a.clave === CLAVE_REGLA)) await pasarARegla(leidos);
+  return memoria;
+}
+
+/** Una sola vez: lo que se completó respondiendo preguntas queda marcado como completado. */
+async function pasarARegla(datos: Datos): Promise<void> {
+  const nuevas = conservarCompletados(temario, datos.lecturas, datos.recuerdos);
+  memoria = { ...datos, lecturas: nuevas.reduce((l, n) => cambiar(l, n, (v) => v.leccion === n.leccion), datos.lecturas) };
+  try {
+    for (const lectura of nuevas) await guardar('lecturas', lectura);
+    await guardarAjuste({ clave: CLAVE_REGLA, valor: 'si' });
+  } catch {
+    // Sin acceso a los datos se intentará en la próxima apertura; mientras tanto vale lo de la memoria.
+  }
 }
 
 /** Deja los datos listos antes de mostrar una pantalla. */
@@ -81,23 +96,20 @@ export const lecturaEnMemoria = (leccion: string): { lectura: Lectura | undefine
   memoria && { lectura: memoria.lecturas.find((l) => l.leccion === leccion) };
 
 export async function guardarLectura(datos: Omit<Lectura, 'fecha'>): Promise<void> {
-  const lectura = { ...datos, fecha: new Date().toISOString() };
+  // Lo completado no se pierde, venga de donde venga el guardado.
+  const terminada = datos.terminada || estaCompletado(memoria?.lecturas ?? [], datos.leccion);
+  const lectura = { ...datos, terminada, fecha: new Date().toISOString() };
   await guardar('lecturas', lectura);
   if (memoria) memoria = { ...memoria, lecturas: cambiar(memoria.lecturas, lectura, (l) => l.leccion === lectura.leccion) };
 }
 
-/**
- * Guarda una respuesta de memoria. Devuelve `true` solo si con ella se completa la lección por primera vez.
- */
-export async function guardarRespuesta(ficha: FichaPublicada, pregunta: string, recordada: boolean): Promise<boolean> {
-  const { id: leccion, publicada } = ficha;
-  await guardarRecuerdo({
-    id: idRecuerdo(leccion, pregunta), leccion, materia: MATERIA.id, recordada, fecha: new Date().toISOString(),
-  });
-  const { recuerdos, lecturas } = await releer();
-  const previa = lecturas.find((l) => l.leccion === leccion);
-  if (previa?.terminada) return false;
-  if (publicada.preguntas.some((p) => !recuerdos.some((r) => r.id === idRecuerdo(leccion, p)))) return false;
-  await guardarLectura({ leccion, seccion: previa?.seccion ?? 'preguntas', dentro: previa?.dentro ?? 0, terminada: true });
-  return true;
+/** Marca el tema como completado. Devuelve `true` solo la primera vez. */
+export async function completarLectura(datos: Omit<Lectura, 'fecha' | 'terminada'>): Promise<boolean> {
+  const primera = !estaCompletado(memoria?.lecturas ?? [], datos.leccion);
+  await guardarLectura({ ...datos, terminada: true });
+  return primera;
 }
+
+/** Guarda una respuesta de memoria. Es repaso: no completa el tema. */
+export const guardarRespuesta = (leccion: string, pregunta: string, recordada: boolean): Promise<void> =>
+  guardarRecuerdo({ id: idRecuerdo(leccion, pregunta), leccion, materia: MATERIA.id, recordada, fecha: new Date().toISOString() });
