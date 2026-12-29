@@ -28,12 +28,12 @@
 .apartado h3 { margin: var(--e3) 0 0; font-size: 1.125em; line-height: 1.3; font-weight: var(--peso-fuerte); }
 .apartado strong { font-weight: var(--peso-fuerte); }
 .puntos { display: grid; gap: var(--e3); padding-left: 1.4em; list-style: revert; margin: 0; }
-.puntos li::marker { color: var(--materia); font-weight: var(--peso-fuerte); }
+.puntos li::marker { color: var(--marca); font-weight: var(--peso-fuerte); }
 
 /* Cita: número pequeño con un área táctil de 44 px. */
 .cita {
   position: relative; margin: 0 0 0 2px; padding: 0 var(--e1); border: 0; border-radius: var(--r-lomo); background: var(--superficie);
-  color: var(--materia); font-size: 0.72em; font-weight: var(--peso-fuerte); line-height: 1.5; vertical-align: 0.3em; white-space: nowrap;
+  color: var(--marca); font-size: 0.72em; font-weight: var(--peso-fuerte); line-height: 1.5; vertical-align: 0.3em; white-space: nowrap;
 }
 /* Con letra muy ampliada, una palabra larga y su cita sí pueden separarse. */
 @media (min-width: 20em) { .cita-union { white-space: nowrap; } }
@@ -63,7 +63,7 @@
   width: 100%; min-height: var(--tactil); padding: var(--e2) var(--e4); border: 0; background: none; text-align: left;
   font-size: var(--t-etiqueta); line-height: 1.35; color: var(--texto-2); box-shadow: inset 3px 0 0 var(--marca-indice, var(--borde));
 }
-.indice-lista [aria-current] { --marca-indice: var(--materia); color: var(--texto); font-weight: var(--peso-fuerte); }
+.indice-lista [aria-current] { --marca-indice: var(--marca); color: var(--texto); font-weight: var(--peso-fuerte); }
 
 @media (max-width: 37.4em) {
   /* Cada fila de la tabla se apila: nada se desplaza hacia los lados. */

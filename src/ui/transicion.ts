@@ -32,6 +32,7 @@ addEventListener('click', (e) => {
 export function transicionar(sentido: Sentido, cambiar: () => void | Promise<void>): void {
   if (!admitidas || sinMovimiento()) return void cambiar();
   activa?.skipTransition();
+  delete dataset.fundido;
   const transicion = document.startViewTransition(async () => {
     const antes = flotan();
     const previa = arribaDePagina();
@@ -54,6 +55,28 @@ export function transicionar(sentido: Sentido, cambiar: () => void | Promise<voi
     activa = undefined;
     document.documentElement.style.removeProperty('--desfase');
     for (const clave of ['sentido', ...FLOTANTES]) delete dataset[clave];
+  });
+}
+
+/** Funde el cambio entre claro y oscuro. La pantalla se captura entera, como una sola pieza: así todo cambia a la vez. */
+export function fundirTema(cambiar: () => void): void {
+  if (sinMovimiento() || document.visibilityState === 'hidden') return cambiar();
+  if (!admitidas) {
+    cambiar();
+    // El mismo fundido simple de las demás pantallas cuando no hay View Transitions.
+    const pagina = document.querySelector('.pagina');
+    const duracion = pagina && Number.parseFloat(getComputedStyle(pagina).getPropertyValue('--normal'));
+    if (duracion) pagina.animate([{ opacity: 0 }, { opacity: 1 }], duracion);
+    return;
+  }
+  activa?.skipTransition();
+  dataset.fundido = '';
+  const transicion = document.startViewTransition(cambiar);
+  activa = transicion;
+  transicion.ready.catch(() => undefined);
+  void transicion.finished.catch(() => undefined).then(() => {
+    if (activa === transicion) activa = undefined;
+    if (!activa) delete dataset.fundido;
   });
 }
 

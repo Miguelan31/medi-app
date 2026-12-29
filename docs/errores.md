@@ -33,7 +33,9 @@ vuelve, si hay un salto o si dos textos se superponen. Necesita Playwright y Chr
 VER_BORRADORES=1 npm run build && node scripts/cuadros/recorrer.js
 ```
 
-Tarda varios minutos. Para una muestra rápida: `node scripts/cuadros/recorrer.js dist 0.15`. Si cambias la prueba, ejecútala también
+Para el arranque y el cambio entre claro y oscuro (medio minuto): `npm run build && node scripts/cuadros/tema.js`.
+
+La completa tarda varios minutos. Para una muestra rápida: `node scripts/cuadros/recorrer.js dist 0.15`. Si cambias la prueba, ejecútala también
 sobre una versión con el error: si no falla, no sirve.
 
 ## Falsos avisos de la prueba (29 dic 2026)
@@ -41,6 +43,9 @@ Al añadir Práctica, la prueba falló sin que fallara la app. Comprueba esto an
 - **Toque fuera de la pantalla:** una página creció y el botón quedó desplazado. Vuelve arriba antes de tocar el menú superior.
 - **Hoja cerrada a mitad de su entrada:** un paso normal parecía un salto porque se comparaba con el trozo visto. Se compara con
   el viaje completo.
+
+- **Cuadros desordenados:** los cuadros grabados pueden llegar en otro orden. `tema.js` los ordena por su hora.
+- **Desplazar cambia la luz:** en `tema.js`, primero se coloca el selector a la vista y luego se graba.
 
 ## Palabra larga fuera de la tarjeta (29 dic 2026)
 A 360 px con texto al 200 %, "gonadotropinas" se salía de la tarjeta de preguntas. `break-word` no reduce el ancho mínimo dentro

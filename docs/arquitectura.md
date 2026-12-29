@@ -59,7 +59,7 @@ lección y preguntas (100), gráficas (300) y toques rápidos (200); más 50 con
 A 360 y 1280 px, con y sin vidrio, con CPU normal y a 4x. Tras cada una: consola, duplicados, opacidad, posición, foco, menú e
 historial; al final, memoria y nodos. El guion no se guarda: para repetirla, pide "la prueba de estrés de arquitectura.md".
 
-La prueba cuadro a cuadro de las animaciones sí se guarda, en `scripts/cuadros/` ([cómo usarla](errores.md)).
+Las pruebas cuadro a cuadro de las animaciones y del cambio de modo sí se guardan, en `scripts/cuadros/` ([cómo usarla](errores.md)).
 
 ## Decisiones
 

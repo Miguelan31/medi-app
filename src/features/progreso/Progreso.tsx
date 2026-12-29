@@ -7,6 +7,7 @@ import { Medidor } from '../../ui/Medidor.tsx';
 import { Portada } from '../../ui/Portada.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
 import { Aciertos } from './Aciertos.tsx';
+import { Apariencia } from './Apariencia.tsx';
 import { CopiaProgreso } from './CopiaProgreso.tsx';
 import { EfectoVidrio } from './EfectoVidrio.tsx';
 import { PorModulo } from './PorModulo.tsx';
@@ -58,6 +59,7 @@ export function Progreso() {
     <div class="progreso">
       <TituloPagina>Progreso</TituloPagina>
       <Resumen key={lectura} />
+      <Apariencia key={`apariencia-${lectura}`} />
       <EfectoVidrio key={`vidrio-${lectura}`} />
       <CopiaProgreso alImportar={() => setLectura((n) => n + 1)} />
     </div>

@@ -32,15 +32,15 @@
 .numero-boton { flex: none; width: 56px; height: 56px; padding: 0; border: 1px solid var(--borde-control); border-radius: 28px; background: var(--superficie); font-size: 1.5rem; line-height: 1; }
 .numero-boton[aria-disabled='true'] { border-style: dashed; color: var(--texto-2); }
 .numero-valor { flex: 1; min-width: 0; width: 100%; padding: 0; border: 0; border-bottom: 1px solid var(--borde-control); background: none; font-size: min(3.25rem, 20vw); font-weight: var(--peso-marca); line-height: 1.2; letter-spacing: var(--compacto); text-align: center; font-variant-numeric: tabular-nums; }
-.numero-deslizador { width: 100%; min-height: var(--tactil); margin: 0; accent-color: var(--materia); cursor: pointer; }
+.numero-deslizador { width: 100%; min-height: var(--tactil); margin: 0; accent-color: var(--marca); cursor: pointer; }
 
 .sesion { max-width: 42rem; grid-template-columns: minmax(0, 1fr); gap: var(--e4); }
 .sesion-avance { display: grid; gap: var(--e1); }
 .sesion-cabecera { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); font-size: var(--t-etiqueta); }
 .sesion-cabecera p { font-weight: var(--peso-fuerte); }
 .sesion-cabecera a { display: inline-flex; align-items: center; justify-content: flex-end; min-width: var(--tactil); min-height: var(--tactil); font-weight: var(--peso-medio); text-underline-offset: 4px; }
-.sesion-barra { display: block; height: 6px; border-radius: 3px; background: var(--borde); overflow: hidden; }
-.sesion-barra span { display: block; height: 100%; background: var(--materia); transform-origin: left; }
+.sesion-barra { display: block; height: 6px; border-radius: 3px; background: var(--pista); overflow: hidden; }
+.sesion-barra span { display: block; height: 100%; background: var(--marca); transform-origin: left; }
 .sesion-tarjeta { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e4); padding: var(--e5) var(--e4); overflow-wrap: anywhere; }
 .sesion-tarjeta > .secundario { font-size: var(--t-etiqueta); }
 .sesion-tarjeta h2 { line-height: 1.3; letter-spacing: -0.015em; text-wrap: pretty; }
@@ -72,7 +72,7 @@
 .correccion-fuentes { padding-top: var(--e4); border-top: 1px solid var(--borde); font-size: var(--t-etiqueta); }
 .correccion-fuentes h3 { font-size: var(--t-etiqueta); }
 .correccion-fuentes a { display: inline-flex; align-items: center; min-height: var(--tactil); color: var(--texto-2); text-underline-offset: 4px; }
-.correccion-leccion { justify-self: start; display: inline-flex; align-items: center; min-height: var(--tactil); color: var(--materia); font-weight: var(--peso-fuerte); text-underline-offset: 4px; }
+.correccion-leccion { justify-self: start; display: inline-flex; align-items: center; min-height: var(--tactil); color: var(--marca); font-weight: var(--peso-fuerte); text-underline-offset: 4px; }
 .resultado-temas { display: grid; gap: var(--e2); }
 .resultado-falladas li { display: grid; gap: var(--e2); padding-block: var(--e4); }
 @media (max-width: 29.9em) { .practica-acciones .boton { width: 100%; } }

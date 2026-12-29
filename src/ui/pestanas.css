@@ -4,7 +4,7 @@
   color: var(--texto-2); font-weight: var(--peso-medio); border-bottom: 1px solid var(--borde);
 }
 .pestanas button::after {
-  content: ''; position: absolute; inset: auto 0 -1px; height: 3px; background: var(--materia, var(--texto)); border-radius: var(--r-lomo);
+  content: ''; position: absolute; inset: auto 0 -1px; height: 3px; background: var(--marca); border-radius: var(--r-lomo);
   opacity: 0; transition: opacity var(--rapido) var(--curva);
 }
 .pestanas [aria-selected='true'] { color: var(--texto); font-weight: var(--peso-fuerte); }
