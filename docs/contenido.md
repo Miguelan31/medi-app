@@ -57,11 +57,11 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 ```json
 [{
   "id": "unico-en-la-leccion", "tipo": "comprension",
-  "pregunta": "…", "respuesta": "…", "explicacion": "…", "fuentes": ["id-fuente-1"]
+  "pregunta": "…", "respuesta": "…", "explicacion": "…", "fuentes": ["id-fuente-1"], "seccion": "id-del-apartado"
 }]
 ```
 
-`tipo` es `comprension` o `aplicacion`. El molde usa 5 y 3. No cambies el `id` de una pregunta publicada.
+`tipo` es `comprension` o `aplicacion`. El molde usa 5 y 3. `seccion` es el apartado o subtítulo que la explica. No cambies el `id` de una pregunta publicada.
 
 ## practica.json
 Banco de la sección Práctica: `{ "estado": "borrador", "preguntas": [...] }`. Su `estado` es independiente del de la lección: en

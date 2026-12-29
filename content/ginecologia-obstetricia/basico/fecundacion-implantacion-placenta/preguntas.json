@@ -2,6 +2,7 @@
   {
     "id": "lugar",
     "tipo": "comprension",
+    "seccion": "fecundacion",
     "pregunta": "¿Dónde suele ocurrir la fecundación y por qué ahí?",
     "respuesta": "En la parte externa de la trompa, porque el ovocito no sobrevive el viaje completo hasta el útero.",
     "explicacion": "El ovocito vive cerca de un día después de la ovulación.",
@@ -12,6 +13,7 @@
   {
     "id": "bloqueo",
     "tipo": "comprension",
+    "seccion": "los-pasos",
     "pregunta": "¿Cómo evita el ovocito que entren dos espermatozoides?",
     "respuesta": "Cambia la carga de su membrana y luego endurece la zona pelúcida.",
     "explicacion": "Son el bloqueo rápido y la reacción cortical.",
@@ -22,6 +24,7 @@
   {
     "id": "hcg-funcion",
     "tipo": "comprension",
+    "seccion": "el-aviso-la-hcg",
     "pregunta": "¿Qué hace la hCG al comienzo del embarazo?",
     "respuesta": "Mantiene el cuerpo lúteo, que sigue produciendo progesterona.",
     "explicacion": "Sin ella caería la progesterona y llegaría la menstruación.",
@@ -32,6 +35,7 @@
   {
     "id": "barrera",
     "tipo": "comprension",
+    "seccion": "por-que-no-se-mezclan-las-sangres",
     "pregunta": "¿Por qué no se mezclan la sangre materna y la fetal?",
     "respuesta": "La fetal va dentro de los vasos de la vellosidad y la materna la baña por fuera.",
     "explicacion": "Entre las dos queda la membrana placentaria.",
@@ -43,6 +47,7 @@
   {
     "id": "capas",
     "tipo": "comprension",
+    "seccion": "desarrollo-embrionario",
     "pregunta": "Nombra las tres capas del embrión y un tejido que forme cada una.",
     "respuesta": "Ectodermo, sistema nervioso; mesodermo, corazón y músculo; endodermo, revestimiento del intestino.",
     "explicacion": "Aparecen en la gastrulación, en la semana 3 desde la fecundación.",
@@ -53,6 +58,7 @@
   {
     "id": "caso-sangrado",
     "tipo": "aplicacion",
+    "seccion": "alteraciones-de-la-placenta-y-las-membranas",
     "pregunta": "Una mujer con 32 semanas desde la última menstruación sangra sin dolor. ¿Qué no debes hacer todavía y por qué?",
     "respuesta": "Un tacto vaginal, porque una placenta previa puede sangrar de forma grave.",
     "explicacion": "Primero se localiza la placenta con ecografía.",
@@ -64,6 +70,7 @@
   {
     "id": "caso-ectopico",
     "tipo": "aplicacion",
+    "seccion": "cuando-se-implanta-fuera-del-utero",
     "pregunta": "Una mujer con prueba de embarazo positiva se desmaya y tiene dolor pélvico y en un hombro. ¿Qué sospechas?",
     "respuesta": "Un embarazo ectópico roto: es una urgencia.",
     "explicacion": "El dolor en el hombro y el desmayo sugieren que se rompió.",
@@ -74,6 +81,7 @@
   {
     "id": "caso-folato",
     "tipo": "aplicacion",
+    "seccion": "desarrollo-embrionario",
     "pregunta": "Una persona planea un embarazo y quiere empezar el folato cuando se confirme. ¿Qué le explicas?",
     "respuesta": "Que conviene antes: el tubo neural se cierra cuando muchas personas apenas sospechan el embarazo.",
     "explicacion": "Se cierra hacia la semana 4 desde la fecundación.",

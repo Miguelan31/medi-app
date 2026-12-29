@@ -17,20 +17,16 @@ export function Propuesta({ hoy }: { hoy: Estudio['hoy'] }) {
     );
     case 'repasar': return (
       <>
-        <h2>{hoy.leccion.titulo}</h2>
-        <p class="secundario">
-          {hoy.preguntas === 1 ? 'Hay una pregunta que no recordaste.' : `Hay ${hoy.preguntas} preguntas que no recordaste.`}
-        </p>
-        <Boton href={enlaces.pendientes(hoy.leccion.id)}>
-          {hoy.preguntas === 1 ? 'Repasar 1 pregunta' : `Repasar ${hoy.preguntas} preguntas`}
-        </Boton>
+        <h2>{hoy.repasos === 1 ? '1 repaso' : `${hoy.repasos} repasos`}</h2>
+        <p class="secundario">Unos {hoy.minutos === 1 ? '1 minuto' : `${hoy.minutos} minutos`}. Son preguntas que ya respondiste y hoy te toca recordar.</p>
+        <Boton href={enlaces.repaso}>Empezar a repasar</Boton>
       </>
     );
     case 'al-dia': return (
       <>
         <h2>Estás al día</h2>
-        <p class="secundario">Tienes completados todos los temas disponibles y ninguna pregunta pendiente.</p>
-        <Boton href={enlaces.repasar}>Repetir preguntas</Boton>
+        <p class="secundario">Completaste todos los temas disponibles y no hay repasos para hoy.</p>
+        <Boton href={enlaces.practica}>Practicar un tema</Boton>
       </>
     );
     case 'sin-lecciones': return (

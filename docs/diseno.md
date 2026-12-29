@@ -40,6 +40,11 @@ aquí solo se explican las reglas.
   primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
 - **Práctica:** acierto y error llevan icono, texto y color, solo en la respuesta; nunca la pantalla entera. La corrección aparece
   en el mismo sitio. La gráfica de una pregunta va quieta, sin su título ni nada que dé la respuesta.
+- **Hoy:** una sola propuesta. Primero los repasos que tocan, con su número y minutos; después, seguir o empezar un tema.
+- **Repasar:** solo lo de hoy, con los temas mezclados y un tope diario (10, 20, 30 o 50). Lo que no cabe pasa a los días siguientes, sin avisos de atraso.
+- **Notas:** Otra vez, Difícil, Bien y Fácil, todas iguales y con cuándo vuelve la pregunta. En celular, dos filas. Al terminar, las falladas salen
+  una vez más, solo para practicar.
+- **Progreso:** cada medida lleva una línea que dice qué cuenta. Sin porcentajes.
 - **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos).
 - **Forma:** 3 px en el lomo, 14 px en el borde libre, 12 px en controles, 16 px en paneles, 28 px en lo que flota.
 - **Toque:** lo que se pulsa se atenúa al 60 %; los botones se encogen un poco. El foco de teclado no cambia.
@@ -66,6 +71,7 @@ aquí solo se explican las reglas.
 | `lectura/` | Plantilla de lectura, índice, citas, fuentes, pregunta y resumen, sin lógica de datos |
 | `lectura/Ilustracion` | Figura fija de un tema: el dibujo se carga al acercarse y su espacio está reservado |
 | `lectura/graficas/` | Gráficas interactivas; se descargan solo al abrir una lección que las usa |
+| `pregunta/` | Pregunta de Práctica con su corrección, y la barra de avance; las usan Práctica y Repasar |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
 | `Desplegable` | Contenido que se abre bajo su título: módulos del Temario, índice y listas largas. Anima solo lo que cabe en pantalla |

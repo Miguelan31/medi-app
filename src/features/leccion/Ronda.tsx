@@ -1,7 +1,8 @@
 import { useState } from 'preact/hooks';
 import type { FichaPublicada } from '../../data/contenido.ts';
 import type { Leccion, Pregunta } from '../../data/leccion.ts';
-import { guardarRespuesta } from '../../data/progreso.ts';
+import { guardarValoracion, plazosDe } from '../../data/progreso.ts';
+import type { Nota } from '../../data/repaso.ts';
 import { TarjetaPregunta } from '../../ui/lectura/TarjetaPregunta.tsx';
 import { suavizar } from '../../ui/transicion.ts';
 import { Resultado } from './Resultado.tsx';
@@ -29,14 +30,14 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
     setPendientes([]);
   };
 
-  const valorar = async (recordada: boolean): Promise<void> => {
+  const valorar = async (nota: Nota): Promise<void> => {
     if (!pregunta || guardando) return;
     setGuardando(true);
     try {
-      await guardarRespuesta(ficha.id, pregunta.id, recordada);
+      await guardarValoracion(ficha.id, pregunta.id, nota);
       setFallo(false);
       suavizar(() => {
-        if (!recordada) setPendientes([...pendientes, pregunta]);
+        if (nota === 1) setPendientes([...pendientes, pregunta]);
         setRevelada(false);
         setPosicion(posicion + 1);
         setGuardando(false);
@@ -57,7 +58,7 @@ export function Ronda({ ficha, leccion, iniciales }: Props) {
   return (
     <TarjetaPregunta pregunta={pregunta} posicion={`Pregunta ${posicion + 1} de ${preguntas.length}`}
       fuentes={leccion.fuentes} revelada={revelada} alRevelar={() => suavizar(() => setRevelada(true))}
-      alValorar={(r) => void valorar(r)}
+      plazos={revelada ? plazosDe(ficha.id, pregunta.id) : undefined} alValorar={(n) => void valorar(n)}
       aviso={fallo && (
         <p role="alert" class="tarjeta-error">No pudimos guardar tu respuesta en este dispositivo. Vuelve a intentarlo.</p>
       )} />

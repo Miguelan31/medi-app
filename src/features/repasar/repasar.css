@@ -1,7 +1,9 @@
 .repasar { max-width: 42rem; }
-.repasar-vacio { padding: var(--e6) var(--e4); }
-@media (min-width: 45em) { .repasar-vacio { padding: var(--e8); } }
-.repasar-grupo { display: grid; gap: var(--e3); }
-.repasar-fallada { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e3); padding: var(--e4); }
-.repasar-fallada p { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.repasar-hoy, .repasar-vacio { padding: var(--e6) var(--e4); }
+.repasar-hoy .boton { margin-top: var(--e2); }
+.repasar-tope { display: grid; gap: var(--e3); }
+.repasar-tope h2 { font-size: var(--t-cuerpo); letter-spacing: 0; }
 .repasar-error { color: var(--error); font-weight: var(--peso-medio); }
+.repaso-falladas li { display: grid; padding-block: var(--e3); overflow-wrap: anywhere; }
+@media (max-width: 29.9em) { .repasar-hoy .boton, .repaso-fin .boton { width: 100%; } }
+@media (min-width: 45em) { .repasar-hoy, .repasar-vacio { padding: var(--e8); } }

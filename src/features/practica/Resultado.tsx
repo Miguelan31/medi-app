@@ -39,7 +39,7 @@ export function Resultado({ sesion, bancos, alRepetir, enfocar, aviso }: Props) 
       <div class="panel-solido sesion-tarjeta">
         <h2 ref={titulo} class="resultado-titulo" tabIndex={-1}>Acertaste {respuestas.length - falladas.length} de {respuestas.length}</h2>
         {falladas.length > 0
-          ? <p class="secundario">Las que fallaste quedan en Repasar hasta que las aciertes.</p>
+          ? <p class="secundario">Las que fallaste vuelven mañana en Repasar.</p>
           : <p class="secundario">Respondiste bien todas las preguntas.</p>}
         <div class="resultado-temas">
           <h3>Por tema</h3>

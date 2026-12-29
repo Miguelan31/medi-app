@@ -1,4 +1,5 @@
-import { MIGRACIONES, VERSION, type Ajuste, type Intento, type Lectura, type Recuerdo, type Sesion } from './esquema.ts';
+import { MIGRACIONES, VERSION, type Ajuste, type Intento, type Lectura, type Recuerdo, type Repaso, type Sesion } from './esquema.ts';
+import { convertir } from './repaso.ts';
 
 /** Única puerta a IndexedDB: ningún otro archivo debe usarla directamente. */
 const NOMBRE_BD = 'medi-app';
@@ -9,24 +10,30 @@ interface Almacenes {
   lecturas: Lectura;
   intentos: Intento;
   sesiones: Sesion;
+  repasos: Repaso;
 }
-const ALMACENES = ['recuerdos', 'ajustes', 'lecturas', 'intentos', 'sesiones'] as const;
+const ALMACENES = ['recuerdos', 'ajustes', 'lecturas', 'intentos', 'sesiones', 'repasos'] as const;
 export interface Datos {
   recuerdos: Recuerdo[];
   ajustes: Ajuste[];
   lecturas: Lectura[];
   intentos: Intento[];
   sesiones: Sesion[];
+  repasos: Repaso[];
 }
 
 let conexion: Promise<IDBDatabase> | undefined;
 
-function abrir(): Promise<IDBDatabase> {
-  conexion ??= new Promise<IDBDatabase>((resolver, rechazar) => {
-    const peticion = indexedDB.open(NOMBRE_BD, VERSION);
+/** Sin `version` abre la base que ya existe, tal como esté. */
+function conectar(version?: number): Promise<IDBDatabase> {
+  return new Promise<IDBDatabase>((resolver, rechazar) => {
+    const peticion = indexedDB.open(NOMBRE_BD, version);
     peticion.onupgradeneeded = ({ oldVersion }) => {
       const tx = peticion.transaction;
-      if (tx) for (const migrar of MIGRACIONES.slice(oldVersion)) migrar(peticion.result, tx);
+      if (!tx) return;
+      // Sin base anterior no hay nada que abrir: crearla vacía impediría migrarla después.
+      if (version === undefined) tx.abort();
+      else for (const migrar of MIGRACIONES.slice(oldVersion)) migrar(peticion.result, tx);
     };
     peticion.onsuccess = () => {
       const bd = peticion.result;
@@ -39,12 +46,26 @@ function abrir(): Promise<IDBDatabase> {
       resolver(bd);
     };
     peticion.onerror = () => rechazar(peticion.error);
-  }).catch((error: unknown) => {
-    conexion = undefined;
-    throw error;
   });
+}
+
+/** Si la migración falla, los datos quedan como estaban y se sigue con ellos. Se intenta otra vez al volver a abrir la app. */
+function abrir(): Promise<IDBDatabase> {
+  conexion ??= conectar(VERSION)
+    .catch((error: unknown) => {
+      if (error instanceof DOMException && error.name === 'VersionError') throw error;
+      return conectar();
+    })
+    .catch((error: unknown) => {
+      conexion = undefined;
+      throw error;
+    });
   return conexion;
 }
+
+/** Los almacenes que tiene la base. Solo falta alguno si la última migración falló. */
+const presentes = (bd: IDBDatabase, almacenes: readonly (keyof Almacenes)[] = ALMACENES): (keyof Almacenes)[] =>
+  almacenes.filter((a) => bd.objectStoreNames.contains(a));
 
 const resultado = <T>(peticion: IDBRequest<T>): Promise<T> =>
   new Promise((resolver, rechazar) => {
@@ -69,12 +90,26 @@ export async function guardar<A extends keyof Almacenes>(almacen: A, fila: Almac
   await terminar(tx);
 }
 
-/** Guarda una respuesta de Práctica y el punto en que queda la práctica: las dos cosas o ninguna. */
-export async function guardarPaso(intento: Intento, sesion: Sesion): Promise<void> {
-  const tx = (await abrir()).transaction(['intentos', 'sesiones'], 'readwrite');
-  tx.objectStore('intentos').put(intento);
-  tx.objectStore('sesiones').put(sesion);
+/**
+ * Guarda una respuesta, su próximo repaso y, si se responde en Práctica, el punto en que queda: todo o nada.
+ * El repaso se calcula dentro de la transacción con lo que haya en la base: otra pestaña pudo responderla antes.
+ */
+export async function guardarRespuesta(
+  respuesta: { recuerdo: Recuerdo } | { intento: Intento }, idRepaso: string, calcular: (previo: Repaso | undefined) => Repaso, sesion?: Sesion,
+): Promise<Repaso> {
+  const bd = await abrir();
+  const tx = bd.transaction(presentes(bd, ['recuerdos', 'intentos', 'sesiones', 'repasos']), 'readwrite');
+  if ('recuerdo' in respuesta) tx.objectStore('recuerdos').put(respuesta.recuerdo);
+  else tx.objectStore('intentos').put(respuesta.intento);
+  if (sesion) tx.objectStore('sesiones').put(sesion);
+  if (!presentes(bd).includes('repasos')) return terminar(tx).then(() => calcular(undefined));
+  const repasos: IDBObjectStore = tx.objectStore('repasos');
+  let nuevo: Repaso | undefined;
+  const previo: IDBRequest<Repaso | undefined> = repasos.get(idRepaso);
+  previo.onsuccess = () => void repasos.put((nuevo = calcular(previo.result)));
   await terminar(tx);
+  if (!nuevo) throw new Error('No se guardó el repaso');
+  return nuevo;
 }
 
 export async function borrar(almacen: keyof Almacenes, clave: string): Promise<void> {
@@ -84,21 +119,25 @@ export async function borrar(almacen: keyof Almacenes, clave: string): Promise<v
 }
 
 export async function leerTodo(): Promise<Datos> {
-  const tx = (await abrir()).transaction(ALMACENES);
-  const [recuerdos, ajustes, lecturas, intentos, sesiones] = await Promise.all([
+  const bd = await abrir();
+  const tx = bd.transaction(presentes(bd));
+  const conRepasos = presentes(bd).includes('repasos');
+  const [recuerdos, ajustes, lecturas, intentos, sesiones, repasos] = await Promise.all([
     resultado<Recuerdo[]>(tx.objectStore('recuerdos').getAll()),
     resultado<Ajuste[]>(tx.objectStore('ajustes').getAll()),
     resultado<Lectura[]>(tx.objectStore('lecturas').getAll()),
     resultado<Intento[]>(tx.objectStore('intentos').getAll()),
     resultado<Sesion[]>(tx.objectStore('sesiones').getAll()),
+    conRepasos ? resultado<Repaso[]>(tx.objectStore('repasos').getAll()) : undefined,
   ]);
-  return { recuerdos, ajustes, lecturas, intentos, sesiones };
+  return { recuerdos, ajustes, lecturas, intentos, sesiones, repasos: repasos ?? convertir(recuerdos, intentos) };
 }
 
 /** Reemplaza todo en una sola transacción: si algo falla, queda lo anterior. */
 export async function reemplazarTodo(datos: Datos): Promise<void> {
-  const tx = (await abrir()).transaction(ALMACENES, 'readwrite');
-  for (const almacen of ALMACENES) {
+  const bd = await abrir();
+  const tx = bd.transaction(presentes(bd), 'readwrite');
+  for (const almacen of presentes(bd)) {
     tx.objectStore(almacen).clear();
     for (const fila of datos[almacen]) tx.objectStore(almacen).put(fila);
   }

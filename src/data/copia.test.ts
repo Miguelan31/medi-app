@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { crearCopia, leerCopia, nombreArchivo } from './copia.ts';
+import { convertir, responder } from './repaso.ts';
 import { VERSION, type Intento, type Lectura, type Recuerdo, type Sesion } from './esquema.ts';
 
 const recuerdo: Recuerdo = {
-  id: 'p1', leccion: 'prueba', materia: 'ginecologia-obstetricia', recordada: true, fecha: '2026-01-01T00:00:00.000Z',
+  id: 'prueba/p1', leccion: 'prueba', materia: 'ginecologia-obstetricia', recordada: true, fecha: '2026-01-01T00:00:00.000Z',
 };
 const lectura: Lectura = { leccion: 'prueba', seccion: 's', dentro: 0.5, terminada: false, fecha: recuerdo.fecha };
 const intento: Intento = { id: 'prueba/q1', leccion: 'prueba', pregunta: 'q1', acertada: false, fecha: recuerdo.fecha };
@@ -12,8 +13,9 @@ const sesion: Sesion = {
   id: 'actual', posicion: 0, fecha: recuerdo.fecha,
   preguntas: [{ leccion: 'prueba', pregunta: 'q1', opciones: ['a', 'b'], elegida: 'b' }, { leccion: 'prueba', pregunta: 'q2', opciones: ['a', 'b'] }],
 };
+const repaso = responder(undefined, { tipo: 'memoria', leccion: 'prueba', pregunta: 'p1' }, 4, '2026-01-01');
 const copia = crearCopia({
-  intentos: [intento], sesiones: [sesion],
+  intentos: [intento], sesiones: [sesion], repasos: [repaso],
   recuerdos: [recuerdo], ajustes: [{ clave: 'a', valor: 'b' }], lecturas: [lectura] }, new Date('2026-01-02'));
 
 test('lo exportado se puede importar sin perder nada', () => {
@@ -28,6 +30,17 @@ test('los apartados vistos viajan en la copia; una sin ellos también sirve', ()
   assert.throws(() => leerCopia(con({ vistos: [1] })), /dañada/);
 });
 
+test('una copia de la versión 3 trae el repaso de lo ya respondido; una nueva exige el suyo', () => {
+  const { repasos: _, ...sinRepasos } = copia;
+  const { repasos } = leerCopia(JSON.stringify({ ...sinRepasos, version: 3 }));
+  assert.deepEqual(repasos, convertir([recuerdo], [intento]));
+  assert.deepEqual(repasos.map((r) => [r.id, r.nota]), [['memoria/prueba/p1', 3], ['practica/prueba/q1', 1]]);
+  assert.throws(() => leerCopia(JSON.stringify(sinRepasos)), /dañada/);
+  for (const mal of [{ vence: '2026-02-31' }, { nota: 5 }, { estabilidad: null }, { id: 'otro' }]) {
+    assert.throws(() => leerCopia(JSON.stringify({ ...copia, repasos: [{ ...repaso, ...mal }] })), /dañada/);
+  }
+});
+
 test('importa una copia de la versión 1 e ignora las materias retiradas', () => {
   // Archivo tal como lo exportaba la fase 1: no lo actualices al cambiar el formato.
   const antigua = `{
@@ -39,7 +52,7 @@ test('importa una copia de la versión 1 e ignora las materias retiradas', () =>
     "ajustes": [{ "clave": "materia-actual", "valor": "etica-medica" }]
   }`;
   assert.deepEqual(leerCopia(antigua), {
-    tipo: 'medi-app-progreso', version: VERSION, creada: '2026-12-28T12:00:00.000Z', recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [],
+    tipo: 'medi-app-progreso', version: VERSION, creada: '2026-12-28T12:00:00.000Z', recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [],
   });
 });
 

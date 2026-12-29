@@ -1,0 +1,42 @@
+.sesion { max-width: 42rem; grid-template-columns: minmax(0, 1fr); gap: var(--e4); }
+.sesion-avance { display: grid; gap: var(--e1); }
+.sesion-cabecera { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); font-size: var(--t-etiqueta); }
+.sesion-cabecera p { font-weight: var(--peso-fuerte); }
+.sesion-cabecera a { display: inline-flex; align-items: center; justify-content: flex-end; min-width: var(--tactil); min-height: var(--tactil); font-weight: var(--peso-medio); text-underline-offset: 4px; }
+.sesion-barra { display: block; height: 6px; border-radius: 3px; background: var(--pista); overflow: hidden; }
+.sesion-barra span { display: block; height: 100%; background: var(--marca); transform-origin: left; }
+.sesion-tarjeta { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e4); padding: var(--e5) var(--e4); overflow-wrap: anywhere; }
+.sesion-tarjeta > .secundario { font-size: var(--t-etiqueta); }
+.sesion-tarjeta h2 { line-height: 1.3; letter-spacing: -0.015em; text-wrap: pretty; }
+.sesion-tarjeta h2:focus { outline: none; }
+.sesion-tarjeta h3 { margin: 0 0 var(--e1); font-size: var(--t-cuerpo); font-weight: var(--peso-fuerte); line-height: 1.4; }
+.sesion .resultado-titulo { font-size: min(1.75rem, 11vw); }
+.opcion input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opcion:has(:focus-visible) { outline: 3px solid var(--texto); outline-offset: 3px; border-radius: var(--r-control); }
+.figura-pregunta-espera { min-height: 12rem; }
+
+.opciones { display: grid; gap: var(--e3); }
+.opcion, .respuesta { display: flex; align-items: center; gap: var(--e3); min-height: 60px; padding: var(--e3) var(--e4); border-radius: var(--r-control); line-height: 1.4; }
+.opcion, .respuesta p { hyphens: auto; }
+.opcion { position: relative; border: 1px solid var(--borde-control); cursor: pointer; }
+.opcion-marca { flex: none; width: 24px; height: 24px; border: 1.5px solid var(--borde-control); border-radius: 50%; background: var(--superficie); }
+/* El borde marcado crece hacia dentro: la opción no cambia de tamaño. */
+.opcion:has(:checked) { border-color: var(--accion); background: var(--suave); box-shadow: inset 0 0 0 1px var(--accion); font-weight: var(--peso-medio); }
+.opcion:has(:checked) .opcion-marca { border: 8px solid var(--accion); }
+.respuesta { border: 2px solid; align-items: flex-start; }
+.respuesta p { font-weight: var(--peso-medio); }
+.respuesta-rotulo { display: block; font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.respuesta-icono { flex: none; display: grid; place-items: center; width: 26px; height: 26px; margin-top: var(--e2); border-radius: 50%; color: var(--superficie); }
+.respuesta-icono .icono { width: 18px; height: 18px; stroke-width: 2.5; }
+.respuesta-bien { border-color: var(--exito); background: var(--exito-fondo); }
+.respuesta-bien .respuesta-rotulo { color: var(--exito); }
+.respuesta-bien .respuesta-icono { background: var(--exito); }
+.respuesta-mal { border-color: var(--error); background: var(--error-fondo); }
+.respuesta-mal .respuesta-rotulo { color: var(--error); }
+.respuesta-mal .respuesta-icono { background: var(--error); }
+
+.correccion-fuentes { padding-top: var(--e4); border-top: 1px solid var(--borde); font-size: var(--t-etiqueta); }
+.correccion-fuentes h3 { font-size: var(--t-etiqueta); }
+.correccion-fuentes a { display: inline-flex; align-items: center; min-height: var(--tactil); color: var(--texto-2); text-underline-offset: 4px; }
+.correccion-leccion { justify-self: start; display: inline-flex; align-items: center; min-height: var(--tactil); color: var(--marca); font-weight: var(--peso-fuerte); text-underline-offset: 4px; }
+@media (min-width: 45em) { .sesion-tarjeta { padding: var(--e6); } }

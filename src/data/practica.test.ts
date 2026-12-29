@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { Intento, Sesion } from './esquema.ts';
+import { convertir } from './repaso.ts';
 import { resumirEstudio } from './estudio.ts';
 import type { FichaLeccion } from './ficha.ts';
 import { ajustarCantidad, crearSesion, depurarSesion, leerEleccion, resumirPractica, type Banco } from './practica.ts';
@@ -59,21 +60,21 @@ test('al continuar se quitan las preguntas que ya no existen y se conserva el lu
   assert.deepEqual([vigente.posicion, vigente.preguntas.map((p) => p.pregunta)], [1, ['1', '2']]);
 });
 
-test('separa falladas y aciertos por tema, y solo ofrece continuar lo que no se terminó', () => {
+test('separa los aciertos por tema, y solo ofrece continuar lo que no se terminó', () => {
   const sesion: Sesion = { id: 'actual', posicion: 0, fecha: FECHA, preguntas: [{ leccion: 'x', pregunta: '1', opciones: ['a'] }] };
   const temas = [ficha('x'), ficha('y'), ficha('z', false)];
   const r = resumirPractica(temas, [intento('x', '1', true), intento('x', '2', false), intento('z', '1', false)], [sesion]);
-  assert.deepEqual(r.falladas.map((f) => [f.ficha.id, f.preguntas]), [['x', ['2']]]);
   assert.deepEqual(r.aciertos.map((n) => [n.nivel, n.temas.map((t) => t.cuenta)]), [['basico', [{ hechas: 1, total: 2 }]]]);
   assert.equal(r.aMedias, sesion);
   assert.equal(resumirPractica(temas, [], [{ ...sesion, posicion: 1 }]).aMedias, undefined);
 });
 
-test('practicar no completa lecciones ni cambia las preguntas recordadas', () => {
-  const vacio = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [] };
+test('practicar o repasar no completa lecciones ni cambia el dorado', () => {
+  const vacio = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [] };
   const antes = resumirEstudio([ficha('x')], vacio);
-  const despues = resumirEstudio([ficha('x')], { ...vacio, intentos: [intento('x', '1', true), intento('x', '2', false)] });
+  const intentos = [intento('x', '1', true), intento('x', '2', false)];
+  const despues = resumirEstudio([ficha('x')], { ...vacio, intentos, repasos: convertir([], intentos) });
   assert.deepEqual(despues.completadas('basico'), antes.completadas('basico'));
-  assert.deepEqual(despues.recuerdo, antes.recuerdo);
-  assert.equal(despues.porRepasar, 1);
+  assert.equal(despues.estadoLeccion(ficha('x')), undefined);
+  assert.deepEqual(despues.repasos.temas[0]?.recuerda, { hechas: 1, total: 2 });
 });

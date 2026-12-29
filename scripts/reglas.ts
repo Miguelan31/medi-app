@@ -1,3 +1,4 @@
+import { partesDe } from './cobertura.ts';
 import { necesitaRevision } from '../src/data/revision.ts';
 import { esNivel, MATERIA } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
@@ -72,9 +73,10 @@ function revisarTexto(leccion: Leccion, fuentes: Map<string, Fuente>): string[] 
   return p;
 }
 
-function revisarPreguntas({ campos, preguntas }: Leccion, fuentes: Map<string, Fuente>): string[] {
+function revisarPreguntas({ campos, preguntas, cuerpo }: Leccion, fuentes: Map<string, Fuente>): string[] {
   if (!Array.isArray(preguntas) || preguntas.length === 0) return ['preguntas.json falta, está vacío o tiene errores'];
   const declaradas = lista(campos.fuentes);
+  const partes = partesDe(cuerpo);
   const ids = new Set<unknown>();
   const p: string[] = [];
   preguntas.forEach((q: Record<string, unknown> | null, i) => {
@@ -83,6 +85,7 @@ function revisarPreguntas({ campos, preguntas }: Leccion, fuentes: Map<string, F
       if (typeof q?.[c] !== 'string' || !q[c]) p.push(`${n}: falta "${c}"`);
     }
     if (q?.tipo !== 'comprension' && q?.tipo !== 'aplicacion') p.push(`${n}: "tipo" debe ser comprension o aplicacion`);
+    if (!partes.has(String(q?.seccion))) p.push(`${n}: el apartado "${String(q?.seccion)}" no está en la lección`);
     if (q?.id && ids.has(q.id)) p.push(`${n}: el id "${String(q.id)}" está repetido`);
     ids.add(q?.id);
     const citas = q?.fuentes;

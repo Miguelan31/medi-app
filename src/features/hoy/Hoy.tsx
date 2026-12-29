@@ -2,7 +2,6 @@ import { parte, textoLecciones } from '../../data/avance.ts';
 import { NIVELES, nombreNivel } from '../../data/materias.ts';
 import { useEstudio, type Estudio } from '../../data/progreso.ts';
 import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
-import { Boton } from '../../ui/Boton.tsx';
 import { Dibujo } from '../../ui/Dibujo.tsx';
 import { enlaces } from '../../ui/enlaces.ts';
 import { useTinte } from '../../ui/flotante.ts';
@@ -10,14 +9,6 @@ import { Portada } from '../../ui/Portada.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
 import { Propuesta } from './Propuesta.tsx';
 import './hoy.css';
-
-const PorRepasar = ({ total }: { total: number }) => (
-  <section class="panel hoy-repaso">
-    <strong class="hoy-cifra">{total}</strong>
-    <p>{total === 1 ? 'Pregunta por repasar' : 'Preguntas por repasar'}</p>
-    <Boton variante="secundario" href={enlaces.repasar}>Repasar</Boton>
-  </section>
-);
 
 const fechaDeHoy = (): string => {
   const texto = new Date().toLocaleDateString('es-CO', { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', '');
@@ -52,7 +43,6 @@ function Contenido({ estudio }: { estudio: Estudio }) {
         <AvanceNivel completadas={completadas} nivel={nombreNivel(nivel)} />
         <Propuesta hoy={estudio.hoy} />
       </div>
-      {estudio.porRepasar > 0 && estudio.hoy.estado !== 'repasar' && <PorRepasar total={estudio.porRepasar} />}
     </>
   );
 }

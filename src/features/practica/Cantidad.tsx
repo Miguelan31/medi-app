@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks';
 import { CANTIDADES, type Eleccion } from '../../data/practica.ts';
+import '../../ui/fichas.css';
 import { Personalizar } from './Personalizar.tsx';
 
 interface Props {
@@ -16,7 +17,7 @@ export function Cantidad({ cantidad, personal, disponibles, temas, alElegir }: P
   return (
     <section class="cantidad" aria-labelledby="practica-cantidad">
       <h2 id="practica-cantidad">¿Cuántas preguntas?</h2>
-      <div class="cantidad-opciones" role="group" aria-labelledby="practica-cantidad">
+      <div class="fichas" role="group" aria-labelledby="practica-cantidad">
         {CANTIDADES.map((c) => (
           <button key={c} type="button" class="ficha" disabled={c > disponibles} aria-pressed={!personal && c === cantidad && c <= disponibles}
             aria-describedby={c > disponibles ? 'practica-disponibles' : undefined}

@@ -67,3 +67,7 @@ Al añadir Práctica, la prueba falló sin que fallara la app. Comprueba esto an
 A 360 px con texto al 200 %, "gonadotropinas" se salía de la tarjeta de preguntas. `break-word` no reduce el ancho mínimo dentro
 de una rejilla: hacen falta `minmax(0, 1fr)` y `anywhere`. Mide el borde de la tarjeta, no solo el de la pantalla.
 Pasó lo mismo en la lista de fuentes (`.fuentes`), con títulos largos en inglés.
+
+## La barra de acción cambia de alto (29 dic 2026)
+Al pasar de un botón a cuatro notas, el hueco del aviso de versión nueva saltaba a mitad de la transición. `ResizeObserver` avisa después de la
+captura: `useAlto` mide también en cada dibujo. En la transición, lo que sale y lo que entra se apoyan abajo.

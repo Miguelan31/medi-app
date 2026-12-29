@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 
 type Variable = '--alto-flotante' | '--alto-arriba';
 /** Barras medidas ahora mismo: al cambiar el menú por la barra de acción pueden coincidir un instante. */
@@ -9,6 +9,7 @@ const altos: Record<Variable, Map<HTMLElement, number>> = { '--alto-flotante': n
  * Con ella la página deja espacio de sobra, aunque el texto ampliado haga crecer la barra.
  */
 export function useAlto(ref: { current: HTMLElement | null }, variable: Variable): void {
+  const ahora = useRef<(() => void) | undefined>(undefined);
   useLayoutEffect(() => {
     const elemento = ref.current;
     if (!elemento) return;
@@ -20,14 +21,17 @@ export function useAlto(ref: { current: HTMLElement | null }, variable: Variable
     const observador = new ResizeObserver(medir);
     observador.observe(elemento);
     addEventListener('resize', medir);
-    medir();
+    ahora.current = medir;
     return () => {
+      ahora.current = undefined;
       observador.disconnect();
       removeEventListener('resize', medir);
       publicar(0);
       altos[variable].delete(elemento);
     };
   }, []);
+  // Si cambia su contenido, se mide antes de dibujar: el observador llega tarde y movería lo que se apoya en ella a mitad de una transición.
+  useLayoutEffect(() => ahora.current?.());
 }
 
 /** Movimiento mínimo para decidir si se sube o se baja. */

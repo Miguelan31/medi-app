@@ -17,7 +17,8 @@
     "comprobar": "npm run tipos && npm test && npm run validar && npm run build && npm run peso"
   },
   "dependencies": {
-    "preact": "^11.3.0"
+    "preact": "^11.3.0",
+    "ts-fsrs": "5.4.2"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

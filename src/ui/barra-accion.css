@@ -6,6 +6,8 @@
   }
   :root:not([data-transiciones]) .barra-accion { animation: asomar var(--normal) var(--curva); }
   .barra-accion .boton { flex: 1 1 8.5rem; padding-inline: var(--e3); border-radius: 20px; }
+  /* Las cuatro notas van siempre en dos filas, también con la letra grande. */
+  .barra-accion .boton:has(.nota) { flex: 1 1 calc(50% - var(--e2)); min-width: 0; padding: var(--e2) var(--e1); }
 }
 @media (min-width: 56.25em) {
   .barra-accion { background: none; border: 0; border-radius: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }

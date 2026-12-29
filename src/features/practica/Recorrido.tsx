@@ -1,10 +1,13 @@
 import { useState } from 'preact/hooks';
+import { buscarLeccion } from '../../data/contenido.ts';
 import type { Sesion } from '../../data/esquema.ts';
 import type { Banco, Clave } from '../../data/practica.ts';
 import { guardarIntento, guardarSesion } from '../../data/progreso.ts';
 import { empezarSesion } from '../../data/sesion.ts';
+import { AvancePreguntas } from '../../ui/pregunta/AvancePreguntas.tsx';
+import { PreguntaDePractica } from '../../ui/pregunta/PreguntaPractica.tsx';
+import { enlaces } from '../../ui/enlaces.ts';
 import { suavizar } from '../../ui/transicion.ts';
-import { Pregunta } from './Pregunta.tsx';
 import { Resultado } from './Resultado.tsx';
 
 /** Recorre las preguntas. Cada paso se guarda antes de mostrarse, para poder continuar donde se dejó. */
@@ -49,7 +52,11 @@ export function Recorrido({ inicial, bancos }: { inicial: Sesion; bancos: Banco[
     return nueva;
   });
   return (
-    <Pregunta key={`${sesion.fecha}-${sesion.posicion}`} pregunta={pregunta} banco={banco} orden={turno.opciones} elegida={turno.elegida}
-      numero={sesion.posicion + 1} total={sesion.preguntas.length} alComprobar={comprobar} alSeguir={seguir} enfocar={enfocar} aviso={aviso} />
+    <>
+      <AvancePreguntas texto="Pregunta" numero={sesion.posicion + 1} total={sesion.preguntas.length} salir={enlaces.practica} />
+      <PreguntaDePractica key={`${sesion.fecha}-${sesion.posicion}`} pregunta={pregunta} banco={banco} tema={buscarLeccion(turno.leccion)?.titulo ?? ''}
+        orden={turno.opciones} elegida={turno.elegida} seguir={sesion.posicion + 1 === sesion.preguntas.length ? 'Ver el resultado' : 'Siguiente pregunta'}
+        enlace={enlaces.parte(turno.leccion, pregunta.seccion)} alComprobar={comprobar} alSeguir={seguir} enfocar={enfocar} aviso={aviso} />
+    </>
   );
 }

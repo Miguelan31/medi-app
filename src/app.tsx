@@ -7,6 +7,7 @@ import { Practica } from './features/practica/Practica.tsx';
 import { Sesion } from './features/practica/Sesion.tsx';
 import { Progreso } from './features/progreso/Progreso.tsx';
 import { Repasar } from './features/repasar/Repasar.tsx';
+import { Repaso } from './features/repasar/Repaso.tsx';
 import { Temario } from './features/temario/Temario.tsx';
 import { clave } from './navegacion.ts';
 import type { Ruta } from './rutas.ts';
@@ -31,23 +32,27 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
   switch (ruta.seccion) {
     case 'hoy': return <Hoy />;
     case 'temario': return <Temario nivel={ruta.nivel} modulo={ruta.modulo} />;
-    case 'leccion': return <Leccion ficha={ruta.leccion} parte={ruta.parte} />;
-    case 'preguntas': return <Preguntas key="todas" ficha={ruta.leccion} />;
-    case 'pendientes': return <Preguntas key="pendientes" ficha={ruta.leccion} soloPendientes />;
+    case 'leccion': return <Leccion ficha={ruta.leccion} parte={ruta.parte} desde={ruta.desde} />;
+    case 'preguntas': return <Preguntas ficha={ruta.leccion} />;
     case 'practica': return <Practica />;
     case 'sesion': return <Sesion />;
     case 'repasar': return <Repasar />;
+    case 'repaso': return <Repaso />;
     case 'progreso': return <Progreso />;
     case 'buscar': return <Buscar />;
     case 'perdida': return <Perdida />;
   }
 }
 
-const EN_LECCION = ['leccion', 'preguntas', 'pendientes'];
+const EN_LECCION = ['leccion', 'preguntas'];
+/** Pantallas de una sola pregunta, sin las otras columnas. */
+const EN_PREGUNTAS = ['sesion', 'repaso'];
 
 /** Sección del menú que se marca en cada pantalla. */
 function seccionDe(ruta: Ruta): string {
-  if (ruta.seccion === 'sesion' || (ruta.seccion === 'leccion' && ruta.parte)) return 'practica';
+  if (ruta.seccion === 'sesion') return 'practica';
+  if (ruta.seccion === 'repaso') return 'repasar';
+  if (ruta.seccion === 'leccion' && ruta.parte) return { practica: 'practica', repaso: 'repasar', preguntas: 'temario' }[ruta.desde ?? 'practica'];
   return EN_LECCION.includes(ruta.seccion) ? 'temario' : ruta.seccion;
 }
 
@@ -55,7 +60,7 @@ export function App({ ruta }: { ruta: Ruta }) {
   const principal = useRef<HTMLElement>(null);
   const enLeccion = EN_LECCION.includes(ruta.seccion);
   return (
-    <div class={enLeccion || ruta.seccion === 'sesion' ? 'marco marco-leccion' : 'marco'}>
+    <div class={enLeccion || EN_PREGUNTAS.includes(ruta.seccion) ? 'marco marco-leccion' : 'marco'}>
       <div class="fondo" />
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
       <Navegacion actual={seccionDe(ruta)} leyendo={ruta.seccion === 'leccion'} />
