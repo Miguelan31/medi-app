@@ -1,14 +1,14 @@
 # Avance
 
-**Fase actual:** Práctica, Repasar, Progreso y Ajustes, en un pull request sin fusionar. El Temario nuevo (pull request 17) ya está fusionado.
-**Después:** variantes de las 105 preguntas de Práctica y el grupo 2 de contenido. No empezar sin encargo.
+**Fase actual:** variantes de Práctica, lote 1 (eje y ciclo menstrual), aprobado, en un pull request sin fusionar. Práctica, Repasar, Progreso y Ajustes (pull request 18) ya está fusionado.
+**Después:** los lotes 2 (anatomía pélvica y mama), 3 (embriología y fecundación) y 4 (historia clínica), y el grupo 2 de contenido. No empezar sin aviso.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
 - Cuestionario a medida desde Repasar o Progreso, con el número que se quiera. Al final dice qué cambió, y todo se actualiza.
 - Progreso con tres gráficas y Ajustes aparte. Los módulos del Temario ya no llevan rayitas.
 - Actividad por día (versión 5 de los datos). Lo de antes se recupera hasta donde se guardó; las copias antiguas siguen sirviendo.
-- La app ya turna variantes de cada pregunta. **Falta escribirlas:** 0 de 105 tienen 5 versiones.
+- La app ya turna variantes de cada pregunta. Escritas y aprobadas 30 de 105: lote 1, con 120 variantes, 60 de ellas casos clínicos.
 - Las preguntas de memoria no llevan variantes.
 - **Falta probar en un celular real.**
 
