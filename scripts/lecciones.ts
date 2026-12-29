@@ -13,6 +13,8 @@ export interface Leccion {
   preguntas: unknown;
   /** Contenido de graficas.json, `{}` si no existe o `undefined` si no se puede leer. */
   graficas: unknown;
+  /** Contenido de practica.json: `null` si no existe o `undefined` si no se puede leer. */
+  practica: unknown;
   /** Archivos SVG de la carpeta, por nombre. */
   graficos: Record<string, string>;
 }
@@ -79,6 +81,7 @@ export function leerLecciones(carpeta: string): Leccion[] {
       ...leerFrontmatter(readFileSync(join(e.parentPath, e.name), 'utf8')),
       preguntas: leerJson(join(e.parentPath, 'preguntas.json')),
       graficas: existsSync(join(e.parentPath, 'graficas.json')) ? leerJson(join(e.parentPath, 'graficas.json')) : {},
+      practica: existsSync(join(e.parentPath, 'practica.json')) ? leerJson(join(e.parentPath, 'practica.json')) : null,
       graficos: leerGraficos(e.parentPath),
     }))
     .sort((a, b) => a.ruta.join('/').localeCompare(b.ruta.join('/')));

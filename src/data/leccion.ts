@@ -5,7 +5,7 @@ export type Fragmento = string | { fuerte: string } | { citas: string[] };
 
 export type Bloque =
   | { tipo: 'parrafo'; texto: Fragmento[] }
-  | { tipo: 'subtitulo'; texto: string }
+  | { tipo: 'subtitulo'; id: string; texto: string }
   | { tipo: 'lista'; ordenada: boolean; puntos: Fragmento[][] }
   | { tipo: 'tabla'; cabecera: Fragmento[][]; filas: Fragmento[][][] }
   | { tipo: 'grafico'; svg: string; pie: string }

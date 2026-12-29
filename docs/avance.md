@@ -1,6 +1,13 @@
 # Avance
 
-**Fase actual:** 3. Pulido antes de Práctica, listo para revisar. El pull request B (Práctica) no ha empezado.
+**Fase actual:** 3, pull request B: sección Práctica, lista para revisar, con las 15 preguntas aprobadas.
+
+## Hecho en la fase 3, pull request B
+- Sección Práctica: nivel, temas y cantidad, corrección inmediata, resultado por tema y continuar o descartar.
+- Banco de 15 preguntas de "Ciclo menstrual" aprobado el 29 dic 2026 (`verificado`): sale en la app publicada
+  al fusionar. Los temas sin banco dicen "En preparación".
+- Las falladas pasan a Repasar y Progreso muestra "Aciertos en Práctica". El dorado no cambia.
+- Datos versión 3 y copias de las versiones 1 y 2 compatibles, con pruebas.
 
 ## Hecho en el pulido
 - El dibujo de la materia queda centrado en las portadas de Temario y Progreso.
@@ -19,7 +26,7 @@
 
 ## Pendiente de la fase 3
 - Probar las transiciones, el vidrio y el teclado en pantalla en un celular real, y las gráficas con un lector de pantalla.
-- Pull request B: sección Práctica ([fase 3](fase-3.md)).
+- Probar Práctica en un celular real.
 
 ## Hecho en la fase 2
 - Temario de Ginecología (68 lecciones previstas) y avance por nivel.
@@ -33,9 +40,8 @@
 - Validador de contenido con pruebas, uso sin internet, aviso de versión nueva y publicación automática.
 
 ## Fases siguientes (no empezar sin aprobación)
-1. [Fase 3](fase-3.md), pull request B: sección Práctica.
-2. Repetición espaciada con ts-fsrs en Repasar.
-3. Racha que perdona días.
-4. Contenido de los tres niveles.
+1. Repetición espaciada con ts-fsrs en Repasar.
+2. Racha que perdona días.
+3. Contenido de los tres niveles.
 
 Más adelante: modo oscuro.

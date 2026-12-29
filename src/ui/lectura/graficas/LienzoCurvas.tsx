@@ -7,7 +7,8 @@ interface Props {
   series: Serie[];
   visibles: string[];
   paso: number;
-  alElegir: (paso: number) => void;
+  /** Sin ella, el dibujo no responde al toque. */
+  alElegir?: (paso: number) => void;
 }
 
 /* Medidas del dibujo. A 360 px de pantalla, una unidad equivale a un píxel. */
@@ -32,7 +33,7 @@ export function LienzoCurvas({ caso, series, visibles, paso, alElegir }: Props) 
     const caja = e.currentTarget.getBoundingClientRect();
     const valor = ((e.clientX - caja.left) / caja.width) * caso.fin;
     const distancias = caso.momentos.map((m) => Math.abs(m.x - valor));
-    alElegir(distancias.indexOf(Math.min(...distancias)));
+    alElegir?.(distancias.indexOf(Math.min(...distancias)));
   };
 
   const curva = (s: Serie) => {
@@ -48,9 +49,9 @@ export function LienzoCurvas({ caso, series, visibles, paso, alElegir }: Props) 
   const capa = (s: Serie): string => (visibles.includes(s.id) ? 'g-capa' : 'g-capa g-oculta');
 
   return (
-    <svg class="lienzo" viewBox={`0 0 ${ANCHO} ${finBandas + GUIAS}`} aria-hidden="true"
-      onPointerDown={(e) => { e.currentTarget.setPointerCapture(e.pointerId); elegir(e); }}
-      onPointerMove={(e) => { if (e.buttons > 0) elegir(e); }}>
+    <svg class={alElegir ? 'lienzo' : 'lienzo lienzo-quieto'} viewBox={`0 0 ${ANCHO} ${finBandas + (alElegir ? GUIAS : 0)}`} aria-hidden="true"
+      onPointerDown={alElegir && ((e) => { e.currentTarget.setPointerCapture(e.pointerId); elegir(e); })}
+      onPointerMove={alElegir && ((e) => { if (e.buttons > 0) elegir(e); })}>
       {caso.esquema && <text class="g-nota" x={MARGEN} y={11}>Esquema: no está a escala</text>}
       {caso.marca && (
         <>
@@ -89,7 +90,7 @@ export function LienzoCurvas({ caso, series, visibles, paso, alElegir }: Props) 
           </g>
         );
       })}
-      {caso.momentos.map((m, i) => (
+      {alElegir && caso.momentos.map((m, i) => (
         <path key={m.nombre} class={i === paso ? 'g-guia g-guia-activa' : 'g-guia'}
           d={`M${ax(m.x)} ${finBandas}v4L${((i + 0.5) / caso.momentos.length) * ANCHO} ${finBandas + GUIAS}`} />
       ))}

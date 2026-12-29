@@ -1,0 +1,582 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "aromatasa",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué hormona activa la aromatasa, la enzima que convierte andrógenos en estrógenos dentro del folículo?",
+      "opciones": [
+        {
+          "id": "fsh",
+          "texto": "La FSH, de la hipófisis",
+          "correcta": true,
+          "porque": "La FSH hace crecer los folículos y activa en ellos la aromatasa. Así, los andrógenos se convierten en estrógenos."
+        },
+        {
+          "id": "lh",
+          "texto": "La LH, de la hipófisis",
+          "porque": "La LH estimula la producción de andrógenos en la teca, las células externas del folículo. La enzima que los convierte la activa la FSH."
+        },
+        {
+          "id": "progesterona",
+          "texto": "La progesterona, del ovario",
+          "porque": "La progesterona transforma el endometrio después de ovular. No activa esta enzima."
+        },
+        {
+          "id": "inhibina",
+          "texto": "La inhibina B, del ovario",
+          "porque": "La inhibina B frena la FSH, que es justo la hormona que activa la enzima."
+        }
+      ],
+      "fuentes": [
+        "endotext-ciclo",
+        "statpearls-ciclo"
+      ],
+      "seccion": "que-hace-cada-hormona"
+    },
+    {
+      "id": "atresia",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué dejan de crecer los folículos que no llegan a ser el dominante?",
+      "opciones": [
+        {
+          "id": "fsh",
+          "texto": "Porque baja la FSH, de la que dependen más",
+          "correcta": true,
+          "porque": "El folículo dominante produce estradiol que, junto con la inhibina, hace bajar la FSH. Los demás dependen más de ella y degeneran: es la atresia."
+        },
+        {
+          "id": "lh",
+          "texto": "Porque el ascenso de LH los rompe antes de tiempo",
+          "porque": "El ascenso de LH provoca la rotura del folículo dominante, no la de los demás."
+        },
+        {
+          "id": "hcg",
+          "texto": "Porque la hCG interrumpe su crecimiento",
+          "porque": "La hCG aparece si hay embarazo, y su papel es mantener activo el cuerpo lúteo."
+        },
+        {
+          "id": "luteo",
+          "texto": "Porque el cuerpo lúteo ocupa su lugar",
+          "porque": "El cuerpo lúteo se forma después de la ovulación. Los demás folículos dejan de crecer antes, en la fase folicular."
+        }
+      ],
+      "fuentes": [
+        "endotext-ciclo",
+        "statpearls-ovulacion"
+      ],
+      "seccion": "fase-folicular"
+    },
+    {
+      "id": "inhibinas",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué inhibina predomina en la fase lútea y qué hace sobre la FSH?",
+      "opciones": [
+        {
+          "id": "a-frena",
+          "texto": "La inhibina A, y frena la FSH",
+          "correcta": true,
+          "porque": "La inhibina A predomina en la fase lútea. Las dos inhibinas son proteínas del ovario que frenan la FSH."
+        },
+        {
+          "id": "a-estimula",
+          "texto": "La inhibina A, y estimula la FSH",
+          "porque": "Es la inhibina que predomina en la fase lútea, pero su efecto es el contrario: frena la FSH."
+        },
+        {
+          "id": "b-frena",
+          "texto": "La inhibina B, y frena la FSH",
+          "porque": "El efecto es ese, pero la inhibina B predomina en la fase folicular."
+        },
+        {
+          "id": "b-estimula",
+          "texto": "La inhibina B, y estimula la FSH",
+          "porque": "La inhibina B predomina en la fase folicular, y las inhibinas frenan la FSH."
+        }
+      ],
+      "fuentes": [
+        "endotext-ciclo"
+      ],
+      "seccion": "que-hace-cada-hormona"
+    },
+    {
+      "id": "hcg-cuerpo-luteo",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Si hay embarazo, ¿qué mantiene activo el cuerpo lúteo?",
+      "opciones": [
+        {
+          "id": "hcg",
+          "texto": "La gonadotropina coriónica humana (hCG)",
+          "correcta": true,
+          "porque": "La hCG, la hormona que miden las pruebas de embarazo, mantiene activo el cuerpo lúteo. Sin ella, involuciona."
+        },
+        {
+          "id": "fsh",
+          "texto": "La hormona foliculoestimulante (FSH)",
+          "porque": "La FSH hace crecer los folículos. No es la señal que mantiene el cuerpo lúteo en el embarazo."
+        },
+        {
+          "id": "estradiol",
+          "texto": "El estradiol del folículo dominante",
+          "porque": "El folículo dominante ya se rompió al ovular: lo que queda de él es el propio cuerpo lúteo."
+        },
+        {
+          "id": "inhibina",
+          "texto": "La inhibina B de los folículos que están creciendo",
+          "porque": "La inhibina B predomina en la fase folicular y su función es frenar la FSH."
+        }
+      ],
+      "fuentes": [
+        "statpearls-ciclo",
+        "msd-endocrino"
+      ],
+      "seccion": "fase-lutea"
+    },
+    {
+      "id": "efectos-progesterona",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué efecto tiene la progesterona sobre el moco del cuello uterino y sobre la temperatura en reposo?",
+      "opciones": [
+        {
+          "id": "espesa-sube",
+          "texto": "Espesa el moco y eleva un poco la temperatura",
+          "correcta": true,
+          "porque": "Después de ovular, la progesterona espesa el moco cervical y eleva un poco la temperatura corporal en reposo."
+        },
+        {
+          "id": "espesa-baja",
+          "texto": "Espesa el moco y reduce un poco la temperatura",
+          "porque": "El efecto sobre el moco es ese, pero la temperatura en reposo sube un poco, no baja."
+        },
+        {
+          "id": "elastico-sube",
+          "texto": "Vuelve elástico el moco y eleva un poco la temperatura",
+          "porque": "La temperatura sí sube un poco, pero el moco abundante y elástico es efecto del estradiol."
+        },
+        {
+          "id": "elastico-baja",
+          "texto": "Vuelve elástico el moco y reduce un poco la temperatura",
+          "porque": "El moco elástico es efecto del estradiol, y la progesterona eleva la temperatura en reposo."
+        }
+      ],
+      "fuentes": [
+        "statpearls-ciclo",
+        "msd-endocrino",
+        "endotext-ciclo"
+      ],
+      "seccion": "que-hace-cada-hormona"
+    },
+    {
+      "id": "caso-duracion",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una persona de 33 años tiene un ciclo cada 27 días, siempre con esa duración. Sangra 10 días cada vez y describe la cantidad como normal. Según FIGO, ¿qué parámetro está fuera de lo normal?",
+      "opciones": [
+        {
+          "id": "duracion",
+          "texto": "La duración del sangrado",
+          "correcta": true,
+          "porque": "Según FIGO, el sangrado normal dura hasta 8 días. Con 10 días es prolongado."
+        },
+        {
+          "id": "frecuencia",
+          "texto": "La frecuencia de los ciclos",
+          "porque": "Un ciclo cada 27 días está dentro del rango de FIGO, que va de 24 a 38 días."
+        },
+        {
+          "id": "regularidad",
+          "texto": "La regularidad entre los ciclos",
+          "porque": "Todos sus ciclos duran lo mismo: no hay diferencia entre el más corto y el más largo."
+        },
+        {
+          "id": "volumen",
+          "texto": "El volumen del sangrado",
+          "porque": "FIGO valora el volumen según lo que percibe la persona, y ella lo describe como normal."
+        }
+      ],
+      "fuentes": [
+        "jain-2023-figo",
+        "msd-parametros",
+        "statpearls-ciclo"
+      ],
+      "seccion": "parametros-normales-segun-figo"
+    },
+    {
+      "id": "caso-regularidad-edad",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una persona de 22 años tuvo ciclos de 26, 30 y 34 días en los últimos meses. Según FIGO, ¿cómo es su regularidad?",
+      "opciones": [
+        {
+          "id": "normal",
+          "texto": "Normal: a su edad se aceptan hasta 9 días de diferencia",
+          "correcta": true,
+          "porque": "La diferencia entre el ciclo más corto y el más largo es de 8 días (34 − 26). De 18 a 25 años se aceptan hasta 9."
+        },
+        {
+          "id": "siete",
+          "texto": "Irregular: a cualquier edad se aceptan hasta 7 días de diferencia",
+          "porque": "El límite de 7 días es para la edad de 26 a 41 años. De 18 a 25 años es de 9."
+        },
+        {
+          "id": "iguales",
+          "texto": "Irregular: los ciclos deberían durar todos lo mismo",
+          "porque": "FIGO no exige ciclos idénticos: acepta una diferencia, cuyo límite depende de la edad."
+        },
+        {
+          "id": "sangrado",
+          "texto": "No se puede valorar: faltan los días de sangrado",
+          "porque": "La regularidad compara la duración de los ciclos. Los días de sangrado son otro parámetro."
+        }
+      ],
+      "fuentes": [
+        "jain-2023-figo",
+        "statpearls-ciclo"
+      ],
+      "seccion": "parametros-normales-segun-figo"
+    },
+    {
+      "id": "caso-volumen",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una persona de 40 años cuenta que su sangrado es muy abundante y le impide hacer su vida normal. Nunca lo ha medido. Según FIGO, ¿cómo se describe el volumen?",
+      "opciones": [
+        {
+          "id": "percepcion",
+          "texto": "Como abundante, porque cuenta su percepción",
+          "correcta": true,
+          "porque": "FIGO describe el volumen según la percepción de la persona. No hace falta medirlo."
+        },
+        {
+          "id": "medir",
+          "texto": "No se puede describir sin medir los mililitros",
+          "porque": "FIGO no pide medirlo: se basa en lo que percibe la persona."
+        },
+        {
+          "id": "ochenta",
+          "texto": "Como normal, mientras no supere 80 mL por ciclo",
+          "porque": "El límite de 80 mL por ciclo se usa en investigación. FIGO se basa en la percepción de la persona."
+        },
+        {
+          "id": "dias",
+          "texto": "Como normal, si el sangrado dura hasta 8 días",
+          "porque": "Los 8 días son el límite de la duración. El volumen es otro parámetro y se valora aparte."
+        }
+      ],
+      "fuentes": [
+        "jain-2023-figo",
+        "msd-parametros",
+        "statpearls-ciclo",
+        "endotext-ciclo"
+      ],
+      "seccion": "parametros-normales-segun-figo"
+    },
+    {
+      "id": "caso-infrecuente",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una persona de 35 años tiene un ciclo cada 45 días. Entre el más corto y el más largo hay 2 días de diferencia. Según FIGO, ¿cómo son sus ciclos?",
+      "opciones": [
+        {
+          "id": "infrecuentes-regulares",
+          "texto": "Infrecuentes, pero regulares",
+          "correcta": true,
+          "porque": "Más de 38 días es infrecuente. Son regulares porque, de 26 a 41 años, se acepta una diferencia de hasta 7 días."
+        },
+        {
+          "id": "frecuentes-regulares",
+          "texto": "Frecuentes, pero regulares",
+          "porque": "Son regulares, pero frecuente significa lo contrario: un ciclo de menos de 24 días."
+        },
+        {
+          "id": "infrecuentes-irregulares",
+          "texto": "Infrecuentes e irregulares",
+          "porque": "Son infrecuentes, pero una diferencia de 2 días está dentro de los 7 que se aceptan a esa edad."
+        },
+        {
+          "id": "normales-regulares",
+          "texto": "De frecuencia normal y regulares",
+          "porque": "Son regulares, pero la frecuencia normal según FIGO llega hasta 38 días."
+        }
+      ],
+      "fuentes": [
+        "jain-2023-figo",
+        "statpearls-ciclo"
+      ],
+      "seccion": "parametros-normales-segun-figo"
+    },
+    {
+      "id": "caso-anovulatorio",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una adolescente tuvo su primera menstruación hace pocos meses. Desde entonces, sus sangrados llegan a intervalos irregulares. ¿Qué explicación es común en esa etapa?",
+      "opciones": [
+        {
+          "id": "anovulatorio",
+          "texto": "Ciclos sin ovulación, en los que falta progesterona",
+          "correcta": true,
+          "porque": "Sin ovulación no se forma cuerpo lúteo y falta progesterona. El endometrio puede desprenderse de forma irregular. Es común poco después de la primera menstruación."
+        },
+        {
+          "id": "exceso",
+          "texto": "Ciclos con ovulación y un exceso de progesterona",
+          "porque": "Lo común en esta etapa es que la ovulación falle. Entonces falta progesterona, no sobra."
+        },
+        {
+          "id": "luteo",
+          "texto": "Un cuerpo lúteo que se mantiene activo entre sangrados",
+          "porque": "Si no hay ovulación, no se forma cuerpo lúteo."
+        },
+        {
+          "id": "lh",
+          "texto": "Una descarga de LH que provoca cada sangrado",
+          "porque": "La descarga de LH desencadena la ovulación, no el sangrado."
+        }
+      ],
+      "fuentes": [
+        "statpearls-ciclo",
+        "endotext-ciclo"
+      ],
+      "seccion": "errores-frecuentes"
+    },
+    {
+      "id": "caso-progesterona-lutea",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una persona con ciclos de 28 días ovuló hace una semana y no está embarazada. ¿Cómo se espera que esté hoy su progesterona?",
+      "opciones": [
+        {
+          "id": "maximo",
+          "texto": "Cerca de su máximo: el cuerpo lúteo está activo",
+          "correcta": true,
+          "porque": "El cuerpo lúteo produce sobre todo progesterona, que llega a su máximo alrededor de una semana después de ovular."
+        },
+        {
+          "id": "minimo",
+          "texto": "En su mínimo: la ovulación ya la hizo bajar",
+          "porque": "Ocurre lo contrario: sube después de la ovulación, cuando se forma el cuerpo lúteo."
+        },
+        {
+          "id": "luteo",
+          "texto": "Todavía baja: el cuerpo lúteo aún no se ha formado",
+          "porque": "El cuerpo lúteo se forma con lo que queda del folículo al ovular. A la semana ya está activo."
+        },
+        {
+          "id": "igual",
+          "texto": "Igual que el primer día del ciclo: solo cambia el estradiol",
+          "porque": "La progesterona cambia mucho: es baja al empezar el ciclo y alta en la mitad de la fase lútea."
+        }
+      ],
+      "fuentes": [
+        "msd-endocrino",
+        "endotext-ciclo"
+      ],
+      "seccion": "fase-lutea"
+    },
+    {
+      "id": "grafica-curva-a",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "grafica",
+      "enunciado": "En este esquema, la curva A llega a su punto más alto en la mitad de la fase lútea. ¿Qué hormona es?",
+      "grafica": {
+        "id": "ciclo",
+        "caso": "28-dias",
+        "momento": "Mitad de la fase lútea",
+        "visibles": [
+          "progesterona",
+          "lh"
+        ],
+        "rotulos": {
+          "progesterona": "A",
+          "lh": "B"
+        },
+        "descripcion": "Esquema de un ciclo de 28 días con dos curvas. La curva A es baja en la fase folicular, sube después de la ovulación, llega a su punto más alto en la mitad de la fase lútea y cae al final. La curva B tiene un pico corto justo antes de la ovulación."
+      },
+      "opciones": [
+        {
+          "id": "progesterona",
+          "texto": "Progesterona, del cuerpo lúteo",
+          "correcta": true,
+          "porque": "El cuerpo lúteo produce sobre todo progesterona, que llega a su máximo alrededor de una semana después de ovular."
+        },
+        {
+          "id": "estradiol",
+          "texto": "Estradiol, del folículo dominante",
+          "porque": "El estradiol alcanza su nivel más alto antes de ovular. En la fase lútea vuelve a subir, pero menos."
+        },
+        {
+          "id": "lh",
+          "texto": "LH, de la hipófisis",
+          "porque": "La LH tiene su pico justo antes de la ovulación, como la curva B, y es baja en la fase lútea."
+        },
+        {
+          "id": "fsh",
+          "texto": "FSH, de la hipófisis",
+          "porque": "La FSH baja durante la fase lútea y solo vuelve a subir al final."
+        }
+      ],
+      "fuentes": [
+        "msd-endocrino",
+        "endotext-ciclo"
+      ],
+      "seccion": "fase-lutea"
+    },
+    {
+      "id": "grafica-fsh",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "grafica",
+      "enunciado": "La línea vertical marca el final de la fase lútea, cuando la FSH empieza a subir. ¿Qué permite ese ascenso?",
+      "grafica": {
+        "id": "ciclo",
+        "caso": "28-dias",
+        "momento": "Final de la fase lútea",
+        "visibles": [
+          "fsh"
+        ],
+        "descripcion": "Esquema de un ciclo de 28 días con la curva de la FSH. Baja durante la fase folicular, tiene un pico cerca de la ovulación, baja en la fase lútea y empieza a subir al final, donde está la línea vertical."
+      },
+      "opciones": [
+        {
+          "id": "foliculos",
+          "texto": "Que crezca un nuevo grupo de folículos",
+          "correcta": true,
+          "porque": "La FSH sube un poco al final de un ciclo y permite que crezca el grupo de folículos del siguiente."
+        },
+        {
+          "id": "rotura",
+          "texto": "Que se rompa el folículo dominante",
+          "porque": "La rotura del folículo dominante es la ovulación. La desencadena el ascenso brusco de LH, en la mitad del ciclo."
+        },
+        {
+          "id": "secretora",
+          "texto": "Que el endometrio entre en la fase secretora",
+          "porque": "La fase secretora empieza después de ovular y depende de la progesterona. En este punto está terminando."
+        },
+        {
+          "id": "luteo",
+          "texto": "Que el cuerpo lúteo siga activo otro ciclo",
+          "porque": "Sin embarazo, el cuerpo lúteo involuciona. Si lo hay, quien lo mantiene es la hCG."
+        }
+      ],
+      "fuentes": [
+        "endotext-ciclo",
+        "statpearls-ovulacion"
+      ],
+      "seccion": "fase-folicular"
+    },
+    {
+      "id": "grafica-ciclos-largos",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "grafica",
+      "enunciado": "La gráfica compara los promedios de ciclos de 36 a 50 días y de 28 días en el estudio de Bull. ¿Qué fase explica casi toda la diferencia?",
+      "grafica": {
+        "id": "ciclo",
+        "caso": "ciclo-largo",
+        "descripcion": "Dos barras a escala con promedios. Ciclos de 36 a 50 días: fase folicular, 26,8 días; fase lútea, 12,9. Ciclos de 28 días: fase folicular, 15,4 días; fase lútea, 12,6."
+      },
+      "opciones": [
+        {
+          "id": "folicular",
+          "texto": "La folicular, que es más larga",
+          "correcta": true,
+          "porque": "En los ciclos largos se alarga sobre todo el tramo folicular. El tramo lúteo mide casi lo mismo en los dos."
+        },
+        {
+          "id": "lutea",
+          "texto": "La lútea, que es mucho más larga",
+          "porque": "Los dos tramos lúteos miden casi lo mismo. El que cambia es el folicular."
+        },
+        {
+          "id": "ambas",
+          "texto": "Las dos, que se alargan por igual",
+          "porque": "No se alargan por igual: el tramo folicular crece mucho y el lúteo casi nada."
+        },
+        {
+          "id": "corta",
+          "texto": "La lútea, que se acorta a la mitad",
+          "porque": "La fase lútea no se acorta: mide casi lo mismo en los dos grupos."
+        }
+      ],
+      "fuentes": [
+        "bull-2019"
+      ],
+      "seccion": "errores-frecuentes"
+    },
+    {
+      "id": "grafica-dos-rangos",
+      "tema": "ciclo-menstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "grafica",
+      "enunciado": "La línea marca un ciclo de 23 días. ¿Dónde queda según cada rango de la gráfica?",
+      "grafica": {
+        "id": "rangos",
+        "valor": 23,
+        "descripcion": "Dos barras en una escala de 18 a 42 días. FIGO va de 24 a 38 días. Otros textos, de 21 a 35. Una línea marca 23 días."
+      },
+      "opciones": [
+        {
+          "id": "fuera-dentro",
+          "texto": "Fuera del de FIGO y dentro del de otros textos",
+          "correcta": true,
+          "porque": "FIGO empieza en 24 días, así que 23 queda fuera. El rango de otros textos empieza en 21, así que queda dentro."
+        },
+        {
+          "id": "dentro-fuera",
+          "texto": "Dentro del de FIGO y fuera del de otros textos",
+          "porque": "Es al revés: 23 es menos que 24, donde empieza el de FIGO, y más que 21, donde empieza el de otros textos."
+        },
+        {
+          "id": "dentro-dentro",
+          "texto": "Dentro del de FIGO y dentro del de otros textos",
+          "porque": "Sí está dentro del de otros textos, pero el de FIGO empieza en 24 días."
+        },
+        {
+          "id": "fuera-fuera",
+          "texto": "Fuera del de FIGO y fuera del de otros textos",
+          "porque": "Sí está fuera del de FIGO, pero el de otros textos empieza en 21 días."
+        }
+      ],
+      "fuentes": [
+        "jain-2023-figo",
+        "msd-parametros",
+        "endotext-ciclo",
+        "bull-2019"
+      ],
+      "seccion": "dos-rangos-que-vas-a-encontrar"
+    }
+  ]
+}

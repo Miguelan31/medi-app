@@ -1,5 +1,5 @@
 # Fase 3: gráficas interactivas y sección Práctica
-**Estado:** pull request A fusionado, y después un pulido (solo Ginecología, transiciones y gráficas más claras). El B (Práctica) no ha empezado.
+**Estado:** pull request A fusionado, y después un pulido (solo Ginecología, transiciones y gráficas más claras). El B (Práctica) está construido y espera revisión; su banco de preguntas sigue en `borrador`.
 
 ## A. Diseño
 [Diseño elegido en Figma](https://www.figma.com/design/yedezrSt6jmeYnp9Gao5bZ?node-id=5-2), página "Diseño final". Abre solo el

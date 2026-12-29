@@ -14,7 +14,7 @@ const respuesta = (leccion: string, pregunta: string, recordada: boolean) => ({
   id: `${leccion}/${pregunta}`, leccion, materia: 'ginecologia-obstetricia', recordada, fecha: '2026-01-01',
 });
 const hoy = (datos: Partial<Datos>, fichas = temario) =>
-  resumirEstudio(fichas, { recuerdos: [], ajustes: [], lecturas: [], ...datos }).hoy;
+  resumirEstudio(fichas, { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], ...datos }).hoy;
 
 test('Hoy: una lección empezada va antes que las preguntas no recordadas', () => {
   const r = hoy({ lecturas: [leida('a', true), leida('b', false)], recuerdos: [respuesta('a', '1', false)] });
@@ -37,7 +37,7 @@ test('Hoy: al terminar todo lo disponible, está al día', () => {
 });
 
 test('separa lecciones completadas y preguntas recordadas', () => {
-  const datos = { ajustes: [], lecturas: [leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
+  const datos = { ajustes: [], intentos: [], sesiones: [], lecturas: [leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
   const e = resumirEstudio(temario, datos);
   assert.deepEqual(e.completadas('basico'), { hechas: 1, total: 3 });
   assert.deepEqual(e.recuerdo, { hechas: 1, total: 4 });

@@ -1,13 +1,20 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { crearCopia, leerCopia, nombreArchivo } from './copia.ts';
-import { VERSION, type Lectura, type Recuerdo } from './esquema.ts';
+import { VERSION, type Intento, type Lectura, type Recuerdo, type Sesion } from './esquema.ts';
 
 const recuerdo: Recuerdo = {
   id: 'p1', leccion: 'prueba', materia: 'ginecologia-obstetricia', recordada: true, fecha: '2026-01-01T00:00:00.000Z',
 };
 const lectura: Lectura = { leccion: 'prueba', seccion: 's', dentro: 0.5, terminada: false, fecha: recuerdo.fecha };
-const copia = crearCopia({ recuerdos: [recuerdo], ajustes: [{ clave: 'a', valor: 'b' }], lecturas: [lectura] }, new Date('2026-01-02'));
+const intento: Intento = { id: 'prueba/q1', leccion: 'prueba', pregunta: 'q1', acertada: false, fecha: recuerdo.fecha };
+const sesion: Sesion = {
+  id: 'actual', posicion: 0, fecha: recuerdo.fecha,
+  preguntas: [{ leccion: 'prueba', pregunta: 'q1', opciones: ['a', 'b'], elegida: 'b' }, { leccion: 'prueba', pregunta: 'q2', opciones: ['a', 'b'] }],
+};
+const copia = crearCopia({
+  intentos: [intento], sesiones: [sesion],
+  recuerdos: [recuerdo], ajustes: [{ clave: 'a', valor: 'b' }], lecturas: [lectura] }, new Date('2026-01-02'));
 
 test('lo exportado se puede importar sin perder nada', () => {
   assert.deepEqual(leerCopia(JSON.stringify(copia)), copia);
@@ -25,7 +32,7 @@ test('importa una copia de la versión 1 e ignora las materias retiradas', () =>
     "ajustes": [{ "clave": "materia-actual", "valor": "etica-medica" }]
   }`;
   assert.deepEqual(leerCopia(antigua), {
-    tipo: 'medi-app-progreso', version: VERSION, creada: '2026-12-28T12:00:00.000Z', recuerdos: [], ajustes: [], lecturas: [],
+    tipo: 'medi-app-progreso', version: VERSION, creada: '2026-12-28T12:00:00.000Z', recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [],
   });
 });
 
@@ -36,10 +43,11 @@ test('de una copia de la versión 2 conserva todo lo de Ginecología', () => {
     { clave: 'nivel-ginecologia-obstetricia', valor: 'avanzado' }, { clave: 'efecto-vidrio', valor: 'no' },
   ];
   const leida = leerCopia(JSON.stringify({
-    ...copia, version: 2, recuerdos: [vieja, recuerdo], lecturas: [{ ...lectura, leccion: 'x' }, lectura],
+    ...copia, version: 2, intentos: undefined, sesiones: undefined, recuerdos: [vieja, recuerdo], lecturas: [{ ...lectura, leccion: 'x' }, lectura],
     ajustes: [...propios, { clave: 'nivel-historia-medicina', valor: 'basico' }],
   }));
   assert.deepEqual([leida.recuerdos, leida.lecturas, leida.ajustes], [[recuerdo], [lectura], propios]);
+  assert.deepEqual([leida.intentos, leida.sesiones, leida.version], [[], [], VERSION]);
 });
 
 test('rechaza archivos ajenos, dañados o de otra versión', () => {
@@ -50,5 +58,8 @@ test('rechaza archivos ajenos, dañados o de otra versión', () => {
   assert.throws(con({ version: 999 }), /más nueva/);
   assert.throws(con({ recuerdos: undefined }), /dañada/);
   assert.throws(con({ lecturas: undefined }), /dañada/);
+  assert.throws(con({ intentos: undefined }), /dañada/);
+  assert.throws(con({ intentos: [{ ...intento, acertada: 'sí' }] }), /dañada/);
+  assert.throws(con({ sesiones: [{ ...sesion, posicion: 9 }] }), /dañada/);
   assert.throws(con({ recuerdos: [{ ...recuerdo, materia: 'x' }] }), /dañada/);
 });

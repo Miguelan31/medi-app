@@ -14,6 +14,8 @@ import { usePuntoLectura } from './usePuntoLectura.ts';
 interface Props {
   ficha: FichaPublicada;
   leccion: Leccion;
+  /** Apartado o subtítulo en el que se abre, en lugar del punto guardado. */
+  parte: string | undefined;
   volver: { href: string; texto: string };
   encabezado: ComponentChildren;
 }
@@ -23,11 +25,11 @@ const FINALES = [
   { id: 'preguntas', titulo: 'Comprueba lo que recuerdas' },
 ];
 
-export function TextoLeccion({ ficha, leccion, volver, encabezado }: Props) {
+export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Props) {
   const texto = useRef<HTMLElement>(null);
   const leido = useRef<HTMLSpanElement>(null);
   const [cita, setCita] = useState<string[]>();
-  const { activo, ir } = usePuntoLectura(ficha.id, texto, leido);
+  const { activo, ir } = usePuntoLectura(ficha.id, texto, leido, parte);
   const { secciones, fuentes, preguntas } = leccion;
   return (
     <>

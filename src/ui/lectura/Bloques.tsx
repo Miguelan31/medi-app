@@ -16,7 +16,7 @@ export function Bloques({ bloques, fuentes, alCitar }: Props) {
     <>
       {bloques.map((b, i) => {
         switch (b.tipo) {
-          case 'subtitulo': return <h3 key={i}>{b.texto}</h3>;
+          case 'subtitulo': return <h3 key={i} data-parte={b.id} tabIndex={-1}>{b.texto}</h3>;
           case 'parrafo': return <p key={i}>{texto(b.texto)}</p>;
           case 'lista': {
             const Lista = b.ordenada ? 'ol' : 'ul';

@@ -30,7 +30,7 @@ export function contenido(carpeta = 'content', forzarBorradores = false): Plugin
         servidor.ws.send({ type: 'full-reload' });
       });
       servidor.middlewares.use((peticion, respuesta, seguir) => {
-        const ruta = /lecciones\/[^/?]+\.json/.exec(peticion.url ?? '')?.[0];
+        const ruta = /(?:lecciones|practica)\/[^/?]+\.json/.exec(peticion.url ?? '')?.[0];
         const texto = ruta && leer().archivos[ruta];
         if (!texto) return seguir();
         respuesta.setHeader('Content-Type', 'application/json');

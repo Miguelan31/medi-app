@@ -23,11 +23,13 @@
 .interruptor input:focus-visible { border-radius: 16px; }
 @media (max-width: 18em) { .progreso-fila { flex-wrap: wrap; } .progreso-fila .medidor { flex-basis: 100%; } }
 @media (min-width: 68.75em) {
-  .progreso { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; gap: var(--e6) var(--e8); }
-  .progreso-grupo { grid-row: 2 / 5; }
+  .progreso { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; gap: var(--e6) var(--e8); }
+  .progreso-grupo { grid-row: 2 / 6; }
 }
 .copia { padding: var(--e5); display: grid; align-content: start; align-items: start; gap: var(--e4); }
 .copia-estado:empty { display: none; }
 .copia-estado { font-weight: var(--peso-medio); }
 .copia-error { color: var(--error); }
 @media (max-width: 29.9em) { .copia .boton, .dialogo .boton { width: 100%; } }
+.progreso-aciertos { display: grid; gap: var(--e2); }
+.progreso-aciertos h3 { margin: 0; font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }

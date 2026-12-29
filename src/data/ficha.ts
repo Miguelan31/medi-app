@@ -17,7 +17,12 @@ export interface FichaLeccion {
   nivel: NivelId;
   orden: number;
   publicada?: Publicada;
+  /** Banco de Práctica. Solo si está aprobado, o en modo local. */
+  practica?: { preguntas: string[]; archivo: string; borrador: boolean };
 }
 export type FichaPublicada = FichaLeccion & { publicada: Publicada };
 
+export type FichaConPractica = FichaPublicada & { practica: NonNullable<FichaLeccion['practica']> };
+
 export const estaPublicada = (l: FichaLeccion): l is FichaPublicada => l.publicada !== undefined;
+export const tienePractica = (l: FichaLeccion): l is FichaConPractica => estaPublicada(l) && l.practica !== undefined;

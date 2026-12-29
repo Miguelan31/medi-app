@@ -29,6 +29,10 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Niveles | `src/data/materias.ts` (y su tono en tokens) |
 | Títulos, orden o lecciones previstas | `content/ginecologia-obstetricia/temario.md` |
 | Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/ginecologia-obstetricia/<nivel>/<leccion>/` |
+| Banco de preguntas de Práctica, o aprobarlo | `content/.../<leccion>/practica.json` y `docs/contenido.md` |
+| Pantallas de Práctica | `src/features/practica/` |
+| Cómo se arma una práctica, cantidad, falladas y aciertos | `src/data/practica.ts` y `src/data/sesion.ts` |
+| Gráfica dentro de una pregunta | `src/ui/lectura/graficas/FiguraPregunta.tsx` |
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
 | Punto de lectura, ronda de preguntas | `src/features/leccion/` |
 | Portada o dorado | `src/ui/Portada.tsx`, `src/ui/portada.css`, `src/ui/Dibujo.tsx` |
@@ -52,7 +56,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Datos guardados | `src/data/esquema.ts` (migración) y `src/data/copia.ts` (formato de copia) |
 | Exportar o importar | `src/features/progreso/` |
 | Aviso de versión nueva | `src/ui/AvisoActualizacion.tsx` |
-| Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-graficas.ts`, su prueba y `docs/contenido.md` |
+| Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-graficas.ts`, `scripts/reglas-practica.ts`, su prueba y `docs/contenido.md` |
 | Qué lecciones llegan a la app | `scripts/compilar.ts` |
 | Ruta base, instalación, sin internet | `vite.config.ts` |
 | Icono | `public/icono.svg` (y las versiones PNG) |

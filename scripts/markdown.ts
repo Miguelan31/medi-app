@@ -23,7 +23,7 @@ export const GRAFICA = /^!\[[^\]]*\]\(grafica:([^)]+)\)$/;
 function leerBloque(texto: string, graficos: Record<string, string>, graficas: Record<string, Grafica>): Bloque {
   const lineas = texto.split('\n');
   const [primera = '', , ...resto] = lineas;
-  if (primera.startsWith('### ')) return { tipo: 'subtitulo', texto: primera.slice(4).trim() };
+  if (primera.startsWith('### ')) return { tipo: 'subtitulo', id: crearId(primera.slice(4)), texto: primera.slice(4).trim() };
   const interactiva = graficas[GRAFICA.exec(texto)?.[1] ?? ''];
   if (interactiva) return { tipo: 'interactiva', grafica: interactiva };
   const grafico = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(texto);
