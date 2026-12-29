@@ -24,6 +24,9 @@ aquí solo se explican las reglas.
 - **Tramo nuevo:** se dibuja una vez, al completar la lección, en 800 ms. Sin animación si se pide reducir movimiento.
 - **Dibujos:** lienzo de 100 × 100 y trazo redondeado; en pequeño, menos trazos y más gruesos.
 - **Lectura:** 17 px en celular y 18 px en computador, unos 65 caracteres por línea, sobre fondo sólido.
+- **Final de la lección:** "Fuentes · 20" plegada, "Comprueba lo que recuerdas" con el botón principal y una fila discreta con la
+  siguiente lección (o volver al temario). Pasar a la siguiente no completa nada. El porcentaje llega al 100 % donde acaba el texto.
+- **Listas de fuentes:** con más de 3, plegadas y con su número. Se abren solas si un enlace lleva a ellas o al imprimir.
 - **Gráficas:** una sola tarjeta: título, dibujo, frase, "En la práctica" y "Más detalles" cerrado. A 360 px, las tres
   primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
 - **Práctica:** acierto y error llevan icono, texto y color, solo en la respuesta; nunca la pantalla entera. La corrección aparece
@@ -55,7 +58,8 @@ aquí solo se explican las reglas.
 | `lectura/graficas/` | Gráficas interactivas; se descargan solo al abrir una lección que las usa |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
-| `Desplegable` | Contenido que se abre bajo su título: módulos del Temario, índice y listas largas |
+| `Desplegable` | Contenido que se abre bajo su título: módulos del Temario, índice y listas largas. Anima solo lo que cabe en pantalla |
+| `lectura/FuentesPlegables` | Fila "Fuentes · 20" con encabezado real; se usa en la lección y en la corrección de Práctica |
 
 ## Tamaños
 Cortes en `em`, para que respondan también al texto ampliado: 45 em (720 px) y 56,25 em (900 px) son los principales.

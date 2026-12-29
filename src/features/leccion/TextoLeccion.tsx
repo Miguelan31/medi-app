@@ -7,8 +7,10 @@ import { Dialogo } from '../../ui/Dialogo.tsx';
 import { enlaces } from '../../ui/enlaces.ts';
 import { Bloques } from '../../ui/lectura/Bloques.tsx';
 import { Indice } from '../../ui/lectura/Indice.tsx';
+import { FuentesPlegables } from '../../ui/lectura/FuentesPlegables.tsx';
 import { ListaFuentes } from '../../ui/lectura/ListaFuentes.tsx';
 import { Apartado, PlantillaLectura } from '../../ui/lectura/PlantillaLectura.tsx';
+import { SiguienteLeccion } from './SiguienteLeccion.tsx';
 import { usePuntoLectura } from './usePuntoLectura.ts';
 
 interface Props {
@@ -19,6 +21,9 @@ interface Props {
   volver: { href: string; texto: string };
   encabezado: ComponentChildren;
 }
+
+/** Lecciones con las fuentes abiertas: se conservan así al volver, mientras la app siga abierta. */
+const abiertas = new Set<string>();
 
 const FINALES = [
   { id: 'fuentes', titulo: 'Fuentes' },
@@ -41,11 +46,17 @@ export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Prop
             <Bloques bloques={s.bloques} fuentes={fuentes} alCitar={setCita} />
           </Apartado>
         ))}
-        <Apartado id="fuentes" titulo="Fuentes"><ListaFuentes fuentes={fuentes} /></Apartado>
+        <section class="apartado" data-seccion="fuentes">
+          <FuentesPlegables cantidad={fuentes.length} titulo="h2" abierto={abiertas.has(ficha.id)}
+            alCambiar={(abierto) => void (abierto ? abiertas.add(ficha.id) : abiertas.delete(ficha.id))}>
+            <ListaFuentes fuentes={fuentes} />
+          </FuentesPlegables>
+        </section>
         <Apartado id="preguntas" titulo="Comprueba lo que recuerdas">
           <p>Son {preguntas.length} preguntas para responder de memoria. Al responderlas todas completas la lección y su tramo del dibujo se vuelve dorado.</p>
           <div><Boton href={enlaces.preguntas(ficha.id)}>Responder las preguntas</Boton></div>
         </Apartado>
+        <SiguienteLeccion ficha={ficha} />
       </PlantillaLectura>
       {cita && (
         <Dialogo titulo={cita.length > 1 ? 'Fuentes de este dato' : 'Fuente de este dato'} variante="hoja"

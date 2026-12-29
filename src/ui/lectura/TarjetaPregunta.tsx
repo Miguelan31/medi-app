@@ -4,6 +4,7 @@ import type { Fuente, Pregunta } from '../../data/leccion.ts';
 import { Boton } from '../Boton.tsx';
 import { Desplegable } from '../Desplegable.tsx';
 import { BarraAccion } from '../BarraAccion.tsx';
+import { MAXIMO_A_LA_VISTA } from './FuentesPlegables.tsx';
 import { ListaFuentes } from './ListaFuentes.tsx';
 import './preguntas.css';
 
@@ -39,7 +40,7 @@ export function TarjetaPregunta({ pregunta, posicion, fuentes, revelada, alRevel
           <h3 ref={respuesta} tabIndex={-1}>Respuesta</h3>
           <p class="tarjeta-clave">{pregunta.respuesta}</p>
           <p>{pregunta.explicacion}</p>
-          <Desplegable clase="tarjeta-fuentes" titulo="Fuentes">
+          <Desplegable clase="tarjeta-fuentes" titulo={pregunta.fuentes.length > MAXIMO_A_LA_VISTA ? `Fuentes · ${pregunta.fuentes.length}` : 'Fuentes'}>
             <ListaFuentes fuentes={fuentes} ids={pregunta.fuentes} />
           </Desplegable>
         </div>

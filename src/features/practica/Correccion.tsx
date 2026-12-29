@@ -3,6 +3,7 @@ import type { Fuente } from '../../data/leccion.ts';
 import type { Opcion, PreguntaPractica } from '../../data/practica.ts';
 import { enlaces } from '../../ui/enlaces.ts';
 import { Icono } from '../../ui/Icono.tsx';
+import { FuentesPlegables, MAXIMO_A_LA_VISTA } from '../../ui/lectura/FuentesPlegables.tsx';
 
 const Respuesta = ({ opcion, rotulo }: { opcion: Opcion; rotulo: string }) => (
   <div class={opcion.correcta ? 'respuesta respuesta-bien' : 'respuesta respuesta-mal'}>
@@ -35,6 +36,18 @@ export function Correccion({ pregunta, fuentes, elegida, enfocar }: Props) {
   }, []);
   const correcta = pregunta.opciones.find((o) => o.correcta);
   const mia = pregunta.opciones.find((o) => o.id === elegida);
+  const suyas = fuentes.filter((f) => pregunta.fuentes.includes(f.id));
+  const lista = (
+    <ul>
+      {suyas.map((f) => (
+        <li key={f.id}>
+          <a href={f.enlace} target="_blank" rel="noopener noreferrer">
+            {f.organizacion}, {f.anio}<span class="solo-lector"> (se abre en otra pestaña)</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
   return (
     <section class="panel-solido sesion-tarjeta correccion" aria-labelledby="veredicto">
       <h2 ref={titulo} id="veredicto" tabIndex={-1}>{mia?.correcta ? 'Correcto' : 'No era esa'}</h2>
@@ -49,16 +62,9 @@ export function Correccion({ pregunta, fuentes, elegida, enfocar }: Props) {
         </div>
       )}
       <div class="correccion-fuentes">
-        <h3>{pregunta.fuentes.length === 1 ? 'Fuente' : 'Fuentes'}</h3>
-        <ul>
-          {fuentes.filter((f) => pregunta.fuentes.includes(f.id)).map((f) => (
-            <li key={f.id}>
-              <a href={f.enlace} target="_blank" rel="noopener noreferrer">
-                {f.organizacion}, {f.anio}<span class="solo-lector"> (se abre en otra pestaña)</span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        {suyas.length > MAXIMO_A_LA_VISTA
+          ? <FuentesPlegables cantidad={suyas.length} titulo="h3">{lista}</FuentesPlegables>
+          : <><h3>{suyas.length === 1 ? 'Fuente' : 'Fuentes'}</h3>{lista}</>}
       </div>
       <a class="correccion-leccion" href={enlaces.parte(pregunta.tema, pregunta.seccion)}>Ver esta parte en la lección</a>
     </section>

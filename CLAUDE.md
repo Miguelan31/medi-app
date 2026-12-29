@@ -41,7 +41,8 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Cómo se arma una práctica, cantidad, falladas y aciertos | `src/data/practica.ts` y `src/data/sesion.ts` |
 | Gráfica dentro de una pregunta | `src/ui/lectura/graficas/FiguraPregunta.tsx` |
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
-| Punto de lectura, ronda de preguntas | `src/features/leccion/` |
+| Punto de lectura, ronda de preguntas, paso a la siguiente lección | `src/features/leccion/` |
+| Fila plegable de fuentes | `src/ui/lectura/FuentesPlegables.tsx` |
 | Portada o dorado | `src/ui/Portada.tsx`, `src/ui/portada.css`, `src/ui/Dibujo.tsx` |
 | Trazos del dibujo, su encuadre o su versión pequeña | `src/ui/dibujos.ts` (se mide con `scripts/centrado.js`) |
 | Cómo funciona una gráfica interactiva | `src/ui/lectura/graficas/` y `src/data/grafica.ts` |

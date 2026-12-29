@@ -1,7 +1,14 @@
 # Avance
 
-**Fase actual:** nueva marca y modo oscuro, en un pull request sin fusionar. El grupo 1 de la fase 4 (pull request 10) ya está fusionado.
+**Fase actual:** fuentes desplegables y paso a la siguiente lección, en un pull request sin fusionar. La marca y el modo oscuro (pull request 11) ya están fusionados.
 **Después:** el motor de estudio. No empezar sin encargo.
+
+## Hecho en fuentes desplegables y siguiente lección
+- "Fuentes" plegada al final de las siete lecciones, con su número. Recuerda si estaba abierta mientras la app siga abierta.
+- Fila "Siguiente lección" bajo las preguntas; en la última publicada, "Volver al temario". No marca nada como completado.
+- El porcentaje de lectura ya no cuenta las fuentes.
+- En Práctica, la corrección pliega las fuentes si pasan de 3 (hoy, dos preguntas de "Ciclo menstrual").
+- A 360 px, cada lección mide entre 1.476 y 4.340 px menos.
 
 ## Hecho en la nueva marca y el modo oscuro
 - Paleta Ciruela y Leche en claro y oscuro, `--marca` separada de `--materia`, y versiones sin vidrio, con menos transparencia y con

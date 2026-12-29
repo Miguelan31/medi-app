@@ -2,6 +2,13 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## Lista larga que se abría casi de golpe (29 dic 2026)
+- **Qué se vio:** al plegar las fuentes de una lección, abrirlas movía hasta 950 px en un solo cuadro.
+- **Causa:** `Desplegable` animaba el alto entero (unos 3000 px) en 240 ms, aunque en pantalla caben unos 400.
+- **Arreglo:** solo se anima lo que cabe en la pantalla; el resto aparece por debajo del borde, donde no se ve.
+- **Por qué no se detectó:** los desplegables anteriores eran cortos.
+- **Qué lo evita:** `scripts/cuadros/recorrer.js` abre y cierra las fuentes de una lección y mide el alto visible.
+
 ## Dibujo bajo en las portadas sin rótulo (diciembre de 2026)
 - **Qué se vio:** en Temario y Progreso, el dibujo quedaba más cerca del borde inferior (a 360 px, 71 px arriba y 54 abajo).
 - **Causa:** los trazos no están en el centro de su lienzo de 100 × 100. Al centrar el lienzo, el dibujo quedaba bajo.
@@ -50,3 +57,4 @@ Al añadir Práctica, la prueba falló sin que fallara la app. Comprueba esto an
 ## Palabra larga fuera de la tarjeta (29 dic 2026)
 A 360 px con texto al 200 %, "gonadotropinas" se salía de la tarjeta de preguntas. `break-word` no reduce el ancho mínimo dentro
 de una rejilla: hacen falta `minmax(0, 1fr)` y `anywhere`. Mide el borde de la tarjeta, no solo el de la pantalla.
+Pasó lo mismo en la lista de fuentes (`.fuentes`), con títulos largos en inglés.

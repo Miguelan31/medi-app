@@ -44,11 +44,24 @@
 .tabla thead th { font-size: var(--t-etiqueta); color: var(--texto-2); }
 .tabla-etiqueta { display: none; }
 
-.fuentes { display: grid; gap: var(--e4); font-size: var(--t-etiqueta); line-height: 1.5; }
+.fuentes { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e4); font-size: var(--t-etiqueta); line-height: 1.5; }
 .fuentes li { display: flex; gap: var(--e3); }
-.fuentes li > div { min-width: 0; overflow-wrap: break-word; }
+.fuentes li > div { min-width: 0; overflow-wrap: anywhere; }
 .fuentes a { display: inline-block; min-height: var(--tactil); padding-block: 10px; font-size: var(--t-cuerpo); font-weight: var(--peso-medio); text-underline-offset: 4px; }
 .fuente-numero { min-width: 1.25em; padding-top: 0.75em; font-weight: var(--peso-fuerte); }
+
+/* Filas del final de la lección: fuentes plegadas y paso a la siguiente. */
+.fuentes-plegable summary, .lectura-sigue { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); min-height: var(--e12); }
+.fuentes-plegable summary { cursor: pointer; list-style: none; }
+.fuentes-plegable summary::-webkit-details-marker { display: none; }
+.apartado .fuentes-plegable { border-block: 1px solid var(--borde); }
+.apartado .fuentes-plegable h2 { font-size: var(--t-cuerpo); }
+.fuentes-plegable-contenido { padding-block: var(--e2) var(--e4); }
+.lectura-sigue { padding-block: var(--e3); border-block: 1px solid var(--borde); text-decoration: none; }
+.lectura-sigue > span { display: grid; min-width: 0; font-size: var(--t-etiqueta); line-height: 1.5; }
+.lectura-sigue.lectura-sigue::after { transform: rotate(-45deg); margin-top: 0; }
+.lectura-sigue-titulo { font-size: var(--t-cuerpo); font-weight: var(--peso-fuerte); line-height: 1.3; }
+@media (hover: hover) { .lectura-sigue:hover .lectura-sigue-titulo { text-decoration: underline; text-underline-offset: 4px; } }
 
 .indice-lateral { display: none; }
 .lectura-barra { order: -2; }
@@ -56,8 +69,8 @@
 .indice-plegable { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-control); }
 .indice-plegable summary { display: flex; align-items: center; justify-content: space-between; min-height: var(--e12); padding: 0 var(--e4); font-weight: var(--peso-medio); cursor: pointer; list-style: none; }
 .indice-plegable summary::-webkit-details-marker { display: none; }
-.indice-plegable summary::after { content: ''; flex: none; width: 8px; height: 8px; margin: -4px 4px 0 0; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform var(--desplegar) var(--curva); }
-.indice-plegable[open]:not([data-cerrando]) summary::after { transform: translateY(4px) rotate(225deg); }
+.indice-plegable summary::after, .fuentes-plegable summary::after, .lectura-sigue::after { content: ''; flex: none; width: 8px; height: 8px; margin: -4px 4px 0 0; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform var(--desplegar) var(--curva); }
+.indice-plegable[open]:not([data-cerrando]) summary::after, .fuentes-plegable[open]:not([data-cerrando]) summary::after { transform: translateY(4px) rotate(225deg); }
 .indice-lista { margin: 0; padding: 0; list-style: none; }
 .indice-lista button {
   width: 100%; min-height: var(--tactil); padding: var(--e2) var(--e4); border: 0; background: none; text-align: left;

@@ -13,6 +13,14 @@ interface Props {
   children: ComponentChildren;
 }
 
+/** Lo abre de una vez, sin animar: para llevar a alguien a su contenido o para imprimir. */
+export function abrirYa(detalles: HTMLDetailsElement): void {
+  detalles.open = true;
+  // Sin estas marcas, una animación a medias termina aquí y ya no lo cierra.
+  for (const marca of ['data-cerrando', 'data-moviendo']) detalles.removeAttribute(marca);
+  detalles.querySelector<HTMLElement>('.desplegable-caja')?.style.removeProperty('height');
+}
+
 /** `details` nativo que abre y cierra animando su alto, para que lo de abajo no salte. */
 export function Desplegable({ titulo, clase, id, abierto = false, alCambiar, children }: Props) {
   const caja = useRef<HTMLDivElement>(null);
@@ -26,14 +34,17 @@ export function Desplegable({ titulo, clase, id, abierto = false, alCambiar, chi
     const mio = ++turno.current;
     const cierra = detalles.open && !detalles.hasAttribute('data-cerrando');
     // Parte de donde esté, también si se pulsa a mitad de la animación.
-    contenido.style.height = `${detalles.open ? contenido.getBoundingClientRect().height : 0}px`;
+    const alto = detalles.open ? contenido.getBoundingClientRect().height : 0;
     detalles.open = true;
+    // Solo se anima lo que cabe en la pantalla: una lista de 3000 px pasaría entera en uno o dos cuadros.
+    const visible = Math.max(0, innerHeight - contenido.getBoundingClientRect().top);
+    contenido.style.height = `${Math.min(alto, visible)}px`;
     detalles.toggleAttribute('data-cerrando', cierra);
     detalles.toggleAttribute('data-moviendo', true);
     contenido.getBoundingClientRect();
-    contenido.style.height = `${cierra ? 0 : contenido.scrollHeight}px`;
+    contenido.style.height = `${cierra ? 0 : Math.min(contenido.scrollHeight, visible)}px`;
     void Promise.allSettled(contenido.getAnimations().map((a) => a.finished)).then(() => {
-      if (mio !== turno.current) return;
+      if (mio !== turno.current || !detalles.hasAttribute('data-moviendo')) return;
       if (cierra) detalles.open = false;
       contenido.style.height = '';
       for (const marca of ['data-cerrando', 'data-moviendo']) detalles.removeAttribute(marca);

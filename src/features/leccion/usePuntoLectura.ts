@@ -1,7 +1,17 @@
 import { useLayoutEffect, useRef, useState } from 'preact/hooks';
+import { abrirYa } from '../../ui/Desplegable.tsx';
 import { guardarLectura, lecturaEnMemoria, prepararProgreso } from '../../data/progreso.ts';
 
 const ESPERA_GUARDAR = 400;
+
+/** Lleva a un título. Si es el de una lista plegada, la abre antes para que quepa desde arriba. */
+function llevar(titulo: Element): HTMLElement {
+  const fila = titulo.closest('summary');
+  if (fila?.parentElement instanceof HTMLDetailsElement) abrirYa(fila.parentElement);
+  const destino = fila ?? (titulo as HTMLElement);
+  destino.scrollIntoView();
+  return destino;
+}
 
 /**
  * Sigue el apartado que se lee, escribe el porcentaje leído, guarda el punto y lo recupera al volver.
@@ -16,6 +26,8 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
     const hoja = texto.current;
     if (!hoja) return;
     const apartados = [...hoja.querySelectorAll<HTMLElement>('[data-seccion]')];
+    // Lo que hay que leer termina en el último apartado antes de las fuentes.
+    const final = apartados[apartados.findIndex((a) => a.dataset.seccion === 'fuentes') - 1] ?? hoja;
     let punto: { seccion: string; dentro: number } | undefined;
     let cuadro = 0;
     let espera: ReturnType<typeof setTimeout> | undefined;
@@ -26,7 +38,7 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
     const medir = (): void => {
       cuadro = 0;
       const caja = hoja.getBoundingClientRect();
-      const parte = Math.min(1, Math.max(0, -caja.top / Math.max(1, caja.height - innerHeight)));
+      const parte = Math.min(1, Math.max(0, -caja.top / Math.max(1, final.getBoundingClientRect().bottom - caja.top - innerHeight)));
       if (leido.current) leido.current.textContent = `${Math.round(parte * 100)}\u00a0%`;
       const actual = apartados.findLast((a) => a.getBoundingClientRect().top <= linea()) ?? apartados[0];
       if (!actual?.dataset.seccion) return;
@@ -54,8 +66,8 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
       terminada.current = previa?.terminada ?? false;
       const destino = apartados.find((a) => a.dataset.seccion === previa?.seccion);
       // Una lección terminada se abre desde el principio.
-      const consulta = parte && hoja.querySelector(`[data-parte="${CSS.escape(parte)}"], [data-seccion="${CSS.escape(parte)}"] > h2`);
-      if (consulta) consulta.scrollIntoView();
+      const consulta = parte && hoja.querySelector(`[data-parte="${CSS.escape(parte)}"], [data-seccion="${CSS.escape(parte)}"] h2`);
+      if (consulta) llevar(consulta);
       else if (previa && destino && !previa.terminada && scrollY === 0) {
         const { top, height } = destino.getBoundingClientRect();
         scrollTo(0, top + scrollY + height * previa.dentro - linea());
@@ -77,8 +89,7 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
 
   const ir = (seccion: string): void => {
     const titulo = texto.current?.querySelector<HTMLElement>(`[data-seccion="${seccion}"] h2`);
-    titulo?.scrollIntoView();
-    titulo?.focus({ preventScroll: true });
+    if (titulo) llevar(titulo).focus({ preventScroll: true });
   };
   return { activo, ir };
 }
