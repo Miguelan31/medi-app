@@ -1,0 +1,538 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "ventana",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una pareja tuvo relaciones solo dos días antes de la ovulación. ¿Por qué es posible un embarazo?",
+      "opciones": [
+        {
+          "id": "esperma",
+          "texto": "Los espermatozoides sobreviven varios días",
+          "correcta": true,
+          "porque": "Pueden esperar en la trompa a que llegue el ovocito."
+        },
+        {
+          "id": "ovocito",
+          "texto": "El ovocito sobrevive varios días en la trompa",
+          "porque": "Vive cerca de un día."
+        },
+        {
+          "id": "antes",
+          "texto": "El ovocito sale un poco antes del pico de LH",
+          "porque": "La ovulación sigue al pico de LH."
+        },
+        {
+          "id": "cuello",
+          "texto": "La relación sexual adelanta la ovulación",
+          "porque": "La ovulación depende del pico de LH."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-1",
+        "sp-embriologia-semana-1"
+      ],
+      "seccion": "un-encuentro-con-plazo-corto"
+    },
+    {
+      "id": "capacitacion",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué cambio permite la capacitación del espermatozoide?",
+      "opciones": [
+        {
+          "id": "membrana",
+          "texto": "Su membrana se adelgaza y puede liberar enzimas",
+          "correcta": true,
+          "porque": "Sin ese cambio no atraviesa las cubiertas del ovocito."
+        },
+        {
+          "id": "meiosis",
+          "texto": "Su meiosis se completa y queda con 23 cromosomas",
+          "porque": "La meiosis termina en el testículo."
+        },
+        {
+          "id": "zona",
+          "texto": "Su cabeza forma la zona pelúcida del embrión",
+          "porque": "La zona pelúcida pertenece al ovocito."
+        },
+        {
+          "id": "cortical",
+          "texto": "Sus gránulos corticales endurecen la membrana",
+          "porque": "Los gránulos corticales son del ovocito."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-1"
+      ],
+      "seccion": "los-pasos"
+    },
+    {
+      "id": "volumen",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Durante la segmentación aumenta el número de células. ¿Qué pasa con el tamaño del conjunto?",
+      "opciones": [
+        {
+          "id": "igual",
+          "texto": "No cambia: el citoplasma se reparte",
+          "correcta": true,
+          "porque": "Cada división da células más pequeñas."
+        },
+        {
+          "id": "doble",
+          "texto": "Se duplica con cada división de las células",
+          "porque": "Las células no crecen entre una división y otra."
+        },
+        {
+          "id": "placenta",
+          "texto": "Crece con los nutrientes que da la placenta",
+          "porque": "Todavía no hay placenta."
+        },
+        {
+          "id": "reduce",
+          "texto": "Se reduce, porque se expulsan cuerpos polares",
+          "porque": "Los cuerpos polares se forman en la meiosis."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-2"
+      ],
+      "seccion": "segmentacion"
+    },
+    {
+      "id": "trofoblasto",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué parte del blastocisto forma la parte fetal de la placenta?",
+      "opciones": [
+        {
+          "id": "trofo",
+          "texto": "El trofoblasto",
+          "correcta": true,
+          "porque": "Es la capa externa y da origen al corion."
+        },
+        {
+          "id": "masa",
+          "texto": "La masa celular interna",
+          "porque": "Forma el embrión."
+        },
+        {
+          "id": "zona",
+          "texto": "La zona pelúcida",
+          "porque": "Se abandona al eclosionar."
+        },
+        {
+          "id": "decidua",
+          "texto": "La decidua basal",
+          "porque": "Es la parte materna de la placenta."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-2"
+      ],
+      "seccion": "segmentacion"
+    },
+    {
+      "id": "gemelos",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Unos gemelos vienen de un cigoto que se dividió en la etapa de blastocisto. ¿Qué esperas?",
+      "opciones": [
+        {
+          "id": "una",
+          "texto": "Que compartan una sola placenta",
+          "correcta": true,
+          "porque": "A esa altura ya está definido el trofoblasto."
+        },
+        {
+          "id": "dos",
+          "texto": "Que cada uno tenga su propia placenta",
+          "porque": "Eso ocurre si la división es muy temprana."
+        },
+        {
+          "id": "distintos",
+          "texto": "Que vengan de dos ovocitos distintos",
+          "porque": "Entonces serían dicigóticos."
+        },
+        {
+          "id": "triploide",
+          "texto": "Que cada uno tenga 69 cromosomas",
+          "porque": "Eso resulta de fecundar con dos espermatozoides."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-1"
+      ],
+      "seccion": "segmentacion"
+    },
+    {
+      "id": "sincitio",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué capa invade el endometrio y produce la hCG?",
+      "opciones": [
+        {
+          "id": "sincitio",
+          "texto": "El sincitiotrofoblasto",
+          "correcta": true,
+          "porque": "Es la capa externa, con muchos núcleos."
+        },
+        {
+          "id": "cito",
+          "texto": "El hipoblasto",
+          "porque": "Es la capa inferior del disco embrionario."
+        },
+        {
+          "id": "amnios",
+          "texto": "El epitelio del amnios",
+          "porque": "Rodea la cavidad amniótica."
+        },
+        {
+          "id": "luteo",
+          "texto": "El cuerpo lúteo",
+          "porque": "Recibe la señal de la hCG y produce progesterona."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-2",
+        "sp-fisiologia-placenta"
+      ],
+      "seccion": "implantacion"
+    },
+    {
+      "id": "prueba-negativa",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer se hace una prueba casera el día en que espera la menstruación. Es negativa. ¿Cómo la interpretas?",
+      "opciones": [
+        {
+          "id": "temprano",
+          "texto": "No descarta el embarazo: es muy temprana",
+          "correcta": true,
+          "porque": "Las pruebas caseras varían mucho en sensibilidad."
+        },
+        {
+          "id": "descarta",
+          "texto": "Descarta el embarazo: la hCG aparece al ovular",
+          "porque": "La hCG aparece con la implantación, no con la ovulación."
+        },
+        {
+          "id": "luteo",
+          "texto": "Indica que el cuerpo lúteo dejó de funcionar",
+          "porque": "La prueba no mide el cuerpo lúteo."
+        },
+        {
+          "id": "ectopico",
+          "texto": "Indica que el embrión se implantó en la trompa",
+          "porque": "Un ectópico también produce hCG."
+        }
+      ],
+      "fuentes": [
+        "sp-hcg"
+      ],
+      "seccion": "el-aviso-la-hcg"
+    },
+    {
+      "id": "neural",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según la cuenta desde la fecundación, ¿qué ocurre en la semana 3?",
+      "opciones": [
+        {
+          "id": "gastrulacion",
+          "texto": "El disco embrionario pasa a tener tres capas",
+          "correcta": true,
+          "porque": "Es la gastrulación."
+        },
+        {
+          "id": "implantacion",
+          "texto": "El blastocisto toca por primera vez el endometrio",
+          "porque": "La implantación empieza hacia el final de la semana 1."
+        },
+        {
+          "id": "fetal",
+          "texto": "Termina la formación de los órganos y empieza el feto",
+          "porque": "El período fetal empieza en la semana 9."
+        },
+        {
+          "id": "morula",
+          "texto": "El embrión llega al útero en forma de mórula",
+          "porque": "Eso ocurre hacia el día 3 o 4."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-2",
+        "sp-embriologia-semanas-6-8"
+      ],
+      "seccion": "desarrollo-embrionario"
+    },
+    {
+      "id": "glucosa",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo atraviesa la glucosa la placenta?",
+      "opciones": [
+        {
+          "id": "facilitada",
+          "texto": "Por difusión facilitada, con transportador",
+          "correcta": true,
+          "porque": "Pasa a favor de su gradiente, ayudada por proteínas."
+        },
+        {
+          "id": "activo",
+          "texto": "Por transporte activo, con gasto de mucha energía",
+          "porque": "Así pasan los aminoácidos y el hierro."
+        },
+        {
+          "id": "simple",
+          "texto": "Por difusión simple, como el oxígeno",
+          "porque": "La glucosa no es soluble en grasa."
+        },
+        {
+          "id": "mezcla",
+          "texto": "Dentro de los glóbulos rojos de la madre",
+          "porque": "Las células de la sangre no atraviesan la placenta."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-2",
+        "sp-embriologia-placenta"
+      ],
+      "seccion": "por-que-no-se-mezclan-las-sangres"
+    },
+    {
+      "id": "vena",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué vaso del cordón lleva la sangre con más oxígeno?",
+      "opciones": [
+        {
+          "id": "vena",
+          "texto": "La vena umbilical",
+          "correcta": true,
+          "porque": "Trae al feto la sangre que se oxigenó en la placenta."
+        },
+        {
+          "id": "arterias",
+          "texto": "Las arterias umbilicales",
+          "porque": "Llevan a la placenta la sangre pobre en oxígeno."
+        },
+        {
+          "id": "espiral",
+          "texto": "Las arterias espirales",
+          "porque": "Llevan sangre materna y no están en el cordón."
+        },
+        {
+          "id": "uterina",
+          "texto": "La vena uterina",
+          "porque": "Es un vaso materno."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-2",
+        "sp-embriologia-placenta"
+      ],
+      "seccion": "el-cordon-umbilical"
+    },
+    {
+      "id": "poco-liquido",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Un feto tiene una obstrucción que le impide orinar. ¿Qué cambio esperas en el líquido amniótico?",
+      "opciones": [
+        {
+          "id": "oligo",
+          "texto": "Disminuye, porque la orina es su gran fuente",
+          "correcta": true,
+          "porque": "El resultado es un oligohidramnios."
+        },
+        {
+          "id": "poli",
+          "texto": "Aumenta, porque el feto deja de tragar líquido",
+          "porque": "Aumenta cuando falla la deglución, no la orina."
+        },
+        {
+          "id": "igual",
+          "texto": "No cambia, porque lo produce solo la madre",
+          "porque": "Al avanzar el embarazo depende sobre todo del feto."
+        },
+        {
+          "id": "vitelino",
+          "texto": "No cambia, porque lo produce el saco vitelino",
+          "porque": "El saco vitelino no mantiene el líquido."
+        }
+      ],
+      "fuentes": [
+        "sp-oligohidramnios",
+        "sp-liquido-amniotico"
+      ],
+      "seccion": "membranas-fetales"
+    },
+    {
+      "id": "previa-caso",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una mujer en la segunda mitad del embarazo sangra, sin dolor, y la ecografía muestra la placenta sobre el cuello. ¿Qué tiene?",
+      "opciones": [
+        {
+          "id": "previa",
+          "texto": "Placenta previa",
+          "correcta": true,
+          "porque": "La placenta cubre el orificio interno del cuello."
+        },
+        {
+          "id": "despre",
+          "texto": "Desprendimiento",
+          "porque": "Suele doler, y se define porque la placenta se separa."
+        },
+        {
+          "id": "acreto",
+          "texto": "Espectro acreto",
+          "porque": "Se define por la adherencia al músculo, no por el sitio."
+        },
+        {
+          "id": "mola",
+          "texto": "Mola parcial",
+          "porque": "Se define por vellosidades hinchadas y tres juegos de cromosomas."
+        }
+      ],
+      "fuentes": [
+        "sp-placenta-previa"
+      ],
+      "seccion": "alteraciones-de-la-placenta-y-las-membranas"
+    },
+    {
+      "id": "oculto",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una embarazada tiene dolor intenso, útero contraído y muy poco sangrado, con signos de haber perdido mucha sangre. ¿Qué lo explica mejor?",
+      "opciones": [
+        {
+          "id": "retro",
+          "texto": "Desprendimiento con sangre oculta detrás",
+          "correcta": true,
+          "porque": "La sangre atrapada no sale por la vagina."
+        },
+        {
+          "id": "previa",
+          "texto": "Placenta previa con sangre retenida detrás del cuello",
+          "porque": "En la previa el sangrado es visible y suele no doler."
+        },
+        {
+          "id": "membranas",
+          "texto": "Ruptura de membranas con pérdida de líquido claro",
+          "porque": "No explica la pérdida de sangre."
+        },
+        {
+          "id": "corio",
+          "texto": "Corioamnionitis con inflamación de las membranas",
+          "porque": "Daría fiebre y flujo con mal olor."
+        }
+      ],
+      "fuentes": [
+        "sp-desprendimiento-placenta",
+        "sp-fisiologia-placenta"
+      ],
+      "seccion": "alteraciones-de-la-placenta-y-las-membranas"
+    },
+    {
+      "id": "acreto-riesgo",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "¿Cuál de estas pacientes tiene mayor riesgo de espectro acreto?",
+      "opciones": [
+        {
+          "id": "ambas",
+          "texto": "Con cesárea previa y placenta previa",
+          "correcta": true,
+          "porque": "La placenta queda sobre una cicatriz sin decidua normal."
+        },
+        {
+          "id": "vaginal",
+          "texto": "Con un parto vaginal y placenta en el fondo",
+          "porque": "No hay cicatriz ni placenta baja."
+        },
+        {
+          "id": "primera",
+          "texto": "En su primer embarazo, con placenta previa",
+          "porque": "La previa suma riesgo, pero falta la cicatriz."
+        },
+        {
+          "id": "cesarea",
+          "texto": "Con cesárea previa y placenta en el fondo",
+          "porque": "La cicatriz suma riesgo, pero la placenta está lejos de ella."
+        }
+      ],
+      "fuentes": [
+        "sp-placenta-anormal",
+        "sp-placenta-acreta"
+      ],
+      "seccion": "alteraciones-de-la-placenta-y-las-membranas"
+    },
+    {
+      "id": "mola-parcial",
+      "tema": "fecundacion-implantacion-placenta",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué origen tiene una mola parcial?",
+      "opciones": [
+        {
+          "id": "dos",
+          "texto": "Un óvulo normal y dos espermatozoides",
+          "correcta": true,
+          "porque": "Queda con tres juegos de cromosomas."
+        },
+        {
+          "id": "vacio",
+          "texto": "Un óvulo sin ADN y uno o dos espermatozoides",
+          "porque": "Ese es el origen de una mola completa."
+        },
+        {
+          "id": "gemelos",
+          "texto": "Dos óvulos y dos espermatozoides",
+          "porque": "Así se forman los gemelos dicigóticos."
+        },
+        {
+          "id": "tardia",
+          "texto": "Un cigoto normal que se divide tarde",
+          "porque": "Así se forman gemelos monocigóticos."
+        }
+      ],
+      "fuentes": [
+        "sp-mola"
+      ],
+      "seccion": "mola-hidatiforme"
+    }
+  ]
+}

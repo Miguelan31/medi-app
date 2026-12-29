@@ -8,6 +8,8 @@ lección ya escrita o si el estado no es el real.
 - **apartado**: el `id` del apartado que lo explica. Se llena al escribir la lección.
 - **estado**: `En preparación`, `Borrador` o `Verificado`, igual que la lección.
 
+**Por vigilar:** en "Exploración mamaria", la edad de tamización en Colombia puede cambiar (consenso de octubre de 2026). Detalle en [avance](avance.md).
+
 ## 1. Anatomía y fisiología
 
 | punto | lección | apartado | estado |
@@ -31,15 +33,15 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Gametogénesis | embriologia-aparato-genital |  | En preparación |
-| Diferenciación sexual | embriologia-aparato-genital |  | En preparación |
-| Fecundación | fecundacion-implantacion-placenta |  | En preparación |
-| Segmentación | fecundacion-implantacion-placenta |  | En preparación |
-| Implantación | fecundacion-implantacion-placenta |  | En preparación |
-| Desarrollo embrionario | fecundacion-implantacion-placenta |  | En preparación |
-| Placenta | fecundacion-implantacion-placenta |  | En preparación |
-| Membranas fetales | fecundacion-implantacion-placenta |  | En preparación |
-| Alteraciones de la placenta y las membranas | fecundacion-implantacion-placenta |  | En preparación |
+| Gametogénesis | embriologia-aparato-genital | como-se-forman-los-gametos | Verificado |
+| Diferenciación sexual | embriologia-aparato-genital | como-se-decide-el-sexo-de-la-gonada | Verificado |
+| Fecundación | fecundacion-implantacion-placenta | fecundacion | Verificado |
+| Segmentación | fecundacion-implantacion-placenta | segmentacion | Verificado |
+| Implantación | fecundacion-implantacion-placenta | implantacion | Verificado |
+| Desarrollo embrionario | fecundacion-implantacion-placenta | desarrollo-embrionario | Verificado |
+| Placenta | fecundacion-implantacion-placenta | placenta | Verificado |
+| Membranas fetales | fecundacion-implantacion-placenta | membranas-fetales | Verificado |
+| Alteraciones de la placenta y las membranas | fecundacion-implantacion-placenta | alteraciones-de-la-placenta-y-las-membranas | Verificado |
 | Malformaciones müllerianas | malformaciones-mullerianas-trastornos-desarrollo-sexual |  | En preparación |
 | Trastornos del desarrollo sexual | malformaciones-mullerianas-trastornos-desarrollo-sexual |  | En preparación |
 
@@ -47,12 +49,12 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Antecedentes ginecoobstétricos | historia-clinica-examen-ginecologico |  | En preparación |
-| Terminología ginecológica | historia-clinica-examen-ginecologico |  | En preparación |
-| Exploración mamaria | historia-clinica-examen-ginecologico |  | En preparación |
-| Examen pélvico | historia-clinica-examen-ginecologico |  | En preparación |
-| Espéculo | historia-clinica-examen-ginecologico |  | En preparación |
-| Tacto vaginal | historia-clinica-examen-ginecologico |  | En preparación |
+| Antecedentes ginecoobstétricos | historia-clinica-examen-ginecologico | la-historia-clinica | Verificado |
+| Terminología ginecológica | historia-clinica-examen-ginecologico | terminologia-ginecologica | Verificado |
+| Exploración mamaria | historia-clinica-examen-ginecologico | exploracion-de-la-mama | Verificado |
+| Examen pélvico | historia-clinica-examen-ginecologico | examen-pelvico | Verificado |
+| Espéculo | historia-clinica-examen-ginecologico | especulo | Verificado |
+| Tacto vaginal | historia-clinica-examen-ginecologico | tacto-bimanual | Verificado |
 | Masas pélvicas en el examen | sintomas-ginecologicos-diagnostico-diferencial |  | En preparación |
 | Correlación con imágenes | sintomas-ginecologicos-diagnostico-diferencial |  | En preparación |
 
@@ -309,7 +311,7 @@ lección ya escrita o si el estado no es el real.
 | Patología: placenta y mola | enfermedad-trofoblastica-gestacional |  | En preparación |
 | Evidencia: cómo leer una prueba de tamizaje | tamizacion-cancer-cuello-uterino-mama |  | En preparación |
 | Evidencia: niveles y guías que difieren | control-prenatal-resolucion-3280 |  | En preparación |
-| Ética: consentimiento, confidencialidad y trato digno | historia-clinica-examen-ginecologico |  | En preparación |
+| Ética: consentimiento, confidencialidad y trato digno | historia-clinica-examen-ginecologico | antes-de-empezar-etica-y-trato-digno | Verificado |
 | Ética: objeción de conciencia | interrupcion-voluntaria-embarazo-atencion-marco-legal |  | En preparación |
 | Ética: autonomía en el parto | parto-respetado-violencia-obstetrica |  | En preparación |
 | Razonamiento clínico: del síntoma al diagnóstico | sintomas-ginecologicos-diagnostico-diferencial |  | En preparación |

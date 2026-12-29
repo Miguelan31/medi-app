@@ -1,6 +1,17 @@
 # Avance
 
-**Fase actual:** 4, Ginecología y Obstetricia completa. Parte 1 fusionada. Parte 2 aprobada, en el pull request 9.
+**Fase actual:** 4, Ginecología y Obstetricia completa. Partes 1 y 2 fusionadas. Grupo 1 aprobado, en el pull request 10, sin fusionar.
+
+## Hecho en el grupo 1 (módulo 2 y semiología, `verificado`)
+- Tres lecciones: Embriología del aparato genital (14 min), Fecundación, implantación y placenta (17 min) e Historia clínica
+  y examen ginecológico (18 min). Cada una con 8 preguntas de memoria y 15 de Práctica. Cubren 16 puntos.
+- Nueve esquemas SVG propios, revisados a 360 px.
+- Norma colombiana leída: Ley 1751 de 2015 y Resoluciones 13437 de 1991, 1995 de 1999 y 3280 de 2018. Guías: ACOG 754 y 796 (solo el
+  resumen abierto) y NICE NG12.
+- La embriología indica siempre desde cuándo se cuentan las semanas.
+- Lecciones y bancos aprobados el 29 dic 2026. Salen en la app publicada al fusionar.
+- **Por vigilar:** la edad de tamización de mama en Colombia puede cambiar (consenso de octubre de 2026, aún sin leer). La lección
+  de historia clínica y su banco siguen la Resolución 3280 de 2018; si cambia la norma, hay que actualizar ambos.
 
 ## Hecho en la fase 4, parte 2 (módulo 1, `verificado`)
 - Tres lecciones: Anatomía pélvica y genital (20 min), Anatomía y fisiología de la mama (14 min) y Eje
@@ -12,7 +23,6 @@
 
 ## Grupos siguientes, en orden
 Uno por pull request, sin empezar hasta tener aprobado el anterior.
-1. Módulo 2 y semiología: Embriología del aparato genital; Fecundación, implantación y placenta; Historia clínica y examen ginecológico.
 2. Módulo 4: Pubertad y desarrollo; Síndrome premenstrual.
 3. Módulos 7 a 9: Métodos anticonceptivos; Flora vaginal y conceptos de ITS; VPH, carcinogénesis y prevención.
 4. Módulo 10, primera mitad: Semiología y terminología obstétrica; Diagnóstico de embarazo y edad gestacional.

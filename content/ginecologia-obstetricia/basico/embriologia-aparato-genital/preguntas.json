@@ -1,0 +1,83 @@
+[
+  {
+    "id": "cadena",
+    "tipo": "comprension",
+    "pregunta": "¿Cuáles son los cuatro eslabones que llevan del embrión temprano a los genitales?",
+    "respuesta": "Cromosomas, gónada, hormonas y genitales.",
+    "explicacion": "Buscar qué eslabón falló ayuda a entender cada malformación.",
+    "fuentes": [
+      "sp-desarrollo-sexual"
+    ]
+  },
+  {
+    "id": "detenciones",
+    "tipo": "comprension",
+    "pregunta": "¿En qué dos momentos se detiene la meiosis del ovocito?",
+    "respuesta": "En la primera división, antes de nacer, y en la segunda, hasta que entra un espermatozoide.",
+    "explicacion": "El pico de LH reanuda la primera; la fecundación permite terminar la segunda.",
+    "fuentes": [
+      "openstax-27-2"
+    ]
+  },
+  {
+    "id": "dos-hormonas",
+    "tipo": "comprension",
+    "pregunta": "¿Qué hace cada hormona del testículo fetal con los conductos internos?",
+    "respuesta": "La AMH elimina los de Müller y la testosterona conserva los de Wolff.",
+    "explicacion": "Son señales independientes, así que puede fallar una sola.",
+    "fuentes": [
+      "endotext-diferenciacion"
+    ]
+  },
+  {
+    "id": "tres-pasos",
+    "tipo": "comprension",
+    "pregunta": "Nombra los tres pasos con los que se arma el útero.",
+    "respuesta": "Formación, fusión y reabsorción del tabique.",
+    "explicacion": "Cada uno, si falla, deja una malformación distinta.",
+    "fuentes": [
+      "sp-muller"
+    ]
+  },
+  {
+    "id": "conteo",
+    "tipo": "comprension",
+    "pregunta": "¿Cómo se pasa de semanas desde la fecundación a semanas desde la última menstruación?",
+    "respuesta": "Se suman unas 2 semanas.",
+    "explicacion": "La ovulación ocurre unos 14 días después de empezar un ciclo de 28.",
+    "fuentes": [
+      "sp-fecha-parto",
+      "msd-fecundacion"
+    ]
+  },
+  {
+    "id": "caso-rinon",
+    "tipo": "aplicacion",
+    "pregunta": "En una ecografía aparece un útero unicorne. ¿Qué otro órgano hay que estudiar y por qué?",
+    "respuesta": "Los riñones, porque se originan en el mismo tejido que los conductos genitales.",
+    "explicacion": "Toda anomalía de los conductos de Müller obliga a buscar anomalías renales.",
+    "fuentes": [
+      "sp-muller"
+    ]
+  },
+  {
+    "id": "caso-himen",
+    "tipo": "aplicacion",
+    "pregunta": "Una adolescente que nunca ha menstruado tiene dolor cada mes y no puede orinar. ¿Qué sospechas y qué no debes hacer en el consultorio?",
+    "respuesta": "Un himen imperforado con sangre retenida. No se debe puncionar ni drenar allí.",
+    "explicacion": "Drenarlo fuera del quirófano puede causar una infección pélvica. No poder orinar la vuelve urgente.",
+    "fuentes": [
+      "sp-himen-imperforado"
+    ]
+  },
+  {
+    "id": "caso-recien-nacido",
+    "tipo": "aplicacion",
+    "pregunta": "Un recién nacido tiene genitales atípicos. ¿Por qué no se puede esperar para evaluarlo?",
+    "respuesta": "Porque puede tener una hiperplasia suprarrenal congénita con pérdida de sal.",
+    "explicacion": "La pérdida de sal lo pone en riesgo poco después de nacer si no se trata.",
+    "fuentes": [
+      "endotext-genitales-atipicos"
+    ]
+  }
+]
