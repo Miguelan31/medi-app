@@ -40,3 +40,24 @@
 .serie-borde-2 { --borde-serie: var(--serie-2); }
 .serie-borde-3 { --borde-serie: var(--serie-3); }
 .serie-borde-4 { --borde-serie: var(--serie-4); }
+/* Esquemas anatómicos: cada tejido usa el tono de una serie, suave en el relleno y pleno en el borde. */
+.g-tejido-1 { --tejido: var(--serie-1); }
+.g-tejido-2 { --tejido: var(--serie-2); }
+.g-tejido-3 { --tejido: var(--serie-3); }
+.g-tejido-4 { --tejido: var(--serie-4); }
+.g-tejido-1, .g-tejido-2, .g-tejido-3, .g-tejido-4 {
+  fill: color-mix(in srgb, var(--tejido) 16%, var(--superficie)); stroke: var(--tejido); stroke-width: 1.5; stroke-linejoin: round;
+}
+.g-velo-tejido { fill: color-mix(in srgb, var(--texto-2) 16%, var(--superficie)); }
+.g-hueco { fill: var(--superficie); stroke: var(--borde-control); stroke-width: 1; }
+.g-orificio { fill: var(--texto); }
+.g-cavidad, .g-luz { fill: none; stroke: var(--serie-1); stroke-width: 2.5; stroke-linecap: round; }
+.g-luz { stroke: var(--serie-3); stroke-width: 1.5; }
+.g-ligamento { fill: none; stroke: var(--texto-2); stroke-width: 3; stroke-linecap: round; }
+.g-peritoneo { fill: none; stroke: var(--texto); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.g-flecha { fill: none; stroke: var(--texto-2); stroke-width: 2; }
+.g-flecha-freno { stroke: var(--serie-1); stroke-dasharray: 6 4; }
+.g-flecha-avance { stroke: var(--serie-2); }
+.g-tope { stroke: var(--serie-1); stroke-width: 3; stroke-linecap: round; }
+.g-conducto { fill: none; stroke: var(--serie-2); stroke-width: 3; stroke-linecap: round; }
+.g-aro { fill: none; stroke: var(--serie-1); stroke-width: 1.5; }

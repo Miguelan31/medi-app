@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290" role="img" aria-labelledby="cuad-t" aria-describedby="cuad-d">
+<title id="cuad-t">Cuadrantes y drenaje linfático de la mama derecha</title>
+<desc id="cuad-d">Mama derecha vista de frente: la axila queda a la izquierda del dibujo y el esternón a la derecha. Dos líneas que se cruzan en el pezón forman cuatro cuadrantes. El superior externo, resaltado, se prolonga hacia la axila. Una flecha gruesa lleva la mayor parte de la linfa a los ganglios axilares y otra delgada lleva el resto a los ganglios mamarios internos, junto al esternón.</desc>
+<rect class="g-tejido-3" x="296" y="60" width="20" height="196" rx="6"/>
+<circle class="g-velo-tejido" cx="172" cy="170" r="90"/>
+<path class="g-tejido-1" d="M172 170V80C146 80 122 92 106 109C94 100 82 92 66 86C62 96 70 112 90 132C84 144 82 157 82 170Z"/>
+<circle class="g-aro" cx="172" cy="170" r="90"/>
+<path class="g-eje" d="M172 80V260M82 170H262"/>
+<circle class="g-hueco" cx="172" cy="170" r="15"/><circle class="g-orificio" cx="172" cy="170" r="5"/>
+<circle class="g-punto serie-punto-2" cx="40" cy="70" r="6"/><circle class="g-punto serie-punto-2" cx="28" cy="82" r="6"/><circle class="g-punto serie-punto-2" cx="44" cy="86" r="6"/>
+<circle class="g-punto serie-punto-2" cx="284" cy="120" r="5"/><circle class="g-punto serie-punto-2" cx="284" cy="146" r="5"/><circle class="g-punto serie-punto-2" cx="284" cy="172" r="5"/>
+<path class="g-flecha g-flecha-avance" style="stroke-width:5" d="M150 152L62 98M62 98L68 112M62 98L78 98"/>
+<path class="g-flecha g-flecha-avance" d="M194 160L272 142M272 142L264 138M272 142L267 149"/>
+<text class="g-etiqueta serie-texto-2" x="4" y="38">Ganglios axilares</text><text class="g-nota" x="4" y="53">La mayor parte</text>
+<text class="g-etiqueta serie-texto-2" x="336" y="24" text-anchor="end">Mamarios internos</text><text class="g-nota" x="336" y="39" text-anchor="end">Casi todo el resto</text>
+<text class="g-etiqueta serie-texto-3" x="306" y="272" text-anchor="middle">Esternón</text>
+<text class="g-etiqueta serie-texto-1" x="124" y="112" text-anchor="middle" style="font-size:11px"><tspan x="138" y="106">Superior</tspan><tspan x="138" y="119">externo</tspan></text>
+<text class="g-nota"><tspan x="186" y="112">Superior</tspan><tspan x="186" y="126">interno</tspan></text>
+<text class="g-nota" text-anchor="middle"><tspan x="130" y="208">Inferior</tspan><tspan x="130" y="222">externo</tspan></text>
+<text class="g-nota" text-anchor="middle"><tspan x="212" y="208">Inferior</tspan><tspan x="212" y="222">interno</tspan></text>
+<path class="g-guia" d="M66 86L58 142"/><text class="g-etiqueta" x="4" y="156">Cola axilar</text>
+</svg>

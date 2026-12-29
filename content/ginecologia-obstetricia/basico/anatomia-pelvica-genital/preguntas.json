@@ -1,0 +1,88 @@
+[
+  {
+    "id": "orden-pelvis",
+    "tipo": "comprension",
+    "pregunta": "¿Qué tres órganos se encuentran en la pelvis menor, de adelante hacia atrás?",
+    "respuesta": "La vejiga, el útero y el recto.",
+    "explicacion": "Con ese orden puedes deducir qué hay delante y detrás de la vagina y del útero.",
+    "fuentes": [
+      "sp-cavidad-pelvica",
+      "sp-utero"
+    ]
+  },
+  {
+    "id": "capas-endometrio",
+    "tipo": "comprension",
+    "pregunta": "¿Qué capa del endometrio se desprende en la menstruación y cuál se queda?",
+    "respuesta": "Se desprende la funcional. Se queda la basal, que la regenera.",
+    "explicacion": "Por eso dañar la basal puede dejar adherencias, y perder la funcional es normal.",
+    "fuentes": [
+      "openstax-27-2",
+      "sp-utero"
+    ]
+  },
+  {
+    "id": "partes-trompa",
+    "tipo": "comprension",
+    "pregunta": "Nombra las cuatro partes de la trompa, desde el útero hacia fuera.",
+    "respuesta": "Intramural, istmo, ampolla e infundíbulo, que termina en las fimbrias.",
+    "explicacion": "La ampolla es el lugar habitual de la fecundación.",
+    "fuentes": [
+      "sp-trompa",
+      "sp-genitales-internos"
+    ]
+  },
+  {
+    "id": "ligamentos-sosten",
+    "tipo": "comprension",
+    "pregunta": "¿Qué ligamentos son el sostén principal del útero?",
+    "respuesta": "Los cardinales, los uterosacros y los pubocervicales.",
+    "explicacion": "Son bandas fibrosas. El ligamento ancho es un pliegue de peritoneo y ayuda de forma secundaria.",
+    "fuentes": [
+      "sp-ligamento-ancho",
+      "sp-ligamento-cardinal"
+    ]
+  },
+  {
+    "id": "acidez-vagina",
+    "tipo": "comprension",
+    "pregunta": "¿Por qué el medio de la vagina es ácido y para qué sirve?",
+    "respuesta": "Los lactobacilos producen ácido láctico, que dificulta el crecimiento de microbios dañinos.",
+    "explicacion": "Las duchas vaginales alteran ese equilibrio.",
+    "fuentes": [
+      "openstax-27-2"
+    ]
+  },
+  {
+    "id": "caso-histerectomia",
+    "tipo": "aplicacion",
+    "pregunta": "En una histerectomía se va a ligar la arteria uterina cerca del cuello. ¿Qué estructura hay que identificar y dónde está?",
+    "respuesta": "El uréter, que pasa por debajo y por detrás de la arteria.",
+    "explicacion": "Es la imagen del agua que pasa bajo el puente.",
+    "fuentes": [
+      "sp-arteria-uterina",
+      "sp-genitales-internos"
+    ]
+  },
+  {
+    "id": "caso-cuello-rojo",
+    "tipo": "aplicacion",
+    "pregunta": "A una adolescente sin síntomas se le ve una zona roja alrededor del orificio del cuello. ¿Qué variante normal lo explica y por qué ocurre?",
+    "respuesta": "Un ectropión: el epitelio cilíndrico del conducto asoma al ectocérvix por efecto de los estrógenos.",
+    "explicacion": "No falta tejido, así que \"erosión\" es un mal nombre.",
+    "fuentes": [
+      "sp-ectropion"
+    ]
+  },
+  {
+    "id": "caso-torsion",
+    "tipo": "aplicacion",
+    "pregunta": "Un ovario con un quiste gira sobre sus ligamentos. ¿Por qué se compromete su circulación?",
+    "respuesta": "Porque el ligamento suspensorio, que lleva los vasos ováricos, se retuerce.",
+    "explicacion": "Primero se obstruyen las venas y después puede faltar la sangre arterial.",
+    "fuentes": [
+      "sp-torsion-ovarica",
+      "sp-ligamento-ancho"
+    ]
+  }
+]

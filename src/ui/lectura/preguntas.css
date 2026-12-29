@@ -1,6 +1,6 @@
 .preguntas { max-width: 42rem; }
-.tarjeta { display: grid; gap: var(--e4); justify-items: start; padding: var(--e6) var(--e4); line-height: 1.6; }
-.tarjeta h2 { line-height: 1.3; letter-spacing: -0.015em; text-wrap: pretty; }
+.tarjeta { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e4); justify-items: start; padding: var(--e6) var(--e4); line-height: 1.6; }
+.tarjeta h2 { overflow-wrap: anywhere; hyphens: auto; line-height: 1.3; letter-spacing: -0.015em; text-wrap: pretty; }
 .tarjeta h2:focus, .tarjeta h3:focus { outline: none; }
 .tarjeta h3 { margin: 0; font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); color: var(--texto-2); }
 .tarjeta-respuesta { display: grid; gap: var(--e3); width: 100%; padding-top: var(--e4); border-top: 1px solid var(--borde); font-size: var(--t-lectura); }

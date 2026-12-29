@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-labelledby="cel-t" aria-describedby="cel-d">
+<title id="cel-t">Dos células, dos gonadotropinas</title>
+<desc id="cel-d">A la izquierda, una célula de la teca recibe LH y convierte colesterol en androstenediona, un andrógeno. La androstenediona pasa a la célula de la granulosa, a la derecha, que recibe FSH. Allí la aromatasa la convierte en estrógeno, que termina como estradiol.</desc>
+<rect class="g-tejido-1" x="6" y="62" width="150" height="142" rx="16"/><rect class="g-tejido-2" x="184" y="62" width="150" height="142" rx="16"/>
+<path class="g-flecha" d="M81 24V56M75 48L81 57L87 48M259 24V56M253 48L259 57L265 48M81 116V152M75 144L81 153L87 144M259 134V168M253 160L259 169L265 160M138 170C166 170 160 124 190 124M181 118L190 124L181 130"/>
+<text class="g-etiqueta" x="81" y="16" text-anchor="middle">LH</text><text class="g-etiqueta" x="259" y="16" text-anchor="middle">FSH</text>
+<text class="g-etiqueta serie-texto-1" x="81" y="82" text-anchor="middle">Teca</text><text class="g-etiqueta serie-texto-2" x="259" y="82" text-anchor="middle">Granulosa</text>
+<text class="g-nota" x="81" y="108" text-anchor="middle">Colesterol</text><text class="g-nota" x="81" y="170" text-anchor="middle">Androstenediona</text><text class="g-nota" x="81" y="186" text-anchor="middle">(andrógeno)</text>
+<text class="g-nota" x="259" y="128" text-anchor="middle">Androstenediona</text><text class="g-etiqueta" x="270" y="154">Aromatasa</text><text class="g-nota" x="259" y="186" text-anchor="middle">Estradiol</text>
+<text class="g-nota" x="81" y="224" text-anchor="middle">Por fuera del folículo</text><text class="g-nota" x="259" y="224" text-anchor="middle">Por dentro</text>
+</svg>

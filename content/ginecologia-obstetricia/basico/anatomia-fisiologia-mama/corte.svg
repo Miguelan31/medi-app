@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 320" role="img" aria-labelledby="mama-t" aria-describedby="mama-d">
+<title id="mama-t">La mama en un corte de perfil</title>
+<desc id="mama-d">El pezón apunta a la izquierda y la pared del tórax está a la derecha. Desde el pezón salen conductos que se ramifican hacia el fondo y terminan en grupos de alvéolos, los lobulillos. Entre ellos hay grasa. Los ligamentos de Cooper van de la piel a la fascia del pectoral. Entre la mama y el músculo pectoral mayor queda el espacio retromamario. Por detrás están las costillas.</desc>
+<path class="g-tejido-4" d="M236 28C210 60 170 86 126 116C96 138 72 154 62 166C54 176 56 188 66 196C92 214 124 246 164 262C196 274 222 276 236 282Z"/>
+<rect class="g-hueco" x="236" y="28" width="9" height="254"/>
+<path class="g-tejido-1" d="M245 20H270V300H245Z"/>
+<ellipse class="g-tejido-3" cx="292" cy="66" rx="13" ry="19"/><ellipse class="g-tejido-3" cx="292" cy="156" rx="13" ry="19"/><ellipse class="g-tejido-3" cx="292" cy="246" rx="13" ry="19"/>
+<path class="g-ligamento" d="M168 88L234 66M120 121L156 112M186 100L234 92M112 230L150 222M160 260L234 246" style="stroke-width:1.75"/>
+<path class="g-conducto" d="M58 172C90 168 112 152 134 138C150 128 168 126 186 122M134 138C146 144 158 148 172 150M58 178C96 180 130 178 164 180C180 181 194 178 206 176M58 184C86 190 108 202 128 212C146 220 164 220 184 216M128 212C140 224 154 234 172 236"/>
+<g class="g-tejido-2"><circle cx="190" cy="116" r="6"/><circle cx="198" cy="123" r="6"/><circle cx="190" cy="129" r="6"/><circle cx="176" cy="147" r="6"/><circle cx="184" cy="154" r="6"/><circle cx="210" cy="170" r="6"/><circle cx="217" cy="177" r="6"/><circle cx="210" cy="184" r="6"/><circle cx="188" cy="209" r="6"/><circle cx="196" cy="216" r="6"/><circle cx="188" cy="223" r="6"/><circle cx="176" cy="232" r="6"/><circle cx="184" cy="239" r="6"/></g>
+<path class="g-tejido-1" d="M66 160C58 162 46 168 46 178C46 188 58 194 66 198C60 188 60 172 66 160Z"/>
+<path class="g-guia" d="M48 178H34V200M82 152L58 126M96 180V268M206 122V24H176M200 74L120 52M150 172L108 92M241 282V304H200M270 40H284"/>
+<text class="g-etiqueta serie-texto-1" x="6" y="214">Pezón</text>
+<text class="g-etiqueta" x="6" y="122">Areola</text>
+<text class="g-etiqueta" x="96" y="282" text-anchor="middle">Conductos</text>
+<text class="g-etiqueta serie-texto-2" x="172" y="28" text-anchor="end">Lobulillo</text>
+<text class="g-etiqueta" x="116" y="50" text-anchor="end">Ligamento</text><text class="g-etiqueta" x="116" y="64" text-anchor="end">de Cooper</text>
+<text class="g-etiqueta serie-texto-4" x="104" y="90" text-anchor="end">Grasa</text>
+<text class="g-etiqueta" x="196" y="308" text-anchor="end">Espacio retromamario</text>
+<text class="g-etiqueta serie-texto-1" x="338" y="24" text-anchor="end">Pectoral</text><text class="g-etiqueta serie-texto-1" x="338" y="38" text-anchor="end">mayor</text>
+<text class="g-etiqueta serie-texto-3" x="338" y="116" text-anchor="end">Costillas</text>
+</svg>

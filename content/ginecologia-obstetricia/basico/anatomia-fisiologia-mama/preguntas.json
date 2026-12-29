@@ -1,0 +1,90 @@
+[
+  {
+    "id": "recorrido-leche",
+    "tipo": "comprension",
+    "pregunta": "¿Qué recorrido hace la leche desde donde se fabrica hasta que sale?",
+    "respuesta": "Alvéolo, conductos del lobulillo, conducto galactóforo y pezón.",
+    "explicacion": "Los lactocitos la fabrican y las células mioepiteliales la empujan.",
+    "fuentes": [
+      "openstax-28-6",
+      "openstax-27-2"
+    ]
+  },
+  {
+    "id": "cooper",
+    "tipo": "comprension",
+    "pregunta": "¿Qué son los ligamentos de Cooper y qué unen?",
+    "respuesta": "Bandas fibrosas que van de la piel a la fascia del pectoral y sostienen la mama.",
+    "explicacion": "Si un cáncer los retrae, tiran de la piel y aparece un hoyuelo.",
+    "fuentes": [
+      "sp-mama",
+      "sp-glandula-mamaria"
+    ]
+  },
+  {
+    "id": "drenaje",
+    "tipo": "comprension",
+    "pregunta": "¿A qué dos grupos de ganglios va la linfa de la mama?",
+    "respuesta": "A los axilares, que reciben la mayor parte, y a los mamarios internos, junto al esternón.",
+    "explicacion": "Por eso la axila forma parte del examen de la mama.",
+    "fuentes": [
+      "sp-glandula-mamaria",
+      "sp-mama"
+    ]
+  },
+  {
+    "id": "prolactina-oxitocina",
+    "tipo": "comprension",
+    "pregunta": "¿Qué hace cada una: prolactina y oxitocina?",
+    "respuesta": "La prolactina produce la leche. La oxitocina la expulsa.",
+    "explicacion": "La primera actúa sobre los lactocitos y la segunda sobre las células mioepiteliales.",
+    "fuentes": [
+      "openstax-28-6",
+      "sp-prolactina"
+    ]
+  },
+  {
+    "id": "tamano",
+    "tipo": "comprension",
+    "pregunta": "¿De qué depende sobre todo el tamaño de la mama? ¿Predice la cantidad de leche?",
+    "respuesta": "De la grasa. No predice la producción.",
+    "explicacion": "La leche la fabrica la glándula, no la grasa.",
+    "fuentes": [
+      "openstax-27-2",
+      "ramsay-2005"
+    ]
+  },
+  {
+    "id": "caso-embarazo",
+    "tipo": "aplicacion",
+    "pregunta": "Al final del embarazo la prolactina está alta, pero no hay leche abundante. ¿Qué lo explica y qué lo cambia?",
+    "respuesta": "La progesterona y los estrógenos de la placenta frenan su efecto. Cambia al salir la placenta.",
+    "explicacion": "La señal de inicio es quitar un freno, no añadir prolactina.",
+    "fuentes": [
+      "openstax-28-6",
+      "sp-prolactina"
+    ]
+  },
+  {
+    "id": "caso-hoyuelo",
+    "tipo": "aplicacion",
+    "pregunta": "Una mujer nota un hoyuelo nuevo en la piel de la mama al levantar los brazos. ¿Qué estructura lo produce y por qué preocupa?",
+    "respuesta": "Un ligamento de Cooper retraído. Un cáncer puede acortarlo y tirar de la piel.",
+    "explicacion": "Un cambio nuevo en la piel de la mama se debe estudiar.",
+    "fuentes": [
+      "sp-glandula-mamaria",
+      "sp-examen-mama"
+    ]
+  },
+  {
+    "id": "caso-ciclo",
+    "tipo": "aplicacion",
+    "pregunta": "A una mujer de 30 años le duelen las dos mamas cada mes, justo antes de menstruar. ¿Qué cambio normal lo explica?",
+    "respuesta": "En la segunda mitad del ciclo se acumula líquido entre los lobulillos y la mama se hincha.",
+    "explicacion": "Que se repita con cada ciclo orienta a los cambios hormonales normales.",
+    "fuentes": [
+      "sp-examen-mama",
+      "openstax-27-2"
+    ]
+  }
+]
