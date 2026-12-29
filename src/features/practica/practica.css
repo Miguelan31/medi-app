@@ -8,6 +8,7 @@
 .casilla { position: relative; display: flex; align-items: center; gap: var(--e4); min-height: 4rem; padding-block: var(--e3); cursor: pointer; }
 .casilla input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
 .casilla-marca {
+  pointer-events: none;
   position: relative; flex: none; display: grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid var(--borde-control); border-radius: 7px;
   background: var(--superficie); color: var(--sobre-accion);
 }
@@ -22,21 +23,23 @@
 .casilla-tipo .casilla-marca { border-radius: 50%; }
 .casilla-cuenta { font-size: var(--t-etiqueta); font-variant-numeric: tabular-nums; }
 .casilla:has(:disabled) { cursor: default; }
-.casilla:has(:disabled) > * { opacity: 0.55; }
+.casilla:has(:disabled) > :not(input) { opacity: 0.55; }
 
-/* La flecha queda a la derecha de la casilla y sus temas, debajo de las dos. */
-.practica-modulo { position: relative; }
-.practica-modulo > .casilla { margin-right: calc(var(--tactil) + var(--e2)); }
-.practica-modulo summary { position: absolute; top: 10px; right: -10px; display: grid; place-items: center; width: var(--tactil); height: var(--tactil); cursor: pointer; }
-.practica-modulo summary::-webkit-details-marker { display: none; }
-.practica-modulo summary::after {
-  content: ''; width: 9px; height: 9px; border: solid var(--texto-2); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform var(--desplegar) var(--curva);
+/* Dos toques distintos: el cuadrito marca y el resto de la fila despliega. */
+.casilla-sola { justify-content: center; width: var(--tactil); margin-inline: calc((24px - var(--tactil)) / 2); }
+.practica-modulo { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 0 var(--e4); align-items: start; }
+.practica-modulo > .casilla { height: 4rem; padding: 0; }
+.modulo-temas summary { display: flex; align-items: center; gap: var(--e3); min-height: 4rem; padding-block: var(--e2); cursor: pointer; }
+.modulo-temas summary::-webkit-details-marker { display: none; }
+.modulo-temas summary::after {
+  content: ''; flex: none; width: 9px; height: 9px; margin-right: var(--e1); border: solid var(--texto-2); border-width: 0 2px 2px 0; transform: rotate(45deg);
+  transition: transform var(--desplegar) var(--curva);
 }
-.practica-modulo [open] > summary::after { transform: rotate(-135deg); }
-.practica-modulo details > ul { padding: 0 0 var(--e2) calc(24px + var(--e4)); }
-.practica-modulo details .casilla { min-height: var(--e12); padding-block: var(--e2); }
-.practica-modulo details strong { font-weight: var(--peso-normal); }
-.practica-modulo details li + li { border-top: 1px solid var(--borde); }
+.modulo-temas[open]:not([data-cerrando]) summary::after { transform: rotate(-135deg); }
+.modulo-temas-contenido { padding-bottom: var(--e2); }
+.modulo-temas .casilla { min-height: var(--e12); padding-block: var(--e2); }
+.modulo-temas .casilla strong { font-weight: var(--peso-normal); }
+.modulo-temas li + li { border-top: 1px solid var(--borde); }
 
 /* Cantidad y botón, siempre a la vista en celular: se apoyan sobre el menú y tapan lo que pasa por debajo. */
 .practica-empezar { display: grid; gap: var(--e3); }

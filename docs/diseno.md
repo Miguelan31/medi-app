@@ -44,8 +44,8 @@ aquí solo se explican las reglas.
 - **Práctica:** acierto y error llevan icono, texto y color, solo en la respuesta; nunca la pantalla entera. La corrección aparece
   en el mismo sitio. La gráfica de una pregunta va quieta, sin su título ni nada que dé la respuesta.
 - **Hoy:** una sola propuesta. Primero los repasos que tocan, con su número y minutos; después, seguir o empezar un tema.
-- **Elegir en Práctica:** módulos o temas sueltos, qué preguntas y cuántas. Los números de cada tipo cambian con los temas. Los niveles solo salen
-  cuando hay más de uno con preguntas. En celular, la cantidad y el botón se quedan a la vista.
+- **Elegir en Práctica:** el cuadrito marca el módulo entero y su nombre lo despliega para elegir temas sueltos.
+  Después, qué preguntas y cuántas. Los números de cada tipo cambian con los temas. Los niveles solo salen cuando hay más de uno con preguntas. En celular, la cantidad y el botón se quedan a la vista.
 - **Repasar:** un número grande, lo de hoy, con los temas mezclados y un tope diario. Lo que no cabe pasa a los días siguientes, sin avisos de atraso.
   Debajo, "Tus temas": cada uno con una frase (`FRASES`, en `src/data/dominio.ts`). Al tocarlo se arma un cuestionario a medida.
 - **Al terminar una ronda:** los aciertos y "Lo que cambió", con lo de antes y lo de ahora.
