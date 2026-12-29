@@ -8,7 +8,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 - Un archivo, una responsabilidad; unas 200 líneas como máximo.
 - Una feature no importa archivos de otra. Lo compartido va en `src/ui` o `src/data`.
 - Colores, tamaños y tiempos salen de `src/styles/tokens.css`. Solo se anima `transform` y `opacity`
-  (dos excepciones: el trazo dorado de `src/ui/portada.css` y el alto de `src/ui/Desplegable.tsx`).
+  (tres excepciones: el trazo dorado de `src/ui/portada.css`, el alto de `src/ui/Desplegable.tsx` y la entrada de `src/entrada/`).
 - IndexedDB se usa únicamente desde `src/data/bd.ts`. No edites una migración ya publicada: añade otra.
 - No inventes contenido médico, porcentajes ni lecciones. Sigue [docs/contenido.md](docs/contenido.md).
 - Dependencia nueva: justifícala en una línea en [docs/arquitectura.md](docs/arquitectura.md).
@@ -81,5 +81,6 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-registro.ts`, `scripts/reglas-graficas.ts`, `scripts/reglas-practica.ts`, su prueba y `docs/contenido.md` |
 | Qué lecciones llegan a la app | `scripts/compilar.ts` |
 | Ruta base, instalación, sin internet | `vite.config.ts` |
-| Icono | `scripts/iconos.js` (dibuja el SVG y los PNG con los colores de tokens) |
+| Icono | `scripts/iconos.js` (dibuja los SVG y los PNG con los colores de tokens) |
+| Entrada animada | `src/entrada/` (se pone en `index.html` con `scripts/colores.ts`) |
 | Publicación | `.github/workflows/publicar.yml` |

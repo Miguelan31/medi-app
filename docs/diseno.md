@@ -93,8 +93,20 @@ Cortes en `em`, para que respondan también al texto ampliado: 45 em (720 px) y 
 - Un color nuevo se define en los dos modos. La prueba mide el contraste de ambos.
 
 ## Icono
-Libro con anillo. Suelto: tapa ciruela y anillo leche. Adaptable y de iPhone: fondo ciruela y libro leche. Si cambia la marca,
-`node scripts/iconos.js` los vuelve a dibujar. La pantalla de arranque es ciruela con ese icono.
+Fonendo con cara feliz sobre ciruela: los auriculares son los ojos y el resorte que une los tubos, la sonrisa. Si cambia la marca,
+`node scripts/iconos.js` los vuelve a dibujar. La pantalla de arranque es ciruela con ese icono. Los libros conservan su dibujo de línea.
+
+## Entrada animada
+El fonendo del icono se dibuja, sonríe, late y parpadea; el trazo se recoge en la campana, que va al centro y se abre como una ventana
+hacia la app. Dura unos 3 s y se salta con un toque. Está en `src/entrada/` y va en línea en `index.html`, antes de `#app`.
+- Sale al abrir, al recargar y al volver tras 30 minutos o más fuera. Nunca al cambiar de pantalla ni con una ventana abierta.
+- Es la única animación larga y la única que mueve algo distinto de `transform` y `opacity`, porque nadie espera nada mientras tanto:
+  la app carga por detrás y avisa con `appLista()`.
+- Cada decisión corrige un fallo medido. No empieza hasta 4 cuadros seguidos a tiempo (se trababa 0,3 s en celulares lentos). La app
+  no se pinta debajo mientras no se ve (en iPad iba a la mitad de velocidad). Con "reducir movimiento" cierra con `animate()`, porque
+  `movimiento.css` apaga las animaciones de CSS. A los 4,5 s se quita sola aunque la app falle.
+- La barra del sistema es ciruela mientras dura.
+- Las pruebas cuadro a cuadro de otras animaciones se sirven sin ella (`scripts/cuadros/servidor.js`).
 
 ## Contraste medido (AA)
 Peor caso de cada pareja. "Fondo de página" incluye el degradado de cada sección y las tarjetas translúcidas encima. El vidrio

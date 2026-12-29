@@ -7,6 +7,13 @@ import { leerRuta, type Ruta } from './rutas.ts';
 import { precargarFiguras } from './ui/lectura/graficas/FiguraDiferida.tsx';
 import { transicionar, type Sentido } from './ui/transicion.ts';
 
+declare global {
+  interface Window {
+    /** La define src/entrada/entrada.js. */
+    appLista?: () => void;
+  }
+}
+
 /** Orden de las secciones en el menú: decide hacia qué lado se mueven. */
 const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'buscar', 'perdida'];
 /** Tiempo que la pantalla anterior espera a que la nueva tenga sus datos. */
@@ -92,6 +99,8 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
   history.scrollRestoration = 'manual';
   pintar(actual);
   titular();
+  // La entrada animada espera a que la primera pantalla tenga sus datos y esté dibujada.
+  void preparar(actual).then(() => requestAnimationFrame(() => requestAnimationFrame(() => window.appLista?.())));
   addEventListener('hashchange', () => {
     const destino = leerRuta(location.hash);
     const mio = ++turno;

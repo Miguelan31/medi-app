@@ -1,7 +1,12 @@
 # Avance
 
-**Fase actual:** lectura por partes, en un pull request sin fusionar. El motor de estudio (pull request 14) ya está fusionado.
+**Fase actual:** entrada animada e icono, en un pull request sin fusionar. La lectura por partes (pull request 15) ya está fusionada.
 **Después:** por definir. No empezar sin encargo.
+
+## Hecho en la entrada animada y el icono
+- Icono nuevo: un fonendo con cara feliz. Los libros conservan su dibujo de línea.
+- Entrada animada con el mismo fonendo al abrir, al recargar y al volver tras 30 minutos fuera. Se salta con un toque.
+- **Falta probar en un celular real:** fluidez, icono instalado y barra del sistema.
 
 ## Hecho en la lectura por partes
 - Cada apartado es una página, con portada del tema, índice, tramos de avance y barra de anterior y siguiente.
