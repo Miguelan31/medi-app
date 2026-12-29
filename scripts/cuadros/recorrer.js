@@ -31,7 +31,7 @@ async function recorrer({ ancho, cpu, vidrio }) {
   p.on('pageerror', (e) => errores.push(String(e)));
   p.on('console', (m) => m.type() === 'error' && errores.push(m.text()));
   await p.addInitScript(medidor);
-  await p.goto(`${direccion}#/progreso`);
+  await p.goto(`${direccion}#/ajustes`);
   await p.waitForSelector('.interruptor input');
   if (!vidrio) await p.locator('.interruptor').click();
   // El interruptor puede quedar más abajo: sin volver arriba, Buscar estaría fuera de la pantalla.
@@ -79,7 +79,7 @@ async function recorrer({ ancho, cpu, vidrio }) {
     await p.evaluate(() => window.__registros.splice(0));
   };
 
-  const menu = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'buscar'].map((s) => `.nav-enlace[href="#/${s}"]`);
+  const menu = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'ajustes', 'buscar'].map((s) => `.nav-enlace[href="#/${s}"]`);
   await llegar('#/hoy', '.hoy');
   let abierto = 0;
   /** Siempre otro apartado, unas veces hacia delante y otras hacia atrás. */

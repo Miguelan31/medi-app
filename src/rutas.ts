@@ -11,7 +11,7 @@ export type Lugar =
   | { en: 'consulta'; parte: string; desde: Origen };
 
 export type Ruta =
-  | { seccion: 'hoy' | 'repasar' | 'progreso' | 'buscar' | 'practica' | 'sesion' | 'repaso' }
+  | { seccion: 'hoy' | 'repasar' | 'progreso' | 'ajustes' | 'buscar' | 'practica' | 'sesion' | 'repaso' }
   | { seccion: 'temario'; nivel?: NivelId; modulo?: ModuloId }
   | { seccion: 'leccion'; leccion: FichaPublicada; lugar: Lugar }
   | { seccion: 'preguntas'; leccion: FichaPublicada }
@@ -41,6 +41,6 @@ export function leerRuta(hash: string): Ruta {
   if (leccion && nivel === 'fin') return { seccion: 'leccion', leccion, lugar: { en: 'fin' } };
   // `pendientes` es una dirección antigua: lo que toca ahora está en Repasar.
   if (leccion && (nivel === 'preguntas' || nivel === 'pendientes')) return { seccion: 'preguntas', leccion };
-  const simple = (['hoy', 'practica', 'repasar', 'progreso', 'buscar'] as const).find((s) => s === seccion);
+  const simple = (['hoy', 'practica', 'repasar', 'progreso', 'ajustes', 'buscar'] as const).find((s) => s === seccion);
   return simple && !id ? { seccion: simple } : { seccion: 'perdida' };
 }

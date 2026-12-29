@@ -12,7 +12,7 @@ export function Apariencia() {
     elegirApariencia(nueva).then(() => setFallo(false), () => setFallo(true));
   };
   return (
-    <section class="panel progreso-tarjeta">
+    <div class="ajuste">
       <fieldset class="apariencia">
         <legend>Apariencia</legend>
         <p class="secundario">Automático sigue el modo de tu dispositivo.</p>
@@ -26,6 +26,6 @@ export function Apariencia() {
         </div>
       </fieldset>
       {fallo && <p role="alert" class="copia-error">El cambio se ve ahora, pero no pudimos guardarlo en este dispositivo.</p>}
-    </section>
+    </div>
   );
 }

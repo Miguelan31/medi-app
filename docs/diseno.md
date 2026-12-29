@@ -15,7 +15,7 @@ aquí solo se explican las reglas.
 - **Vidrio:** solo en el menú, la barra de acción y las hojas. Las barras de la lectura son del color del fondo. Máximo dos a la vez y nunca uno
   sobre otro. Las tarjetas son translúcidas (blancas en claro, leche al 7 % en oscuro), sin desenfoque. El desenfoque no se anima.
 - **Vidrio sólido:** si el navegador no lo admite, si el sistema pide menos transparencia o más contraste, o si se apaga
-  "Efecto vidrio" en Progreso. Su opacidad (88 % en claro y 90 % en oscuro) es mayor que en Figma (62 %) para cumplir AA con cualquier fondo.
+  "Efecto vidrio" en Ajustes. Su opacidad (88 % en claro y 90 % en oscuro) es mayor que en Figma (62 %) para cumplir AA con cualquier fondo.
 - **Menú:** flota a 14 px del borde y reparte sus cinco secciones. Mientras se lee, la barra de la lectura ocupa su
   lugar; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
 - **Dorado:** temas completados de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
@@ -44,19 +44,25 @@ aquí solo se explican las reglas.
 - **Práctica:** acierto y error llevan icono, texto y color, solo en la respuesta; nunca la pantalla entera. La corrección aparece
   en el mismo sitio. La gráfica de una pregunta va quieta, sin su título ni nada que dé la respuesta.
 - **Hoy:** una sola propuesta. Primero los repasos que tocan, con su número y minutos; después, seguir o empezar un tema.
-- **Repasar:** solo lo de hoy, con los temas mezclados y un tope diario (10, 20, 30 o 50). Lo que no cabe pasa a los días siguientes, sin avisos de atraso.
+- **Elegir en Práctica:** módulos o temas sueltos, qué preguntas y cuántas. Los números de cada tipo cambian con los temas. Los niveles solo salen
+  cuando hay más de uno con preguntas. En celular, la cantidad y el botón se quedan a la vista.
+- **Repasar:** un número grande, lo de hoy, con los temas mezclados y un tope diario. Lo que no cabe pasa a los días siguientes, sin avisos de atraso.
+  Debajo, "Tus temas": cada uno con una frase (`FRASES`, en `src/data/dominio.ts`). Al tocarlo se arma un cuestionario a medida.
+- **Al terminar una ronda:** los aciertos y "Lo que cambió", con lo de antes y lo de ahora.
 - **Notas:** Otra vez, Difícil, Bien y Fácil, todas iguales y con cuándo vuelve la pregunta. En celular, dos filas. Al terminar, las falladas salen
   una vez más, solo para practicar.
-- **Progreso:** cada medida lleva una línea que dice qué cuenta. Sin porcentajes.
+- **Progreso:** tres pestañas (Semana, Memoria y Temas), una idea y una gráfica en cada una. El título dice la conclusión y cada gráfica lleva sus números
+  escritos. Sin porcentajes. Colores de gráfica: `--grafica-fuerte`, `--grafica-media` y `--dorado-barra`.
+- **Ajustes:** todo lo que se configura. Arriba, junto a Buscar, en celular; al pie del menú en computador.
 - **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos). Una excepción: el nombre del nivel en las portadas va en una cursiva
   clásica (`--fuente-nivel`, Playfair Display recortada a esas letras, 2,5 KB). No se usa en nada más; con otro nombre de nivel hay que recortarla de nuevo.
-- **Temario:** arriba, el tomo del nivel y por dónde seguir en él; debajo, los niveles y sus módulos, con una rayita por tema. Solo destaca lo que se puede
+- **Temario:** arriba, el tomo del nivel y por dónde seguir en él; debajo, los niveles y sus módulos, con cuántos temas lleva cada uno. Solo destaca lo que se puede
   estudiar: lo demás queda en una fila, "Más adelante". En celular, un módulo ocupa la pantalla; desde 64 em, los módulos y sus temas se ven a la vez.
   El alto del bloque de arriba está reservado para que los niveles no se muevan al cambiar de uno a otro. Los módulos no se numeran.
 - **Forma:** 3 px en el lomo, 14 px en el borde libre, 12 px en controles, 16 px en paneles, 28 px en lo que flota.
 - **Toque:** lo que se pulsa se atenúa al 60 %; los botones se encogen un poco. El foco de teclado no cambia.
 - **Cambio de pantalla:** 240 ms. La que sale se va en el primer tercio y la que entra empieza cuando la otra casi no se ve.
-- **Movimiento:** de 150 a 280 ms, solo `transform` y `opacity`, salvo el trazo dorado y el alto de los desplegables.
+- **Movimiento:** de 150 a 280 ms, solo `transform` y `opacity`, salvo el trazo dorado y el alto de los desplegables. Las gráficas de Progreso entran en 450 ms.
   Se anula con "reducir movimiento". Un toque a mitad de una animación la corta y se atiende.
 - **Cambio de pantalla:** la que sale y la que entra se mueven juntas (View Transitions o, si no hay, un fundido). El fondo,
   el menú y las barras quedan fuera; el indicador del menú se desliza.
@@ -82,13 +88,15 @@ aquí solo se explican las reglas.
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
 | `Desplegable` | Contenido que se abre bajo su título: "Más adelante" en el Temario y listas largas. Anima solo lo que cabe en pantalla |
+| `memoria/` | "Tus temas" con sus frases y la hoja del cuestionario a medida; la usan Repasar y Progreso |
+| `NumeroPreguntas` | Elegir una cantidad con botones, deslizador o escribiéndola |
 | `lectura/FuentesPlegables` | Fila "Fuentes · 20" con encabezado real; se usa en la lección y en la corrección de Práctica |
 
 ## Tamaños
 Cortes en `em`, para que respondan también al texto ampliado: 45 em (720 px) y 56,25 em (900 px) son los principales.
 
 ## Claro, oscuro y automático
-- Se elige en Progreso, "Apariencia". Por defecto, Automático: sigue al dispositivo sin recargar.
+- Se elige en Ajustes, "Apariencia". Por defecto, Automático: sigue al dispositivo sin recargar.
 - `<html data-tema>` vale siempre `claro` u `oscuro`. Lo pone `src/arranque.js` antes del primer dibujo, para que no haya
   destello; por eso va dentro de `index.html` y no puede importar nada.
 - Manda lo guardado en IndexedDB, que también viaja en la copia. `localStorage` solo guarda una copia rápida para el arranque.

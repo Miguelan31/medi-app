@@ -15,7 +15,7 @@ const respuesta = (leccion: string, pregunta: string, recordada: boolean) => ({
   id: `${leccion}/${pregunta}`, leccion, materia: 'ginecologia-obstetricia', recordada, fecha: '2026-01-01T12:00:00',
 });
 const hoy = (datos: Partial<Datos>, fichas = temario, ahora = new Date(2026, 5, 1, 12)) =>
-  resumirEstudio(fichas, { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: convertir(datos.recuerdos ?? [], datos.intentos ?? []), ...datos }, ahora).hoy;
+  resumirEstudio(fichas, { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], actividad: [], repasos: convertir(datos.recuerdos ?? [], datos.intentos ?? []), ...datos }, ahora).hoy;
 
 test('Hoy: los repasos que tocan van primero, con su número y sus minutos', () => {
   const datos = { lecturas: [leida('a', true), leida('b', false)], recuerdos: [respuesta('a', '1', false), respuesta('a', '2', true)] };
@@ -40,12 +40,12 @@ test('Hoy: al terminar todo lo disponible, está al día', () => {
 });
 
 test('separa lecciones completadas y preguntas recordadas', () => {
-  const datos = { ajustes: [], intentos: [], sesiones: [], repasos: [], lecturas: [leida('a', true), leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
+  const datos = { ajustes: [], intentos: [], sesiones: [], repasos: [], actividad: [], lecturas: [leida('a', true), leida('b', false)], recuerdos: [respuesta('a', '1', true), respuesta('a', '2', false)] };
   const e = resumirEstudio(temario, datos);
   assert.deepEqual(e.completadas('basico'), { hechas: 1, total: 3 });
   assert.equal(e.recordadas(temario[0] as FichaPublicada), 1);
   // El módulo de 'c' no tiene nada publicado: no se muestra.
-  assert.deepEqual(e.modulos, [{ modulo: 'anatomia-fisiologia', completadas: { hechas: 1, total: 2 }, aciertos: { hechas: 0, total: 0 } }]);
+  assert.deepEqual(e.modulos, [{ modulo: 'anatomia-fisiologia', completadas: { hechas: 1, total: 2 } }]);
   assert.deepEqual(temario.map(e.estadoLeccion), ['completada', 'en-curso', undefined]);
 });
 
@@ -55,7 +55,7 @@ test('Hoy: solo invita a conocer la colección si no hay lecciones publicadas', 
 
 test('Temario: en cada nivel, lo último a medias; si no hay, el primer tema sin empezar', () => {
   const seguir = (lecturas: Datos['lecturas'], fichas = temario) =>
-    resumirEstudio(fichas, { recuerdos: [], ajustes: [], intentos: [], sesiones: [], repasos: [], lecturas }).seguir('basico');
+    resumirEstudio(fichas, { recuerdos: [], ajustes: [], intentos: [], sesiones: [], repasos: [], actividad: [], lecturas }).seguir('basico');
   const vieja = { ...leida('a', false), fecha: '2025-12-01' };
   assert.deepEqual(seguir([vieja, leida('b', false)]), { estado: 'continuar', leccion: temario[1] });
   assert.deepEqual(seguir([leida('a', true)]), { estado: 'empezar', leccion: temario[1] });

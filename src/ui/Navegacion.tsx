@@ -24,7 +24,7 @@ function useIndicador(menu: { current: HTMLElement | null }, actual: string) {
       const marca = indicador.current;
       const enlace = nav.parentElement?.querySelector<HTMLElement>('[aria-current]');
       if (!marca) return;
-      // En celular, Buscar está arriba, fuera del menú: el indicador solo se apaga.
+      // En celular, Buscar y Ajustes están arriba, fuera del menú: el indicador solo se apaga.
       const alcanza = enlace && (nav.contains(enlace) || getComputedStyle(nav).position !== 'fixed');
       marca.style.opacity = alcanza ? '1' : '0';
       if (!alcanza) return;
@@ -42,7 +42,7 @@ function useIndicador(menu: { current: HTMLElement | null }, actual: string) {
   return indicador;
 }
 
-/** Celular: marca arriba y menú flotante abajo. Computador: todo en un panel lateral flotante. */
+/** Celular: marca, Buscar y Ajustes arriba, y menú flotante abajo. Computador: todo en un panel lateral flotante. */
 export function Navegacion({ actual }: { actual: string }) {
   const menu = useRef<HTMLElement>(null);
   useAlto(menu, '--alto-flotante');
@@ -53,9 +53,10 @@ export function Navegacion({ actual }: { actual: string }) {
     <header class="cabecera">
       <div class="cabecera-fila">
         <a class="marca" href={enlaces.hoy}>{NOMBRE_APP}</a>
-        <a class="nav-enlace nav-buscar" href={enlaces.buscar} {...marcar('buscar')}>
-          <Icono nombre="buscar" /><span>Buscar</span>
-        </a>
+        <div class="nav-extra">
+          <a class="nav-enlace" href={enlaces.buscar} {...marcar('buscar')}><Icono nombre="buscar" /><span>Buscar</span></a>
+          <a class="nav-enlace nav-ajustes" href={enlaces.ajustes} {...marcar('ajustes')}><Icono nombre="ajustes" /><span>Ajustes</span></a>
+        </div>
       </div>
       <nav ref={menu} class={`secciones vidrio${teclado ? ' secciones-oculta' : ''}`} aria-label="Secciones">
         <span ref={indicador} class="indicador" />

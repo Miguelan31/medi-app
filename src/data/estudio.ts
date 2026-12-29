@@ -1,7 +1,8 @@
+import { resumirSemana, type Semana } from './actividad.ts';
 import { idRecuerdo, leccionesCompletadas, type Cuenta } from './avance.ts';
 import { CLAVE_TOPE, leerTope, resumirRepasos, type Agenda } from './agenda.ts';
 import type { Datos } from './bd.ts';
-import { diaDe } from './dia.ts';
+import { diaDe, type Dia } from './dia.ts';
 import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
 import { leerEleccion, resumirPractica, type Eleccion, type ResumenPractica } from './practica.ts';
 import { cuantasLeidas } from './partes.ts';
@@ -42,12 +43,15 @@ export interface Estudio {
   recordadas: (leccion: FichaPublicada) => number;
   repasos: Agenda;
   practica: ResumenPractica & { eleccion: Eleccion | undefined };
-  /** Módulos con algo publicado: lecciones completadas sobre las previstas y, aparte, aciertos en Práctica. */
-  modulos: { modulo: ModuloId; completadas: Cuenta; aciertos: Cuenta }[];
+  /** Módulos con algo publicado: temas completados sobre los publicados, como en el Temario. */
+  modulos: { modulo: ModuloId; completadas: Cuenta }[];
+  semana: Semana;
+  /** Temas completados y su día, del primero al último. */
+  logros: { ficha: FichaLeccion; dia: Dia }[];
   hoy: Hoy;
 }
 
-export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, lecturas, intentos, sesiones, repasos }: Datos, ahora = new Date()): Estudio {
+export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, lecturas, intentos, sesiones, repasos, actividad }: Datos, ahora = new Date()): Estudio {
   const ajuste = (clave: string): string | undefined => ajustes.find((a) => a.clave === clave)?.valor;
   const guardado = ajuste(CLAVE_NIVEL);
   const nivel = esNivel(guardado) ? guardado : 'basico';
@@ -98,15 +102,14 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
     recordadas,
     repasos: agenda,
     practica: { ...practica, eleccion: leerEleccion(ajuste(CLAVE_PRACTICA)) },
-    modulos: porModulo(temario).filter((m) => m.lecciones.some(estaPublicada)).map(({ modulo, lecciones }) => {
-      const cuentas = practica.aciertos.flatMap((n) => n.temas).filter((t) => t.ficha.modulo === modulo).map((t) => t.cuenta);
-      const total = (campo: keyof Cuenta): number => cuentas.reduce((n, c) => n + c[campo], 0);
-      return {
-        modulo,
-        completadas: { hechas: lecciones.filter((l) => completas.has(l.id)).length, total: lecciones.length },
-        aciertos: { hechas: total('hechas'), total: total('total') },
-      };
-    }),
+    modulos: porModulo(temario).filter((m) => m.lecciones.some(estaPublicada)).map(({ modulo, lecciones }) => ({
+      modulo, completadas: { hechas: lecciones.filter((l) => completas.has(l.id)).length, total: lecciones.filter(estaPublicada).length },
+    })),
+    semana: resumirSemana(actividad, diaDe(ahora)),
+    logros: lecturas.flatMap((l) => {
+      const ficha = temario.find((t) => t.id === l.leccion);
+      return ficha && l.completada ? [{ ficha, dia: l.completada }] : [];
+    }).sort((a, b) => a.dia.localeCompare(b.dia)),
     hoy: elegirHoy(),
   };
 }

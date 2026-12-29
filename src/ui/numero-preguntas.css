@@ -1,0 +1,6 @@
+.numero-boton:focus-visible { border-radius: 28px; }
+.numero { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); }
+.numero-boton { flex: none; width: 56px; height: 56px; padding: 0; border: 1px solid var(--borde-control); border-radius: 28px; background: var(--superficie); font-size: 1.5rem; line-height: 1; }
+.numero-boton[aria-disabled='true'] { border-style: dashed; color: var(--texto-2); }
+.numero-valor { flex: 1; min-width: 0; width: 100%; padding: 0; border: 0; border-bottom: 1px solid var(--borde-control); background: none; font-size: min(3.25rem, 20vw); font-weight: var(--peso-marca); line-height: 1.2; letter-spacing: var(--compacto); text-align: center; font-variant-numeric: tabular-nums; }
+.numero-deslizador { width: 100%; min-height: var(--tactil); margin: 0; accent-color: var(--marca); cursor: pointer; }

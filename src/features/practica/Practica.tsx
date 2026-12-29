@@ -35,12 +35,9 @@ export function Practica() {
   const aMedias = descartada ? undefined : estudio?.practica.aMedias;
   return (
     <div class="practica">
-      <div class="practica-inicio pila-corta">
-        <TituloPagina>Práctica</TituloPagina>
-        <p class="secundario">Aquí eliges tú el tema. En Repasar, la app te trae lo que necesitas recuperar.</p>
-      </div>
+      <TituloPagina>Práctica</TituloPagina>
       {aMedias && <AMedias sesion={aMedias} alDescartar={() => suavizar(() => setDescartada(true))} />}
-      {estudio && !aMedias && <Elegir eleccion={estudio.practica.eleccion} nivelInicial={estudio.nivel} />}
+      {estudio && !aMedias && <Elegir eleccion={estudio.practica.eleccion} nivelInicial={estudio.nivel} ultimas={estudio.practica.ultimas} />}
     </div>
   );
 }

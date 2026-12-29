@@ -15,7 +15,7 @@ const sesion: Sesion = {
 };
 const repaso = responder(undefined, { tipo: 'memoria', leccion: 'prueba', pregunta: 'p1' }, 4, '2026-01-01');
 const copia = crearCopia({
-  intentos: [intento], sesiones: [sesion], repasos: [repaso],
+  intentos: [intento], sesiones: [sesion], repasos: [repaso], actividad: [{ dia: '2026-01-01', preguntas: 2, aciertos: 1, partes: 3 }],
   recuerdos: [recuerdo], ajustes: [{ clave: 'a', valor: 'b' }], lecturas: [lectura] }, new Date('2026-01-02'));
 
 test('lo exportado se puede importar sin perder nada', () => {
@@ -52,7 +52,7 @@ test('importa una copia de la versión 1 e ignora las materias retiradas', () =>
     "ajustes": [{ "clave": "materia-actual", "valor": "etica-medica" }]
   }`;
   assert.deepEqual(leerCopia(antigua), {
-    tipo: 'medi-app-progreso', version: VERSION, creada: '2026-12-28T12:00:00.000Z', recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [],
+    tipo: 'medi-app-progreso', version: VERSION, creada: '2026-12-28T12:00:00.000Z', recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [], actividad: [],
   });
 });
 
@@ -82,4 +82,15 @@ test('rechaza archivos ajenos, dañados o de otra versión', () => {
   assert.throws(con({ intentos: [{ ...intento, acertada: 'sí' }] }), /dañada/);
   assert.throws(con({ sesiones: [{ ...sesion, posicion: 9 }] }), /dañada/);
   assert.throws(con({ recuerdos: [{ ...recuerdo, materia: 'x' }] }), /dañada/);
+});
+
+test('una copia de la versión 4 recupera la actividad de lo respondido; una nueva exige la suya', () => {
+  const { actividad: _, ...sin } = copia;
+  const leida = leerCopia(JSON.stringify({ ...sin, version: 4, lecturas: [{ ...lectura, terminada: true }] }));
+  assert.equal(leida.actividad.reduce((n, a) => n + a.preguntas, 0), 2);
+  assert.ok(leida.lecturas[0]?.completada);
+  assert.throws(() => leerCopia(JSON.stringify(sin)), /dañada/);
+  for (const mal of [{ dia: 'ayer' }, { preguntas: -1 }, { partes: 1.5 }]) {
+    assert.throws(() => leerCopia(JSON.stringify({ ...copia, actividad: [{ dia: '2026-01-01', preguntas: 1, aciertos: 1, partes: 0, ...mal }] })), /dañada/);
+  }
 });

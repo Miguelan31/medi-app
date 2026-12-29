@@ -11,7 +11,7 @@ export function EfectoVidrio() {
     guardarVidrio(nuevo).then(() => setFallo(false), () => setFallo(true));
   };
   return (
-    <section class="panel progreso-tarjeta">
+    <div class="ajuste">
       <label class="interruptor">
         <span>
           <strong>Efecto vidrio</strong>
@@ -20,6 +20,6 @@ export function EfectoVidrio() {
         <input type="checkbox" role="switch" checked={activo} onChange={(e) => cambiar(e.currentTarget.checked)} />
       </label>
       {fallo && <p role="alert" class="copia-error">El cambio se ve ahora, pero no pudimos guardarlo en este dispositivo.</p>}
-    </section>
+    </div>
   );
 }

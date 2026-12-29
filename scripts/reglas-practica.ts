@@ -1,6 +1,7 @@
 import type { Grafica } from '../src/data/grafica.ts';
 import type { Fuente } from '../src/data/leccion.ts';
 import { DIFICULTADES, TIPOS_PRACTICA, type GraficaPregunta, type Opcion, type PreguntaPractica } from '../src/data/practica.ts';
+import { ORIGINAL, versionesDe } from '../src/data/versiones.ts';
 import { lista, type Leccion } from './lecciones.ts';
 import { partesDe } from './cobertura.ts';
 import { PARECE_CRITICO } from './reglas.ts';
@@ -9,6 +10,9 @@ import { PARECE_CRITICO } from './reglas.ts';
 const OPCIONES = 4;
 /** Una opción no puede ser mucho más corta o más larga que las demás. */
 const PROPORCION = 2;
+/** Versiones de cada pregunta, contando la original: menos, y la respuesta se aprende de memoria. */
+export const VERSIONES = 5;
+const CASOS = 2;
 const COMODIN = /(?:todas|ninguna) (?:las|de las) (?:anteriores|opciones)|(?:a y b|b y c) son/i;
 const POR_LETRA = /\b(?:opción|respuesta|alternativa) [a-d1-4]\b/i;
 
@@ -68,6 +72,22 @@ function revisarPregunta(q: PreguntaPractica, leccion: Leccion, partes: Set<stri
   return p;
 }
 
+const normal = (t: string): string => t.toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
+
+/** Cada variante cumple las reglas de una pregunta; juntas, no se repiten entre sí. */
+function revisarVariantes(q: PreguntaPractica, leccion: Leccion, partes: Set<string>, fuentes: Map<string, Fuente>): string[] {
+  if (q.variantes === undefined) return [];
+  const versiones = versionesDe(q);
+  const p = versiones.slice(1).flatMap((v) => revisarPregunta({ ...v.pregunta, id: v.version }, leccion, partes, fuentes).map((x) => `variante "${v.version}": ${x}`));
+  if (versiones.length < VERSIONES) p.push(`necesita al menos ${VERSIONES - 1} variantes`);
+  if (versiones.filter((v) => v.pregunta.tipo === 'caso').length < CASOS) p.push(`al menos ${CASOS} de sus versiones deben ser casos clínicos`);
+  if (new Set(versiones.map((v) => v.version)).size !== versiones.length) p.push(`hay variantes con el mismo id o con el id "${ORIGINAL}"`);
+  if (new Set(versiones.map((v) => normal(v.pregunta.enunciado))).size !== versiones.length) p.push('hay variantes con el mismo enunciado');
+  const correctas = versiones.map((v) => normal(v.pregunta.opciones.find((o) => o.correcta)?.texto ?? ''));
+  if (new Set(correctas).size < 2) p.push('la respuesta correcta está escrita igual en todas las versiones');
+  return p;
+}
+
 export function revisarPractica(leccion: Leccion, fuentes: Map<string, Fuente>): string[] {
   if (leccion.practica === null) return [];
   const banco = leccion.practica as { estado?: string; preguntas?: PreguntaPractica[] } | undefined;
@@ -78,7 +98,7 @@ export function revisarPractica(leccion: Leccion, fuentes: Map<string, Fuente>):
   banco.preguntas.forEach((q, i) => {
     const conId = (x: string): string => `práctica ${i + 1} "${q?.id ?? ''}": ${x}`;
     try {
-      p.push(...revisarPregunta(q, leccion, partes, fuentes).map(conId));
+      p.push(...revisarPregunta(q, leccion, partes, fuentes).map(conId), ...revisarVariantes(q, leccion, partes, fuentes).map(conId));
       if (vistos.has(q.id)) p.push(conId('id repetido'));
       vistos.add(q.id);
     } catch {

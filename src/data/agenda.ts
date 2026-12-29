@@ -1,5 +1,6 @@
 import type { Cuenta } from './avance.ts';
-import { diasEntre, type Dia } from './dia.ts';
+import { sumarDias, type Dia } from './dia.ts';
+import { fraseDe, ORDEN_FRASES, resumirMemoria, type Frase, type Memoria } from './dominio.ts';
 import type { Repaso } from './esquema.ts';
 import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
 import { retencion } from './repaso.ts';
@@ -10,8 +11,8 @@ export const TOPES = [10, 20, 30, 50] as const;
 const TOPE = 20;
 /** Minutos aproximados por pregunta. */
 const MINUTOS = { memoria: 0.5, practica: 1 } as const;
-/** Días que mira Progreso hacia adelante. */
-const PROXIMOS = 7;
+/** Días que se miran, contando hoy. */
+const SEMANA = 7;
 
 export interface Agenda {
   tope: number;
@@ -20,10 +21,25 @@ export interface Agenda {
   minutos: number;
   /** A cuántas más les toca, pero pasan a los días siguientes. */
   resto: number;
-  /** Repasos de los próximos 7 días, desde mañana y sin pasar del tope de cada día. */
-  proximos: number;
-  /** Solo los temas con alguna pregunta respondida. */
-  temas: { ficha: FichaPublicada; recuerda: Cuenta; porRepasar: number }[];
+  /** Repasos de hoy y de los seis días siguientes. Lo que no cabe en el tope de un día pasa al otro. */
+  dias: number[];
+  /** El primer día, después de hoy, con algo por repasar. */
+  proximo: Dia | undefined;
+  /** Temas con alguna pregunta respondida: primero los que más ayuda necesitan. */
+  temas: { ficha: FichaPublicada; recuerda: Cuenta; frase: Frase; ultimo: Dia }[];
+  memoria: Memoria;
+}
+
+/** Reparte lo que viene sin pasar del tope de cada día. */
+function repartir(vencen: Dia[], enCola: number, atrasadas: number, tope: number, hoy: Dia): number[] {
+  let pasan = atrasadas;
+  return [enCola, ...Array.from({ length: SEMANA - 1 }, (_, i) => {
+    const dia = sumarDias(hoy, i + 1);
+    pasan += vencen.filter((v) => v === dia).length;
+    const caben = Math.min(pasan, tope);
+    pasan -= caben;
+    return caben;
+  })];
 }
 
 export const leerTope = (valor: string | undefined): number => TOPES.find((t) => String(t) === valor) ?? TOPE;
@@ -65,18 +81,22 @@ export function resumirRepasos(temario: FichaLeccion[], repasos: Repaso[], tope:
   const vencidas = vigentes.filter((r) => r.vence <= hoy);
   const hechos = vigentes.filter((r) => r.ultimo === hoy && r.tocaba).length;
   const cola = mezclarTemas(porUrgencia(vencidas, hoy).slice(0, Math.max(0, tope - hechos)));
-  const cercanas = vigentes.filter((r) => diasEntre(hoy, r.vence) <= PROXIMOS).length - cola.length;
+  const resto = vencidas.length - cola.length;
+  const futuras = vigentes.filter((r) => r.vence > hoy).map((r) => r.vence).sort();
   return {
     tope,
     cola,
     minutos: Math.max(1, Math.round(cola.reduce((n, r) => n + MINUTOS[r.tipo], 0))),
-    resto: vencidas.length - cola.length,
-    proximos: Math.min(cercanas, tope * PROXIMOS),
+    resto,
+    dias: repartir(futuras, cola.length, resto, tope, hoy),
+    proximo: resto > 0 ? sumarDias(hoy, 1) : futuras[0],
     temas: publicadas.flatMap((ficha) => {
       const suyas = vigentes.filter((r) => r.leccion === ficha.id);
       if (!suyas.length) return [];
       const recuerda = { hechas: suyas.filter((r) => r.nota > 1).length, total: suyas.length };
-      return [{ ficha, recuerda, porRepasar: suyas.filter((r) => r.vence <= hoy).length }];
-    }),
+      const ultimo = suyas.map((r) => r.ultimo).sort().at(-1) ?? hoy;
+      return [{ ficha, recuerda, frase: fraseDe(suyas, hoy), ultimo }];
+    }).sort((a, b) => ORDEN_FRASES.indexOf(a.frase) - ORDEN_FRASES.indexOf(b.frase)),
+    memoria: resumirMemoria(vigentes, hoy),
   };
 }

@@ -48,6 +48,9 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 - Las ilustraciones (`.webp`) se copian con su huella en el nombre y entran en la caché de instalación (unos 2,6 MB).
 - `repasos` (versión 4): próxima fecha de cada pregunta respondida, con la clave `tipo/leccion/pregunta`. La migración convierte `recuerdos` e
   `intentos`; las copias anteriores pasan por la misma conversión (`convertir`, en `src/data/repaso.ts`).
+- `actividad` (versión 5): una fila por día de estudio con preguntas, aciertos y partes leídas, para las gráficas de Progreso. Se suma en la misma transacción que
+  guarda la respuesta. La migración recupera lo que se puede saber de antes: la última respuesta a cada pregunta y el día en que se completó cada tema (`completada`).
+- `versiones`, en `intentos`: qué variantes de una pregunta ya se vieron, de la más antigua a la última. El avance y el repaso son de la pregunta, no de la variante.
 - Si una migración falla, la base queda en su versión anterior, la app sigue con ella y lo intenta de nuevo al volver a abrirla.
 - Una pregunta que ya no está en el contenido conserva su fila, pero no se muestra ni se cuenta.
 - Temas completados y repaso son medidas separadas: el repaso no toca `terminada`.
@@ -62,6 +65,8 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 - El mismo día, acertar otra vez no cambia la fecha; fallar la deja para mañana.
 - El próximo repaso se calcula dentro de la transacción que guarda la respuesta: con dos pestañas no se duplica ni se pisa.
 - `src/data/agenda.ts` decide qué toca hoy, el tope y las cuentas de Progreso. El tope cuenta las preguntas a las que les tocaba (`tocaba`).
+- `src/data/dominio.ts` decide la frase de cada tema y `src/data/cuestionario.ts` qué trae un cuestionario a medida: lo fallado, lo que toca, lo nuevo y lo sabido.
+- `src/data/versiones.ts` elige la variante: una que no se haya visto; vistas todas, la más antigua. Nunca la última si hay otra.
 - `src/data/ronda.ts` guarda en memoria la ronda en curso, para ir a la lección y volver a la misma pregunta.
 
 ## Instalación y actualización

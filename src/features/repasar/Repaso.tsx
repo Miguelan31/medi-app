@@ -33,7 +33,7 @@ export function Repaso() {
         Cada pregunta vuelve el día que le toca, según cómo la respondiste.
       </EstadoVacio>
     );
-    return <Turnos key={`${estado.dia}-${estado.importacion}-${estado.turnos[0]?.id ?? ''}-${estado.total}`} inicial={estado} />;
+    return <Turnos key={estado.numero} inicial={estado} alRepetir={setEstado} />;
   };
-  return <div class="pila sesion"><div class="solo-lector"><TituloPagina>Tus repasos</TituloPagina></div>{contenido()}</div>;
+  return <div class="pila sesion"><div class="solo-lector"><TituloPagina>{typeof estado === 'object' && estado.tema ? 'Tu cuestionario' : 'Tus repasos'}</TituloPagina></div>{contenido()}</div>;
 }

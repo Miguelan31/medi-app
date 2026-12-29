@@ -38,12 +38,15 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/ginecologia-obstetricia/<nivel>/<leccion>/` |
 | Banco de preguntas de Práctica, o aprobarlo | `content/.../<leccion>/practica.json` y `docs/contenido.md` |
 | Pantallas de Práctica | `src/features/practica/`; la pregunta y su corrección, en `src/ui/pregunta/` |
+| Variantes de una pregunta: cuál sale | `src/data/versiones.ts`; sus reglas, en `docs/contenido.md` |
+| Cuestionario a medida y frases de cada tema | `src/data/cuestionario.ts`, `src/data/dominio.ts` y `src/ui/memoria/` |
+| Prueba del cuestionario, las variantes y Progreso | `scripts/navegador/cuestionario.js` |
 | Cuándo vuelve una pregunta, plazo máximo, conversión de lo anterior | `src/data/repaso.ts` |
 | Hora a la que cambia el día de estudio | `src/data/dia.ts` |
 | Qué toca hoy, tope diario, minutos y cuentas del repaso | `src/data/agenda.ts` |
 | Pantallas de Repasar y ronda en curso | `src/features/repasar/` y `src/data/ronda.ts` |
 | Prueba de la migración y de dos pestañas | `scripts/navegador/repaso.js` |
-| Cómo se arma una práctica, cantidad y aciertos | `src/data/practica.ts` y `src/data/sesion.ts` |
+| Cómo se arma una práctica, tipos y cantidad | `src/data/practica.ts` y `src/data/sesion.ts` |
 | Gráfica dentro de una pregunta | `src/ui/lectura/graficas/FiguraPregunta.tsx` |
 | Ilustración de un tema | `content/.../<leccion>/<id>.svg` y `.webp`, `docs/ilustraciones/` y `docs/contenido.md` |
 | Cómo se ve o se carga una ilustración | `src/ui/lectura/Ilustracion.tsx` e `ilustracion.css` |
@@ -73,10 +76,11 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Direcciones | `src/ui/enlaces.ts` y `src/rutas.ts` |
 | Pantalla nueva | `src/features/<nombre>/` y `src/app.tsx` |
 | Qué cuenta como tema completado | `src/data/partes.ts`, `src/data/avance.ts`, `src/features/leccion/useAvance.ts` y `usePuntoLectura.ts` |
-| Lo que recuerdas, en Progreso | `src/features/progreso/LoQueRecuerdas.tsx` |
+| Gráficas de Progreso | `src/features/progreso/`; la actividad por día, en `src/data/actividad.ts` |
+| Apariencia, vidrio, tope de repasos y copia | `src/features/ajustes/` |
 | Qué propone Hoy | `src/data/estudio.ts` y `src/features/hoy/Propuesta.tsx` |
 | Datos guardados | `src/data/esquema.ts` (migración) y `src/data/copia.ts` (formato de copia) |
-| Exportar o importar | `src/features/progreso/` |
+| Exportar o importar | `src/features/ajustes/` |
 | Aviso de versión nueva | `src/ui/AvisoActualizacion.tsx` |
 | Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-registro.ts`, `scripts/reglas-graficas.ts`, `scripts/reglas-practica.ts`, su prueba y `docs/contenido.md` |
 | Qué lecciones llegan a la app | `scripts/compilar.ts` |

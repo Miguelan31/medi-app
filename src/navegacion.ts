@@ -15,7 +15,7 @@ declare global {
 }
 
 /** Orden de las secciones en el menú: decide hacia qué lado se mueven. */
-const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'buscar', 'perdida'];
+const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'buscar', 'ajustes', 'perdida'];
 /** Tiempo que la pantalla anterior espera a que la nueva tenga sus datos. */
 const ESPERA_MAXIMA = 600;
 

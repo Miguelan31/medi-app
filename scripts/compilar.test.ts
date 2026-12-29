@@ -57,3 +57,11 @@ test('convierte cada tipo de bloque', () => {
   const tabla = seccion?.bloques[4];
   assert.deepEqual(tabla?.tipo === 'tabla' && tabla.filas, [[['1'], ['2', { citas: ['a'] }]]]);
 });
+
+test('una variante sin aprobar no sale en la app publicada', () => {
+  const variante = (id: string, borrador?: true) => ({ id, tipo: 'caso', enunciado: id, opciones: [], ...(borrador && { borrador }) });
+  const con = [{ ...leccion('b', 'verificado'), practica: { estado: 'verificado', preguntas: [{ id: 'q', tipo: 'concepto', enunciado: 'BANCO', opciones: [], fuentes: [], variantes: [variante('LISTA'), variante('PENDIENTE', true)] }] } }];
+  const publicada = JSON.stringify(compilar(TEMARIO, con, []).archivos);
+  assert.ok(publicada.includes('LISTA') && !publicada.includes('PENDIENTE') && !publicada.includes('borrador'));
+  assert.ok(JSON.stringify(compilar(TEMARIO, con, [], true).archivos).includes('PENDIENTE'));
+});

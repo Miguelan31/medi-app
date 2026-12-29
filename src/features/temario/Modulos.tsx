@@ -5,7 +5,6 @@ import type { Estudio } from '../../data/progreso.ts';
 import { dosColumnas } from '../../navegacion.ts';
 import { Desplegable } from '../../ui/Desplegable.tsx';
 import { enlaces } from '../../ui/enlaces.ts';
-import { avanceDe } from './detalle.ts';
 
 export interface Grupo { modulo: ModuloId; lecciones: FichaLeccion[] }
 
@@ -16,7 +15,7 @@ interface Props {
   elegido: ModuloId | undefined;
 }
 
-/** Los módulos con algo para estudiar. Cada rayita es un tema: dorada si se completó. */
+/** Los módulos con algo para estudiar. */
 export function Modulos({ nivel, grupos, estudio, elegido }: Props) {
   return (
     <ul>
@@ -30,12 +29,6 @@ export function Modulos({ nivel, grupos, estudio, elegido }: Props) {
               onClick={(e) => { if (dosColumnas() && !e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); location.replace(href); } }}>
               <span class="modulo-nombre">{nombreModulo(modulo)}</span>
               <span class="secundario">{hechas} de {lecciones.length}<span class="solo-lector"> completados</span></span>
-              <span class="modulo-temas" aria-hidden="true">
-                {lecciones.map((l) => {
-                  const avance = estaPublicada(l) ? avanceDe(l, estudio) : 0;
-                  return <span key={l.id} data-completo={avance === 1 || undefined} style={{ '--leido': `${avance * 100}%` }} />;
-                })}
-              </span>
             </a>
           </li>
         );

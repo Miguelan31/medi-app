@@ -1,3 +1,4 @@
+import { reconstruir } from './actividad.ts';
 import { convertir } from './repaso.ts';
 
 /** Una pregunta que ya se practicó al menos una vez. */
@@ -20,6 +21,8 @@ export interface Lectura {
   dentro: number;
   /** Tema completado: se leyó hasta el 100 %. No vuelve a `false`. */
   terminada: boolean;
+  /** Día en que se completó. En lo completado antes de guardarlo, el de la última lectura. */
+  completada?: string;
   /** Apartados ya vistos. Falta en las lecturas y copias anteriores a este dato: ver `vistosAlAbrir`. */
   vistos?: string[];
   fecha: string;
@@ -32,6 +35,8 @@ export interface Intento {
   leccion: string;
   pregunta: string;
   acertada: boolean;
+  /** Versiones ya vistas de la pregunta, la más reciente al final. Falta en los intentos anteriores a las variaciones. */
+  versiones?: string[];
   fecha: string;
 }
 
@@ -67,10 +72,22 @@ export interface Sesion {
     pregunta: string;
     /** Ids de las opciones, en el orden en que se muestran. */
     opciones: string[];
+    /** Versión que se muestra. Sin ella, la original. */
+    version?: string;
     /** Opción comprobada. Sin ella, falta responder. */
     elegida?: string;
   }[];
   fecha: string;
+}
+
+/** Lo hecho en un día de estudio. Se cuenta desde la versión 5; lo anterior se reconstruye con lo que se guardaba. */
+export interface Actividad {
+  dia: string;
+  /** Preguntas respondidas, de memoria o de Práctica. */
+  preguntas: number;
+  aciertos: number;
+  /** Partes de temas leídas por primera vez. */
+  partes: number;
 }
 
 export interface Ajuste {
@@ -101,6 +118,17 @@ export const MIGRACIONES: ReadonlyArray<(bd: IDBDatabase, tx: IDBTransaction) =>
     // Todo ocurre en la transacción de la actualización: si algo falla, la base queda como estaba.
     intentos.onsuccess = () => {
       for (const fila of convertir(recuerdos.result, intentos.result)) repasos.put(fila);
+    };
+  },
+  (bd, tx) => {
+    const actividad = bd.createObjectStore('actividad', { keyPath: 'dia' });
+    const recuerdos: IDBRequest<Recuerdo[]> = tx.objectStore('recuerdos').getAll();
+    const intentos: IDBRequest<Intento[]> = tx.objectStore('intentos').getAll();
+    const lecturas: IDBRequest<Lectura[]> = tx.objectStore('lecturas').getAll();
+    lecturas.onsuccess = () => {
+      const previo = reconstruir(recuerdos.result, intentos.result, lecturas.result);
+      for (const fila of previo.actividad) actividad.put(fila);
+      for (const fila of previo.lecturas) tx.objectStore('lecturas').put(fila);
     };
   },
 ];

@@ -54,3 +54,17 @@ test('el estado del banco, los datos ausentes y las gráficas inexistentes se de
   assert.match(revisar({ tipo: 'grafica' }), /llevan gráfica/);
   assert.match(revisar({ tipo: 'grafica', grafica: { id: 'x', descripcion: 'd' } }), /no existe/);
 });
+
+test('las variantes cumplen las mismas reglas, son cuatro o más, con dos casos y sin repetirse', () => {
+  const variante = (n: number, cambio: object = {}) => ({
+    id: `v${n}`, tipo: n > 2 ? 'caso' : 'concepto', enunciado: `¿Forma ${n}?`,
+    opciones: buena.opciones.map((o) => (o.correcta ? { ...o, texto: `cierto ${n}` } : o)), ...cambio,
+  });
+  const cuatro = [1, 2, 3, 4].map((n) => variante(n));
+  assert.equal(revisar({ variantes: cuatro }), '');
+  assert.match(revisar({ variantes: cuatro.slice(1) }), /al menos 4 variantes/);
+  assert.match(revisar({ variantes: cuatro.map((v) => ({ ...v, tipo: 'concepto' })) }), /casos clínicos/);
+  assert.match(revisar({ variantes: [...cuatro, variante(4)] }), /mismo id[^]*mismo enunciado/);
+  assert.match(revisar({ variantes: cuatro.map((v) => ({ ...v, opciones: buena.opciones })) }), /escrita igual/);
+  assert.match(revisar({ variantes: [...cuatro, variante(5, { opciones: falsas })] }), /variante "v5": necesita 4 opciones/);
+});

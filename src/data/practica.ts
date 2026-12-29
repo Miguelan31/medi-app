@@ -1,9 +1,10 @@
-import { idRecuerdo, type Cuenta } from './avance.ts';
+import { idRecuerdo } from './avance.ts';
 import type { Intento, Sesion } from './esquema.ts';
 import { tienePractica, type FichaConPractica, type FichaLeccion } from './ficha.ts';
 import type { Grafica } from './grafica.ts';
 import type { Fuente } from './leccion.ts';
 import { NIVELES, type NivelId } from './materias.ts';
+import { buscarVersion, elegirVersion, ORIGINAL, type Clase } from './versiones.ts';
 
 export interface Opcion {
   /** Fijo y sin relación con el orden en que se muestra. */
@@ -32,6 +33,12 @@ export interface GraficaPregunta {
 export const TIPOS_PRACTICA = { concepto: 'Concepto', caso: 'Caso clínico', grafica: 'Interpretar una gráfica' } as const;
 export const DIFICULTADES = ['baja', 'media', 'alta'] as const;
 
+/** Otra forma de preguntar lo mismo. Lo que no lleva, lo toma de la pregunta. */
+export type Variante = Pick<PreguntaPractica, 'id' | 'tipo' | 'enunciado' | 'opciones'> & Partial<Pick<PreguntaPractica, 'dificultad' | 'fuentes' | 'seccion'>> & {
+  /** Sin aprobar: no sale en la app publicada, aunque la pregunta sí. */
+  borrador?: true;
+};
+
 export interface PreguntaPractica {
   id: string;
   /** Id de la lección. */
@@ -45,6 +52,8 @@ export interface PreguntaPractica {
   fuentes: string[];
   /** Id del apartado o subtítulo de la lección que lo explica. */
   seccion: string;
+  /** Se turnan con la original para que no se repita el mismo enunciado. */
+  variantes?: Variante[];
 }
 
 /** Archivo que descarga la app: las preguntas de una lección con lo necesario para corregirlas. */
@@ -70,24 +79,45 @@ export function mezclar<T>(lista: readonly T[], azar: () => number = Math.random
   return copia;
 }
 
-/** Práctica nueva con hasta `cantidad` preguntas, en orden aleatorio y con sus opciones mezcladas. */
-export function crearSesion(bancos: Banco[], elegibles: Clave[], cantidad: number, azar?: () => number): Sesion {
-  const preguntas = mezclar(elegibles, azar).flatMap(({ leccion, pregunta }) => {
+export interface ComoCrear {
+  /** Versiones ya vistas de cada pregunta. */
+  vistas?: (clave: Clave) => readonly string[] | undefined;
+  clase?: Clase | undefined;
+  azar?: () => number;
+}
+
+/** Práctica nueva con hasta `cantidad` preguntas, en orden aleatorio, en una versión que no se haya visto y con sus opciones mezcladas. */
+export function crearSesion(bancos: Banco[], elegibles: Clave[], cantidad: number, { vistas, clase, azar }: ComoCrear = {}): Sesion {
+  const preguntas = mezclar(elegibles, azar).slice(0, cantidad).flatMap(({ leccion, pregunta }) => {
     const encontrada = bancos.find((b) => b.leccion === leccion)?.preguntas.find((p) => p.id === pregunta);
-    return encontrada ? [{ leccion, pregunta, opciones: mezclar(encontrada.opciones.map((o) => o.id), azar) }] : [];
+    if (!encontrada) return [];
+    const elegida = elegirVersion(encontrada, vistas?.({ leccion, pregunta }), clase, azar);
+    const opciones = mezclar(elegida.pregunta.opciones.map((o) => o.id), azar);
+    return [{ leccion, pregunta, opciones, ...(elegida.version !== ORIGINAL && { version: elegida.version }) }];
   });
-  return { id: 'actual', posicion: 0, preguntas: preguntas.slice(0, cantidad), fecha: new Date().toISOString() };
+  return { id: 'actual', posicion: 0, preguntas, fecha: new Date().toISOString() };
 }
 
 /** Quita de una práctica guardada lo que haya cambiado en el banco desde entonces. */
 export function depurarSesion(sesion: Sesion, bancos: Banco[]): Sesion {
-  const vale = ({ leccion, pregunta, opciones }: Sesion['preguntas'][number]): boolean => {
-    const actuales = bancos.find((b) => b.leccion === leccion)?.preguntas.find((p) => p.id === pregunta)?.opciones;
+  const vale = ({ leccion, pregunta, opciones, version }: Sesion['preguntas'][number]): boolean => {
+    const actual = bancos.find((b) => b.leccion === leccion)?.preguntas.find((p) => p.id === pregunta);
+    const actuales = actual && buscarVersion(actual, version)?.opciones;
     return actuales?.length === opciones.length && actuales.every((o) => opciones.includes(o.id));
   };
   const antes = sesion.preguntas.slice(0, sesion.posicion).filter(vale).length;
   return { ...sesion, preguntas: sesion.preguntas.filter(vale), posicion: antes };
 }
+
+/** Qué preguntas se quieren. `todas` mezcla los demás. */
+export const TIPOS_ELEGIBLES = {
+  todas: { nombre: 'Mezcla de todo', detalle: 'De todos los tipos, al azar' },
+  caso: { nombre: 'Casos clínicos', detalle: 'Decidir con una paciente delante' },
+  concepto: { nombre: 'Conceptos', detalle: 'Ideas, definiciones y gráficas' },
+  falladas: { nombre: 'Las que fallaste', detalle: 'Tu última respuesta no fue la correcta' },
+  nuevas: { nombre: 'Las que no has visto', detalle: 'Preguntas nuevas para ti' },
+} as const;
+export type TipoElegible = keyof typeof TIPOS_ELEGIBLES;
 
 export const CANTIDADES = [5, 10, 20] as const;
 
@@ -95,6 +125,8 @@ export const CANTIDADES = [5, 10, 20] as const;
 export interface Eleccion {
   nivel: NivelId;
   temas: string[];
+  /** Falta en lo guardado antes de poder elegirlo. */
+  tipo?: TipoElegible;
   cantidad: number;
   /** El número se escribió en "Personalizado". */
   personal: boolean;
@@ -112,7 +144,9 @@ export function leerEleccion(valor: string | undefined): Eleccion | undefined {
   try {
     const e = JSON.parse(valor ?? '') as Partial<Eleccion> | null;
     const bien = NIVELES.some((n) => n.id === e?.nivel) && Array.isArray(e?.temas) && Number.isInteger(e?.cantidad);
-    return bien ? { ...(e as Eleccion), personal: e?.personal === true } : undefined;
+    if (!bien) return undefined;
+    const { tipo, ...resto } = e as Eleccion;
+    return { ...resto, personal: e?.personal === true, ...(tipo && tipo in TIPOS_ELEGIBLES && { tipo }) };
   } catch {
     return undefined;
   }
@@ -121,27 +155,28 @@ export function leerEleccion(valor: string | undefined): Eleccion | undefined {
 export interface ResumenPractica {
   /** La práctica que quedó a medias, si se puede continuar. */
   aMedias: Sesion | undefined;
-  /** Última respuesta a cada pregunta practicada, por nivel y tema. */
-  aciertos: { nivel: NivelId; temas: { ficha: FichaConPractica; cuenta: Cuenta }[] }[];
+  /** Si la última respuesta a cada pregunta practicada fue correcta, por `idRecuerdo`. */
+  ultimas: ReadonlyMap<string, boolean>;
 }
 
 export function resumirPractica(temario: FichaLeccion[], intentos: Intento[], sesiones: Sesion[]): ResumenPractica {
   const temas = temario.filter(tienePractica);
-  const de = (f: FichaConPractica): Intento[] => {
-    const ids = new Set(f.practica.preguntas.map((p) => idRecuerdo(f.id, p)));
-    return intentos.filter((i) => ids.has(i.id));
-  };
   const [sesion] = sesiones;
   const sigue = sesion && sesion.posicion < sesion.preguntas.length &&
     sesion.preguntas.every((p) => temas.some((t) => t.id === p.leccion));
-  return {
-    aMedias: sigue ? sesion : undefined,
-    aciertos: NIVELES.map(({ id: nivel }) => ({
-      nivel,
-      temas: temas.filter((t) => t.nivel === nivel).flatMap((ficha) => {
-        const suyos = de(ficha);
-        return suyos.length ? [{ ficha, cuenta: { hechas: suyos.filter((i) => i.acertada).length, total: suyos.length } }] : [];
-      }),
-    })).filter((n) => n.temas.length > 0),
-  };
+  return { aMedias: sigue ? sesion : undefined, ultimas: new Map(intentos.map((i) => [i.id, i.acertada])) };
+}
+
+/** Preguntas de unos temas que son del tipo pedido. */
+export function elegibles(temas: FichaConPractica[], tipo: TipoElegible, ultimas: ResumenPractica['ultimas']): Clave[] {
+  return temas.flatMap(({ id: leccion, practica }) => practica.preguntas.filter((pregunta, i) => {
+    const ultima = ultimas.get(idRecuerdo(leccion, pregunta));
+    switch (tipo) {
+      case 'caso': return practica.casos.includes(i);
+      case 'concepto': return practica.conceptos.includes(i);
+      case 'falladas': return ultima === false;
+      case 'nuevas': return ultima === undefined;
+      default: return true;
+    }
+  }).map((pregunta) => ({ leccion, pregunta })));
 }

@@ -43,7 +43,7 @@ for (const ancho of [360, 768, 1280]) {
         tx.oncomplete = () => { bd.close(); listo(); };
       };
     }), hechas);
-    for (const [pantalla, ruta, selector] of [['Hoy', 'hoy', '.tomo'], ['Hoy, lomos', 'hoy', '.lomo'], ['Temario', 'temario/avanzado', '.tomo'], ['Progreso', 'progreso', '.tomo']]) {
+    for (const [pantalla, ruta, selector] of [['Hoy', 'hoy', '.tomo'], ['Hoy, lomos', 'hoy', '.lomo'], ['Temario', 'temario/avanzado', '.tomo']]) {
       await pagina.goto(`${direccion}#/${ruta}`);
       await pagina.reload();
       await pagina.waitForSelector(selector);

@@ -2,13 +2,14 @@ import { useCallback, useEffect, useState } from 'preact/hooks';
 import { bancosAbiertos, cargarBancos } from './contenido.ts';
 import type { Sesion } from './esquema.ts';
 import { crearSesion, depurarSesion, type Banco, type Clave } from './practica.ts';
-import { guardarSesion, prepararProgreso, sesionEnMemoria } from './progreso.ts';
+import { guardarSesion, prepararProgreso, sesionEnMemoria, versionesVistas } from './progreso.ts';
+import type { Clase } from './versiones.ts';
 
 const temasDe = (claves: Clave[]): string[] => claves.map((c) => c.leccion);
 
 /** Crea una práctica, sustituye a la anterior y la deja guardada. Falla si no se pueden descargar sus preguntas. */
-export async function empezarSesion(claves: Clave[], cantidad = claves.length): Promise<Sesion> {
-  const sesion = crearSesion(await cargarBancos(temasDe(claves)), claves, cantidad);
+export async function empezarSesion(claves: Clave[], cantidad = claves.length, clase?: Clase): Promise<Sesion> {
+  const sesion = crearSesion(await cargarBancos(temasDe(claves)), claves, cantidad, { vistas: versionesVistas, clase });
   await guardarSesion(sesion);
   return sesion;
 }

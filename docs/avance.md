@@ -1,7 +1,16 @@
 # Avance
 
-**Fase actual:** Temario nuevo, en un pull request sin fusionar. La entrada animada (pull request 16) ya está fusionada.
-**Después:** por definir. No empezar sin encargo.
+**Fase actual:** Práctica, Repasar, Progreso y Ajustes, en un pull request sin fusionar. El Temario nuevo (pull request 17) ya está fusionado.
+**Después:** variantes de las 105 preguntas de Práctica y el grupo 2 de contenido. No empezar sin encargo.
+
+## Hecho en Práctica, Repasar, Progreso y Ajustes
+- Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
+- Cuestionario a medida desde Repasar o Progreso, con el número que se quiera. Al final dice qué cambió, y todo se actualiza.
+- Progreso con tres gráficas y Ajustes aparte. Los módulos del Temario ya no llevan rayitas.
+- Actividad por día (versión 5 de los datos). Lo de antes se recupera hasta donde se guardó; las copias antiguas siguen sirviendo.
+- La app ya turna variantes de cada pregunta. **Falta escribirlas:** 0 de 105 tienen 5 versiones.
+- Las preguntas de memoria no llevan variantes.
+- **Falta probar en un celular real.**
 
 ## Hecho en el Temario nuevo
 - Arriba, el tomo y "Sigue donde vas"; debajo, los niveles y los módulos con una rayita por tema. Al elegir un módulo salen sus temas.

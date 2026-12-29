@@ -2,6 +2,13 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## Partes leídas de más al abrir un tema antiguo (29 dic 2026)
+- **Qué se vio:** al abrir un tema completado hace tiempo, Progreso sumaba todas sus partes a "Partes leídas esta semana".
+- **Causa:** las lecturas antiguas no guardaban qué partes se leyeron. Al abrirlas se completan, y ese cambio se contaba como lectura de hoy.
+- **Arreglo:** si la lectura anterior no lo guardaba, ese primer cambio no se cuenta (`guardarLectura`, en `src/data/progreso.ts`).
+- **Por qué no se detectó:** las pruebas de la actividad usaban datos nuevos. Se vio al revisar el código, antes de publicarlo.
+- **Qué lo evita:** `scripts/navegador/repaso.js` abre un tema completado con datos de la versión 3 y mira que no sume partes.
+
 ## Tablas montadas sobre el texto al imprimir (29 dic 2026)
 - **Qué se vio:** en el PDF de una lección, la última fila de algunas tablas y algún párrafo quedaban encima de lo siguiente.
 - **Causa:** dos cosas que Chrome no cuenta al pasar de página: el encabezado que repite en una tabla partida (`thead`) y lo que crece

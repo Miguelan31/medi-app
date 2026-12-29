@@ -10,7 +10,7 @@ import { suavizar } from '../../ui/transicion.ts';
 import { Fin } from './Fin.tsx';
 
 /** Una pregunta tras otra. Cada respuesta se guarda al darla, salvo la vuelta final de las falladas. */
-export function Turnos({ inicial }: { inicial: Ronda }) {
+export function Turnos({ inicial, alRepetir }: { inicial: Ronda; alRepetir: (otra: Ronda) => void }) {
   const [ronda, setRonda] = useState(inicial);
   const [fallo, setFallo] = useState(false);
   const [ocupado, setOcupado] = useState(false);
@@ -34,7 +34,7 @@ export function Turnos({ inicial }: { inicial: Ronda }) {
   };
 
   const turno = ronda.turnos[ronda.posicion];
-  if (ronda.fase === 'fin' || !turno) return <Fin ronda={ronda} enfocar={enfocar} />;
+  if (ronda.fase === 'fin' || !turno) return <Fin ronda={ronda} enfocar={enfocar} alRepetir={alRepetir} />;
 
   const practicar = ronda.fase === 'practicar';
   const ultima = ronda.posicion + 1 === ronda.turnos.length;
@@ -55,13 +55,13 @@ export function Turnos({ inicial }: { inicial: Ronda }) {
       <PreguntaDePractica key={clave} pregunta={turno.pregunta} banco={turno.banco} tema={turno.titulo} orden={turno.orden} elegida={ronda.elegida}
         seguir={ultima && (practicar || (!ronda.falladas.length && acertada(ronda.elegida))) ? 'Ver el resultado' : 'Siguiente pregunta'}
         enlace={enlace || ''} enfocar={enfocar} aviso={aviso}
-        alComprobar={(o) => void guardar(() => guardarIntento({ leccion: turno.leccion, pregunta: turno.pregunta.id, acertada: acertada(o) }), { ...ronda, elegida: o })}
+        alComprobar={(o) => void guardar(() => guardarIntento({ leccion: turno.leccion, pregunta: turno.pregunta.id, version: turno.version, acertada: acertada(o) }), { ...ronda, elegida: o })}
         alSeguir={() => pasar(avanzar(ronda, !acertada(ronda.elegida)))} />
     );
   };
   return (
     <>
-      <AvancePreguntas texto={practicar ? 'Las falladas, una vez más:' : 'Repaso'} numero={ronda.posicion + 1} total={ronda.turnos.length} salir={enlaces.repasar} />
+      <AvancePreguntas texto={practicar ? 'Las falladas, una vez más:' : ronda.tema ? 'Pregunta' : 'Repaso'} numero={ronda.posicion + 1} total={ronda.turnos.length} salir={enlaces[ronda.desde]} />
       {practicar && <p class="secundario">Solo para practicar: no cambia cuándo vuelven.</p>}
       {pregunta()}
     </>
