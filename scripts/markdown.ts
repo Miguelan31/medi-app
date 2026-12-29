@@ -5,14 +5,19 @@ import type { Bloque, Fragmento, Seccion } from '../src/data/leccion.ts';
 export function leerFragmentos(texto: string): Fragmento[] {
   const limpio = texto.replaceAll('{critico}', '').replace(/\s+/g, ' ').trim();
   return limpio
-    .split(/(\*\*[^*]+\*\*|\s*\[\^[^\]]+\](?:\s*\[\^[^\]]+\])*)/)
+    .split(/(\*\*[^*]+\*\*|\[[^\]^]+\]\(leccion:[a-z0-9-]+\)|\s*\[\^[^\]]+\](?:\s*\[\^[^\]]+\])*)/)
     .filter(Boolean)
     .map((parte) => {
       if (parte.startsWith('**')) return { fuerte: parte.slice(2, -2) };
+      const [, texto, enlace] = /^\[([^\]]+)\]\(leccion:([^)]+)\)$/.exec(parte) ?? [];
+      if (texto && enlace) return { texto, enlace };
       const citas = [...parte.matchAll(/\[\^([^\]]+)\]/g)].map((m) => m[1] ?? '');
       return citas.length ? { citas } : parte;
     });
 }
+
+/** `[texto](leccion:id)` lleva a otra lección, para no explicar dos veces lo mismo. */
+export const ENLACE = /\[[^\]^]+\]\(leccion:([^)]+)\)/g;
 
 const celdas = (linea: string): Fragmento[][] =>
   linea.replaceAll('{critico}', '').trim().replace(/^\||\|$/g, '').split('|').map(leerFragmentos);

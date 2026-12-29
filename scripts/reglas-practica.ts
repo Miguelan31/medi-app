@@ -2,7 +2,7 @@ import type { Grafica } from '../src/data/grafica.ts';
 import type { Fuente } from '../src/data/leccion.ts';
 import { DIFICULTADES, TIPOS_PRACTICA, type GraficaPregunta, type Opcion, type PreguntaPractica } from '../src/data/practica.ts';
 import { lista, type Leccion } from './lecciones.ts';
-import { leerSecciones } from './markdown.ts';
+import { partesDe } from './cobertura.ts';
 import { PARECE_CRITICO } from './reglas.ts';
 
 /** Reglas de practica.json, explicadas en docs/contenido.md. */
@@ -11,10 +11,6 @@ const OPCIONES = 4;
 const PROPORCION = 2;
 const COMODIN = /(?:todas|ninguna) (?:las|de las) (?:anteriores|opciones)|(?:a y b|b y c) son/i;
 const POR_LETRA = /\b(?:opción|respuesta|alternativa) [a-d1-4]\b/i;
-
-/** Ids a los que puede llevar "Ver esta parte en la lección". */
-const partesDe = (cuerpo: string): Set<string> =>
-  new Set(leerSecciones(cuerpo).flatMap((s) => [s.id, ...s.bloques.flatMap((b) => (b.tipo === 'subtitulo' ? [b.id] : []))]));
 
 function revisarOpciones(opciones: Opcion[]): string[] {
   const p: string[] = [];
@@ -67,7 +63,7 @@ function revisarPregunta(q: PreguntaPractica, leccion: Leccion, partes: Set<stri
   const declaradas = lista(campos.fuentes);
   if (!q.fuentes.length || q.fuentes.some((f) => !declaradas.includes(f))) p.push('necesita "fuentes" que estén en la lección');
   else if (q.opciones.some((o) => PARECE_CRITICO.test(`${o.correcta ? o.texto : ''} ${o.porque}`))) {
-    if (new Set(q.fuentes).size < 2 && !q.fuentes.some((f) => fuentes.get(f)?.oficial)) p.push('dato crítico sin dos fuentes ni norma oficial');
+    if (new Set(q.fuentes).size < 2 && !q.fuentes.some((f) => fuentes.get(f)?.tipo === 'oficial')) p.push('dato crítico sin dos fuentes ni norma oficial');
   }
   return p;
 }

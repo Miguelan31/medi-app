@@ -5,7 +5,7 @@ import type { PreguntaPractica } from '../src/data/practica.ts';
 import type { Leccion } from './lecciones.ts';
 import { revisarPractica } from './reglas-practica.ts';
 
-const FUENTES = new Map(['a', 'b'].map((id) => [id, { id, oficial: false } as Fuente]));
+const FUENTES = new Map(['a', 'b'].map((id) => [id, { id, tipo: 'evidencia' } as Fuente]));
 const buena: PreguntaPractica = {
   id: 'p', tema: 'l', nivel: 'basico', dificultad: 'baja', tipo: 'concepto', enunciado: '¿?', fuentes: ['a'], seccion: 'detalle',
   opciones: [

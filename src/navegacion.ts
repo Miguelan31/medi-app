@@ -59,6 +59,9 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
     if (!cambia) return;
     // El lector de pantalla y el teclado empiezan en el título de la pantalla nueva.
     titular()?.focus({ preventScroll: true });
+    // Desde Buscar se llega a un módulo ya abierto, que puede quedar abajo.
+    const modulo = destino.seccion === 'temario' && sentido !== 'atras' && destino.modulo && document.getElementById(`modulo-${destino.modulo}`);
+    if (modulo) return modulo.focus();
     const previa = posiciones.get(clave(destino));
     // Al avanzar se empieza por el principio, o donde diga la propia lección.
     if (sentido !== 'adelante' && previa !== undefined) scrollTo(0, previa);

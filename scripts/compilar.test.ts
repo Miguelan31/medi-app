@@ -34,6 +34,10 @@ test('agrupa citas seguidas y quita la marca de dato crítico', () => {
   ]);
 });
 
+test('convierte los enlaces a otras lecciones', () => {
+  assert.deepEqual(leerFragmentos('Ver [el ciclo](leccion:ciclo-menstrual) [^a].'), ['Ver ', { texto: 'el ciclo', enlace: 'ciclo-menstrual' }, { citas: ['a'] }, '.']);
+});
+
 test('convierte cada tipo de bloque', () => {
   const texto = '## 1. Título\n\nPárrafo\nseguido\n\n### Sub\n\n- a\n- b\n\n1. c\n\n| X | Y |\n| - | - |\n| 1 | 2 [^a] {critico} |\n\n![Pie](g.svg)';
   const [seccion] = leerSecciones(texto, { 'g.svg': '<svg/>' });

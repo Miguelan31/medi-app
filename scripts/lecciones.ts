@@ -1,7 +1,8 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
-import type { Fuente } from '../src/data/leccion.ts';
+import { esTipoFuente, type Fuente } from '../src/data/leccion.ts';
 import { NIVELES, type NivelId } from '../src/data/materias.ts';
+import { MODULOS, type ModuloId } from '../src/data/modulos.ts';
 
 /** Lectura de `content/` y del registro de fuentes. No decide si algo es válido. */
 export interface Leccion {
@@ -24,6 +25,7 @@ export interface Prevista {
   titulo: string;
   materia: string;
   nivel: NivelId | undefined;
+  modulo: ModuloId | undefined;
   orden: number;
 }
 
@@ -53,14 +55,20 @@ function leerGraficos(carpeta: string): Record<string, string> {
   return Object.fromEntries(nombres.map((n) => [n, readFileSync(join(carpeta, n), 'utf8').trim()]));
 }
 
-/** Lee `## Nivel` y sus puntos `1. id | Título`. */
+/** Lee `## Nivel`, `### 1. Módulo` y sus puntos `1. id | Título`. */
 export function leerTemario(materia: string, markdown: string): Prevista[] {
   let nivel: NivelId | undefined;
+  let modulo: ModuloId | undefined;
   return markdown.split(/\r?\n/).flatMap((linea) => {
     const titulo = /^##\s+(.+?)\s*$/.exec(linea)?.[1];
-    if (titulo) nivel = NIVELES.find((n) => n.nombre === titulo)?.id;
+    if (titulo) {
+      nivel = NIVELES.find((n) => n.nombre === titulo)?.id;
+      modulo = undefined;
+    }
+    const grupo = /^###\s+(.+?)\s*$/.exec(linea)?.[1];
+    if (grupo) modulo = MODULOS.find((m, i) => `${i + 1}. ${m.nombre}` === grupo)?.id;
     const [, orden, id = '', nombre = ''] = /^(\d+)\.\s*([^|]*?)\s*(?:\|\s*(.*?)\s*)?$/.exec(linea) ?? [];
-    return orden ? [{ id, titulo: nombre, materia, nivel, orden: Number(orden) }] : [];
+    return orden ? [{ id, titulo: nombre, materia, nivel, modulo, orden: Number(orden) }] : [];
   });
 }
 
@@ -87,14 +95,14 @@ export function leerLecciones(carpeta: string): Leccion[] {
     .sort((a, b) => a.ruta.join('/').localeCompare(b.ruta.join('/')));
 }
 
-/** Lee la tabla de docs/fuentes.md: id | título | organización | año | oficial | enlace | nota. */
+/** Lee la tabla de docs/fuentes.md: id | título | organización | año | tipo | evidencia | consulta | enlace | nota. */
 export function leerFuentes(markdown: string): Fuente[] {
   return markdown
     .split(/\r?\n/)
     .filter((l) => l.startsWith('|'))
     .map((l) => l.split('|').slice(1, -1).map((c) => c.trim()))
-    .filter((c) => c.length === 7 && c[0] !== 'id' && !/^:?-+:?$/.test(c[0] ?? ''))
-    .map(([id = '', titulo = '', organizacion = '', anio = '', oficial = '', enlace = '', nota = '']) => ({
-      id, titulo, organizacion, anio, oficial: /^s[ií]$/i.test(oficial), enlace, nota,
+    .filter((c) => c.length === 9 && c[0] !== 'id' && !/^:?-+:?$/.test(c[0] ?? ''))
+    .map(([id = '', titulo = '', organizacion = '', anio = '', tipo, evidencia = '', consulta = '', enlace = '', nota = '']) => ({
+      id, titulo, organizacion, anio, tipo: esTipoFuente(tipo) ? tipo : undefined, evidencia, consulta, enlace, nota,
     }));
 }

@@ -5,8 +5,8 @@ import type { Recuerdo } from './esquema.ts';
 import type { FichaLeccion } from './ficha.ts';
 
 const ficha = (id: string, preguntas?: string[]): FichaLeccion => ({
-  id, titulo: id, nivel: 'basico', orden: 1,
-  ...(preguntas && { publicada: { minutos: 5, preguntas, archivo: '', borrador: false } }),
+  id, titulo: id, nivel: 'basico', modulo: 'anatomia-fisiologia', orden: 1,
+  ...(preguntas && { publicada: { minutos: 5, preguntas, archivo: '', revisado: '', borrador: false } }),
 });
 const recuerdo = (leccion: string, pregunta: string, recordada = true): Recuerdo => ({
   id: idRecuerdo(leccion, pregunta), leccion, materia: 'ginecologia-obstetricia', recordada, fecha: '2026-01-01',

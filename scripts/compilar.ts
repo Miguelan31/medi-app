@@ -49,7 +49,7 @@ export function compilar(
   const archivos: Salida['archivos'] = {};
   const temario = previstas.map((prevista): FichaLeccion => {
     const { id, titulo, orden } = prevista;
-    const ficha = { id, titulo, orden, nivel: prevista.nivel ?? ('basico' as const) };
+    const ficha = { id, titulo, orden, nivel: prevista.nivel ?? ('basico' as const), modulo: prevista.modulo ?? ('anatomia-fisiologia' as const) };
     const leccion = lecciones.find((l) => l.campos.id === id);
     const borrador = leccion?.campos.estado !== 'verificado';
     if (!leccion || (borrador && !conBorradores)) return ficha;
@@ -62,7 +62,7 @@ export function compilar(
     };
     const archivo = guardar('lecciones', compilada);
     const preguntas = compilada.preguntas.map((p) => p.id);
-    const publicada = { minutos: Number(leccion.campos.minutos), preguntas, archivo, borrador };
+    const publicada = { minutos: Number(leccion.campos.minutos), preguntas, archivo, borrador, revisado: leccion.campos.revisado ?? '' };
     // El banco tiene su propio estado: sin aprobar no sale de aquí, aunque la lección esté publicada.
     const banco = leccion.practica as { estado?: string } | null | undefined;
     if (!banco || (banco.estado !== 'verificado' && !conBorradores)) return { ...ficha, publicada };

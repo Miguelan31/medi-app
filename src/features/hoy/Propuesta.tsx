@@ -9,7 +9,7 @@ export function Propuesta({ hoy }: { hoy: Estudio['hoy'] }) {
     case 'empezar': return (
       <>
         <h2>{hoy.leccion.titulo}</h2>
-        <p class="secundario">Lección {hoy.leccion.orden}, {hoy.leccion.publicada.minutos} min.</p>
+        <p class="secundario">{hoy.estado === 'empezar' && 'Siguiente lección. '}Lección {hoy.leccion.orden}, {hoy.leccion.publicada.minutos} min.</p>
         <Boton href={enlaces.leccion(hoy.leccion.id)}>
           {hoy.estado === 'continuar' ? 'Continuar lección' : 'Empezar lección'}
         </Boton>

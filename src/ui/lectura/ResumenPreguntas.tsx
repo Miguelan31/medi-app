@@ -9,9 +9,11 @@ interface Props {
   total: number;
   pendientes: Pregunta[];
   acciones: ComponentChildren;
+  /** Título de la lección que sigue, si hay otra publicada. */
+  siguiente?: string | undefined;
 }
 
-export function ResumenPreguntas({ portada, avance, total, pendientes, acciones }: Props) {
+export function ResumenPreguntas({ portada, avance, total, pendientes, acciones, siguiente }: Props) {
   const titulo = useRef<HTMLHeadingElement>(null);
   useLayoutEffect(() => titulo.current?.focus(), []);
   return (
@@ -24,6 +26,7 @@ export function ResumenPreguntas({ portada, avance, total, pendientes, acciones 
         </div>
       </div>
       {/* Antes de la lista: así se ve sin desplazar, haya las pendientes que haya. */}
+      {siguiente && <p class="secundario">Siguiente lección: {siguiente}</p>}
       <div class="acciones">{acciones}</div>
       {pendientes.length > 0 && (
         <div class="resumen-pendientes">
