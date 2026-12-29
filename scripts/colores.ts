@@ -28,7 +28,20 @@ export function leerColores(css = leer('../src/styles/tokens.css')): Colores {
   return { claro, oscuro: completa({ ...claro, ...bloque("[data-tema='oscuro']"), ...tomos("\\[data-tema='oscuro'\\] ") }) };
 }
 
+const sinComentarios = (codigo: string): string => codigo.replace(/\/\*\*.*?\*\/|(?:^|\s)\/\/.*$/gm, '').replace(/\n\s*/g, '\n').trim();
+
 /** Lo que index.html necesita antes del primer dibujo: decidir el modo y tener ya su fondo. */
 export const arranque = ({ claro, oscuro }: Colores): string =>
   `<style>html{color-scheme:light;background:${claro.fondo}}@media screen{html[data-tema=oscuro]{color-scheme:dark;background:${oscuro.fondo}}}</style>\n` +
-  `    <script>${leer('../src/arranque.js').replace(/^\s*\/\/.*$/gm, '').replace(/\n\s*/g, '\n').trim()}</script>`;
+  `    <script>${sinComentarios(leer('../src/arranque.js'))}</script>`;
+
+/** Marcas que rodean la entrada animada: con ellas las pruebas de otras animaciones la quitan. */
+export const MARCAS_ENTRADA = ['<!-- entrada -->', '<!-- /entrada -->'] as const;
+
+/** La entrada animada, en línea para que se vea desde el primer instante. */
+export const entrada = ({ claro }: Colores): string =>
+  `${MARCAS_ENTRADA[0]}${leer('../src/entrada/entrada.html').replace(/%([a-z]+)%/g, (_, nombre: string) => {
+    const color = claro[nombre];
+    if (!color) throw new Error(`Falta --${nombre} en tokens.css`);
+    return color;
+  })}<script>${sinComentarios(leer('../src/entrada/entrada.js'))}</script>${MARCAS_ENTRADA[1]}`;

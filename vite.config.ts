@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { arranque, leerColores } from './scripts/colores.ts';
+import { arranque, entrada, leerColores } from './scripts/colores.ts';
 import { contenido } from './scripts/contenido-vite.ts';
 import { DESCRIPCION, NOMBRE_APP } from './src/config.ts';
 
@@ -17,6 +17,8 @@ export default defineConfig({
       name: 'nombre-app',
       transformIndexHtml: (html) =>
         html
+          .replace('%ENTRADA%', () => entrada(COLORES))
+          .replaceAll('%MARCA%', COLORES.claro.marca)
           .replaceAll('%NOMBRE_APP%', NOMBRE_APP)
           .replaceAll('%DESCRIPCION%', DESCRIPCION)
           .replaceAll('%NAVEGACION_CLARO%', COLORES.claro.navegacion)
@@ -33,7 +35,7 @@ export default defineConfig({
         description: DESCRIPCION,
         lang: 'es',
         display: 'standalone',
-        // Pantalla de arranque: ciruela, el mismo fondo del icono adaptable, que lleva el libro en leche.
+        // Pantalla de arranque: ciruela, el mismo fondo de la entrada animada, para que no haya salto entre las dos.
         background_color: COLORES.claro.marca,
         theme_color: COLORES.claro.marca,
         icons: [

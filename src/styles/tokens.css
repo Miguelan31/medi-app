@@ -64,6 +64,9 @@
   --dibujo-freno: #c2606c;
   --dibujo-papel: #fff3e6;
 
+  /* Icono de la app y entrada animada, junto a marca, fondo y dorado del modo claro */
+  --coral: #e8807c;
+
   /* Recuadro clínico: oscuro en los dos modos */
   --consulta: #381932;
   --consulta-texto: #fff3e6;
@@ -156,6 +159,7 @@
   --dorado-texto: #f2c675;
   --velo: rgb(15 6 13 / 0.62);
   --marca: #fff3e6;
+  --coral: #e8807c;
   --tinte: #47233f;
   --fondo-final: #27101f;
   --tarjeta: rgb(255 243 230 / 0.07);
