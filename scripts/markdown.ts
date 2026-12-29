@@ -1,9 +1,13 @@
 import type { Grafica } from '../src/data/grafica.ts';
 import type { Bloque, Fragmento, Seccion } from '../src/data/leccion.ts';
+import { ILUSTRACION, numerar } from './reglas-numeros.ts';
+
+/** Marcas para la app o el validador: no se leen. */
+const MARCAS = /\{(?:critico|sin-numero|en-fila)\}/g;
 
 /** Convierte el Markdown de una lección en su estructura. Admite solo lo descrito en docs/contenido.md. */
 export function leerFragmentos(texto: string): Fragmento[] {
-  const limpio = texto.replaceAll('{critico}', '').replace(/\s+/g, ' ').trim();
+  const limpio = texto.replace(MARCAS, '').replace(/\s+/g, ' ').trim();
   return limpio
     .split(/(\*\*[^*]+\*\*|\[[^\]^]+\]\(leccion:[a-z0-9-]+\)|\s*\[\^[^\]]+\](?:\s*\[\^[^\]]+\])*)/)
     .filter(Boolean)
@@ -20,7 +24,7 @@ export function leerFragmentos(texto: string): Fragmento[] {
 export const ENLACE = /\[[^\]^]+\]\(leccion:([^)]+)\)/g;
 
 const celdas = (linea: string): Fragmento[][] =>
-  linea.replaceAll('{critico}', '').trim().replace(/^\||\|$/g, '').split('|').map(leerFragmentos);
+  linea.replace(MARCAS, '').trim().replace(/^\||\|$/g, '').split('|').map(leerFragmentos);
 
 /** `![Descripción](grafica:id)` inserta una gráfica interactiva de graficas.json. */
 export const GRAFICA = /^!\[[^\]]*\]\(grafica:([^)]+)\)$/;
@@ -31,10 +35,11 @@ function leerBloque(texto: string, graficos: Record<string, string>, graficas: R
   if (primera.startsWith('### ')) return { tipo: 'subtitulo', id: crearId(primera.slice(4)), texto: primera.slice(4).trim() };
   const interactiva = graficas[GRAFICA.exec(texto)?.[1] ?? ''];
   if (interactiva) return { tipo: 'interactiva', grafica: interactiva };
+  const [, pie = '', id, numerada] = ILUSTRACION.exec(texto) ?? [];
+  if (id) return { tipo: 'ilustracion', pie, svg: graficos[`ilustracion:${id}`] ?? '', ...(numerada && { numerada: true as const }) };
   const grafico = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(texto);
-  if (grafico?.[2]?.startsWith('ilustracion:')) return { tipo: 'ilustracion', pie: grafico[1] ?? '', svg: graficos[grafico[2]] ?? '' };
   if (grafico) return { tipo: 'grafico', pie: grafico[1] ?? '', svg: graficos[grafico[2] ?? ''] ?? '' };
-  if (primera.startsWith('|')) return { tipo: 'tabla', cabecera: celdas(primera), filas: resto.map(celdas) };
+  if (primera.startsWith('|')) return { tipo: 'tabla', cabecera: celdas(primera), filas: resto.map(celdas), ...(primera.includes('{en-fila}') && { enFila: true as const }) };
   if (/^(?:-|\d+\.) /.test(primera)) {
     const puntos = texto.split(/\n(?=(?:-|\d+\.) )/).map((p) => leerFragmentos(p.replace(/^(?:-|\d+\.) /, '')));
     return { tipo: 'lista', ordenada: !primera.startsWith('-'), puntos };
@@ -58,7 +63,12 @@ export function leerSecciones(
       return {
         id: crearId(titulo),
         titulo: titulo.trim(),
-        bloques: bloques.map((b) => leerBloque(b, graficos, graficas)),
+        bloques: bloques.map((b, i): Bloque => {
+          const bloque = leerBloque(b, graficos, graficas);
+          const [, , , numerada, compara] = ILUSTRACION.exec(bloques[i - 1] ?? '') ?? [];
+          if (!numerada || (bloque.tipo !== 'lista' && bloque.tipo !== 'tabla')) return bloque;
+          return { ...bloque, numeros: numerar(b), ...(compara && bloque.tipo === 'tabla' && { compara: true as const }) };
+        }),
       };
     });
 }

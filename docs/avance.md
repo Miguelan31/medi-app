@@ -1,7 +1,13 @@
 # Avance
 
-**Fase actual:** motor de estudio, en un pull request sin fusionar. Las ilustraciones y el tema completado (pull request 13) ya están fusionados.
+**Fase actual:** lectura por partes, en un pull request sin fusionar. El motor de estudio (pull request 14) ya está fusionado.
 **Después:** por definir. No empezar sin encargo.
+
+## Hecho en la lectura por partes
+- Cada apartado es una página, con portada del tema, índice, tramos de avance y barra de anterior y siguiente.
+- Siete dibujos numerados, con el mismo número en su lista o tabla; el validador lo comprueba. Las demás tablas se leen como filas.
+- Lo clínico, en un recuadro siempre visible. Los textos, las citas y las preguntas no cambiaron.
+- Lo ya leído y lo completado se conservan, también con copias antiguas. Se imprime el tema entero y seguido.
 
 ## Hecho en el motor de estudio
 - Cada pregunta respondida, de memoria o de Práctica, tiene su próxima fecha (`ts-fsrs`). Lo que ya se había respondido se convirtió.

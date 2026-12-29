@@ -34,29 +34,6 @@ export function useAlto(ref: { current: HTMLElement | null }, variable: Variable
   useLayoutEffect(() => ahora.current?.());
 }
 
-/** Movimiento mínimo para decidir si se sube o se baja. */
-const UMBRAL = 8;
-
-/** En la lectura, la barra se esconde al bajar y vuelve al subir o al llegar al final. */
-export function useBajando(activo: boolean): boolean {
-  const [bajando, setBajando] = useState(false);
-  useEffect(() => {
-    setBajando(false);
-    if (!activo) return;
-    let previo = scrollY;
-    const alMover = (): void => {
-      const alFinal = innerHeight + scrollY >= document.documentElement.scrollHeight - UMBRAL;
-      if (alFinal || scrollY <= UMBRAL) setBajando(false);
-      else if (Math.abs(scrollY - previo) < UMBRAL) return;
-      else setBajando(scrollY > previo);
-      previo = scrollY;
-    };
-    addEventListener('scroll', alMover, { passive: true });
-    return () => removeEventListener('scroll', alMover);
-  }, [activo]);
-  return bajando;
-}
-
 const ESCRIBE = 'input:not([type=checkbox], [type=range], [type=file]), textarea';
 const enTactil = (): boolean => matchMedia('(pointer: coarse)').matches;
 

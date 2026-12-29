@@ -32,7 +32,7 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
   switch (ruta.seccion) {
     case 'hoy': return <Hoy />;
     case 'temario': return <Temario nivel={ruta.nivel} modulo={ruta.modulo} />;
-    case 'leccion': return <Leccion ficha={ruta.leccion} parte={ruta.parte} desde={ruta.desde} />;
+    case 'leccion': return <Leccion ficha={ruta.leccion} lugar={ruta.lugar} />;
     case 'preguntas': return <Preguntas ficha={ruta.leccion} />;
     case 'practica': return <Practica />;
     case 'sesion': return <Sesion />;
@@ -52,7 +52,7 @@ const EN_PREGUNTAS = ['sesion', 'repaso'];
 function seccionDe(ruta: Ruta): string {
   if (ruta.seccion === 'sesion') return 'practica';
   if (ruta.seccion === 'repaso') return 'repasar';
-  if (ruta.seccion === 'leccion' && ruta.parte) return { practica: 'practica', repaso: 'repasar', preguntas: 'temario' }[ruta.desde ?? 'practica'];
+  if (ruta.seccion === 'leccion' && ruta.lugar.en === 'consulta') return { practica: 'practica', repaso: 'repasar', preguntas: 'temario' }[ruta.lugar.desde];
   return EN_LECCION.includes(ruta.seccion) ? 'temario' : ruta.seccion;
 }
 
@@ -63,7 +63,7 @@ export function App({ ruta }: { ruta: Ruta }) {
     <div class={enLeccion || EN_PREGUNTAS.includes(ruta.seccion) ? 'marco marco-leccion' : 'marco'}>
       <div class="fondo" />
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
-      <Navegacion actual={seccionDe(ruta)} leyendo={ruta.seccion === 'leccion'} />
+      <Navegacion actual={seccionDe(ruta)} />
       <main ref={principal} tabIndex={-1}><div key={clave(ruta)} class="pagina entra"><Pantalla ruta={ruta} /><PieAviso /></div></main>
       <AvisoActualizacion />
     </div>

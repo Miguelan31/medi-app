@@ -1,8 +1,8 @@
 import type { ComponentChildren } from 'preact';
 import type { Grafica, Respaldo } from '../../../data/grafica.ts';
-import type { Fuente } from '../../../data/leccion.ts';
+import type { Fragmento, Fuente } from '../../../data/leccion.ts';
 import { Desplegable } from '../../Desplegable.tsx';
-import type { AlCitar } from '../Texto.tsx';
+import { Texto, type AlCitar } from '../Texto.tsx';
 
 interface CitaProps {
   respaldo: Respaldo[];
@@ -20,6 +20,9 @@ export function Citar({ respaldo, fuentes, alCitar }: CitaProps) {
     </button>
   );
 }
+
+/** Una frase seguida de sus fuentes, sin repetir. */
+const conCitas = (texto: string, respaldo: Respaldo[]): Fragmento[] => [texto, { citas: [...new Set(respaldo.map((r) => r.fuente))] }];
 
 interface Props {
   textos: Pick<Grafica, 'titulo' | 'leer' | 'practica' | 'practicaRespaldo'>;
@@ -39,10 +42,10 @@ export const Marco = ({ textos, nota, fuentes, alCitar, children, frase, datos }
   <figure class="figura panel-solido">
     <figcaption>{textos.titulo}</figcaption>
     {children}
-    <p class="figura-frase">{frase.texto} <Citar respaldo={frase.respaldo} fuentes={fuentes} alCitar={alCitar} /></p>
+    <p class="figura-frase"><Texto texto={conCitas(frase.texto, frase.respaldo)} fuentes={fuentes} alCitar={alCitar} /></p>
     <p class="figura-practica">
       <strong>En la práctica</strong>
-      <span>{textos.practica} <Citar respaldo={textos.practicaRespaldo} fuentes={fuentes} alCitar={alCitar} /></span>
+      <span><Texto texto={conCitas(textos.practica, textos.practicaRespaldo)} fuentes={fuentes} alCitar={alCitar} /></span>
     </p>
     <Desplegable clase="figura-detalles" titulo="Más detalles">
       <h4>Cómo leerla</h4>

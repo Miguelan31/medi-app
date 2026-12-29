@@ -104,7 +104,7 @@ El **himen** marca el límite entre la vagina y lo que queda del seno urogenital
 
 Son iguales en los dos sexos hasta cerca de la semana 9 [^sp-desarrollo-sexual][^endotext-diferenciacion]. Si hay testosterona, la enzima **5α-reductasa** la convierte allí mismo en **dihidrotestosterona** (DHT), que los masculiniza [^sp-embriologia-gu][^endotext-diferenciacion].
 
-![Los genitales externos antes de diferenciarse y en su forma femenina. El mismo color indica el mismo origen. Sin escala.](ilustracion:genitales-externos)
+![Los genitales externos antes de diferenciarse y en su forma femenina. El mismo color indica el mismo origen. Sin escala.](ilustracion:genitales-externos numerada compara)
 
 | Esbozo | Con poca o ninguna DHT | Con DHT |
 | --- | --- | --- |

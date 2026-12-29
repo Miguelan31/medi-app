@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { conservarCompletados, estaCompletado, idRecuerdo, leccionesCompletadas, parte, porcentaje, seCompleta, textoLecciones } from './avance.ts';
+import { conservarCompletados, estaCompletado, idRecuerdo, leccionesCompletadas, parte, textoLecciones } from './avance.ts';
 import type { Recuerdo } from './esquema.ts';
 import type { FichaLeccion } from './ficha.ts';
 
@@ -14,16 +14,6 @@ const recuerdo = (leccion: string, pregunta: string, recordada = true): Recuerdo
 const lectura = (leccion: string, terminada: boolean) => ({ leccion, seccion: 's', dentro: 0, terminada, fecha: '2026-01-01' });
 const temario = [ficha('a', ['1', '2']), ficha('b'), ficha('c', [])];
 const completadas = (lecturas: Parameters<typeof leccionesCompletadas>[1]) => [...leccionesCompletadas(temario, lecturas)];
-
-test('el porcentaje llega al 100 % donde acaba el texto', () => {
-  assert.equal(porcentaje(990, 1000), 99);
-  assert.equal(porcentaje(994, 1000), 99);
-  assert.equal(porcentaje(1000, 1000), 100);
-  assert.equal(porcentaje(1300, 1000), 100);
-  assert.equal(porcentaje(-5, 1000), 0);
-});
-
-test('una consulta desde Práctica no completa', () => assert.equal(seCompleta(0, true), false));
 
 test('abrirlo no basta', () => assert.deepEqual(completadas([lectura('a', false), lectura('c', false)]), []));
 

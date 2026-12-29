@@ -46,6 +46,8 @@ export function medirPaleta(p: Paleta, tintes: string[]): Medida[] {
   medir('sobre-accion', 'accion', 4.5, [solido('accion')]);
   medir('sobre-accion', 'accion-activa', 4.5, [solido('accion-activa')]);
   medir('sobre-accion', 'marca', 4.5, [solido('marca')]);
+  for (const texto of ['consulta-texto', 'consulta-titulo']) medir(texto, 'consulta', 4.5, [solido('consulta')]);
+  medir('dibujo-papel', 'dibujo-tinta', 4.5, [solido('dibujo-tinta')]);
   medir('texto', 'navegacion', 4.5, [solido('navegacion')]);
   for (const estado of ['error', 'exito']) {
     medir('texto', `${estado}-fondo`, 4.5, [solido(`${estado}-fondo`)]);

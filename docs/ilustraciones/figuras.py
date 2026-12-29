@@ -7,7 +7,7 @@ W=340; TAM=12.5; LH=14; ESC=2.7
 F=ImageFont.truetype('sg.ttf',50)
 try: F.set_variation_by_axes([600])
 except Exception: pass
-an=lambda t,s=TAM: max(F.getlength(q) for q in t.split('|'))*s/50
+an=lambda t,s=TAM: 21 if t[0]=='#' else max(F.getlength(q) for q in t.split('|'))*s/50
 O=dict(utero=(50,80),mama=(190,20),perfil=(20,196),especulo=(20,196),bimanual=(20,196),cuadrantes=(80,40),palpacion=(0,20),conductos=(20,60),malformaciones=(30,50),recorrido=(110,60),placenta=(60,56),alteraciones=(80,30),ciclo=(20,50),eje=(60,40),vulva=(70,40),ovario=(90,80),ureter=(60,40),cuello=(40,40),posicion=(90,60),alveolo=(30,40),niveles=(130,40),celulas=(40,60),externos=(30,30),implantacion=(50,140),membranas=(60,30))
 FIG=[]
 def fig(lec,id,pie,paneles,rot=(),tras='',quita=None,col=1,ancho=W,sep=10,extra=None,izq=None): FIG.append(dict(lec=lec,id=id,pie=pie,pan=paneles,rot=rot,tras=tras,quita=quita,col=col,ancho=ancho,sep=sep,extra=extra,izq=izq))
@@ -58,6 +58,11 @@ fig(P,'alteraciones-placenta','Tres alteraciones de la placenta comparadas con l
 fig(H,'palpacion-mama','Tres recorridos para palpar toda la mama. Lo importante es usar siempre el mismo.',[('palpacion',(10,30,400,410),'Franjas'),('palpacion',(430,30,400,410),'Círculos'),('palpacion',(850,30,400,410),'Radios')],[],'### Cómo','palpacion.svg',col=3)
 fig(H,'especulo','El espéculo abierto deja ver el cuello uterino. Corte de perfil, con el frente a la izquierda.',[('especulo',(200,330,760,582))],[('Vejiga',380,500,'a'),('Cuello|uterino',598,610,'a'),('Sacro',900,560,'a'),('Uretra',362,662,'b'),('Hoja|anterior',430,722,'b'),('Hoja|posterior',546,752,'b'),('Recto',720,590,'b')],'### Espéculo','especulo.svg',ancho=310)
 fig(H,'tacto-bimanual','El útero queda entre los dedos de la vagina y la mano del abdomen. Corte de perfil, con el frente a la izquierda.',[('bimanual',(20,196,900,716))],[('Mano sobre|el abdomen',150,250,'a'),('Útero',470,300,'a'),('Recto',835,330,'a'),('Vejiga',350,510,'b'),('Dedos en|la vagina',470,790,'b'),('Cuello|uterino',604,600,'b')],'### Tacto bimanual','bimanual.svg',ancho=310)
+# Figuras numeradas: el número corresponde a la fila de la lista o tabla que la explica. 'fuera' = número al margen, con línea.
+NUM={'utero':('dentro',[['Fondo'],['Cuerpo'],['Istmo'],['Cuello']]),'capas-del-utero':('dentro',[['Perimetrio'],['Miometrio'],['Endometrio']]),'trompa':('dentro',[['Intramural'],['Istmo'],['Ampolla'],['Infundíbulo']]),
+'ovario':('dentro',[['Epitelio'],['Túnica|albugínea'],['Corteza'],['Médula']]),'vulva':('fuera',[['Monte|del pubis'],['Labio|mayor'],['Labio|menor'],['Clítoris']]),
+'genitales-externos':('fuera',[['Tubérculo|genital','Clítoris'],['Pliegues|urogenitales','Labio|menor'],['Pliegues labio-|escrotales','Labio|mayor'],['Seno|urogenital','Vestíbulo']]),'membranas':('dentro',[['Amnios'],['Corion'],['Saco|vitelino']])}
+CON_NUM=False
 def seg(a,b,c,d):
     o=lambda p,q,r:(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]); return o(a,b,c)*o(a,b,d)<0 and o(c,d,a)*o(c,d,b)<0
 def filas(R,top,y0):
@@ -107,6 +112,14 @@ def hacer(f):
     alto=y-f['sep']; pr=lambda i,x,y:(pan[i]['x']+(x-pan[i]['r'][0])*pan[i]['w']/pan[i]['r'][2],pan[i]['y']+(y-pan[i]['r'][1])*pan[i]['h']/pan[i]['r'][3])
     R=[]
     for r in f['rot']: x,yy=pr(r[4] if len(r)>4 else 0,r[1],r[2]); R.append(dict(t=r[0],x=x,y=yy,l=r[3]))
+    dentro=[]
+    if CON_NUM:
+        modo,G=NUM[f['id']]
+        for q in list(R):
+            n=next((i+1 for i,g in enumerate(G) if q['t'] in g),0)
+            if not n: continue
+            if modo=='dentro': R.remove(q); dentro.append((n,q['x'],q['y']))
+            else: q['t']='#%d'%n
     ha,la=filas([r for r in R if r['l']=='a'],1,0); hb,lb=filas([r for r in R if r['l']=='b'],0,alto)
     ext=[]
     if f['extra']:
@@ -123,7 +136,7 @@ def hacer(f):
             if k=='f': ext.append(f'<path class="il-tope" d="M{xb-5*math.sin(an_):.1f} {yb+5*math.cos(an_):.1f}L{xb+5*math.sin(an_):.1f} {yb-5*math.cos(an_):.1f}"/>')
             else: ext.append(f'<path class="{cl}-punta" d="M{xb+2*math.cos(an_):.1f} {yb+2*math.sin(an_):.1f}L{xb-7*math.cos(an_-.45):.1f} {yb-7*math.sin(an_-.45):.1f}L{xb-7*math.cos(an_+.45):.1f} {yb-7*math.sin(an_+.45):.1f}Z"/>')
         f['extra'](0,t,l)
-    ex=20 if any(p['arr'] for p in pan) else 0; H=ha+alto+hb+2+ex; dy=ha+1+ex; d=f'fig/{f["lec"]}'; os.makedirs(d,exist_ok=True)
+    ex=20 if any(p['arr'] for p in pan) else 0; H=ha+alto+hb+2+ex; dy=ha+1+ex; d=f'{"fign" if CON_NUM else "fig"}/{f["lec"]}'; os.makedirs(d,exist_ok=True)
     im=Image.new('RGBA',(round(W*ESC),round(alto*ESC)),(0,0,0,0))
     for p in pan:
         s=Image.open(f'hi/{p["n"]}.png').convert('RGBA'); ox,oy=O[p['n']]; a,b,c,e=p['r']; q=s.crop([round(v*2.2) for v in(a-ox,b-oy,a-ox+c,b-oy+e)]).resize((round(p['w']*ESC),round(p['h']*ESC)),Image.LANCZOS)
@@ -135,7 +148,9 @@ def hacer(f):
     g=[]
     for t,(x,y_,w,h),((ax,ay),(bx,by)) in la+lb: g.append(f'<path class="il-halo" d="M{ax:.1f} {ay:.1f}L{bx:.1f} {by:.1f}"/><path class="il-linea" d="M{ax:.1f} {ay:.1f}L{bx:.1f} {by:.1f}"/><circle class="il-punto" cx="{bx:.1f}" cy="{by:.1f}" r="2.6"/>')
     for t,(x,y_,w,h),_ in la+lb:
+        if t[0]=='#': g.append(f'<circle class="il-num" cx="{x+w/2:.1f}" cy="{y_+h/2:.1f}" r="9.5"/><text class="il-num-t" x="{x+w/2:.1f}" y="{y_+h/2+4:.1f}" text-anchor="middle">{t[1:]}</text>'); continue
         ls=t.split('|'); cx=x+w/2; g.append(f'<text class="il-nombre" x="{cx:.1f}" y="{y_+10.5:.1f}" text-anchor="middle">'+(t if len(ls)==1 else ''.join(f'<tspan x="{cx:.1f}" dy="{0 if i==0 else LH}">{q}</tspan>' for i,q in enumerate(ls)))+'</text>')
+    for n,x,y_ in dentro: g.append(f'<circle class="il-num" cx="{x:.1f}" cy="{y_:.1f}" r="9.5"/><text class="il-num-t" x="{x:.1f}" y="{y_+4:.1f}" text-anchor="middle">{n}</text>')
     for p in pan:
         if p['t']: g.append(f'<text class="il-titulo" x="{p["x"]+p["w"]/2:.1f}" y="{p["by"]+14 if not p["arr"] else -ha-10 if p["f0"] else p["y0"]-8:.1f}" text-anchor="middle">{p["t"]}</text>')
     o.append(f'<g transform="translate(0 {dy:.1f})">'+''.join(ext+g)+'</g></svg>'); open(f'{d}/{f["id"]}.svg','w').write('\n'.join(o)+'\n'); return H
@@ -153,6 +168,8 @@ CSS='''.il{display:block;width:100%;height:auto;font-family:"Schibsted Grotesk",
 .il-tope{stroke:#c2606c;stroke-width:2.4;stroke-linecap:round}
 .il-dentro-linea{fill:none;stroke:#381932;stroke-width:1.6}
 .il-dentro-linea-punta{fill:#381932}
+.il-num{fill:#381932;stroke:#FFF3E6;stroke-width:1.6}
+.il-num-t{font-size:11.5px;font-weight:700;fill:#FFF3E6}
 '''
 if __name__=='__main__':
     q=sys.argv[1:]; tot=0

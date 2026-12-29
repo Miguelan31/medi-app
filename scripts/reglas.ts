@@ -2,6 +2,7 @@ import { partesDe } from './cobertura.ts';
 import { necesitaRevision } from '../src/data/revision.ts';
 import { esNivel, MATERIA } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
+import { revisarNumeros } from './reglas-numeros.ts';
 import { revisarGraficas } from './reglas-graficas.ts';
 import { revisarPractica } from './reglas-practica.ts';
 import { ENLACE } from './markdown.ts';
@@ -52,7 +53,7 @@ function revisarTexto(leccion: Leccion, fuentes: Map<string, Fuente>): string[] 
   const bloques = cuerpo.split(/\r?\n\s*\r?\n|\r?\n(?=\s*(?:[-*]|\d+\.|\|)\s*)/).map((b) => b.trim());
   if (!bloques.some((b) => b && !b.startsWith('#'))) p.push('la lección no tiene texto');
   for (const [, nombre = ''] of cuerpo.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
-    if (nombre.startsWith('ilustracion:')) p.push(...revisarIlustracion(nombre.slice(12), leccion));
+    if (nombre.startsWith('ilustracion:')) p.push(...revisarIlustracion(nombre.slice(12).split(' ')[0] ?? '', leccion));
     else if (!nombre.startsWith('grafica:') && !graficos[nombre]) p.push(`falta el gráfico "${nombre}"`);
   }
   for (const bloque of bloques) {
@@ -150,6 +151,7 @@ export function validar(lecciones: Leccion[], temario: Prevista[], fuentes: Fuen
     const problemas = [
       ...revisarCampos(leccion, hoy),
       ...revisarTexto(leccion, registro),
+      ...revisarNumeros(leccion),
       ...revisarGraficas(leccion),
       ...revisarPreguntas(leccion, registro),
     ].map(conRuta);

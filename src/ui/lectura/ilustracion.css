@@ -18,3 +18,6 @@
 .il-dentro { font-weight: 600; fill: var(--dibujo-tinta); }
 .il-dentro-linea { fill: none; stroke: var(--dibujo-tinta); stroke-width: 1.6; }
 .il-dentro-linea-punta { fill: var(--dibujo-tinta); }
+/* Números del dibujo: son los de la lista o tabla que lo sigue. */
+.il-num { fill: var(--dibujo-tinta); stroke: var(--dibujo-papel); stroke-width: 1.6; }
+.il-num-t { font-size: 11.5px; font-weight: 700; fill: var(--dibujo-papel); }

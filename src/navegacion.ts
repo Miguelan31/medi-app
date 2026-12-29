@@ -1,5 +1,6 @@
 import { NOMBRE_APP } from './config.ts';
-import { cargarBancos, cargarLeccion } from './data/contenido.ts';
+import { cargarBancos, cargarLeccion, leccionAbierta } from './data/contenido.ts';
+import { dividir, parteCon } from './data/partes.ts';
 import { prepararRonda } from './data/ronda.ts';
 import { prepararProgreso, sesionEnMemoria } from './data/progreso.ts';
 import { leerRuta, type Ruta } from './rutas.ts';
@@ -12,18 +13,34 @@ const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'practica', 'repasar', 'prog
 const ESPERA_MAXIMA = 600;
 
 /** Identifica la pantalla: cambiar de nivel en el temario no cuenta como pantalla nueva. */
-export const clave = (ruta: Ruta): string => ('leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion);
+export function clave(ruta: Ruta): string {
+  if (!('leccion' in ruta)) return ruta.seccion;
+  const base = `${ruta.seccion}-${ruta.leccion.id}`;
+  if (ruta.seccion !== 'leccion' || ruta.lugar.en === 'portada') return base;
+  return `${base}-${ruta.lugar.en}${'parte' in ruta.lugar ? `-${ruta.lugar.parte}` : ''}`;
+}
 
 function profundidad(ruta: Ruta): number {
   if (ruta.seccion === 'sesion' || ruta.seccion === 'repaso') return 1;
-  if (ruta.seccion === 'leccion') return ruta.parte ? 3 : 1;
-  return 'leccion' in ruta ? 2 : 0;
+  if (ruta.seccion === 'leccion') return { portada: 1, parte: 2, fin: 2, consulta: 4 }[ruta.lugar.en];
+  return 'leccion' in ruta ? 3 : 0;
+}
+
+const leyendo = (ruta: Ruta): boolean => ruta.seccion === 'leccion' && 'parte' in ruta.lugar;
+
+/** Lugar de una parte en su tema. "Tema completado" va después de la última. */
+function ordenDeParte(ruta: Ruta): number {
+  if (ruta.seccion !== 'leccion' || !('parte' in ruta.lugar)) return Infinity;
+  const partes = dividir(leccionAbierta(ruta.leccion)?.secciones ?? []);
+  return partes.indexOf(parteCon(partes, ruta.lugar.parte)!);
 }
 
 export function sentidoEntre(antes: Ruta, despues: Ruta): Sentido {
   if (clave(antes) === clave(despues)) return 'quieto';
+  if ('leccion' in antes && 'leccion' in despues && antes.leccion.id !== despues.leccion.id) return 'siguiente';
   const salto = profundidad(despues) - profundidad(antes);
   if (salto) return salto > 0 ? 'adelante' : 'atras';
+  if (antes.seccion === 'leccion' && despues.seccion === 'leccion') return ordenDeParte(despues) >= ordenDeParte(antes) ? 'siguiente' : 'anterior';
   return ORDEN.indexOf(despues.seccion) >= ORDEN.indexOf(antes.seccion) ? 'siguiente' : 'anterior';
 }
 
@@ -52,6 +69,8 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
   const mostrar = (destino: Ruta): void => {
     const sentido = sentidoEntre(actual, destino);
     const cambia = sentido !== 'quieto';
+    // De una parte a otra se empieza siempre arriba, también con Atrás.
+    const entrePartes = leyendo(actual) && leyendo(destino);
     if (cambia) {
       posiciones.set(clave(actual), scrollY);
       scrollTo(0, 0);
@@ -66,7 +85,7 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
     if (modulo) return modulo.focus();
     const previa = posiciones.get(clave(destino));
     // Al avanzar se empieza por el principio, o donde diga la propia lección.
-    if (sentido !== 'adelante' && previa !== undefined) scrollTo(0, previa);
+    if (sentido !== 'adelante' && !entrePartes && previa !== undefined) scrollTo(0, previa);
   };
 
   // La posición la recupera esta función: el navegador lo haría antes de tener la pantalla.

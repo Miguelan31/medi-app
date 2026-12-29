@@ -47,8 +47,12 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Gráfica dentro de una pregunta | `src/ui/lectura/graficas/FiguraPregunta.tsx` |
 | Ilustración de un tema | `content/.../<leccion>/<id>.svg` y `.webp`, `docs/ilustraciones/` y `docs/contenido.md` |
 | Cómo se ve o se carga una ilustración | `src/ui/lectura/Ilustracion.tsx` e `ilustracion.css` |
-| "Tema completado" al final del texto | `src/features/leccion/TemaCompletado.tsx` |
-| Impresión | `src/styles/imprimir.css` (el modo oscuro es solo de pantalla en tokens) |
+| Cómo se divide un tema en partes, y qué cuenta como leído | `src/data/partes.ts` |
+| Portada del tema, una parte y "Tema completado" | `src/features/leccion/PortadaTema.tsx`, `ParteTema.tsx` y `FinTema.tsx` |
+| Dibujos numerados y sus reglas | `scripts/reglas-numeros.ts` y `docs/contenido.md` |
+| Filas de una tabla y recuadro "En la consulta" | `src/ui/lectura/Filas.tsx`, `filas.css` y `src/data/trozos.ts` |
+| Prueba de la lectura en el navegador | `scripts/navegador/lectura.js` |
+| Impresión | `src/features/leccion/usePapel.tsx` y `src/styles/imprimir.css` (el modo oscuro es solo de pantalla en tokens) |
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
 | Punto de lectura, ronda de preguntas, paso a la siguiente lección | `src/features/leccion/` |
 | Fila plegable de fuentes | `src/ui/lectura/FuentesPlegables.tsx` |
@@ -68,7 +72,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Barra con el botón de las preguntas | `src/ui/BarraAccion.tsx` |
 | Direcciones | `src/ui/enlaces.ts` y `src/rutas.ts` |
 | Pantalla nueva | `src/features/<nombre>/` y `src/app.tsx` |
-| Qué cuenta como tema completado | `src/data/vistos.ts`, `src/data/avance.ts` y `src/features/leccion/usePuntoLectura.ts` |
+| Qué cuenta como tema completado | `src/data/partes.ts`, `src/data/avance.ts`, `src/features/leccion/useAvance.ts` y `usePuntoLectura.ts` |
 | Lo que recuerdas, en Progreso | `src/features/progreso/LoQueRecuerdas.tsx` |
 | Qué propone Hoy | `src/data/estudio.ts` y `src/features/hoy/Propuesta.tsx` |
 | Datos guardados | `src/data/esquema.ts` (migración) y `src/data/copia.ts` (formato de copia) |
