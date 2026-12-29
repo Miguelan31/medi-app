@@ -3,20 +3,22 @@
 /* Cada pieza fija va aparte: así la página se mueve y el fondo y el menú se quedan quietos. */
 .pagina { view-transition-name: pagina; }
 .zona-aviso { view-transition-name: aviso; }
+.lectura-barra { view-transition-name: arriba; }
+.lectura-pie { view-transition-name: abajo; }
 @media (max-width: 56.24em) {
   .cabecera-fila { view-transition-name: marca; }
   .secciones { view-transition-name: menu; }
-  .lectura-barra { view-transition-name: arriba; }
   .barra-accion { view-transition-name: abajo; }
   /* La captura no incluye el desenfoque: se repone con el mismo valor para que el vidrio no cambie de color. */
   ::view-transition-group(menu), ::view-transition-group(arriba), ::view-transition-group(abajo) {
     border-radius: var(--r-flotante); -webkit-backdrop-filter: var(--vidrio-desenfoque); backdrop-filter: var(--vidrio-desenfoque);
   }
 }
-@media (min-width: 56.25em) { .cabecera { view-transition-name: menu; } }
+/* En la lectura, el índice ocupa el sitio del menú lateral. */
+@media (min-width: 56.25em) { .cabecera, .lectura-indice { view-transition-name: menu; } }
 
 /* Cambio entre claro y oscuro: nada va aparte y la pantalla entera se funde de una vez, a ritmo constante. */
-:root[data-fundido] :is(.pagina, .zona-aviso, .cabecera, .cabecera-fila, .secciones, .lectura-barra, .barra-accion) { view-transition-name: none; }
+:root[data-fundido] :is(.pagina, .zona-aviso, .cabecera, .cabecera-fila, .secciones, .lectura-barra, .lectura-indice, .lectura-pie, .barra-accion) { view-transition-name: none; }
 :root[data-fundido]::view-transition-old(root), :root[data-fundido]::view-transition-new(root) { animation-timing-function: linear; }
 
 /* Se puede tocar otra sección sin esperar a que termine. */

@@ -37,9 +37,9 @@ De adelante hacia atrás, el orden dentro de la pelvis menor es siempre el mismo
 
 La **vulva** es el conjunto de los genitales externos. Incluye el monte del pubis, los labios, el clítoris, el vestíbulo y sus glándulas [^sp-genitales-externos][^openstax-27-2]. No es sinónimo de vagina: la vagina es el conducto interno que se abre en la vulva.
 
-![La vulva vista de frente, con los labios separados. Sin escala.](ilustracion:vulva)
-
 ### Estructura y función de la vulva
+
+![La vulva vista de frente, con los labios separados. Sin escala.](ilustracion:vulva numerada)
 
 | Estructura | Cómo es | Para qué sirve |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ La **vulva** es el conjunto de los genitales externos. Incluye el monte del pubi
 | Labios mayores | Pliegues de piel cubiertos de vello [^openstax-27-2] | Cubren y protegen lo demás [^sp-genitales-externos] |
 | Labios menores | Pliegues más finos y pigmentados, por dentro de los mayores. Adelante rodean el clítoris [^openstax-27-2][^sp-genitales-externos] | Protegen la uretra y la entrada de la vagina [^openstax-27-2] |
 | Clítoris | Órgano eréctil. Por fuera solo se ve el **glande**; el cuerpo y las raíces quedan ocultos [^sp-genitales-externos] | Sensibilidad y placer sexual [^sp-genitales-externos][^openstax-27-2] |
-| Bulbos del vestíbulo | Tejido eréctil profundo, a los lados de la uretra y la vagina [^sp-genitales-externos] | Se llenan de sangre con la excitación [^sp-genitales-externos] |
+| Bulbos del vestíbulo | Tejido eréctil profundo, a los lados de la uretra y la vagina [^sp-genitales-externos] | Se llenan de sangre con la excitación [^sp-genitales-externos] {sin-numero} |
 
 ### El vestíbulo
 
@@ -103,6 +103,8 @@ Recibe el semen, deja salir la menstruación y forma la parte final del canal de
 
 El **útero** es un órgano muscular hueco con forma de pera invertida [^sp-utero]. De arriba abajo tiene cuatro partes [^sp-utero][^sp-reproduccion-femenina]:
 
+![Útero, trompas y ovarios vistos de frente. A la derecha del dibujo están abiertos. Sin escala.](ilustracion:utero numerada)
+
 - **Fondo:** la cúpula que queda por encima de la entrada de las trompas.
 - **Cuerpo:** la porción principal.
 - **Istmo:** el estrechamiento entre el cuerpo y el cuello. Durante el embarazo se convierte en el **segmento inferior**.
@@ -112,11 +114,9 @@ En la edad reproductiva, sin embarazo, mide unos 7 a 8 cm de largo y 5 cm de anc
 
 La proporción entre las partes cambia con las hormonas. En la niñez, el cuello es más largo que el cuerpo; en la edad reproductiva predomina el cuerpo, y tras la menopausia el cuerpo vuelve a reducirse [^sp-utero]. Es un reflejo del estímulo hormonal: cuando falta, el útero se atrofia [^sp-utero].
 
-![Útero, trompas y ovarios vistos de frente. A la derecha del dibujo están abiertos. Sin escala.](ilustracion:utero)
-
 ### Capas
 
-![Las capas del útero, de fuera hacia dentro. Sin escala.](ilustracion:capas-del-utero)
+![Las capas del útero, de fuera hacia dentro. Sin escala.](ilustracion:capas-del-utero numerada)
 
 | Capa | De qué está hecha | Por qué importa |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ Lo más frecuente es que el útero se incline hacia delante sobre la vejiga, en 
 
 Son dos conductos que unen el útero con la vecindad del ovario. Van por el borde superior del ligamento ancho [^sp-trompa]. Desde el útero hacia fuera tienen cuatro partes [^sp-trompa][^sp-genitales-internos]:
 
-![La trompa abierta, desde el útero hasta el ovario. Sin escala.](ilustracion:trompa)
+![La trompa abierta, desde el útero hasta el ovario. Sin escala.](ilustracion:trompa numerada)
 
 | Parte | Rasgo | Dato para recordar |
 | --- | --- | --- |
@@ -180,12 +180,12 @@ Son dos órganos ovalados situados a los lados del útero [^sp-genitales-interno
 
 De fuera hacia dentro tienen [^sp-ovario]:
 
+![El ovario por dentro. Sin escala.](ilustracion:ovario numerada)
+
 1. **Epitelio superficial**, una sola capa de células.
 2. **Túnica albugínea**, una cubierta de colágeno.
 3. **Corteza**, donde están los **folículos**, los sacos que contienen los ovocitos.
 4. **Médula**, con tejido laxo y los vasos principales.
-
-![El ovario por dentro. Sin escala.](ilustracion:ovario)
 
 ### Relaciones del ovario
 

@@ -4,7 +4,7 @@
  */
 export function medidor() {
   const DESPUES = 5;
-  const CAPAS = { root: null, pagina: '.pagina', menu: null, marca: '.cabecera-fila', arriba: '.lectura-barra', abajo: '.barra-accion', aviso: '.zona-aviso' };
+  const CAPAS = { root: null, pagina: '.pagina', menu: null, marca: '.cabecera-fila', arriba: '.lectura-barra', abajo: '.barra-accion, .lectura-pie', aviso: '.zona-aviso' };
   const registros = (window.__registros = []);
   let pendientes = 0;
   window.__quieto = () => pendientes === 0;

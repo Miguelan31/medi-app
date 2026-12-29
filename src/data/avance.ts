@@ -10,16 +10,6 @@ export interface Cuenta {
   total: number;
 }
 
-/** Porcentaje leído que muestra la barra: `avanzado` de los `recorrido` píxeles que hay hasta el final del texto. */
-export const porcentaje = (avanzado: number, recorrido: number): number =>
-  Math.round(100 * Math.min(1, Math.max(0, avanzado / Math.max(1, recorrido))));
-
-/**
- * Un tema se completa cuando ya se vieron todos sus apartados, sin contar fuentes ni preguntas. El último termina donde la
- * barra marca 100 %. Abierto como consulta desde Práctica no cuenta.
- */
-export const seCompleta = (faltan: number, consulta: boolean): boolean => faltan === 0 && !consulta;
-
 export const estaCompletado = (lecturas: Lectura[], leccion: string): boolean =>
   lecturas.some((l) => l.leccion === leccion && l.terminada);
 

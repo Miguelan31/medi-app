@@ -18,8 +18,18 @@ coincidir; el validador avisa. No cambies el `id` de una lección publicada: el 
 ## Lección molde
 
 [Ciclo menstrual](../content/ginecologia-obstetricia/basico/ciclo-menstrual/leccion.md) es el modelo. Orden: qué vas a
-poder explicar, idea central, desarrollo, valores normales, errores frecuentes y resumen en 5 puntos. La app añade al
-final las fuentes y las preguntas. Entre 10 y 14 minutos, términos definidos la primera vez y párrafos cortos.
+poder explicar, idea central, desarrollo, valores normales, errores frecuentes y resumen en 5 puntos. La app añade las
+fuentes de cada parte y, al final, las preguntas. Entre 10 y 14 minutos, términos definidos la primera vez y párrafos cortos.
+
+## Lectura por partes
+Vale para todos los temas, también los futuros. Cada `##` es una página; "Qué vas a poder explicar" se une a "Idea central".
+- El dibujo va justo antes de lo que explica.
+- Se numera cuando al menos tres filas de una lista o tabla coinciden con sus partes: `![Pie](ilustracion:id numerada)`, justo antes de ella. Los números del SVG
+  usan la clase `il-num-t` y siguen el orden de las filas. Una fila que no está en el dibujo termina en `{sin-numero}`.
+- `numerada compara`: se leen todos los encabezados, para tablas que comparan condiciones.
+- `{en-fila}` en el primer encabezado de una tabla lo repite en cada fila, si el nombre solo no se entiende ("FSH: Alta").
+- Lo clínico va siempre en su recuadro: un subtítulo que empieza por "Utilidad clínica", o un párrafo que empieza por `**Utilidad clínica:**`,
+  `**Signo de alarma:**` o `**Paso de seguridad:**`.
 
 ## leccion.md
 
@@ -146,7 +156,7 @@ Comprueba siempre si hay una versión más reciente. Ya confirmadas:
 
 ## Qué comprueba el validador
 `npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; lugar distinto
-al del temario; gráficos ausentes; ilustraciones sin su `.svg` o su `.webp`, o de más de 300 KB; datos de una gráfica sin fuente y apartado; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
+al del temario; gráficos ausentes; ilustraciones sin su `.svg` o su `.webp`, o de más de 300 KB; números de un dibujo sin su fila, o filas sin su número; datos de una gráfica sin fuente y apartado; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
 cifras o leyes sin marcar, también en las respuestas; o preguntas
 incompletas. A los borradores solo les avisa, salvo que fallen la carpeta, el `id` o el `estado`.
 También avisa si una lección lleva más de 24 meses sin revisión (la app lo muestra al abrirla) y si un punto de la cobertura queda sin lección.

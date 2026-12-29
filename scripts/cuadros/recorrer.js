@@ -15,7 +15,7 @@ const [carpeta = 'dist', escala = '1'] = process.argv.slice(2);
 const COMBINACIONES = [360, 1280].flatMap((ancho) => [1, 4].flatMap((cpu) => [true, false].map((vidrio) => ({ ancho, cpu, vidrio }))));
 /** Veces por combinación: en total, 304 apartados, 104 lecciones, 104 fuentes y 104 gráficas y pestañas. */
 const veces = (n) => Math.max(1, Math.round(n * Number(escala)));
-const TOTAL = { apartados: veces(38), leccion: veces(13), fuentes: veces(13), graficas: veces(13), practica: veces(6) };
+const TOTAL = { apartados: veces(38), leccion: veces(13), partes: Math.max(4, veces(13)), fuentes: veces(13), graficas: veces(13), practica: veces(6) };
 
 const { servidor, direccion } = await servir(carpeta);
 const cuenta = {};
@@ -109,10 +109,10 @@ async function recorrer({ ancho, cpu, vidrio }) {
   }
   for (let i = 0; i < TOTAL.leccion; i++) {
     await probar('Preguntas y barra de acción', async () => {
-      await p.evaluate(() => { location.hash = '#/leccion/ciclo-menstrual'; });
+      await p.evaluate(() => { location.hash = '#/leccion/ciclo-menstrual/fin'; });
       await p.waitForSelector('.hoja');
       await quieto();
-      await pulsar('a[href$="/preguntas"]');
+      await p.evaluate(() => { location.hash = '#/leccion/ciclo-menstrual/preguntas'; });
       await p.waitForSelector('.tarjeta');
       await quieto();
       await pulsar('.barra-accion .boton');
@@ -129,12 +129,33 @@ async function recorrer({ ancho, cpu, vidrio }) {
     });
   }
 
-  await llegar('#/leccion/ciclo-menstrual', '.hoja');
+  await llegar('#/leccion/anatomia-pelvica-genital/leer/utero', '.hoja');
+  for (let i = 0; i < TOTAL.partes; i++) {
+    const rapido = i % 3 === 2;
+    await probar(rapido ? 'Partes, toques rápidos' : 'Partes', async () => {
+      // Desde el final de una parte larga: la que entra empieza arriba y la que sale no debe moverse de sitio.
+      if (i % 2) await p.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+      await espera(80);
+      const [ida, vuelta] = i % 4 < 2 ? ['.boton-principal', '.boton-secundario'] : ['.boton-secundario', '.boton-principal'];
+      await tocar(`.lectura-pie ${ida}`);
+      if (rapido) await espera((i * 23) % 190); else { await espera(60); await quieto(); }
+      await tocar(`.lectura-pie ${vuelta}`);
+      await p.waitForFunction(() => location.hash.endsWith('/utero') && document.querySelector('main h1')?.textContent === 'Útero');
+    });
+  }
+  await probar('Tema completado, entrar y volver', async () => {
+    await p.evaluate(() => { location.hash = '#/leccion/anatomia-pelvica-genital/fin'; });
+    await p.waitForFunction(() => document.querySelector('main h1')?.textContent !== 'Útero');
+    await quieto();
+    await p.evaluate(() => { history.back(); });
+    await p.waitForFunction(() => document.querySelector('main h1')?.textContent === 'Útero');
+  });
+  await llegar('#/leccion/ciclo-menstrual/leer/que-hace-cada-hormona', '.figura-detalles');
   for (let i = 0; i < TOTAL.fuentes; i++) {
     await probar('Fuentes, abrir y cerrar', async () => {
-      await p.locator('.hoja .cita').nth(i * 3).evaluate((e) => { e.scrollIntoView({ block: 'center' }); });
+      await p.locator('.hoja .cita').nth(i % 6).evaluate((e) => { e.scrollIntoView({ block: 'center' }); });
       await espera(300);
-      await p.locator('.hoja .cita').nth(i * 3).click();
+      await p.locator('.hoja .cita').nth(i % 6).click();
       await p.waitForSelector('dialog[open]');
       // Una de cada cuatro se cierra a mitad de su entrada.
       if (i % 4 === 3) await espera(i * 12);
@@ -165,7 +186,7 @@ async function recorrer({ ancho, cpu, vidrio }) {
       if (i % 3 === 2) { await espera(i * 9); await tocar(modulo); }
     });
   }
-  await llegar('#/leccion/ciclo-menstrual', '.hoja');
+  await llegar('#/leccion/ciclo-menstrual/leer/que-hace-cada-hormona', '.figura-detalles');
   for (let i = 0; i < TOTAL.graficas; i++) {
     if (i === Math.ceil(TOTAL.graficas / 2)) await llegar('#/temario/basico', '.album');
     const enGrafica = i < TOTAL.graficas / 2;

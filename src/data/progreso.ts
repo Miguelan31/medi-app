@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'preact/hooks';
 import { CLAVE_TOPE } from './agenda.ts';
-import { CLAVE_REGLA, conservarCompletados, estaCompletado, idRecuerdo } from './avance.ts';
-import { borrar, guardar, guardarRespuesta, leerTodo, reemplazarTodo, type Datos } from './bd.ts';
+import { CLAVE_REGLA, conservarCompletados, idRecuerdo } from './avance.ts';
+import { actualizar, borrar, guardar, guardarRespuesta, leerTodo, reemplazarTodo, type Datos } from './bd.ts';
 import { temario } from './contenido.ts';
 import { diaDe } from './dia.ts';
 import type { Ajuste, Intento, Lectura, Recuerdo, Sesion } from './esquema.ts';
 import { CLAVE_NIVEL, CLAVE_PRACTICA, resumirEstudio, type Estudio } from './estudio.ts';
 import { MATERIA, type NivelId } from './materias.ts';
+import { unirLectura } from './partes.ts';
 import type { Eleccion } from './practica.ts';
 import { idRepaso, plazos, responder, type Nota, type Pregunta } from './repaso.ts';
 
@@ -121,18 +122,10 @@ export const lecturaEnMemoria = (leccion: string): { lectura: Lectura | undefine
   memoria && { lectura: memoria.lecturas.find((l) => l.leccion === leccion) };
 
 export async function guardarLectura(datos: Omit<Lectura, 'fecha'>): Promise<void> {
-  // Lo completado no se pierde, venga de donde venga el guardado.
-  const terminada = datos.terminada || estaCompletado(memoria?.lecturas ?? [], datos.leccion);
-  const lectura = { ...datos, terminada, fecha: new Date().toISOString() };
-  await guardar('lecturas', lectura);
+  const lectura = unirLectura(lecturaEnMemoria(datos.leccion)?.lectura, { ...datos, fecha: new Date().toISOString() });
+  // Primero en memoria: la parte siguiente se abre antes de que termine de guardarse.
   if (memoria) memoria = { ...memoria, lecturas: cambiar(memoria.lecturas, lectura, (l) => l.leccion === lectura.leccion) };
-}
-
-/** Marca el tema como completado. Devuelve `true` solo la primera vez. */
-export async function completarLectura(datos: Omit<Lectura, 'fecha' | 'terminada'>): Promise<boolean> {
-  const primera = !estaCompletado(memoria?.lecturas ?? [], datos.leccion);
-  await guardarLectura({ ...datos, terminada: true });
-  return primera;
+  await actualizar('lecturas', lectura.leccion, (guardada) => unirLectura(guardada, lectura));
 }
 
 /** Guarda una respuesta de memoria y cuándo vuelve. Es repaso: no completa el tema. */

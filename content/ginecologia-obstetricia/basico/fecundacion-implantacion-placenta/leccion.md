@@ -85,7 +85,7 @@ En el **embarazo ectópico**, el embrión se implanta fuera de la cavidad uterin
 
 ## Desarrollo embrionario
 
-| Semana desde la fecundación | Qué ocurre |
+| Semana desde la fecundación {en-fila} | Qué ocurre |
 | --- | --- |
 | 2 | El embrión es un **disco de dos capas**. Aparecen la cavidad amniótica y el saco vitelino [^openstax-28-2] |
 | 3 | **Gastrulación**: el disco pasa a tener tres capas [^openstax-28-2][^sp-embriologia-semanas-6-8] |
@@ -141,12 +141,12 @@ Tiene **dos arterias** y **una vena** [^openstax-28-2]. Van al revés de lo que 
 
 Son cuatro [^openstax-28-2]:
 
+![El embrión dentro de sus membranas, hacia la octava semana. Sin escala.](ilustracion:membranas numerada)
+
 - **Amnios**: la más interna. Contiene el líquido amniótico, que protege de golpes y permite moverse.
 - **Corion**: la más externa. Da la parte fetal de la placenta.
 - **Saco vitelino**: aporta nutrientes al principio y es fuente de células sanguíneas y germinales.
-- **Alantoides**: participa en la vejiga y en el cordón.
-
-![El embrión dentro de sus membranas, hacia la octava semana. Sin escala.](ilustracion:membranas)
+- **Alantoides**: participa en la vejiga y en el cordón. {sin-numero}
 
 El saco amniótico crece más rápido que el coriónico, hasta que amnios y corion se unen en una sola **membrana amniocorial** [^sp-embriologia-placenta]. Esa es la "bolsa" que se rompe en el parto.
 

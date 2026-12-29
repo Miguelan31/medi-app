@@ -53,7 +53,7 @@ La GnRH se libera en **pulsos**, a golpes separados, y las gonadotropinas salen 
 
 El ritmo es parte del mensaje:
 
-| Ritmo de la GnRH | Qué favorece | Cuándo ocurre |
+| Ritmo de la GnRH {en-fila} | Qué favorece | Cuándo ocurre |
 | --- | --- | --- |
 | Rápido | **LH** [^sp-fsh][^endotext-gnrh] | Fase folicular, cada vez más cerca de la ovulación [^endotext-gnrh] |
 | Lento | **FSH** [^sp-fsh][^endotext-gnrh] | Fase lútea, por efecto de la progesterona [^endotext-gnrh] |
@@ -152,7 +152,7 @@ Ante una falta de menstruación, **primero se descarta un embarazo** con una pru
 
 Descartado el embarazo, si el estradiol está bajo, la FSH ayuda a saber dónde está la falla:
 
-| FSH | Estradiol | Interpretación |
+| FSH {en-fila} | Estradiol | Interpretación |
 | --- | --- | --- |
 | **Alta** | Bajo | Falla el **ovario**: el cerebro grita y nadie responde [^sp-amenorrea] |
 | **Baja o normal** | Bajo | Falla el **hipotálamo o la hipófisis**: no llega la orden [^endotext-amenorrea] |

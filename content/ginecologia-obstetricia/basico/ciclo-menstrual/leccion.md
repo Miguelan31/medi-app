@@ -61,7 +61,7 @@ El endometrio sigue las órdenes del ovario. Por eso conviene estudiar los dos c
 
 ![El endometrio durante el mismo ciclo. Sin escala.](ilustracion:ciclo-endometrio)
 
-| Endometrio | Qué le pasa | Ovario al mismo tiempo |
+| Endometrio {en-fila} | Qué le pasa | Ovario al mismo tiempo |
 | --- | --- | --- |
 | Menstrual | Cae la progesterona, los vasos espirales se contraen y la capa superficial se desprende [^jain-2023-figo][^endotext-ciclo] | Inicio de la fase folicular [^statpearls-ciclo] |
 | Proliferativa | El estradiol reconstruye y engrosa la capa; las glándulas crecen [^statpearls-ciclo][^msd-endocrino] | Resto de la fase folicular [^statpearls-ciclo] |

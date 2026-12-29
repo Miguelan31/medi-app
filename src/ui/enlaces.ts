@@ -17,7 +17,12 @@ export const enlaces = {
   repaso: '#/repasar/preguntas',
   progreso: '#/progreso',
   buscar: '#/buscar',
+  /** Portada del tema. */
   leccion: (id: string): string => `#/leccion/${id}`,
+  /** Una parte, para leerla. */
+  leer: (id: string, parte: string): string => `#/leccion/${id}/leer/${parte}`,
+  /** Lo que sigue a la última parte. */
+  fin: (id: string): string => `#/leccion/${id}/fin`,
   /** Un apartado o subtítulo de la lección, como consulta. `desde` dice a dónde se vuelve; sin él, a Práctica. */
   parte: (id: string, parte: string, desde?: 'repaso' | 'preguntas'): string => `#/leccion/${id}/parte/${parte}${desde ? `/${desde}` : ''}`,
   preguntas: (id: string): string => `#/leccion/${id}/preguntas`,

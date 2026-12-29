@@ -35,8 +35,8 @@
   .secciones-oculta { transform: translateY(calc(100% + 2 * var(--margen-flotante) + env(safe-area-inset-bottom))); }
   /* Con el foco del teclado dentro nunca se esconde. */
   .secciones:focus-within { transform: none; }
-  /* En las preguntas baja y la barra de acción ocupa su lugar. */
-  .marco:has(.barra-accion) .secciones {
+  /* En las preguntas y en la lectura baja, y la barra de cada una ocupa su lugar. */
+  .marco:has(.barra-accion, .lectura-pie) .secciones {
     transform: translateY(calc(100% + 2 * var(--margen-flotante) + env(safe-area-inset-bottom))); visibility: hidden;
     transition: transform var(--normal) var(--curva), visibility 0s var(--normal);
   }

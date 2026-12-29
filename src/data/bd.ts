@@ -112,6 +112,15 @@ export async function guardarRespuesta(
   return nuevo;
 }
 
+/** Cambia una fila según lo que haya en la base en ese momento: otra pestaña pudo escribirla antes. */
+export async function actualizar<A extends keyof Almacenes>(almacen: A, clave: string, calcular: (previa: Almacenes[A] | undefined) => Almacenes[A]): Promise<void> {
+  const tx = (await abrir()).transaction(almacen, 'readwrite');
+  const filas: IDBObjectStore = tx.objectStore(almacen);
+  const previa: IDBRequest<Almacenes[A] | undefined> = filas.get(clave);
+  previa.onsuccess = () => void filas.put(calcular(previa.result));
+  await terminar(tx);
+}
+
 export async function borrar(almacen: keyof Almacenes, clave: string): Promise<void> {
   const tx = (await abrir()).transaction(almacen, 'readwrite');
   tx.objectStore(almacen).delete(clave);

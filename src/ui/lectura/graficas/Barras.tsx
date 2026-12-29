@@ -22,7 +22,7 @@ export function Barras({ grafica: { eje, rangos, unidad }, valor, cita, alLado }
       {rangos.map((r) => (
         <div key={r.id} class="rango">
           <p class="rango-nombre">
-            <span><strong>{r.nombre}</strong> {cita?.(r)}</span>
+            <span><strong>{r.nombre}</strong>{'\u2060'}{cita?.(r)}</span>
             {alLado?.(r)}
             {r.promedio !== undefined && <span>promedio {coma(r.promedio)} {unidad}</span>}
           </p>

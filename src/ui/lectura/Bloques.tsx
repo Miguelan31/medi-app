@@ -1,5 +1,7 @@
 import type { Bloque, Fragmento, Fuente } from '../../data/leccion.ts';
 import { FiguraDiferida } from './graficas/FiguraDiferida.tsx';
+import { avisoClinico } from '../../data/trozos.ts';
+import { Numeradas, Tabla } from './Filas.tsx';
 import { Ilustracion } from './Ilustracion.tsx';
 import { Texto, type AlCitar } from './Texto.tsx';
 import './grafico.css';
@@ -17,9 +19,16 @@ export function Bloques({ bloques, fuentes, alCitar }: Props) {
     <>
       {bloques.map((b, i) => {
         switch (b.tipo) {
-          case 'subtitulo': return <h3 key={i} data-parte={b.id} tabIndex={-1}>{b.texto}</h3>;
-          case 'parrafo': return <p key={i}>{texto(b.texto)}</p>;
+          // Los subtítulos los dibuja Trozos.
+          case 'subtitulo': return null;
+          case 'parrafo': {
+            const aviso = avisoClinico(b.texto);
+            return aviso
+              ? <div key={i} class="consulta" role="note" aria-label={aviso.titulo}><p class="consulta-titulo">{aviso.titulo}</p><p>{texto(aviso.texto)}</p></div>
+              : <p key={i}>{texto(b.texto)}</p>;
+          }
           case 'lista': {
+            if (b.numeros) return <Numeradas key={i} numeros={b.numeros}>{b.puntos.map((p, j) => <p key={j}>{texto(p)}</p>)}</Numeradas>;
             const Lista = b.ordenada ? 'ol' : 'ul';
             return <Lista key={i} class="puntos">{b.puntos.map((p, j) => <li key={j}>{texto(p)}</li>)}</Lista>;
           }
@@ -32,28 +41,7 @@ export function Bloques({ bloques, fuentes, alCitar }: Props) {
           );
           case 'ilustracion': return <Ilustracion key={i} svg={b.svg} pie={b.pie} />;
           case 'interactiva': return <FiguraDiferida key={i} grafica={b.grafica} fuentes={fuentes} alCitar={alCitar} />;
-          case 'tabla': return (
-            // Los roles se declaran porque en celular cada fila se apila y el navegador deja de verla como tabla.
-            <table key={i} role="table" class="tabla">
-              <thead role="rowgroup">
-                <tr role="row">{b.cabecera.map((c, j) => <th key={j} role="columnheader" scope="col">{texto(c)}</th>)}</tr>
-              </thead>
-              <tbody role="rowgroup">
-                {b.filas.map((fila, j) => (
-                  <tr key={j} role="row">
-                    {fila.map((c, k) => k === 0
-                      ? <th key={k} role="rowheader" scope="row">{texto(c)}</th>
-                      : (
-                        <td key={k} role="cell">
-                          <span class="tabla-etiqueta" aria-hidden="true">{b.cabecera[k]?.join('')}</span>
-                          <span>{texto(c)}</span>
-                        </td>
-                      ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          );
+          case 'tabla': return <Tabla key={i} tabla={b} escribir={texto} />;
         }
       })}
     </>

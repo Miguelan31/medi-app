@@ -12,29 +12,32 @@ aquí solo se explican las reglas.
   encima de ella, `--sobre-accion`. Ningún color se escribe fuera de tokens: lo impide `scripts/colores.test.ts`.
 - **Fondo:** degradado fijo, sin desenfoque, con el tinte de la sección (`useTinte`). Lectura y preguntas usan color sólido.
   Llega siempre al borde; el contenido reserva el ancho de la barra de desplazamiento (`--barra`) y por eso no salta.
-- **Vidrio:** solo en el menú, la barra de lectura, la barra de acción y las hojas. Máximo dos a la vez y nunca uno
+- **Vidrio:** solo en el menú, la barra de acción y las hojas. Las barras de la lectura son del color del fondo. Máximo dos a la vez y nunca uno
   sobre otro. Las tarjetas son translúcidas (blancas en claro, leche al 7 % en oscuro), sin desenfoque. El desenfoque no se anima.
 - **Vidrio sólido:** si el navegador no lo admite, si el sistema pide menos transparencia o más contraste, o si se apaga
   "Efecto vidrio" en Progreso. Su opacidad (88 % en claro y 90 % en oscuro) es mayor que en Figma (62 %) para cumplir AA con cualquier fondo.
-- **Menú:** flota a 14 px del borde y reparte sus cinco secciones. En la lectura se esconde al bajar y vuelve al subir o al
-  final; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
+- **Menú:** flota a 14 px del borde y reparte sus cinco secciones. Mientras se lee, la barra de la lectura ocupa su
+  lugar; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
 - **Dorado:** temas completados de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
   el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). En los
   lomos de Hoy, abreviado: "3/23".
-- **Tema completado:** un tema queda completado cuando la barra llega al 100 % y todos sus apartados pasaron por la pantalla (sin contar
-  fuentes ni preguntas). Un apartado se da por visto al llegar a su final desplazándose; saltar desde el índice no cuenta los de en medio. Si se
-  llega al final con apartados sin ver, la barra se queda en 99 % y ese sitio dice "Te falta leer:" con un enlace a cada uno; al verlos se completa.
-  No cuenta como consulta desde Práctica, y nunca deja de estarlo.
-  Las preguntas son repaso. Al completarse, entre el texto y las fuentes aparece "Tema completado" con la portada de su nivel, en un
-  sitio reservado que no mueve la lectura. Al volver queda solo la línea y la barra dice "Completado".
+- **Tema completado:** una parte queda leída al llegar a su final, y el tema se completa con todas leídas. Saltar desde el índice no cuenta las de en
+  medio, ni leer como consulta desde una pregunta. Es la pantalla que sigue a la última parte: la portada de su nivel, las preguntas, que son repaso, y el
+  tema siguiente. Si falta algo, dice "Te falta leer" con esas partes. Lo completado nunca deja de estarlo.
 - **Tramo nuevo:** se dibuja una vez, en "Tema completado" y cuando ya se ve, en 800 ms. Sin animación si se pide reducir movimiento.
 - **Ilustraciones:** las pintadas van solo dentro de los temas, sin tarjeta ni marco, a 440 px como máximo. Las portadas y los lomos
   conservan siempre el ícono sencillo de línea, que se vuelve dorado con los temas completados.
-- **Papel:** sin menú ni barras, siempre con los colores claros y sin partir figuras (`src/styles/imprimir.css`).
+- **Papel:** el tema entero y seguido, sin menú ni barras, siempre con los colores claros y sin partir figuras (`src/styles/imprimir.css`).
 - **Dibujos:** lienzo de 100 × 100 y trazo redondeado; en pequeño, menos trazos y más gruesos.
 - **Lectura:** 17 px en celular y 18 px en computador, unos 65 caracteres por línea, sobre fondo sólido.
-- **Final de la lección:** "Fuentes · 20" plegada, "Comprueba lo que recuerdas" con el botón principal y una fila discreta con la
-  siguiente lección (o volver al temario). Pasar a la siguiente no completa nada. El porcentaje llega al 100 % donde acaba el texto.
+- **Lectura por partes, en todos los temas:** cada apartado es una página, sin dividir aunque sea largo. Portada con el avance y las partes; barra de arriba
+  con volver, "Parte 5 de 10", Índice y tramos; barra de abajo con anterior y siguiente, en el sitio del menú. Cada parte empieza arriba y cierra con sus fuentes.
+- **Todo se desplaza junto:** ningún dibujo ni columna queda fijo. Bajo la barra de arriba y sobre la de abajo, el texto se desvanece en 28 px (`--desvanecer`).
+- **Lectura en computador:** el índice toma el sitio del menú lateral. Desde 1100 px, cada subtítulo lleva el texto y su dibujo lado a lado, desde la misma altura.
+- **Dibujos numerados:** el dibujo va antes de lo que explica. Se numera cuando al menos tres filas coinciden con sus partes; cada fila lleva el mismo número.
+- **Tablas de las lecciones:** cada fila se lee como "**Nombre.** primer dato" y, debajo, los demás con su encabezado en pequeño.
+- **Lo clínico, siempre en su recuadro:** "En la consulta", "Signo de alarma" o "Paso de seguridad", oscuro en los dos modos (`--consulta-*`) y nunca plegado.
+- **Citas:** el número va siempre con la palabra a la que acompaña; nunca empieza un renglón.
 - **Listas de fuentes:** con más de 3, plegadas y con su número. Se abren solas si un enlace lleva a ellas o al imprimir.
 - **Gráficas:** una sola tarjeta: título, dibujo, frase, "En la práctica" y "Más detalles" cerrado. A 360 px, las tres
   primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
@@ -68,13 +71,13 @@ aquí solo se explican las reglas.
 | `Medidor` | Nombre, barra y "3 de 13" |
 | `Pestanas` | Pestañas con flechas, Inicio y Fin |
 | `BarraAccion` | Botón principal de una pregunta; en celular sustituye al menú |
-| `lectura/` | Plantilla de lectura, índice, citas, fuentes, pregunta y resumen, sin lógica de datos |
+| `lectura/` | Plantilla de lectura, lista de partes, trozos, filas, citas, fuentes, pregunta y resumen, sin lógica de datos |
 | `lectura/Ilustracion` | Figura fija de un tema: el dibujo se carga al acercarse y su espacio está reservado |
 | `lectura/graficas/` | Gráficas interactivas; se descargan solo al abrir una lección que las usa |
 | `pregunta/` | Pregunta de Práctica con su corrección, y la barra de avance; las usan Práctica y Repasar |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
-| `Desplegable` | Contenido que se abre bajo su título: módulos del Temario, índice y listas largas. Anima solo lo que cabe en pantalla |
+| `Desplegable` | Contenido que se abre bajo su título: módulos del Temario y listas largas. Anima solo lo que cabe en pantalla |
 | `lectura/FuentesPlegables` | Fila "Fuentes · 20" con encabezado real; se usa en la lección y en la corrección de Práctica |
 
 ## Tamaños
@@ -121,6 +124,8 @@ se mide sin desenfoque y con texto, tomos y colores de gráfica detrás. Las opa
 | dorado-barra / cualquier fondo de página | 3 | 3,25 | 5,76 |
 | dorado-barra / barra vacía | 3 | 3,03 | 5,53 |
 | marca / barra vacía | 3 | 10,32 | 8,10 |
+| consulta-texto / consulta | 4,5 | 14,20 | 16,42 |
+| consulta-titulo / consulta | 4,5 | 9,69 | 11,21 |
 | serie-1 / superficie y fondo | 4,5 | 6,45 | 6,82 |
 | serie-1 / su tejido | 3 | 5,31 | 4,86 |
 | texto / tejido de serie-1 | 4,5 | 11,69 | 8,54 |

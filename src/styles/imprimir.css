@@ -1,14 +1,23 @@
 /* En papel: sin menú ni barras, y figuras enteras. Los colores claros los asegura tokens.css: el modo oscuro es solo de pantalla. */
 @media print {
-  .cabecera, .secciones, .lectura-barra, .lectura-indice, .barra-accion, .zona-aviso { display: none !important; }
-  .marco, .pagina, .marco-leccion .pagina { display: block; margin: 0; padding: 0; }
+  .cabecera, .secciones, .barra-accion, .zona-aviso { display: none !important; }
+  .marco, .pagina, .marco.marco:has(.lectura-pagina) .pagina { display: block; margin: 0; padding: 0; }
   body { width: auto; }
-  /* Al pasar de página, ni una cuadrícula ni el encabezado repetido de una tabla corren lo que sigue, y se encima. */
-  .tabla thead { display: table-row-group; }
-  .lectura-pagina, .hoja, .apartado, .puntos, .fuentes { display: block; }
-  .hoja > * + * { margin-top: var(--e12); }
-  .puntos > * + *, .fuentes > * + * { margin-top: var(--e3); }
-  .apartado > * + * { margin-top: var(--e4); }
-  .ilustracion, .grafico, .figura, .tabla tr { break-inside: avoid; }
+  .marco.marco { padding: 0; }
+  /* El tema sale entero y seguido, no la parte que se ve. */
+  .lectura-pagina { display: none; }
+  .lectura-papel { display: block; line-height: 1.5; }
+  .papel-titulo { font-size: var(--t-h1); font-weight: var(--peso-marca); letter-spacing: var(--compacto); }
+  .papel-parte { margin-top: var(--e8); }
+  .papel-parte > h1 { margin-bottom: var(--e4); font-size: 1.5rem; break-after: avoid; }
+  /* Al pasar de página, una cuadrícula corre lo que sigue, y se encima. */
+  .trozo, .puntos, .fuentes, .numeradas, .consulta { display: block; }
+  .trozo + .trozo { margin-top: var(--e6); }
+  .puntos > * + *, .fuentes > * + *, .numeradas > * + *, .consulta > * + * { margin-top: var(--e3); }
+  .trozo > * + * { margin-top: var(--e4); }
+  .fila-numero { border: 1px solid; background: none; color: var(--accion); }
+  .ilustracion, .grafico, .figura, .filas > li, .numeradas > li { break-inside: avoid; }
+  /* Muchas impresoras no pintan los fondos: el recuadro va con borde y letra oscura. */
+  .consulta { padding: var(--e4); border: 2px solid; background: none; --consulta-texto: var(--accion); --consulta-titulo: var(--accion); break-inside: avoid; }
   h2, h3 { break-after: avoid; }
 }

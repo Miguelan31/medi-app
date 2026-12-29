@@ -24,7 +24,8 @@ Las gráficas interactivas son datos (`graficas.json`), no código: `src/data/gr
 `scripts/reglas-graficas.ts` impide compilar un dato sin fuente y apartado.
 
 Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`src/features/leccion`) y apariencia
-(`src/ui/lectura` y `src/styles`). Para comparar diseños basta con cambiar la última.
+(`src/ui/lectura` y `src/styles`). La lección se descarga entera y `src/data/partes.ts` la divide: cada parte tiene su dirección, `#/leccion/<id>/leer/<parte>`.
+ Para comparar diseños basta con cambiar la última.
 
 Los módulos (`src/data/modulos.ts`) solo ordenan y agrupan: no forman parte del `id` ni de los datos guardados. El orden del
 temario decide la lección siguiente y el módulo que se abre solo (`src/data/orden.ts`). `scripts/cobertura.ts` compara
@@ -38,7 +39,8 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
 - `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel, última elección en Práctica y "Efecto vidrio".
-- `lecturas` (versión 2): punto de lectura de cada lección y si el tema quedó completado (`terminada`). `vistos`, opcional: apartados ya vistos (`src/data/vistos.ts`).
+- `lecturas` (versión 2): punto de lectura de cada lección y si el tema quedó completado (`terminada`). `vistos`, opcional: apartados ya vistos.
+  Las partes leídas salen de ellos (`src/data/partes.ts`), también con datos y copias anteriores: no hizo falta migrar. Al guardar se unen con lo que haya en la base.
 - `intentos` y `sesiones` (versión 3): última respuesta a cada pregunta de Práctica y la práctica en curso, con el orden de sus
   opciones. Van aparte de `recuerdos` para que Práctica no complete lecciones ni cambie el dorado.
 - Tema completado: `terminada`, que se guarda al leerlo hasta el 100 % y no se pierde. Antes contaba responder todas las preguntas: al abrir la
@@ -73,7 +75,8 @@ A 360 y 1280 px, con y sin vidrio, con CPU normal y a 4x. Tras cada una: consola
 historial; al final, memoria y nodos. El guion no se guarda: para repetirla, pide "la prueba de estrés de arquitectura.md".
 
 Las pruebas cuadro a cuadro de las animaciones y del cambio de modo sí se guardan, en `scripts/cuadros/` ([cómo usarla](errores.md)).
-La de la migración del repaso, su fallo a mitad y dos pestañas: `npm run build && node scripts/navegador/repaso.js`. No entra en `npm run comprobar` porque necesita Chromium.
+La de la migración del repaso, su fallo a mitad y dos pestañas: `npm run build && node scripts/navegador/repaso.js`. 
+La de la lectura recorre todas las partes de todas las lecciones: `npm run build && node scripts/navegador/lectura.js`. Ninguna entra en `npm run comprobar`, porque necesitan Chromium.
 
 ## Decisiones
 

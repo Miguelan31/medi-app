@@ -62,6 +62,12 @@
   /* Sobre las ilustraciones, que no cambian con el modo */
   --dibujo-tinta: #381932;
   --dibujo-freno: #c2606c;
+  --dibujo-papel: #fff3e6;
+
+  /* Recuadro clínico: oscuro en los dos modos */
+  --consulta: #381932;
+  --consulta-texto: #fff3e6;
+  --consulta-titulo: #f2c675;
 
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
@@ -92,11 +98,13 @@
   --ancho-menu: 13.75rem;
   --ancho-lectura: 34rem;
   --ancho-texto: 36rem;
-  --ancho-indice: 13rem;
+  --ancho-indice: 17.5rem;
+  --ancho-lectura-doble: 68.75rem;
+  --ancho-numero: 26px;
+  --desvanecer: 28px;
   --ancho-pagina: 68rem;
   --ancho-ilustracion: 440px;
-  --ancho-completado: 4.5rem;
-  --alto-completado: 6rem;
+  --ancho-completado: 6.5rem;
 
   /* Forma */
   --r-lomo: 3px;
@@ -172,6 +180,10 @@
   --banda: #573250;
   --dibujo-tinta: #381932;
   --dibujo-freno: #c2606c;
+  --dibujo-papel: #fff3e6;
+  --consulta: #241020;
+  --consulta-texto: #fff3e6;
+  --consulta-titulo: #f2c675;
 }
 [data-tema='oscuro'] [data-nivel='basico'] { --materia: #fff3e6; --lomo: #e6d3c4; }
 [data-tema='oscuro'] [data-nivel='intermedio'] { --materia: #ebd9cc; --lomo: #d0bbae; }

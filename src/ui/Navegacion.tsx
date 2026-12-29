@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import { AVISO_MEDICO, NOMBRE_APP } from '../config.ts';
 import { enlaces } from './enlaces.ts';
-import { useAlto, useBajando, useTeclado } from './flotante.ts';
+import { useAlto, useTeclado } from './flotante.ts';
 import { Icono } from './Icono.tsx';
 import './navegacion.css';
 
@@ -42,18 +42,11 @@ function useIndicador(menu: { current: HTMLElement | null }, actual: string) {
   return indicador;
 }
 
-interface Props {
-  actual: string;
-  /** En la lectura, el menú se esconde al bajar. */
-  leyendo: boolean;
-}
-
 /** Celular: marca arriba y menú flotante abajo. Computador: todo en un panel lateral flotante. */
-export function Navegacion({ actual, leyendo }: Props) {
+export function Navegacion({ actual }: { actual: string }) {
   const menu = useRef<HTMLElement>(null);
   useAlto(menu, '--alto-flotante');
   const indicador = useIndicador(menu, actual);
-  const bajando = useBajando(leyendo);
   const teclado = useTeclado();
   const marcar = (id: string) => (actual === id ? { 'aria-current': 'page' as const } : {});
   return (
@@ -64,7 +57,7 @@ export function Navegacion({ actual, leyendo }: Props) {
           <Icono nombre="buscar" /><span>Buscar</span>
         </a>
       </div>
-      <nav ref={menu} class={`secciones vidrio${bajando || teclado ? ' secciones-oculta' : ''}`} aria-label="Secciones">
+      <nav ref={menu} class={`secciones vidrio${teclado ? ' secciones-oculta' : ''}`} aria-label="Secciones">
         <span ref={indicador} class="indicador" />
         {SECCIONES.map(({ id, nombre }) => (
           <a key={id} class="nav-enlace" href={enlaces[id]} {...marcar(id)}>
