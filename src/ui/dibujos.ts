@@ -1,6 +1,12 @@
 /** Trazo en un lienzo de 100 × 100 y su longitud, medida con `getTotalLength`. */
 export type Trazo = [forma: string, largo: number];
 
+/**
+ * Encuadre del SVG. Los trazos van de 28,9 a 90 en vertical: se baja la ventana 9,44 para que su centro sea el del lienzo.
+ * Si cambias los trazos, `dibujos.test.ts` dice si hay que ajustarlo.
+ */
+export const ENCUADRE = '0 9.44 100 100';
+
 const elipse = (x: number, y: number): Trazo => [`M${x - 7.5} ${y}a7.5 5.5 0 1 1 15 0a7.5 5.5 0 1 1-15 0`, 41.1];
 
 /** Trazos del dibujo, en el orden en que se vuelven dorados. */

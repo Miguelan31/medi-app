@@ -12,7 +12,7 @@
 }
 .lomo:nth-of-type(2) { height: 14.4rem; }
 .lomo-nombre { flex: 0 1 auto; min-height: 0; writing-mode: vertical-rl; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lomo .dibujo { position: static; flex: none; width: 34px; margin-top: auto; }
+.lomo .dibujo { position: relative; top: 3.2px; left: 0; flex: none; width: 34px; margin-top: auto; }
 .lomo-cuenta { margin-top: var(--e2); font-size: var(--t-pie); font-weight: var(--peso-medio); font-variant-numeric: tabular-nums; }
 .lomo .dibujo path { stroke-width: 5; }
 @media (hover: hover) { .lomo:hover { transform: translateY(-6px); } }

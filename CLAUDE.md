@@ -32,7 +32,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Apariencia de lectura y preguntas | `src/ui/lectura/` y `src/styles/` |
 | Punto de lectura, ronda de preguntas | `src/features/leccion/` |
 | Portada o dorado | `src/ui/Portada.tsx`, `src/ui/portada.css`, `src/ui/Dibujo.tsx` |
-| Trazos del dibujo o su versión pequeña | `src/ui/dibujos.ts` |
+| Trazos del dibujo, su encuadre o su versión pequeña | `src/ui/dibujos.ts` (se mide con `scripts/centrado.js`) |
 | Cómo funciona una gráfica interactiva | `src/ui/lectura/graficas/` y `src/data/grafica.ts` |
 | Menú flotante, su indicador o una sección nueva | `src/ui/Navegacion.tsx` |
 | Animación al cambiar de pantalla | `src/styles/transiciones.css` y `src/ui/transicion.ts` |

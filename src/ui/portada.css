@@ -6,7 +6,8 @@
 }
 /* Canto de las hojas. */
 .tomo::after { content: ''; position: absolute; inset: auto 1.5cqi 1.5cqi 10cqi; height: max(1px, 1cqi); background: var(--hojas); }
-.dibujo { position: absolute; top: 9cqi; left: 22cqi; width: 66cqi; overflow: visible; }
+/* `top` equilibra el dibujo entre el borde superior y el rótulo. */
+.dibujo { position: absolute; top: 15.23cqi; left: 22cqi; width: 66cqi; overflow: visible; }
 .dibujo path { fill: none; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
 /* Opacidad de grupo: así los cruces de trazos no se ven más claros. */
 .relieve { stroke: var(--sobre-tomo); opacity: var(--relieve); }

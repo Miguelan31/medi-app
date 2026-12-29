@@ -1,4 +1,4 @@
-import { DIBUJO, ESENCIALES } from './dibujos.ts';
+import { DIBUJO, ENCUADRE, ESENCIALES } from './dibujos.ts';
 
 interface Props {
   /** Parte dorada, de 0 a 1. */
@@ -20,7 +20,7 @@ export function Dibujo({ avance, desde = avance, simple = false }: Props) {
   const nuevo = (avance - desde) * total;
   let previo = 0;
   return (
-    <svg class="dibujo" viewBox="0 0 100 100" aria-hidden="true">
+    <svg class="dibujo" viewBox={ENCUADRE} aria-hidden="true">
       <g class="relieve">{trazos.map(([d]) => <path key={d} d={d} />)}</g>
       {trazos.map(([d, largo]) => {
         const inicio = limitar((desde * total - previo) / largo);
