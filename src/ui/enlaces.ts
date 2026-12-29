@@ -13,11 +13,12 @@ export const enlaces = {
   /** La práctica en curso o su resultado. */
   sesion: '#/practica/preguntas',
   repasar: '#/repasar',
+  /** Los repasos de hoy, uno tras otro. */
+  repaso: '#/repasar/preguntas',
   progreso: '#/progreso',
   buscar: '#/buscar',
   leccion: (id: string): string => `#/leccion/${id}`,
-  /** Un apartado o subtítulo de la lección, desde Práctica. */
-  parte: (id: string, parte: string): string => `#/leccion/${id}/parte/${parte}`,
+  /** Un apartado o subtítulo de la lección, como consulta. `desde` dice a dónde se vuelve; sin él, a Práctica. */
+  parte: (id: string, parte: string, desde?: 'repaso' | 'preguntas'): string => `#/leccion/${id}/parte/${parte}${desde ? `/${desde}` : ''}`,
   preguntas: (id: string): string => `#/leccion/${id}/preguntas`,
-  pendientes: (id: string): string => `#/leccion/${id}/pendientes`,
 };

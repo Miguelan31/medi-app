@@ -9,11 +9,13 @@ interface Props {
   total: number;
   pendientes: Pregunta[];
   acciones: ComponentChildren;
+  /** Apartado de la lección que explica una pregunta. */
+  enlace: (pregunta: Pregunta) => string | undefined;
   /** Título de la lección que sigue, si hay otra publicada. */
   siguiente?: string | undefined;
 }
 
-export function ResumenPreguntas({ portada, avance, total, pendientes, acciones, siguiente }: Props) {
+export function ResumenPreguntas({ portada, avance, total, pendientes, acciones, enlace, siguiente }: Props) {
   const titulo = useRef<HTMLHeadingElement>(null);
   useLayoutEffect(() => titulo.current?.focus(), []);
   return (
@@ -31,7 +33,9 @@ export function ResumenPreguntas({ portada, avance, total, pendientes, acciones,
       {pendientes.length > 0 && (
         <div class="resumen-pendientes">
           <h3>Para repasar</h3>
-          <ul class="lista">{pendientes.map((p) => <li key={p.id}>{p.pregunta}</li>)}</ul>
+          <ul class="lista">{pendientes.map((p) => (
+            <li key={p.id}>{p.pregunta}{enlace(p) && <a class="tarjeta-leccion" href={enlace(p) ?? ''}>Ver esta parte en la lección</a>}</li>
+          ))}</ul>
         </div>
       )}
     </div>

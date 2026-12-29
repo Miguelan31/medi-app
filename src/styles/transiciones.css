@@ -28,6 +28,8 @@
 }
 ::view-transition-old(pagina), ::view-transition-new(pagina) { height: auto; }
 ::view-transition-old(pagina) { translate: 0 var(--desfase, 0px); }
+/* La barra puede cambiar de alto, de un botón a cuatro: lo que sale y lo que entra se apoyan abajo. */
+::view-transition-old(abajo), ::view-transition-new(abajo) { inset-block: auto 0; }
 /* El menú es siempre el mismo: se ve en vivo, y con él su indicador. */
 ::view-transition-old(menu) { display: none; }
 ::view-transition-new(menu) { animation: none; }

@@ -1,9 +1,8 @@
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Fuente } from '../../data/leccion.ts';
 import type { Opcion, PreguntaPractica } from '../../data/practica.ts';
-import { enlaces } from '../../ui/enlaces.ts';
-import { Icono } from '../../ui/Icono.tsx';
-import { FuentesPlegables, MAXIMO_A_LA_VISTA } from '../../ui/lectura/FuentesPlegables.tsx';
+import { Icono } from '../Icono.tsx';
+import { FuentesPlegables, MAXIMO_A_LA_VISTA } from '../lectura/FuentesPlegables.tsx';
 
 const Respuesta = ({ opcion, rotulo }: { opcion: Opcion; rotulo: string }) => (
   <div class={opcion.correcta ? 'respuesta respuesta-bien' : 'respuesta respuesta-mal'}>
@@ -24,10 +23,11 @@ interface Props {
   pregunta: PreguntaPractica;
   fuentes: Fuente[];
   elegida: string;
+  enlace: string;
   enfocar: boolean;
 }
 
-export function Correccion({ pregunta, fuentes, elegida, enfocar }: Props) {
+export function Correccion({ pregunta, fuentes, elegida, enlace, enfocar }: Props) {
   const titulo = useRef<HTMLHeadingElement>(null);
   useLayoutEffect(() => {
     if (!enfocar) return;
@@ -66,7 +66,7 @@ export function Correccion({ pregunta, fuentes, elegida, enfocar }: Props) {
           ? <FuentesPlegables cantidad={suyas.length} titulo="h3">{lista}</FuentesPlegables>
           : <><h3>{suyas.length === 1 ? 'Fuente' : 'Fuentes'}</h3>{lista}</>}
       </div>
-      <a class="correccion-leccion" href={enlaces.parte(pregunta.tema, pregunta.seccion)}>Ver esta parte en la lección</a>
+      <a class="correccion-leccion" href={enlace}>Ver esta parte en la lección</a>
     </section>
   );
 }

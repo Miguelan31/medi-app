@@ -2,6 +2,7 @@
   {
     "id": "permiso",
     "tipo": "comprension",
+    "seccion": "consentimiento",
     "pregunta": "¿Cuándo se pide el consentimiento en un examen ginecológico?",
     "respuesta": "Antes de cada parte del examen, no una sola vez.",
     "explicacion": "La persona puede aceptar una parte, rechazar otra o pedir que pares.",
@@ -12,6 +13,7 @@
   {
     "id": "reserva",
     "tipo": "comprension",
+    "seccion": "privacidad-y-confidencialidad",
     "pregunta": "¿Quién puede conocer la historia clínica, además del paciente y el equipo que lo atiende?",
     "respuesta": "Terceros, solo con autorización del paciente o en los casos previstos por la ley.",
     "explicacion": "Es un documento privado y sometido a reserva.",
@@ -23,6 +25,7 @@
   {
     "id": "menstruales",
     "tipo": "comprension",
+    "seccion": "antecedentes-ginecologicos",
     "pregunta": "¿Qué fechas y características de la menstruación se preguntan?",
     "respuesta": "Menarquia, frecuencia, duración, regularidad, cantidad y las fechas de las dos últimas menstruaciones.",
     "explicacion": "Se comparan con los valores normales y orientan sobre un posible embarazo.",
@@ -33,6 +36,7 @@
   {
     "id": "orden-pelvico",
     "tipo": "comprension",
+    "seccion": "examen-pelvico",
     "pregunta": "¿En qué orden se hace el examen pélvico?",
     "respuesta": "Inspección externa, espéculo y tacto bimanual.",
     "explicacion": "Va de fuera hacia dentro. El tacto rectovaginal se reserva para casos concretos.",
@@ -44,6 +48,7 @@
   {
     "id": "mama-pasos",
     "tipo": "comprension",
+    "seccion": "como",
     "pregunta": "¿Qué se examina en la mama, además de palparla?",
     "respuesta": "Se inspecciona sentada y se revisan el pezón y los ganglios de la axila y de encima de la clavícula.",
     "explicacion": "Siempre se sigue el mismo recorrido para no saltarse una zona.",
@@ -54,6 +59,7 @@
   {
     "id": "caso-parar",
     "tipo": "aplicacion",
+    "seccion": "consentimiento",
     "pregunta": "Durante el espéculo la paciente dice que quiere parar. ¿Qué haces?",
     "respuesta": "Te detienes de inmediato y retiras el espéculo con cuidado.",
     "explicacion": "El consentimiento se puede retirar en cualquier momento.",
@@ -65,6 +71,7 @@
   {
     "id": "caso-tpal",
     "tipo": "aplicacion",
+    "seccion": "antecedentes-obstetricos",
     "pregunta": "Una mujer ha tenido dos partos a término, un aborto y ningún parto pretérmino. Sus dos hijos viven. ¿Cómo se anota con el sistema TPAL?",
     "respuesta": "G3 P2-0-1-2.",
     "explicacion": "Tres embarazos; después de la P van término, pretérmino, abortos e hijos vivos.",
@@ -75,6 +82,7 @@
   {
     "id": "caso-posmenopausia",
     "tipo": "aplicacion",
+    "seccion": "terminologia-ginecologica",
     "pregunta": "Una mujer que lleva años sin menstruar notó una sola mancha de sangre. ¿Hace falta estudiarla?",
     "respuesta": "Sí. Todo sangrado después de la menopausia se estudia para descartar un cáncer de endometrio.",
     "explicacion": "La causa más frecuente es la atrofia, pero no se puede suponer.",

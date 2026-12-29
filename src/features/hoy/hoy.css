@@ -18,9 +18,6 @@
 @media (hover: hover) { .lomo:hover { transform: translateY(-6px); } }
 .hoy-texto h2 { font-size: min(1.75rem, 12vw); font-weight: var(--peso-marca); }
 .hoy-texto .boton { margin-top: var(--e2); }
-.hoy-repaso { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e2) var(--e4); padding: var(--e5); }
-.hoy-repaso p { flex: 1 1 7rem; font-weight: var(--peso-fuerte); line-height: 1.35; }
-.hoy-cifra { font-size: 2.25rem; font-weight: var(--peso-marca); line-height: 1.15; letter-spacing: var(--compacto); }
 
 @media (max-width: 44.9em) { .hoy-texto .boton { width: 100%; } }
 @media (max-width: 18em) { .estante { flex-wrap: wrap; } .estante-tomo { flex-basis: 100%; } .lomo { height: 13rem !important; } }

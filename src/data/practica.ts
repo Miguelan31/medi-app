@@ -121,8 +121,6 @@ export function leerEleccion(valor: string | undefined): Eleccion | undefined {
 export interface ResumenPractica {
   /** La práctica que quedó a medias, si se puede continuar. */
   aMedias: Sesion | undefined;
-  /** Preguntas cuya última respuesta fue incorrecta, por tema. */
-  falladas: { ficha: FichaConPractica; preguntas: string[] }[];
   /** Última respuesta a cada pregunta practicada, por nivel y tema. */
   aciertos: { nivel: NivelId; temas: { ficha: FichaConPractica; cuenta: Cuenta }[] }[];
 }
@@ -138,9 +136,6 @@ export function resumirPractica(temario: FichaLeccion[], intentos: Intento[], se
     sesion.preguntas.every((p) => temas.some((t) => t.id === p.leccion));
   return {
     aMedias: sigue ? sesion : undefined,
-    falladas: temas
-      .map((ficha) => ({ ficha, preguntas: de(ficha).filter((i) => !i.acertada).map((i) => i.pregunta) }))
-      .filter((f) => f.preguntas.length > 0),
     aciertos: NIVELES.map(({ id: nivel }) => ({
       nivel,
       temas: temas.filter((t) => t.nivel === nivel).flatMap((ficha) => {

@@ -29,6 +29,7 @@ export function Resultado({ ficha, total, pendientes, alRepetir }: Props) {
       portada={<Portada nivel={ficha.nivel} avance={parte(cuenta)} />}
       avance={<AvanceNivel completadas={cuenta} nivel={nombreNivel(ficha.nivel)} />}
       siguiente={siguiente?.titulo}
+      enlace={(p) => p.seccion && enlaces.parte(ficha.id, p.seccion, 'preguntas')}
       acciones={pendientes.length ? (
         <><Boton onClick={alRepetir}>{repetir}</Boton>{siguiente && <Boton variante="secundario" href={enlaces.leccion(siguiente.id)}>Siguiente lección</Boton>}<Boton variante="secundario" href={alTemario}>Volver al temario</Boton></>
       ) : (

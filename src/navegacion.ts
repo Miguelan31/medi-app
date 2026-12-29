@@ -1,5 +1,6 @@
 import { NOMBRE_APP } from './config.ts';
 import { cargarBancos, cargarLeccion } from './data/contenido.ts';
+import { prepararRonda } from './data/ronda.ts';
 import { prepararProgreso, sesionEnMemoria } from './data/progreso.ts';
 import { leerRuta, type Ruta } from './rutas.ts';
 import { precargarFiguras } from './ui/lectura/graficas/FiguraDiferida.tsx';
@@ -14,8 +15,8 @@ const ESPERA_MAXIMA = 600;
 export const clave = (ruta: Ruta): string => ('leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion);
 
 function profundidad(ruta: Ruta): number {
-  if (ruta.seccion === 'sesion') return 1;
-  if (ruta.seccion === 'leccion') return ruta.parte ? 2 : 1;
+  if (ruta.seccion === 'sesion' || ruta.seccion === 'repaso') return 1;
+  if (ruta.seccion === 'leccion') return ruta.parte ? 3 : 1;
   return 'leccion' in ruta ? 2 : 0;
 }
 
@@ -31,7 +32,8 @@ async function preparar(ruta: Ruta): Promise<void> {
   const tareas: Promise<unknown>[] = [prepararProgreso()];
   if ('leccion' in ruta) tareas.push(cargarLeccion(ruta.leccion));
   if (ruta.seccion === 'sesion') tareas.push(prepararProgreso().then(() => cargarBancos(sesionEnMemoria()?.preguntas.map((p) => p.leccion) ?? [])));
-  if (ruta.seccion === 'leccion' || ruta.seccion === 'sesion') tareas.push(precargarFiguras());
+  if (ruta.seccion === 'repaso') tareas.push(prepararRonda());
+  if (['leccion', 'sesion', 'repaso'].includes(ruta.seccion)) tareas.push(precargarFiguras());
   await Promise.race([Promise.allSettled(tareas), new Promise((seguir) => setTimeout(seguir, ESPERA_MAXIMA))]);
 }
 

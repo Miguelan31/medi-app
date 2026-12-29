@@ -10,6 +10,7 @@ import { Aciertos } from './Aciertos.tsx';
 import { Apariencia } from './Apariencia.tsx';
 import { CopiaProgreso } from './CopiaProgreso.tsx';
 import { EfectoVidrio } from './EfectoVidrio.tsx';
+import { LoQueRecuerdas } from './LoQueRecuerdas.tsx';
 import { PorModulo } from './PorModulo.tsx';
 import './progreso.css';
 
@@ -31,24 +32,9 @@ const Completadas = ({ estudio }: { estudio: Estudio }) => (
   </section>
 );
 
-function Recordadas({ estudio }: { estudio: Estudio }) {
-  const hay = estudio.recuerdo.total > 0;
-  return (
-    <section class="panel progreso-tarjeta" aria-labelledby="recordadas-titulo">
-      <h2 id="recordadas-titulo">Preguntas recordadas</h2>
-      <p class="secundario">
-        {hay
-          ? 'Se mide aparte: baja si olvidas una respuesta y sube cuando la recuperas.'
-          : 'Aparecerán aquí cuando haya lecciones con preguntas.'}
-      </p>
-      {hay && <Medidor nombre="En todos los niveles" cuenta={estudio.recuerdo} />}
-    </section>
-  );
-}
-
 function Resumen() {
   const estudio = useEstudio();
-  return estudio ? <><Completadas estudio={estudio} /><PorModulo modulos={estudio.modulos} /><Recordadas estudio={estudio} /><Aciertos aciertos={estudio.practica.aciertos} /></> : null;
+  return estudio ? <><Completadas estudio={estudio} /><PorModulo modulos={estudio.modulos} /><LoQueRecuerdas repasos={estudio.repasos} /><Aciertos aciertos={estudio.practica.aciertos} /></> : null;
 }
 
 export function Progreso() {

@@ -7,6 +7,9 @@
 .tarjeta-clave { font-weight: var(--peso-medio); }
 .tarjeta-fuentes summary { display: inline-flex; align-items: center; min-height: var(--tactil); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .tarjeta-error { color: var(--error); font-weight: var(--peso-medio); }
+.tarjeta-leccion { justify-self: start; display: inline-flex; align-items: center; min-height: var(--tactil); color: var(--marca); font-weight: var(--peso-fuerte); font-size: var(--t-cuerpo); text-underline-offset: 4px; }
+.nota { display: grid; }
+.nota-plazo { font-size: var(--t-etiqueta); font-weight: var(--peso-normal); }
 .resumen-inicio { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e4); }
 .resumen-portada { width: 7rem; }
 .resumen-pendientes { width: 100%; }

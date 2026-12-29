@@ -26,6 +26,8 @@ export interface Pregunta {
   respuesta: string;
   explicacion: string;
   fuentes: string[];
+  /** Id del apartado o subtítulo que la explica. Falta en lecciones guardadas sin conexión antes de este dato. */
+  seccion?: string;
 }
 
 export const TIPOS_FUENTE = {

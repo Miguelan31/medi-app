@@ -1,7 +1,13 @@
 # Avance
 
-**Fase actual:** ilustraciones dentro de los temas y tema completado al 100 %, en un pull request sin fusionar. Las fuentes desplegables (pull request 12) ya están fusionadas.
-**Después:** el motor de estudio. No empezar sin encargo.
+**Fase actual:** motor de estudio, en un pull request sin fusionar. Las ilustraciones y el tema completado (pull request 13) ya están fusionados.
+**Después:** por definir. No empezar sin encargo.
+
+## Hecho en el motor de estudio
+- Cada pregunta respondida, de memoria o de Práctica, tiene su próxima fecha (`ts-fsrs`). Lo que ya se había respondido se convirtió.
+- Preguntas de memoria con Otra vez, Difícil, Bien y Fácil. En Práctica, acertar es Bien y fallar es Otra vez.
+- Repasar con tope diario y falladas una vez más al final. Hoy propone una sola cosa. Progreso muestra lo que se recuerda y lo que toca.
+- Desde una pregunta, un toque lleva al apartado que la explica, y se vuelve a la misma. Las 56 de memoria ya indican su apartado (falta que las revise alguien).
 
 ## Hecho en ilustraciones y tema completado
 - 37 ilustraciones fijas en las siete lecciones. Reemplazan a los esquemas; las gráficas interactivas siguen. Se ven sin conexión.
@@ -103,8 +109,7 @@ Con eso termina el nivel básico. Después sigue el intermedio, módulo por mód
 - Validador de contenido con pruebas, uso sin internet, aviso de versión nueva y publicación automática.
 
 ## Fases siguientes (no empezar sin aprobación)
-1. Repetición espaciada con ts-fsrs en Repasar.
-2. Racha que perdona días.
-3. Contenido de los tres niveles, por grupos de 2 o 3 lecciones.
+1. Racha que perdona días.
+2. Contenido de los tres niveles, por grupos de 2 o 3 lecciones.
 
 Más adelante: modo oscuro.

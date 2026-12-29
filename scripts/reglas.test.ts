@@ -20,8 +20,8 @@ function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba 
       id: 'prueba', titulo: 'Prueba', materia: 'ginecologia-obstetricia', nivel: 'basico', orden: '1',
       minutos: '5', estado: 'verificado', revisado: '2025-12-01', fuentes: 'guia-a', ...campos,
     },
-    cuerpo,
-    preguntas: [{ id: 'p1', tipo: 'comprension', pregunta: '¿?', respuesta: 'Sí', explicacion: 'Porque sí', fuentes: ['guia-a'] }],
+    cuerpo: `## Apartado\n\n${cuerpo}`,
+    preguntas: [{ id: 'p1', tipo: 'comprension', pregunta: '¿?', respuesta: 'Sí', explicacion: 'Porque sí', fuentes: ['guia-a'], seccion: 'apartado' }],
     graficos: {}, imagenes: {}, graficas: {}, practica: null,
   };
 }
@@ -75,6 +75,7 @@ test('las carpetas y el estado mandan también en borradores', () => {
 test('rechaza ids repetidos y preguntas incompletas', () => {
   assert.match(validar([leccion(), leccion()], TEMARIO, FUENTES, HOY).errores.join(), /ya lo usa/);
   assert.match(errores({ ...leccion(), preguntas: [{ id: 'p1' }] }), /falta "respuesta"/);
+  assert.match(errores({ ...leccion(), preguntas: [{ id: 'p1', seccion: 'otra' }] }), /apartado "otra" no está/);
   assert.match(errores({ ...leccion(), preguntas: undefined }), /preguntas\.json/);
 });
 

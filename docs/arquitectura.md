@@ -44,11 +44,23 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 - Tema completado: `terminada`, que se guarda al leerlo hasta el 100 % y no se pierde. Antes contaba responder todas las preguntas: al abrir la
   app, o al importar una copia antigua, eso se marca una vez (ajuste `completado-al-leer`). No necesitó migración.
 - Las ilustraciones (`.webp`) se copian con su huella en el nombre y entran en la caché de instalación (unos 2,6 MB).
-- Temas completados y preguntas recordadas son medidas separadas.
+- `repasos` (versión 4): próxima fecha de cada pregunta respondida, con la clave `tipo/leccion/pregunta`. La migración convierte `recuerdos` e
+  `intentos`; las copias anteriores pasan por la misma conversión (`convertir`, en `src/data/repaso.ts`).
+- Si una migración falla, la base queda en su versión anterior, la app sigue con ella y lo intenta de nuevo al volver a abrirla.
+- Una pregunta que ya no está en el contenido conserva su fila, pero no se muestra ni se cuenta.
+- Temas completados y repaso son medidas separadas: el repaso no toca `terminada`.
 - La versión es el número de migraciones de `src/data/esquema.ts`. Se añaden al final; nunca se editan.
 - `materia` se conserva en `recuerdos` para no migrar. Lo de las materias retiradas (`RETIRADAS`) se ignora al importar.
 - Si cambia un almacén, `leerCopia` debe seguir aceptando las copias anteriores, con una prueba por versión.
 - Importar revisa el archivo, ofrece descargar lo actual y reemplaza todo en una sola transacción.
+
+## Repaso espaciado
+- `src/data/repaso.ts` es el único archivo que usa `ts-fsrs`. Sin pasos de minutos ni azar, plazo máximo de 180 días y "Otra vez" siempre mañana.
+- Las fechas son días de estudio en texto (`src/data/dia.ts`): cambian a las 4 a. m. del dispositivo y no se mueven al viajar.
+- El mismo día, acertar otra vez no cambia la fecha; fallar la deja para mañana.
+- El próximo repaso se calcula dentro de la transacción que guarda la respuesta: con dos pestañas no se duplica ni se pisa.
+- `src/data/agenda.ts` decide qué toca hoy, el tope y las cuentas de Progreso. El tope cuenta las preguntas a las que les tocaba (`tocaba`).
+- `src/data/ronda.ts` guarda en memoria la ronda en curso, para ir a la lección y volver a la misma pregunta.
 
 ## Instalación y actualización
 `vite-plugin-pwa` guarda la app para abrirla sin internet. Con una versión nueva aparece un aviso; la página
@@ -61,6 +73,7 @@ A 360 y 1280 px, con y sin vidrio, con CPU normal y a 4x. Tras cada una: consola
 historial; al final, memoria y nodos. El guion no se guarda: para repetirla, pide "la prueba de estrés de arquitectura.md".
 
 Las pruebas cuadro a cuadro de las animaciones y del cambio de modo sí se guardan, en `scripts/cuadros/` ([cómo usarla](errores.md)).
+La de la migración del repaso, su fallo a mitad y dos pestañas: `npm run build && node scripts/navegador/repaso.js`. No entra en `npm run comprobar` porque necesita Chromium.
 
 ## Decisiones
 
@@ -70,6 +83,7 @@ Las pruebas cuadro a cuadro de las animaciones y del cambio de modo sí se guard
 | Base `/medi-app/` | Debe ser igual al nombre del repositorio; si cambia, edita `vite.config.ts` |
 | `vite-plugin-pwa` con `workbox-build` y `workbox-window` | Guarda y actualiza archivos de forma fiable; las dos últimas las exige la primera |
 | Conversión propia de Markdown | Admite solo lo que usan las lecciones, ocurre al compilar y evita una dependencia |
+| `ts-fsrs` 5.4.2, fija | Algoritmo de repaso probado, gratuito y sin conexión; la versión 6 arrastra otro paquete |
 | `@types/node` | Tipos para los scripts; no llega a la app |
 | Sin `@preact/preset-vite` | Vite ya compila Preact; evita instalar Babel |
 | Gráficas propias en SVG | Dos piezas pequeñas que se descargan aparte; evita una librería |

@@ -36,7 +36,7 @@ test('el arranque sigue al sistema si no se puede leer el ajuste', () => {
 });
 
 test('la apariencia viaja en la copia, y una copia sin ella sigue sirviendo', () => {
-  const datos = { recuerdos: [], lecturas: [], intentos: [], sesiones: [] };
+  const datos = { recuerdos: [], lecturas: [], intentos: [], sesiones: [], repasos: [] };
   const con = [{ clave: CLAVE_APARIENCIA, valor: 'oscuro' }];
   assert.deepEqual(leerCopia(JSON.stringify(crearCopia({ ...datos, ajustes: con }))).ajustes, con);
   assert.deepEqual(leerCopia(JSON.stringify(crearCopia({ ...datos, ajustes: [] }))).ajustes, []);

@@ -1,3 +1,5 @@
+import { convertir } from './repaso.ts';
+
 /** Una pregunta que ya se practicó al menos una vez. */
 export interface Recuerdo {
   /** `leccion/pregunta`, ver `idRecuerdo`. */
@@ -31,6 +33,28 @@ export interface Intento {
   pregunta: string;
   acertada: boolean;
   fecha: string;
+}
+
+/** Próximo repaso de una pregunta ya respondida. Los días son de estudio: ver `src/data/dia.ts`. */
+export interface Repaso {
+  /** `tipo/leccion/pregunta`, ver `idRepaso`. */
+  id: string;
+  tipo: 'memoria' | 'practica';
+  leccion: string;
+  pregunta: string;
+  /** Día en que le toca. */
+  vence: string;
+  /** Día del último repaso que contó. */
+  ultimo: string;
+  /** Ese día ya le tocaba: cuenta para el tope diario. */
+  tocaba: boolean;
+  /** Última nota: 1 Otra vez, 2 Difícil, 3 Bien, 4 Fácil. */
+  nota: 1 | 2 | 3 | 4;
+  /** Memoria según FSRS: días que aguanta y dificultad, de 1 a 10. */
+  estabilidad: number;
+  dificultad: number;
+  veces: number;
+  fallos: number;
 }
 
 /** Práctica en curso o recién terminada. Solo hay una. */
@@ -69,6 +93,15 @@ export const MIGRACIONES: ReadonlyArray<(bd: IDBDatabase, tx: IDBTransaction) =>
   (bd) => {
     bd.createObjectStore('intentos', { keyPath: 'id' });
     bd.createObjectStore('sesiones', { keyPath: 'id' });
+  },
+  (bd, tx) => {
+    const repasos = bd.createObjectStore('repasos', { keyPath: 'id' });
+    const recuerdos: IDBRequest<Recuerdo[]> = tx.objectStore('recuerdos').getAll();
+    const intentos: IDBRequest<Intento[]> = tx.objectStore('intentos').getAll();
+    // Todo ocurre en la transacción de la actualización: si algo falla, la base queda como estaba.
+    intentos.onsuccess = () => {
+      for (const fila of convertir(recuerdos.result, intentos.result)) repasos.put(fila);
+    };
   },
 ];
 

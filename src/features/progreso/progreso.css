@@ -37,6 +37,9 @@
   .progreso { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: repeat(6, auto) 1fr; gap: var(--e6) var(--e8); }
   .progreso-grupo { grid-row: 2 / 8; }
 }
+.progreso-dato { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--e3); font-size: var(--t-etiqueta); }
+.progreso-dato span { color: var(--texto-2); }
+.progreso-dato strong { font-variant-numeric: tabular-nums; }
 .copia { padding: var(--e5); display: grid; align-content: start; align-items: start; gap: var(--e4); }
 .copia-estado:empty { display: none; }
 .copia-estado { font-weight: var(--peso-medio); }
