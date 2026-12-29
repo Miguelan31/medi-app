@@ -150,6 +150,16 @@ async function recorrer({ ancho, cpu, vidrio }) {
       if (i % 3 === 2) { await espera(i * 9); await tocar('.figura-detalles summary'); }
     });
   }
+  await llegar('#/temario/basico', '.album');
+  for (let i = 0; i < TOTAL.fuentes; i++) {
+    // Se abren y se cierran por turnos; uno de cada tres se toca otra vez a mitad de camino.
+    const modulo = `.modulo:nth-of-type(${1 + (Math.floor(i / 2) % 4)}) summary`;
+    await probar('Módulos del temario', async () => {
+      await pulsar(modulo);
+      if (i % 3 === 2) { await espera(i * 9); await tocar(modulo); }
+    });
+  }
+  await llegar('#/leccion/ciclo-menstrual', '.hoja');
   for (let i = 0; i < TOTAL.graficas; i++) {
     if (i === Math.ceil(TOTAL.graficas / 2)) await llegar('#/temario/basico', '.album');
     const enGrafica = i < TOTAL.graficas / 2;

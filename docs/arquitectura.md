@@ -26,6 +26,10 @@ Las gráficas interactivas son datos (`graficas.json`), no código: `src/data/gr
 Lectura en tres capas separadas: estructura (`src/data/leccion.ts`), lógica (`src/features/leccion`) y apariencia
 (`src/ui/lectura` y `src/styles`). Para comparar diseños basta con cambiar la última.
 
+Los módulos (`src/data/modulos.ts`) solo ordenan y agrupan: no forman parte del `id` ni de los datos guardados. El orden del
+temario decide la lección siguiente y el módulo que se abre solo (`src/data/orden.ts`). `scripts/cobertura.ts` compara
+[cobertura.md](cobertura.md) con el temario y las lecciones; no llega a la app.
+
 ## Navegación
 `src/navegacion.ts` prepara la pantalla, la cambia dentro de una transición y devuelve la posición y el foco. El progreso y
 la lección abierta quedan en memoria para que la pantalla aparezca completa. Una hoja abierta añade una entrada al

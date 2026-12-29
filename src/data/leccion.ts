@@ -1,7 +1,7 @@
 import type { Grafica } from './grafica.ts';
 
 /** Estructura de una lección ya convertida. No contiene nada sobre su apariencia. */
-export type Fragmento = string | { fuerte: string } | { citas: string[] };
+export type Fragmento = string | { fuerte: string } | { citas: string[] } | { enlace: string; texto: string };
 
 export type Bloque =
   | { tipo: 'parrafo'; texto: Fragmento[] }
@@ -26,12 +26,25 @@ export interface Pregunta {
   fuentes: string[];
 }
 
+export const TIPOS_FUENTE = {
+  oficial: 'Norma o guía oficial',
+  evidencia: 'Evidencia científica',
+  educativo: 'Material educativo',
+} as const;
+export type TipoFuente = keyof typeof TIPOS_FUENTE;
+export const esTipoFuente = (t: string | undefined): t is TipoFuente => t !== undefined && Object.hasOwn(TIPOS_FUENTE, t);
+
 export interface Fuente {
   id: string;
   titulo: string;
   organizacion: string;
   anio: string;
-  oficial: boolean;
+  /** Falta en las lecciones guardadas para usar sin internet antes de que existiera. */
+  tipo?: TipoFuente | undefined;
+  /** Nivel de evidencia, solo si la propia fuente lo indica. */
+  evidencia?: string;
+  /** Día en que se leyó, AAAA-MM-DD. */
+  consulta?: string;
   enlace: string;
   /** Fecha de actualización u otra precisión sobre lo que se leyó. */
   nota: string;

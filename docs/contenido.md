@@ -5,10 +5,15 @@ en [`src/data/materias.ts`](../src/data/materias.ts).
 
 ## Temario
 
-`content/<materia>/temario.md` lista las lecciones previstas de cada nivel, en orden: `1. id | Título`. Es una
+`content/<materia>/temario.md` lista las lecciones previstas de cada nivel, por módulo (`### 1. Nombre`) y en orden: `1. id | Título`.
+Ese es el orden recomendado: de él sale "Siguiente lección". Son 101 lecciones en 16 módulos. Es una
 **propuesta basada en programas universitarios comparables, no el programa oficial de la U.D.C.A**. Para cambiar
 títulos, orden o lecciones previstas solo se tocan esos archivos. Si la lección ya está escrita, su encabezado debe
 coincidir; el validador avisa. No cambies el `id` de una lección publicada: el progreso guardado depende de él.
+
+## Cobertura
+[cobertura.md](cobertura.md) dice qué punto explica cada lección. Un punto se explica una vez; las demás lecciones lo enlazan con
+`[texto](leccion:id)`. Al escribir una lección, llena el apartado y el estado de sus puntos. El validador avisa si algo no coincide.
 
 ## Lección molde
 
@@ -41,6 +46,7 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 - Gráfico: `![Pie visible](archivo.svg)`, con el SVG en la misma carpeta. Debe ser propio, llevar `<title>` y `<desc>`,
   usar las clases `g-*` de `src/ui/lectura/grafico.css` y leerse a 360 px.
 - Gráfica interactiva: `![Descripción](grafica:id)`, con ese `id` en `graficas.json`.
+- Enlace a otra lección: `[texto](leccion:id)`. Si aún no está publicada, se lee "en preparación".
 - `[^id]` enlaza la fuente. `{critico}` marca el párrafo o punto que contiene un dato crítico.
 
 ## preguntas.json
@@ -91,22 +97,46 @@ esquema, `esquema: true` lo avisa junto al dibujo y la nota lo explica.
 
 No pongas una gráfica si una frase o una tabla lo explica igual de bien.
 
+## Lección completa
+Cubre todos sus puntos de [cobertura.md](cobertura.md) con profundidad universitaria: explica el porqué, no solo define.
+- Anatomía y fisiología: estructura, relaciones, función y utilidad clínica. En anatomía hace falta un esquema SVG propio,
+  exacto, rotulado y contrastado con la fuente.
+- Enfermedades, los que correspondan: definición, epidemiología, causas, fisiopatología, clínica, diagnóstico y diferencial,
+  tratamiento, complicaciones, seguimiento, prevención, signos de alarma y cuándo remitir.
+- 8 preguntas de memoria y 15 de Práctica. Tablas legibles a 360 px.
+- Si pasa de 20 minutos, se divide; no se recorta.
+
+## Fuentes, por prioridad
+1. Colombia: MinSalud, INS, guías de práctica clínica nacionales y normas vigentes.
+2. Guías oficiales: OMS, FIGO, CDC, NICE, RCOG, ACOG, SMFM e ISUOG.
+3. Revisiones sistemáticas y artículos revisados por pares en PubMed, PMC o Cochrane.
+4. Material educativo: OpenStax Anatomy and Physiology 2e, StatPearls, Endotext y Manual MSD para profesionales.
+
+Comprueba siempre si hay una versión más reciente. Ya confirmadas:
+- La Resolución 3280 de 2018 se cita con sus cambios, incluida la Resolución 1575 de 2026.
+- Elegibilidad anticonceptiva: OMS, sexta edición, 2025.
+- Hemorragia posparto: guía de OMS, FIGO e ICM, 2025 (NCBI, NBK619233).
+
 ## Reglas de verificación
 1. Cada afirmación importante enlaza su fuente.
-2. Cifras, dosis, criterios diagnósticos y leyes exigen dos fuentes, o una sola si es la norma oficial original.
-3. Prioridad: OMS, FIGO, MinSalud Colombia, Instituto Nacional de Medicina Legal, Asociación Médica Mundial, leyes en
-   sitios oficiales, revisiones de PubMed y libros universitarios abiertos.
-4. Si dos guías difieren, se muestran ambas con país y año.
-5. Si algo no se puede verificar, no se publica.
-6. Se cita solo lo leído. Si un dato se vio en otra parte, se escribe "según X, recogido en Y" y se cita Y.
-7. Un dato que varía entre fuentes se da con su margen y sus fuentes, o se deja fuera.
-8. Redacción propia; no se copian textos con derechos de autor.
+2. Se cita solo lo leído, con el apartado exacto. Un resumen o un buscador no basta. No se inventan autores, años, DOI ni enlaces.
+3. Cifras, dosis, criterios diagnósticos y leyes: dos fuentes independientes, o la norma o guía original. Si no se logra, no se publica.
+   Dos capítulos que copian el mismo estudio no son independientes.
+4. Si las guías difieren, se muestran ambas con país y año. Para la práctica en Colombia se destaca la colombiana vigente.
+5. Si un dato se vio en otra parte, se escribe "según X, recogido en Y" y se cita Y.
+6. Un dato que varía entre fuentes se da con su margen y sus fuentes, o se deja fuera.
+7. Si una fuente no se puede abrir, se dice y se usa otra. No se evitan captchas ni muros de pago.
+8. Redacción propia: no se copian textos ni imágenes ni se suben libros. Williams, Berek, Guyton, Robbins y Katzung solo se citan si
+   se leyó legalmente el texto.
+9. Antes de entregar, cada dato crítico se relee contra su fuente en una segunda pasada.
+10. Lecciones y bancos quedan en `borrador` hasta que la persona responsable los apruebe.
 
 ## Qué comprueba el validador
 `npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; lugar distinto
 al del temario; gráficos ausentes; datos de una gráfica sin fuente y apartado; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
 cifras o leyes sin marcar, también en las respuestas; o preguntas
 incompletas. A los borradores solo les avisa, salvo que fallen la carpeta, el `id` o el `estado`.
+También avisa si una lección lleva más de 24 meses sin revisión (la app lo muestra al abrirla) y si un punto de la cobertura queda sin lección.
 
 **Límite:** comprueba la forma, no la verdad. No sabe si una fuente dice lo que se le atribuye ni reconoce todos los
 datos críticos. Antes de poner `verificado`, una persona debe leer las fuentes.

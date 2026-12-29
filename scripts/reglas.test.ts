@@ -1,15 +1,16 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { leerFrontmatter, leerFuentes, leerTemario, type Leccion } from './lecciones.ts';
-import { revisarTemario, validar } from './reglas.ts';
+import { validar } from './reglas.ts';
+import { revisarTemario } from './reglas-registro.ts';
 
 // Textos inventados para probar el validador: no son contenido médico.
-const FUENTES = leerFuentes(`| id | título | organización | año | oficial | enlace | nota |
-| --- | --- | --- | --- | --- | --- | --- |
-| guia-a | Guía A | Org | 2024 | no | https://example.org/a | |
-| guia-b | Guía B | Org | 2023 | no | https://example.org/b | |
-| norma-c | Norma C | Org | 2020 | sí | https://example.org/c | Leída |`);
-const TEMARIO = leerTemario('ginecologia-obstetricia', '## Básico\n1. prueba | Prueba\n2. otra | Otra: dos\n\n## Avanzado\n1. final | Final');
+const FUENTES = leerFuentes(`| id | título | organización | año | tipo | evidencia | consulta | enlace | nota |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| guia-a | Guía A | Org | 2024 | evidencia | | 2025-12-01 | https://example.org/a | |
+| guia-b | Guía B | Org | 2023 | educativo | | 2025-12-01 | https://example.org/b | |
+| norma-c | Norma C | Org | 2020 | oficial | 1A | 2025-12-01 | https://example.org/c | Leída |`);
+const TEMARIO = leerTemario('ginecologia-obstetricia', '## Básico\n### 1. Anatomía y fisiología\n1. prueba | Prueba\n2. otra | Otra: dos\n\n## Avanzado\n### 8. Infecciones\n1. final | Final');
 const HOY = new Date('2026-01-01T00:00:00Z');
 
 function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba [^guia-a].'): Leccion {
@@ -87,12 +88,12 @@ test('la lección debe coincidir con su temario', () => {
 });
 
 test('revisa ids, orden y niveles del temario', () => {
-  assert.deepEqual(TEMARIO.map((t) => [t.nivel, t.orden, t.titulo]), [
-    ['basico', 1, 'Prueba'], ['basico', 2, 'Otra: dos'], ['avanzado', 1, 'Final'],
+  assert.deepEqual(TEMARIO.map((t) => [t.nivel, t.modulo, t.orden, t.titulo]), [
+    ['basico', 'anatomia-fisiologia', 1, 'Prueba'], ['basico', 'anatomia-fisiologia', 2, 'Otra: dos'], ['avanzado', 'infecciones', 1, 'Final'],
   ]);
   assert.deepEqual(revisarTemario(TEMARIO), []);
-  const malo = revisarTemario(leerTemario('ginecologia-obstetricia', '## Raro\n1. a | A\n## Básico\n1. a | A\n3. B |')).join();
-  for (const x of [/nivel válido/, /id repetido/, /debería ser 2/, /minúsculas/, /falta el título/]) assert.match(malo, x);
+  const malo = revisarTemario(leerTemario('ginecologia-obstetricia', '## Raro\n1. a | A\n## Básico\n### 2. Mal\n1. a | A\n3. B |')).join();
+  for (const x of [/nivel válido/, /id repetido/, /debería ser 2/, /minúsculas/, /falta el título/, /módulo válido/]) assert.match(malo, x);
 });
 
 test('las cifras de las respuestas también exigen dos fuentes', () => {
@@ -108,4 +109,24 @@ test('avisa si falta un gráfico', () => {
 
 test('lee el encabezado con dos puntos dentro del valor', () => {
   assert.equal(leerFrontmatter('---\ntitulo: Uno: dos\n---\nTexto').campos.titulo, 'Uno: dos');
+});
+
+test('avisa, sin impedir publicar, si pasan más de 24 meses sin revisión', () => {
+  const con = (revisado: string) => validar([leccion({ revisado })], TEMARIO, FUENTES, HOY);
+  assert.match(con('2023-12-31').avisos.join(), /24 meses/);
+  assert.deepEqual(con('2023-12-31').errores, []);
+  assert.deepEqual(con('2024-01-01').avisos, []);
+});
+
+test('una fuente necesita tipo y fecha de consulta; el nivel de evidencia puede faltar', () => {
+  assert.equal(FUENTES[0]?.evidencia, '');
+  const con = (cambio: object) => validar([], [], [{ ...FUENTES[0]!, ...cambio }], HOY).errores.join();
+  assert.equal(con({}), '');
+  assert.match(con({ tipo: undefined }), /tipo debe ser/);
+  assert.match(con({ consulta: '' }), /fecha de consulta/);
+});
+
+test('un enlace a otra lección debe llevar a una del temario', () => {
+  assert.equal(errores(leccion({}, 'Ver [otra](leccion:otra) [^guia-a].')), '');
+  assert.match(errores(leccion({}, 'Ver [nada](leccion:nada) [^guia-a].')), /enlaza la lección "nada"/);
 });

@@ -52,7 +52,7 @@ aquí solo se explican las reglas.
 | `lectura/graficas/` | Gráficas interactivas; se descargan solo al abrir una lección que las usa |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
-| `Desplegable` | Contenido que se abre bajo su título |
+| `Desplegable` | Contenido que se abre bajo su título: módulos del Temario, índice y listas largas |
 
 ## Tamaños
 Cortes en `em`, para que respondan también al texto ampliado: 45 em (720 px) y 56,25 em (900 px) son los principales.

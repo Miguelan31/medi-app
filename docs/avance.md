@@ -1,6 +1,15 @@
 # Avance
 
-**Fase actual:** 3, pull request B: sección Práctica, lista para revisar, con las 15 preguntas aprobadas.
+**Fase actual:** 4, Ginecología y Obstetricia completa. Parte 1 (estructura y cobertura) lista para revisar.
+
+## Hecho en la fase 4, parte 1
+- 101 lecciones previstas en 16 módulos, con una prueba que cuenta por nivel y por módulo. Se conservan los `id` y el progreso.
+- [Cobertura](cobertura.md): 222 puntos, cada uno con su lección, apartado y estado, revisados por el validador.
+- Temario por módulos desplegables, con el siguiente ya abierto; "Siguiente lección" al terminar, con acceso libre.
+- Buscar encuentra módulos y Progreso muestra el avance por módulo, solo con lecciones publicadas.
+- Cada fuente lleva tipo, nivel de evidencia y fecha de consulta. Aviso tras 24 meses sin revisar una lección.
+- Probado: datos y copias antiguas, sin internet, 360, 768 y 1280 px, texto al 200 % y 1.360 cambios cuadro a cuadro, sin fallos.
+- El dorado se calcula sobre más lecciones, así que baja aunque lo completado se conserve.
 
 ## Hecho en la fase 3, pull request B
 - Sección Práctica: nivel, temas y cantidad, corrección inmediata, resultado por tema y continuar o descartar.
@@ -42,6 +51,6 @@
 ## Fases siguientes (no empezar sin aprobación)
 1. Repetición espaciada con ts-fsrs en Repasar.
 2. Racha que perdona días.
-3. Contenido de los tres niveles.
+3. Contenido de los tres niveles, por grupos de 2 o 3 lecciones.
 
 Más adelante: modo oscuro.

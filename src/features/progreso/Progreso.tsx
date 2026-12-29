@@ -9,6 +9,7 @@ import { TituloPagina } from '../../ui/TituloPagina.tsx';
 import { Aciertos } from './Aciertos.tsx';
 import { CopiaProgreso } from './CopiaProgreso.tsx';
 import { EfectoVidrio } from './EfectoVidrio.tsx';
+import { PorModulo } from './PorModulo.tsx';
 import './progreso.css';
 
 const Completadas = ({ estudio }: { estudio: Estudio }) => (
@@ -46,7 +47,7 @@ function Recordadas({ estudio }: { estudio: Estudio }) {
 
 function Resumen() {
   const estudio = useEstudio();
-  return estudio ? <><Completadas estudio={estudio} /><Recordadas estudio={estudio} /><Aciertos aciertos={estudio.practica.aciertos} /></> : null;
+  return estudio ? <><Completadas estudio={estudio} /><PorModulo modulos={estudio.modulos} /><Recordadas estudio={estudio} /><Aciertos aciertos={estudio.practica.aciertos} /></> : null;
 }
 
 export function Progreso() {

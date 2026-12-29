@@ -5,8 +5,8 @@ import { resumirEstudio } from './estudio.ts';
 import type { FichaLeccion } from './ficha.ts';
 
 const ficha = (id: string, orden: number, publicada = true): FichaLeccion => ({
-  id, titulo: id, nivel: 'basico', orden,
-  ...(publicada && { publicada: { minutos: 5, preguntas: ['1', '2'], archivo: '', borrador: false } }),
+  id, titulo: id, nivel: 'basico', modulo: id === 'c' ? 'semiologia' : 'anatomia-fisiologia', orden,
+  ...(publicada && { publicada: { minutos: 5, preguntas: ['1', '2'], archivo: '', revisado: '', borrador: false } }),
 });
 const temario = [ficha('a', 1), ficha('b', 2), ficha('c', 3, false)];
 const leida = (leccion: string, terminada: boolean) => ({ leccion, seccion: 's', dentro: 0, terminada, fecha: '2026-01-01' });
@@ -42,6 +42,8 @@ test('separa lecciones completadas y preguntas recordadas', () => {
   assert.deepEqual(e.completadas('basico'), { hechas: 1, total: 3 });
   assert.deepEqual(e.recuerdo, { hechas: 1, total: 4 });
   assert.equal(e.porRepasar, 1);
+  // El módulo de 'c' no tiene nada publicado: no se muestra.
+  assert.deepEqual(e.modulos, [{ modulo: 'anatomia-fisiologia', completadas: { hechas: 1, total: 2 }, aciertos: { hechas: 0, total: 0 } }]);
   assert.deepEqual(temario.map(e.estadoLeccion), ['completada', 'en-curso', undefined]);
 });
 

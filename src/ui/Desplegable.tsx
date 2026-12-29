@@ -3,15 +3,21 @@ import { useRef } from 'preact/hooks';
 import './desplegable.css';
 
 interface Props {
-  titulo: string;
+  titulo: ComponentChildren;
   clase: string;
+  /** Se pone en lo que se pulsa, para poder llevar el foco ahí. */
+  id?: string;
+  /** Cómo aparece. Después manda quien lo usa. */
+  abierto?: boolean;
+  alCambiar?: (abierto: boolean) => void;
   children: ComponentChildren;
 }
 
 /** `details` nativo que abre y cierra animando su alto, para que lo de abajo no salte. */
-export function Desplegable({ titulo, clase, children }: Props) {
+export function Desplegable({ titulo, clase, id, abierto = false, alCambiar, children }: Props) {
   const caja = useRef<HTMLDivElement>(null);
   const turno = useRef(0);
+  const inicial = useRef(abierto).current;
   const alPulsar = (e: MouseEvent): void => {
     const contenido = caja.current;
     const detalles = contenido?.closest('details');
@@ -34,8 +40,8 @@ export function Desplegable({ titulo, clase, children }: Props) {
     });
   };
   return (
-    <details class={clase}>
-      <summary onClick={alPulsar}>{titulo}</summary>
+    <details class={clase} open={inicial} onToggle={(e) => alCambiar?.(e.currentTarget.open)}>
+      <summary id={id} onClick={alPulsar}>{titulo}</summary>
       <div ref={caja} class="desplegable-caja"><div class={`${clase}-contenido`}>{children}</div></div>
     </details>
   );

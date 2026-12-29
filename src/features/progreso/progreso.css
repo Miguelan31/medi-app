@@ -23,8 +23,8 @@
 .interruptor input:focus-visible { border-radius: 16px; }
 @media (max-width: 18em) { .progreso-fila { flex-wrap: wrap; } .progreso-fila .medidor { flex-basis: 100%; } }
 @media (min-width: 68.75em) {
-  .progreso { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto auto 1fr; gap: var(--e6) var(--e8); }
-  .progreso-grupo { grid-row: 2 / 6; }
+  .progreso { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: repeat(5, auto) 1fr; gap: var(--e6) var(--e8); }
+  .progreso-grupo { grid-row: 2 / 7; }
 }
 .copia { padding: var(--e5); display: grid; align-content: start; align-items: start; gap: var(--e4); }
 .copia-estado:empty { display: none; }

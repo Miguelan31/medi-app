@@ -2,6 +2,8 @@ import { idRecuerdo, leccionesCompletadas, type Cuenta } from './avance.ts';
 import type { Datos } from './bd.ts';
 import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
 import { leerEleccion, resumirPractica, type Eleccion, type ResumenPractica } from './practica.ts';
+import type { ModuloId } from './modulos.ts';
+import { porModulo } from './orden.ts';
 import { esNivel, MATERIA, type NivelId } from './materias.ts';
 
 /** Ajuste con el último nivel abierto. */
@@ -33,6 +35,8 @@ export interface Estudio {
   practica: ResumenPractica & { eleccion: Eleccion | undefined };
   /** Preguntas por repasar en toda la app, incluidas las falladas en Práctica. */
   porRepasar: number;
+  /** Módulos con algo publicado: lecciones completadas sobre las previstas y, aparte, aciertos en Práctica. */
+  modulos: { modulo: ModuloId; completadas: Cuenta; aciertos: Cuenta }[];
   hoy: Hoy;
 }
 
@@ -80,6 +84,15 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
     pendientes,
     practica: { ...practica, eleccion: leerEleccion(ajustes.find((a) => a.clave === CLAVE_PRACTICA)?.valor) },
     porRepasar: sumar(publicadas, (l) => pendientes(l).length) + practica.falladas.reduce((n, f) => n + f.preguntas.length, 0),
+    modulos: porModulo(temario).filter((m) => m.lecciones.some(estaPublicada)).map(({ modulo, lecciones }) => {
+      const cuentas = practica.aciertos.flatMap((n) => n.temas).filter((t) => t.ficha.modulo === modulo).map((t) => t.cuenta);
+      const total = (campo: keyof Cuenta): number => cuentas.reduce((n, c) => n + c[campo], 0);
+      return {
+        modulo,
+        completadas: { hechas: lecciones.filter((l) => completas.has(l.id)).length, total: lecciones.length },
+        aciertos: { hechas: total('hechas'), total: total('total') },
+      };
+    }),
     hoy: elegirHoy(),
   };
 }

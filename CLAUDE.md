@@ -27,7 +27,12 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Nombre de la app o aviso médico | `src/config.ts` |
 | Color, tamaño, espacio, tiempo | `src/styles/tokens.css` |
 | Niveles | `src/data/materias.ts` (y su tono en tokens) |
-| Títulos, orden o lecciones previstas | `content/ginecologia-obstetricia/temario.md` |
+| Módulos: nombres y orden | `src/data/modulos.ts` y `content/ginecologia-obstetricia/temario.md` |
+| Qué puntos cubre cada lección, y su estado | `docs/cobertura.md` (lo revisa `scripts/cobertura.ts`) |
+| Lección siguiente y módulo que se abre solo | `src/data/orden.ts` |
+| Aviso de lección sin revisar | `src/data/revision.ts` y `src/features/leccion/SinRevisar.tsx` |
+| Tipos de fuente | `src/data/leccion.ts` y `docs/fuentes.md` |
+| Títulos, orden, módulo o lecciones previstas | `content/ginecologia-obstetricia/temario.md` |
 | Texto, gráficas (`graficas.json`) o preguntas de una lección | `content/ginecologia-obstetricia/<nivel>/<leccion>/` |
 | Banco de preguntas de Práctica, o aprobarlo | `content/.../<leccion>/practica.json` y `docs/contenido.md` |
 | Pantallas de Práctica | `src/features/practica/` |
@@ -56,7 +61,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Datos guardados | `src/data/esquema.ts` (migración) y `src/data/copia.ts` (formato de copia) |
 | Exportar o importar | `src/features/progreso/` |
 | Aviso de versión nueva | `src/ui/AvisoActualizacion.tsx` |
-| Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-graficas.ts`, `scripts/reglas-practica.ts`, su prueba y `docs/contenido.md` |
+| Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-registro.ts`, `scripts/reglas-graficas.ts`, `scripts/reglas-practica.ts`, su prueba y `docs/contenido.md` |
 | Qué lecciones llegan a la app | `scripts/compilar.ts` |
 | Ruta base, instalación, sin internet | `vite.config.ts` |
 | Icono | `public/icono.svg` (y las versiones PNG) |

@@ -1,9 +1,10 @@
 import { buscarLeccion, type FichaPublicada } from './data/contenido.ts';
 import { esNivel, MATERIA, RETIRADAS, type NivelId } from './data/materias.ts';
+import { buscarModulo, type ModuloId } from './data/modulos.ts';
 
 export type Ruta =
   | { seccion: 'hoy' | 'repasar' | 'progreso' | 'buscar' | 'practica' | 'sesion' }
-  | { seccion: 'temario'; nivel?: NivelId }
+  | { seccion: 'temario'; nivel?: NivelId; modulo?: ModuloId }
   /** `parte` abre la lección en ese apartado; se llega desde una pregunta de Práctica. */
   | { seccion: 'leccion'; leccion: FichaPublicada; parte?: string }
   | { seccion: 'preguntas' | 'pendientes'; leccion: FichaPublicada }
@@ -17,6 +18,8 @@ export function leerRuta(hash: string): Ruta {
     if (id && RETIRADAS.includes(id)) return { seccion };
     const pedido = id === MATERIA.id ? nivel : id;
     if (!pedido) return { seccion };
+    const modulo = buscarModulo(id === MATERIA.id ? undefined : nivel)?.id;
+    if (esNivel(pedido) && modulo && !sobra) return { seccion, nivel: pedido, modulo };
     if (esNivel(pedido)) return { seccion, nivel: pedido };
   }
   if (seccion === 'practica' && id === 'preguntas' && !nivel) return { seccion: 'sesion' };

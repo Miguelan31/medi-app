@@ -30,7 +30,7 @@ const Perdida = () => (
 function Pantalla({ ruta }: { ruta: Ruta }) {
   switch (ruta.seccion) {
     case 'hoy': return <Hoy />;
-    case 'temario': return <Temario nivel={ruta.nivel} />;
+    case 'temario': return <Temario nivel={ruta.nivel} modulo={ruta.modulo} />;
     case 'leccion': return <Leccion ficha={ruta.leccion} parte={ruta.parte} />;
     case 'preguntas': return <Preguntas key="todas" ficha={ruta.leccion} />;
     case 'pendientes': return <Preguntas key="pendientes" ficha={ruta.leccion} soloPendientes />;

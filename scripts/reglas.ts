@@ -1,7 +1,11 @@
+import { necesitaRevision } from '../src/data/revision.ts';
 import { esNivel, MATERIA } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
 import { revisarGraficas } from './reglas-graficas.ts';
 import { revisarPractica } from './reglas-practica.ts';
+import { ENLACE } from './markdown.ts';
+import { revisarCobertura, type Punto } from './cobertura.ts';
+import { fechaValida, revisarFuentes, revisarTemario } from './reglas-registro.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
 
 /** Reglas explicadas en docs/contenido.md. Cada función devuelve los problemas encontrados. */
@@ -12,13 +16,6 @@ export const PARECE_CRITICO =
   /\d\s*(?:%|mg|g|kg|mcg|µg|ml|l|ui|mmhg|cm|mm|semanas?|d[ií]as?|horas?|años?)(?![\p{L}\d])|(?<!\p{L})(?:ley|decreto|resoluci[oó]n|art[ií]culo|sentencia)\s+[\p{L}.°-]{0,3}\s*\d/iu;
 
 const esEnteroPositivo = (v: string | undefined): boolean => /^[1-9]\d*$/.test(v ?? '');
-
-function fechaValida(v: string | undefined, hoy: Date): boolean {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(v ?? '')) return false;
-  const fecha = new Date(`${v}T00:00:00Z`);
-  // Comparar el texto evita fechas imposibles, como 31 de febrero.
-  return !Number.isNaN(fecha.getTime()) && fecha.toISOString().startsWith(v ?? '') && fecha <= hoy;
-}
 
 function revisarCampos({ campos }: Leccion, hoy: Date): string[] {
   const p = OBLIGATORIOS.filter((c) => !campos[c]).map((c) => `falta el campo "${c}"`);
@@ -50,7 +47,7 @@ function revisarTexto({ campos, cuerpo, graficos }: Leccion, fuentes: Map<string
     }
     const inicio = `"${bloque.slice(0, 50)}"`;
     if (bloque.includes(MARCA)) {
-      const oficial = [...citas].some((id) => fuentes.get(id)?.oficial);
+      const oficial = [...citas].some((id) => fuentes.get(id)?.tipo === 'oficial');
       if (citas.size < 2 && !oficial) p.push(`dato crítico sin dos fuentes ni norma oficial: ${inicio}`);
     } else if (PARECE_CRITICO.test(bloque.replace(/\[\^[^\]]+\]/g, ''))) {
       p.push(`parece una cifra, dosis o ley sin marcar con ${MARCA}: ${inicio}`);
@@ -77,7 +74,7 @@ function revisarPreguntas({ campos, preguntas }: Leccion, fuentes: Map<string, F
     if (!Array.isArray(citas) || !citas.length || citas.some((f) => !declaradas.includes(String(f)))) {
       p.push(`${n}: necesita "fuentes" que estén en la lección`);
     } else if (PARECE_CRITICO.test(`${String(q?.respuesta)} ${String(q?.explicacion)}`)) {
-      const oficial = citas.some((f) => fuentes.get(String(f))?.oficial);
+      const oficial = citas.some((f) => fuentes.get(String(f))?.tipo === 'oficial');
       if (new Set(citas).size < 2 && !oficial) p.push(`${n}: dato crítico sin dos fuentes ni norma oficial`);
     }
   });
@@ -101,47 +98,18 @@ function revisarIdentidad({ ruta, campos }: Leccion): string[] {
 }
 
 /** La lección debe estar prevista en el temario, en el mismo lugar y con el mismo título. */
-function revisarLugar({ campos }: Leccion, temario: Prevista[]): string[] {
+function revisarLugar(leccion: Leccion, temario: Prevista[]): string[] {
+  const { campos } = leccion;
   const prevista = temario.find((t) => t.id === campos.id && t.materia === campos.materia);
   if (!prevista) return [`"${campos.id ?? ''}" no está en el temario de su materia`];
   const p: string[] = [];
   if (prevista.nivel !== campos.nivel) p.push(`el temario la pone en el nivel "${prevista.nivel ?? ''}"`);
   if (campos.orden && String(prevista.orden) !== campos.orden) p.push(`el temario le da el orden ${prevista.orden}`);
   if (campos.titulo && prevista.titulo !== campos.titulo) p.push(`el temario la titula "${prevista.titulo}"`);
+  for (const [, destino] of leccion.cuerpo.matchAll(ENLACE)) {
+    if (!temario.some((t) => t.id === destino)) p.push(`enlaza la lección "${destino ?? ''}", que no está en el temario`);
+  }
   return p;
-}
-
-export function revisarTemario(temario: Prevista[]): string[] {
-  const vistos = new Set<string>();
-  const ordenes = new Map<string, number>();
-  return temario.flatMap((t) => {
-    const p: string[] = [];
-    const lugar = `${t.materia}/${t.nivel ?? '?'}`;
-    const esperado = (ordenes.get(lugar) ?? 0) + 1;
-    ordenes.set(lugar, esperado);
-    if (t.materia !== MATERIA.id) p.push('la materia no existe');
-    if (!t.nivel) p.push('no está debajo de un nivel válido');
-    if (!/^[a-z0-9-]+$/.test(t.id)) p.push('el id solo admite minúsculas, números y guiones');
-    if (!t.titulo) p.push('falta el título');
-    if (vistos.has(t.id)) p.push('id repetido');
-    if (t.orden !== esperado) p.push(`el orden debería ser ${esperado}`);
-    vistos.add(t.id);
-    return p.map((x) => `temario ${lugar}, ${t.orden}. "${t.id}": ${x}`);
-  });
-}
-
-export function revisarFuentes(fuentes: Fuente[]): string[] {
-  const vistos = new Set<string>();
-  return fuentes.flatMap((f) => {
-    const p: string[] = [];
-    if (!/^[a-z0-9-]+$/.test(f.id)) p.push(`fuente "${f.id}": el id solo admite minúsculas, números y guiones`);
-    if (vistos.has(f.id)) p.push(`fuente "${f.id}": id repetido`);
-    if (!f.titulo || !f.organizacion) p.push(`fuente "${f.id}": falta el título o la organización`);
-    if (!/^\d{4}$/.test(f.anio)) p.push(`fuente "${f.id}": falta el año`);
-    if (!URL.canParse(f.enlace) || !/^https?:/.test(f.enlace)) p.push(`fuente "${f.id}": enlace no válido`);
-    vistos.add(f.id);
-    return p;
-  });
 }
 
 export interface Informe {
@@ -149,9 +117,9 @@ export interface Informe {
   avisos: string[];
 }
 
-export function validar(lecciones: Leccion[], temario: Prevista[], fuentes: Fuente[], hoy = new Date()): Informe {
-  const errores = [...revisarFuentes(fuentes), ...revisarTemario(temario)];
-  const avisos: string[] = [];
+export function validar(lecciones: Leccion[], temario: Prevista[], fuentes: Fuente[], hoy = new Date(), puntos: Punto[] = []): Informe {
+  const errores = [...revisarFuentes(fuentes, hoy), ...revisarTemario(temario)];
+  const avisos = puntos.length ? revisarCobertura(puntos, temario, lecciones) : [];
   const registro = new Map(fuentes.map((f) => [f.id, f]));
   const ids = new Set<string>();
   for (const leccion of lecciones) {
@@ -160,6 +128,7 @@ export function validar(lecciones: Leccion[], temario: Prevista[], fuentes: Fuen
     errores.push(...[...revisarIdentidad(leccion), ...revisarLugar(leccion, temario)].map(conRuta));
     if (id && ids.has(id)) errores.push(conRuta(`el id "${id}" ya lo usa otra lección`));
     ids.add(id);
+    if (necesitaRevision(leccion.campos.revisado, hoy)) avisos.push(conRuta('lleva más de 24 meses sin revisión'));
     const problemas = [
       ...revisarCampos(leccion, hoy),
       ...revisarTexto(leccion, registro),
