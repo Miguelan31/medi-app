@@ -1,6 +1,25 @@
 # Avance
 
-**Fase actual:** 4, Ginecología y Obstetricia completa. Parte 1 (estructura y cobertura) lista para revisar.
+**Fase actual:** 4, Ginecología y Obstetricia completa. Parte 1 fusionada. Parte 2 aprobada, en el pull request 9.
+
+## Hecho en la fase 4, parte 2 (módulo 1, `verificado`)
+- Tres lecciones: Anatomía pélvica y genital (20 min), Anatomía y fisiología de la mama (14 min) y Eje
+  hipotálamo-hipófisis-ovario (14 min). Cada una con 8 preguntas de memoria y 15 de Práctica.
+- Siete esquemas SVG propios, legibles a 360 px. Colores de tejidos en `src/ui/lectura/grafico.css`.
+- 42 fuentes nuevas, leídas en OpenStax, PMC, American Family Physician y la descarga oficial de NCBI. Los datos críticos se releyeron contra su fuente.
+- Lecciones y bancos aprobados el 29 dic 2026, después de seis correcciones. Salen en la app publicada al fusionar.
+- Tres reglas nuevas en [contenido](contenido.md): cita suficiente por sí sola, paso de seguridad y opciones creíbles.
+
+## Grupos siguientes, en orden
+Uno por pull request, sin empezar hasta tener aprobado el anterior.
+1. Módulo 2 y semiología: Embriología del aparato genital; Fecundación, implantación y placenta; Historia clínica y examen ginecológico.
+2. Módulo 4: Pubertad y desarrollo; Síndrome premenstrual.
+3. Módulos 7 a 9: Métodos anticonceptivos; Flora vaginal y conceptos de ITS; VPH, carcinogénesis y prevención.
+4. Módulo 10, primera mitad: Semiología y terminología obstétrica; Diagnóstico de embarazo y edad gestacional.
+5. Módulo 10, segunda mitad: Cambios maternos en el embarazo; Desarrollo y fisiología fetal.
+6. Módulos 11, 13 y 15: Nutrición y medicamentos en el embarazo; Etapas y mecanismos del parto; Signos de alarma.
+
+Con eso termina el nivel básico. Después sigue el intermedio, módulo por módulo.
 
 ## Hecho en la fase 4, parte 1
 - 101 lecciones previstas en 16 módulos, con una prueba que cuenta por nivel y por módulo. Se conservan los `id` y el progreso.

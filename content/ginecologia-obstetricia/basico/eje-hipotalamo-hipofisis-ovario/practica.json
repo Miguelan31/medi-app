@@ -1,0 +1,541 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "posterior",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué hormona guarda y libera la hipófisis posterior, aunque la fabrica el hipotálamo?",
+      "opciones": [
+        {
+          "id": "oxitocina",
+          "texto": "La oxitocina",
+          "correcta": true,
+          "porque": "La hipófisis posterior es una prolongación del hipotálamo: almacena y libera, no fabrica."
+        },
+        {
+          "id": "prolactina",
+          "texto": "La prolactina",
+          "porque": "La fabrica la hipófisis anterior."
+        },
+        {
+          "id": "fsh",
+          "texto": "La foliculoestimulante",
+          "porque": "La fabrica la hipófisis anterior."
+        },
+        {
+          "id": "gnrh",
+          "texto": "La GnRH del hipotálamo",
+          "porque": "La GnRH va por el sistema porta hacia la hipófisis anterior."
+        }
+      ],
+      "fuentes": [
+        "openstax-17-3"
+      ],
+      "seccion": "hipofisis-la-que-transmite"
+    },
+    {
+      "id": "subunidades",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "La FSH, la LH y la hCG se parecen. ¿Qué parte permite distinguirlas?",
+      "opciones": [
+        {
+          "id": "beta",
+          "texto": "La subunidad beta, propia de cada una",
+          "correcta": true,
+          "porque": "La alfa es común; la beta da a cada hormona su identidad."
+        },
+        {
+          "id": "alfa",
+          "texto": "La subunidad alfa, propia de cada una",
+          "porque": "La alfa es la parte que comparten."
+        },
+        {
+          "id": "colesterol",
+          "texto": "El colesterol del que se derivan las tres",
+          "porque": "No derivan del colesterol: son proteínas con azúcares. Los esteroides sí derivan de él."
+        },
+        {
+          "id": "origen",
+          "texto": "La célula de la teca que las fabrica",
+          "porque": "La FSH y la LH se fabrican en la hipófisis, no en la teca."
+        }
+      ],
+      "fuentes": [
+        "sp-fsh",
+        "sp-lh"
+      ],
+      "seccion": "hipofisis-la-que-transmite"
+    },
+    {
+      "id": "tallo",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una lesión daña la vía entre el hipotálamo y la hipófisis. La FSH y la LH bajan, pero la prolactina sube. ¿Por qué sube?",
+      "opciones": [
+        {
+          "id": "dopamina",
+          "texto": "Porque deja de llegar la dopamina que la frena",
+          "correcta": true,
+          "porque": "La prolactina vive frenada por el hipotálamo. Sin ese freno, aumenta."
+        },
+        {
+          "id": "gnrh",
+          "texto": "Porque la GnRH que se acumula la estimula mucho más",
+          "porque": "La GnRH estimula la FSH y la LH, que aquí bajan."
+        },
+        {
+          "id": "ovario",
+          "texto": "Porque el ovario empieza a fabricarla",
+          "porque": "La prolactina de este eje la fabrica la hipófisis anterior."
+        },
+        {
+          "id": "oxitocina",
+          "texto": "Porque la oxitocina se convierte en ella",
+          "porque": "Son hormonas distintas y una no se convierte en la otra."
+        }
+      ],
+      "fuentes": [
+        "sp-prolactina",
+        "openstax-17-3"
+      ],
+      "seccion": "hipotalamo-el-que-marca-el-ritmo"
+    },
+    {
+      "id": "lento",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "En la fase lútea, la progesterona vuelve lentos los pulsos de GnRH. ¿Qué producción favorece un ritmo lento?",
+      "opciones": [
+        {
+          "id": "fsh",
+          "texto": "La de FSH",
+          "correcta": true,
+          "porque": "Los pulsos lentos favorecen la FSH y los rápidos, la LH."
+        },
+        {
+          "id": "lh",
+          "texto": "La de LH",
+          "porque": "La LH se favorece con pulsos rápidos."
+        },
+        {
+          "id": "hcg",
+          "texto": "La de hCG",
+          "porque": "La hCG aparece en el embarazo y no depende de estos pulsos."
+        },
+        {
+          "id": "dhea",
+          "texto": "La de DHEA",
+          "porque": "La DHEA la producen las glándulas suprarrenales."
+        }
+      ],
+      "fuentes": [
+        "sp-fsh",
+        "endotext-gnrh"
+      ],
+      "seccion": "por-que-importan-los-pulsos"
+    },
+    {
+      "id": "bomba",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer sin GnRH propia recibe GnRH de forma continua para recuperar la ovulación, y no funciona. ¿Qué cambio tiene sentido fisiológico?",
+      "opciones": [
+        {
+          "id": "pulsos",
+          "texto": "Administrarla en pulsos separados",
+          "correcta": true,
+          "porque": "La hipófisis responde a los pulsos. En el experimento con monos, así se recuperó la secreción."
+        },
+        {
+          "id": "mas",
+          "texto": "Administrar una dosis continua mayor",
+          "porque": "El problema es la falta de pausas, no la cantidad."
+        },
+        {
+          "id": "antagonista",
+          "texto": "Cambiarla por un antagonista de GnRH",
+          "porque": "Un antagonista bloquea el receptor y reduce aún más la FSH y la LH."
+        },
+        {
+          "id": "progesterona",
+          "texto": "Añadir progesterona de forma continua",
+          "porque": "La progesterona frena los pulsos y no reemplaza la orden que falta."
+        }
+      ],
+      "fuentes": [
+        "endotext-gnrh",
+        "sp-fsh"
+      ],
+      "seccion": "por-que-importan-los-pulsos"
+    },
+    {
+      "id": "antagonista",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿En qué se diferencia el comienzo del efecto de un antagonista de la GnRH del de un agonista?",
+      "opciones": [
+        {
+          "id": "inicio",
+          "texto": "El antagonista frena sin estimular primero",
+          "correcta": true,
+          "porque": "Bloquea el receptor desde el principio. El agonista estimula antes de apagar."
+        },
+        {
+          "id": "igual",
+          "texto": "El antagonista estimula durante más tiempo",
+          "porque": "El que estimula al inicio es el agonista."
+        },
+        {
+          "id": "ovario",
+          "texto": "El antagonista actúa directamente en la teca",
+          "porque": "Ambos actúan sobre el receptor de GnRH de la hipófisis."
+        },
+        {
+          "id": "estrogeno",
+          "texto": "El antagonista aumenta mucho los estrógenos",
+          "porque": "Al bajar la FSH y la LH, los estrógenos bajan."
+        }
+      ],
+      "fuentes": [
+        "sp-fsh"
+      ],
+      "seccion": "por-que-importan-los-pulsos"
+    },
+    {
+      "id": "kndy",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "Un medicamento bloquea el receptor de la neurocinina B. ¿Qué síntoma de la menopausia reduce?",
+      "opciones": [
+        {
+          "id": "sofocos",
+          "texto": "Los sofocos",
+          "correcta": true,
+          "porque": "En los estudios, bloquear ese receptor redujo mucho los sofocos."
+        },
+        {
+          "id": "hueso",
+          "texto": "La pérdida ósea",
+          "porque": "La pérdida de hueso se debe a la falta de estrógenos; no es el uso descrito."
+        },
+        {
+          "id": "sangrado",
+          "texto": "El sangrado",
+          "porque": "No es el efecto descrito para estos medicamentos."
+        },
+        {
+          "id": "memoria",
+          "texto": "La galactorrea",
+          "porque": "La galactorrea se relaciona con la prolactina, no es un síntoma de la menopausia."
+        }
+      ],
+      "fuentes": [
+        "endotext-gnrh"
+      ],
+      "seccion": "quien-marca-el-ritmo"
+    },
+    {
+      "id": "teca",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una célula del folículo produce androstenediona, pero no puede convertirla en estrógeno. ¿Qué célula es y qué hormona la estimula?",
+      "opciones": [
+        {
+          "id": "teca-lh",
+          "texto": "Teca, estimulada por la LH",
+          "correcta": true,
+          "porque": "La teca fabrica el andrógeno. La conversión ocurre en la granulosa."
+        },
+        {
+          "id": "granulosa-fsh",
+          "texto": "Granulosa, estimulada por la FSH",
+          "porque": "La granulosa sí convierte: la FSH activa en ella la aromatasa."
+        },
+        {
+          "id": "teca-fsh",
+          "texto": "Teca, estimulada por la prolactina",
+          "porque": "La hormona que estimula la teca es la LH."
+        },
+        {
+          "id": "granulosa-lh",
+          "texto": "Granulosa, estimulada por la GnRH",
+          "porque": "La GnRH actúa en la hipófisis."
+        }
+      ],
+      "fuentes": [
+        "endotext-ovario",
+        "sp-lh"
+      ],
+      "seccion": "como-fabrica-el-ovario-sus-hormonas"
+    },
+    {
+      "id": "aromatasa-falta",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "En un ovario la aromatasa no funciona. ¿Qué patrón esperas?",
+      "opciones": [
+        {
+          "id": "and-alto",
+          "texto": "Andrógenos altos y estradiol bajo",
+          "correcta": true,
+          "porque": "El andrógeno se acumula porque no puede convertirse en estrógeno."
+        },
+        {
+          "id": "and-bajo",
+          "texto": "Andrógenos bajos y estradiol alto",
+          "porque": "Para tener estradiol alto haría falta que la aromatasa funcionara."
+        },
+        {
+          "id": "ambos-altos",
+          "texto": "Andrógenos y estradiol altos",
+          "porque": "El estradiol del folículo depende de esa enzima."
+        },
+        {
+          "id": "ambos-bajos",
+          "texto": "Andrógenos y estradiol bajos",
+          "porque": "La teca sigue fabricando andrógenos: el fallo está en el paso siguiente."
+        }
+      ],
+      "fuentes": [
+        "endotext-ovario",
+        "sp-fsh"
+      ],
+      "seccion": "como-fabrica-el-ovario-sus-hormonas"
+    },
+    {
+      "id": "inhibina",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Al acercarse la menopausia quedan pocos folículos. ¿Por qué sube la FSH?",
+      "opciones": [
+        {
+          "id": "menos",
+          "texto": "Porque hay menos inhibina y menos estradiol",
+          "correcta": true,
+          "porque": "Ambos frenan la FSH. Al bajar, el freno se pierde."
+        },
+        {
+          "id": "mas",
+          "texto": "Porque hay más progesterona y más inhibina",
+          "porque": "Con menos folículos bajan, y la inhibina frenaría la FSH."
+        },
+        {
+          "id": "gnrh",
+          "texto": "Porque el hipotálamo deja de enviar GnRH",
+          "porque": "Sin GnRH, la FSH bajaría."
+        },
+        {
+          "id": "ovario",
+          "texto": "Porque el ovario empieza a fabricar su propia FSH",
+          "porque": "La FSH se fabrica en la hipófisis anterior."
+        }
+      ],
+      "fuentes": [
+        "sp-menopausia",
+        "endotext-ciclo"
+      ],
+      "seccion": "freno-por-inhibina"
+    },
+    {
+      "id": "anticonceptivo",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer toma un anticonceptivo combinado. ¿Por qué no se produce la descarga de LH?",
+      "opciones": [
+        {
+          "id": "freno",
+          "texto": "Las hormonas de la píldora frenan el eje",
+          "correcta": true,
+          "porque": "Reducen los pulsos de GnRH e impiden que un folículo dispare la descarga."
+        },
+        {
+          "id": "cuerpo",
+          "texto": "El cuerpo lúteo absorbe toda la LH liberada",
+          "porque": "Si no hay ovulación, no se forma cuerpo lúteo."
+        },
+        {
+          "id": "endometrio",
+          "texto": "El endometrio destruye la LH en sangre",
+          "porque": "El endometrio responde a hormonas del ovario; no destruye la LH."
+        },
+        {
+          "id": "trompa",
+          "texto": "Las trompas se cierran durante el ciclo",
+          "porque": "La píldora no cierra las trompas."
+        }
+      ],
+      "fuentes": [
+        "sp-anticonceptivos-orales"
+      ],
+      "seccion": "freno-por-estrogenos-y-progesterona"
+    },
+    {
+      "id": "moco",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "El moco del cuello uterino de una mujer es fluido y elástico. ¿Qué hormona predomina en ese momento?",
+      "opciones": [
+        {
+          "id": "estradiol",
+          "texto": "El estradiol, antes de ovular",
+          "correcta": true,
+          "porque": "Los estrógenos altos vuelven el moco fluido y facilitan el paso de los espermatozoides."
+        },
+        {
+          "id": "progesterona",
+          "texto": "La progesterona, después de ovular",
+          "porque": "La progesterona lo espesa y forma una barrera."
+        },
+        {
+          "id": "prolactina",
+          "texto": "La prolactina, al amamantar",
+          "porque": "La prolactina actúa sobre la mama y frena la GnRH."
+        },
+        {
+          "id": "inhibina",
+          "texto": "La inhibina, todo el ciclo",
+          "porque": "La inhibina frena la FSH."
+        }
+      ],
+      "fuentes": [
+        "openstax-27-2",
+        "sp-progesterona"
+      ],
+      "seccion": "que-hacen-las-hormonas-sexuales"
+    },
+    {
+      "id": "kallmann",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una joven de 17 años no ha iniciado la pubertad y nunca ha percibido olores. ¿Qué falló durante su desarrollo?",
+      "opciones": [
+        {
+          "id": "migracion",
+          "texto": "La migración de las neuronas de GnRH",
+          "correcta": true,
+          "porque": "Nacen junto a las del olfato y viajan al hipotálamo. Es el síndrome de Kallmann."
+        },
+        {
+          "id": "ovario",
+          "texto": "La formación de los folículos del ovario",
+          "porque": "Un fallo del ovario no explica la falta de olfato."
+        },
+        {
+          "id": "hipofisis",
+          "texto": "El cierre óseo de la silla turca",
+          "porque": "No explica la relación entre el olfato y la pubertad."
+        },
+        {
+          "id": "suprarrenal",
+          "texto": "El desarrollo de las suprarrenales",
+          "porque": "Las suprarrenales influyen en el vello, no en el olfato."
+        }
+      ],
+      "fuentes": [
+        "endotext-gnrh",
+        "sp-fsh"
+      ],
+      "seccion": "como-localizar-el-problema"
+    },
+    {
+      "id": "fsh-normal",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer sin menstruación y con prueba de embarazo negativa tiene el estradiol bajo y la FSH \"dentro de lo normal\". ¿Qué interpretación es la más adecuada?",
+      "opciones": [
+        {
+          "id": "central",
+          "texto": "El fallo puede ser central: la FSH debería estar alta",
+          "correcta": true,
+          "porque": "Con poco estradiol hay poco freno. Una FSH que no sube orienta al hipotálamo o a la hipófisis."
+        },
+        {
+          "id": "sano",
+          "texto": "El eje está sano: la FSH descarta cualquier problema",
+          "porque": "El valor no se lee solo. Con estradiol bajo, no es la respuesta esperada."
+        },
+        {
+          "id": "ovario",
+          "texto": "El fallo es del ovario: la FSH confirma que no responde",
+          "porque": "Si fallara el ovario, la FSH estaría alta."
+        },
+        {
+          "id": "luteo",
+          "texto": "Hay un cuerpo lúteo activo: la FSH está frenada por él",
+          "porque": "Un cuerpo lúteo activo produciría progesterona y también estradiol."
+        }
+      ],
+      "fuentes": [
+        "endotext-amenorrea",
+        "aafp-amenorrea"
+      ],
+      "seccion": "como-localizar-el-problema"
+    },
+    {
+      "id": "lactancia",
+      "tema": "eje-hipotalamo-hipofisis-ovario",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer que amamanta a menudo no ha vuelto a menstruar. ¿Qué cadena lo explica?",
+      "opciones": [
+        {
+          "id": "prolactina",
+          "texto": "La prolactina alta frena la GnRH",
+          "correcta": true,
+          "porque": "Con menos GnRH hay menos FSH y LH, y no se ovula."
+        },
+        {
+          "id": "oxitocina",
+          "texto": "La oxitocina alta destruye los folículos",
+          "porque": "La oxitocina contrae células; no destruye folículos."
+        },
+        {
+          "id": "estradiol",
+          "texto": "El estradiol alto frena el endometrio",
+          "porque": "El estradiol hace crecer el endometrio, y durante la lactancia el eje está frenado."
+        },
+        {
+          "id": "dopamina",
+          "texto": "La dopamina alta bloquea el ovario",
+          "porque": "La succión reduce la dopamina, no la aumenta."
+        }
+      ],
+      "fuentes": [
+        "sp-prolactina",
+        "endotext-gnrh"
+      ],
+      "seccion": "que-lo-altera-desde-fuera"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cadena",
+    "tipo": "comprension",
+    "pregunta": "¿Qué libera cada nivel del eje?",
+    "respuesta": "El hipotálamo, GnRH. La hipófisis anterior, FSH y LH. El ovario, estrógenos, progesterona e inhibina.",
+    "explicacion": "Las hormonas del ovario vuelven al cerebro y ajustan la orden.",
+    "fuentes": [
+      "openstax-27-2",
+      "msd-endocrino"
+    ]
+  },
+  {
+    "id": "ritmo",
+    "tipo": "comprension",
+    "pregunta": "¿Qué ocurre con la FSH y la LH si la GnRH es rápida, lenta o continua?",
+    "respuesta": "Rápida favorece la LH; lenta, la FSH; continua, apaga ambas tras un estímulo inicial.",
+    "explicacion": "El ritmo es parte del mensaje.",
+    "fuentes": [
+      "sp-fsh",
+      "endotext-gnrh"
+    ]
+  },
+  {
+    "id": "dos-celulas",
+    "tipo": "comprension",
+    "pregunta": "Explica la teoría de dos células, dos gonadotropinas.",
+    "respuesta": "La LH hace que la teca fabrique andrógenos. La FSH hace que la granulosa los convierta en estrógenos con la aromatasa.",
+    "explicacion": "Por eso se necesitan las dos gonadotropinas para fabricar estradiol.",
+    "fuentes": [
+      "endotext-ovario",
+      "sp-fsh"
+    ]
+  },
+  {
+    "id": "portal",
+    "tipo": "comprension",
+    "pregunta": "¿Por dónde llega la GnRH a la hipófisis anterior?",
+    "respuesta": "Por el sistema porta hipofisario, una red de capilares que une ambos órganos.",
+    "explicacion": "Llega concentrada, sin pasar por la circulación general.",
+    "fuentes": [
+      "openstax-17-3",
+      "endotext-gnrh"
+    ]
+  },
+  {
+    "id": "excepcion",
+    "tipo": "comprension",
+    "pregunta": "¿Cuándo dejan los estrógenos de frenar la LH y la estimulan?",
+    "respuesta": "Antes de ovular, cuando el estradiol se mantiene alto el tiempo suficiente.",
+    "explicacion": "Es la retroalimentación positiva. El resto del ciclo predomina el freno.",
+    "fuentes": [
+      "endotext-ciclo",
+      "openstax-27-2"
+    ]
+  },
+  {
+    "id": "caso-fsh-alta",
+    "tipo": "aplicacion",
+    "pregunta": "Una mujer de 32 años lleva meses sin menstruar. La prueba de embarazo es negativa. Tiene la FSH alta y el estradiol bajo. ¿En qué nivel está el problema?",
+    "respuesta": "En el ovario.",
+    "explicacion": "No responde a la FSH y, sin su freno, la hipófisis aumenta la orden.",
+    "fuentes": [
+      "sp-amenorrea",
+      "sp-fsh"
+    ]
+  },
+  {
+    "id": "caso-atleta",
+    "tipo": "aplicacion",
+    "pregunta": "Una corredora que come poco deja de menstruar y su prueba de embarazo es negativa. ¿Qué hormonas esperas encontrar bajas y dónde empieza la cadena?",
+    "respuesta": "GnRH, FSH, LH y estradiol. Empieza en el hipotálamo.",
+    "explicacion": "La falta de energía reduce los pulsos de GnRH. La FSH también puede salir en rango normal.",
+    "fuentes": [
+      "sp-fsh",
+      "aafp-amenorrea"
+    ]
+  },
+  {
+    "id": "caso-agonista",
+    "tipo": "aplicacion",
+    "pregunta": "Una mujer con endometriosis recibe un agonista de la GnRH. ¿Por qué un medicamento que imita la GnRH acaba bajando los estrógenos?",
+    "respuesta": "Porque actúa sin pausa: tras el estímulo inicial, la hipófisis deja de liberar FSH y LH.",
+    "explicacion": "La GnRH natural solo funciona en pulsos.",
+    "fuentes": [
+      "sp-fsh",
+      "endotext-gnrh"
+    ]
+  }
+]

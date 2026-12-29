@@ -1,0 +1,538 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "cola",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una mujer lactante nota que una zona blanda de la axila se hincha igual que la mama. ¿Qué estructura normal puede explicarlo?",
+      "opciones": [
+        {
+          "id": "cola",
+          "texto": "La cola axilar de la mama",
+          "correcta": true,
+          "porque": "El tejido mamario puede prolongarse hasta la axila y responde como el resto."
+        },
+        {
+          "id": "serrato",
+          "texto": "El músculo serrato anterior",
+          "porque": "Es un músculo de la pared del tórax y no se hincha con la lactancia."
+        },
+        {
+          "id": "areola",
+          "texto": "Una glándula de Montgomery",
+          "porque": "Esas glándulas están en la areola, no en la axila."
+        },
+        {
+          "id": "fascia",
+          "texto": "La fascia del pectoral mayor",
+          "porque": "Es una lámina fibrosa detrás de la mama y no produce leche."
+        }
+      ],
+      "fuentes": [
+        "sp-glandula-mamaria",
+        "sp-mama"
+      ],
+      "seccion": "donde-esta-y-con-que-se-relaciona"
+    },
+    {
+      "id": "retromamario",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué permite que la mama normal se deslice sobre el músculo pectoral?",
+      "opciones": [
+        {
+          "id": "espacio",
+          "texto": "El espacio retromamario",
+          "correcta": true,
+          "porque": "Es una capa de tejido laxo entre la mama y la fascia del pectoral."
+        },
+        {
+          "id": "cooper",
+          "texto": "Los ligamentos de Cooper",
+          "porque": "Sostienen la mama y la unen a la fascia; no son un plano de deslizamiento."
+        },
+        {
+          "id": "conductos",
+          "texto": "Los conductos galactóforos",
+          "porque": "Transportan la leche hacia el pezón."
+        },
+        {
+          "id": "axilares",
+          "texto": "Los ganglios de la axila",
+          "porque": "Filtran la linfa y están fuera de ese plano."
+        }
+      ],
+      "fuentes": [
+        "sp-glandula-mamaria"
+      ],
+      "seccion": "donde-esta-y-con-que-se-relaciona"
+    },
+    {
+      "id": "mioepitelial",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué célula se contrae para empujar la leche fuera del alvéolo?",
+      "opciones": [
+        {
+          "id": "mio",
+          "texto": "La célula mioepitelial",
+          "correcta": true,
+          "porque": "Forma una red alrededor del alvéolo y se contrae con la oxitocina."
+        },
+        {
+          "id": "lacto",
+          "texto": "El lactocito del alvéolo",
+          "porque": "El lactocito fabrica la leche, pero no la expulsa."
+        },
+        {
+          "id": "adipo",
+          "texto": "La célula de la grasa",
+          "porque": "La grasa rodea la glándula y no se contrae."
+        },
+        {
+          "id": "lactotropo",
+          "texto": "El lactotropo hipofisario",
+          "porque": "Está en la hipófisis y fabrica prolactina."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-6",
+        "sp-mama"
+      ],
+      "seccion": "el-arbol-que-produce-la-leche"
+    },
+    {
+      "id": "ramsay",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué encontró el estudio con ecografía de 2005 sobre los senos galactóforos en mujeres que lactaban?",
+      "opciones": [
+        {
+          "id": "no",
+          "texto": "No los vio y propuso que los conductos solo transportan",
+          "correcta": true,
+          "porque": "Los conductos se ramificaban cerca del pezón y no tenían la dilatación descrita en los libros."
+        },
+        {
+          "id": "si",
+          "texto": "Los vio en todas y confirmó que almacenan mucha leche",
+          "porque": "Es la descripción clásica, pero el estudio no la confirmó."
+        },
+        {
+          "id": "tamano",
+          "texto": "Los vio solo en las mamas grandes y con mucha más grasa",
+          "porque": "No los vio en ninguna, y el tamaño no se relacionó con la producción."
+        },
+        {
+          "id": "uno",
+          "texto": "Los vio solo en la mama con más conductos",
+          "porque": "No los vio, y el número de conductos era parecido en ambas mamas."
+        }
+      ],
+      "fuentes": [
+        "ramsay-2005",
+        "openstax-28-6"
+      ],
+      "seccion": "lo-que-ensenan-los-libros-y-lo-que-se-ve-en-la-ecografia"
+    },
+    {
+      "id": "piel-naranja",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "La piel de una mama está hinchada, con aspecto de cáscara de naranja. En un cáncer, ¿qué lo produce?",
+      "opciones": [
+        {
+          "id": "linfa",
+          "texto": "La obstrucción de los vasos linfáticos",
+          "correcta": true,
+          "porque": "La linfa no drena y la piel se hincha."
+        },
+        {
+          "id": "cooper",
+          "texto": "El aflojamiento de los ligamentos de Cooper",
+          "porque": "Con la edad se aflojan y la mama desciende; no causan ese aspecto."
+        },
+        {
+          "id": "leche",
+          "texto": "El aumento de la prolactina",
+          "porque": "La prolactina produce leche, no este cambio de la piel."
+        },
+        {
+          "id": "grasa",
+          "texto": "El aumento normal de la grasa",
+          "porque": "La grasa cambia el volumen, no da ese aspecto a la piel."
+        }
+      ],
+      "fuentes": [
+        "sp-glandula-mamaria"
+      ],
+      "seccion": "lo-que-la-rodea-y-la-sostiene"
+    },
+    {
+      "id": "ptosis",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué la mama tiende a descender con la edad?",
+      "opciones": [
+        {
+          "id": "cooper",
+          "texto": "Porque se aflojan los ligamentos de Cooper",
+          "correcta": true,
+          "porque": "Son su sostén. Al aflojarse aparece la ptosis."
+        },
+        {
+          "id": "pectoral",
+          "texto": "Porque se retrae el músculo pectoral mayor",
+          "porque": "El pectoral está detrás y no es la causa del descenso."
+        },
+        {
+          "id": "conductos",
+          "texto": "Porque se alargan los conductos galactóforos",
+          "porque": "Los conductos transportan leche; no sostienen la mama."
+        },
+        {
+          "id": "costillas",
+          "texto": "Porque descienden la segunda y la sexta costilla",
+          "porque": "Las costillas marcan los límites, pero no se desplazan."
+        }
+      ],
+      "fuentes": [
+        "sp-mama"
+      ],
+      "seccion": "lo-que-la-rodea-y-la-sostiene"
+    },
+    {
+      "id": "ganglios-internos",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Un tumor está en la mitad interna de la mama. Además de la axila, ¿qué ganglios importan especialmente?",
+      "opciones": [
+        {
+          "id": "internos",
+          "texto": "Los mamarios internos, junto al esternón",
+          "correcta": true,
+          "porque": "Reciben linfa sobre todo de la mitad interna y algunos comunican con el otro lado."
+        },
+        {
+          "id": "inguinales",
+          "texto": "Los inguinales, en el pliegue de la ingle",
+          "porque": "No son un camino principal de drenaje de la mama."
+        },
+        {
+          "id": "supraclaviculares",
+          "texto": "Los supraclaviculares, sobre la clavícula",
+          "porque": "Solo reciben una pequeña parte de la linfa de la mama. La mitad interna drena a los mamarios internos."
+        },
+        {
+          "id": "intercostales",
+          "texto": "Los intercostales posteriores, entre las costillas",
+          "porque": "Reciben una pequeña parte de la linfa de la mama; no son el camino principal de la mitad interna."
+        }
+      ],
+      "fuentes": [
+        "sp-glandula-mamaria"
+      ],
+      "seccion": "linfa"
+    },
+    {
+      "id": "cuadrante",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Vista de frente, una lesión está a las 10 en la mama derecha. ¿En qué cuadrante está?",
+      "opciones": [
+        {
+          "id": "se",
+          "texto": "Superior externo",
+          "correcta": true,
+          "porque": "En la mama derecha vista de frente, las 10 quedan arriba y hacia la axila."
+        },
+        {
+          "id": "si",
+          "texto": "Superior interno",
+          "porque": "Sería así en la mama izquierda. El reloj no se invierte de un lado al otro."
+        },
+        {
+          "id": "ie",
+          "texto": "Inferior externo",
+          "porque": "Las 10 están por encima del pezón, no por debajo."
+        },
+        {
+          "id": "ii",
+          "texto": "Inferior interno",
+          "porque": "Está arriba y hacia la axila: justo lo contrario."
+        }
+      ],
+      "fuentes": [
+        "sp-examen-mama",
+        "sp-glandula-mamaria"
+      ],
+      "seccion": "como-se-describe-un-hallazgo"
+    },
+    {
+      "id": "mas-frecuente",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué el cuadrante superior externo merece atención especial en el examen?",
+      "opciones": [
+        {
+          "id": "mas",
+          "texto": "Tiene más tejido y más casos de cáncer",
+          "correcta": true,
+          "porque": "Contiene más tejido mamario que los demás y es el sitio más frecuente del cáncer."
+        },
+        {
+          "id": "conductos",
+          "texto": "Es el único que contiene conductos",
+          "porque": "Los conductos se distribuyen como radios por toda la mama."
+        },
+        {
+          "id": "sensibilidad",
+          "texto": "Es el único que tiene ligamentos de Cooper",
+          "porque": "Esos ligamentos están en toda la mama."
+        },
+        {
+          "id": "pezon",
+          "texto": "Es donde se abren los galactóforos",
+          "porque": "Se abren en el pezón, en el centro."
+        }
+      ],
+      "fuentes": [
+        "sp-examen-mama",
+        "sp-glandula-mamaria"
+      ],
+      "seccion": "como-se-describe-un-hallazgo"
+    },
+    {
+      "id": "menopausia",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué cambia en la mama después de la menopausia?",
+      "opciones": [
+        {
+          "id": "grasa",
+          "texto": "La glándula se reduce y la reemplaza grasa",
+          "correcta": true,
+          "porque": "Bajan los estrógenos y la progesterona, y la glándula pierde su estímulo."
+        },
+        {
+          "id": "alveolos",
+          "texto": "Los alvéolos se multiplican y los conductos crecen",
+          "porque": "Eso ocurre en el embarazo."
+        },
+        {
+          "id": "igual",
+          "texto": "La glándula crece y la grasa casi desaparece",
+          "porque": "Es lo contrario de lo que ocurre."
+        },
+        {
+          "id": "liquido",
+          "texto": "La hinchazón mensual se vuelve más intensa",
+          "porque": "Sin ciclos no hay ese vaivén mensual."
+        }
+      ],
+      "fuentes": [
+        "sp-mama",
+        "sp-examen-mama"
+      ],
+      "seccion": "como-cambia-a-lo-largo-de-la-vida"
+    },
+    {
+      "id": "placenta",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer pregunta por qué la leche abundante aparece unos días después del parto y no durante el embarazo. ¿Qué cambio lo explica?",
+      "opciones": [
+        {
+          "id": "freno",
+          "texto": "La salida de la placenta quita el freno hormonal",
+          "correcta": true,
+          "porque": "La progesterona y los estrógenos caen y la prolactina puede actuar."
+        },
+        {
+          "id": "prolactina",
+          "texto": "La prolactina aparece por primera vez al nacer",
+          "porque": "Ya estaba alta durante el embarazo."
+        },
+        {
+          "id": "oxitocina",
+          "texto": "La oxitocina empieza a fabricar la leche entonces",
+          "porque": "La oxitocina expulsa la leche; no la fabrica."
+        },
+        {
+          "id": "alveolos",
+          "texto": "Los alvéolos se forman en los días siguientes",
+          "porque": "Los alvéolos se desarrollan durante el embarazo."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-6",
+        "sp-histologia-mama"
+      ],
+      "seccion": "preparar-sin-producir"
+    },
+    {
+      "id": "eyeccion",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer produce leche, pero el reflejo que la expulsa está bloqueado. ¿Qué hormona no está actuando?",
+      "opciones": [
+        {
+          "id": "oxitocina",
+          "texto": "La oxitocina de la hipófisis posterior",
+          "correcta": true,
+          "porque": "Contrae las células mioepiteliales, que empujan la leche a los conductos."
+        },
+        {
+          "id": "prolactina",
+          "texto": "La prolactina de la hipófisis anterior",
+          "porque": "La prolactina produce leche, y en este caso hay producción."
+        },
+        {
+          "id": "dopamina",
+          "texto": "La dopamina que llega del hipotálamo",
+          "porque": "La dopamina frena la prolactina; no expulsa leche."
+        },
+        {
+          "id": "progesterona",
+          "texto": "La progesterona del cuerpo lúteo",
+          "porque": "Frena la producción durante el embarazo."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-6"
+      ],
+      "seccion": "producir-y-expulsar"
+    },
+    {
+      "id": "antipsicotico",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer que no está embarazada ni lactando empieza un antipsicótico que bloquea la dopamina, y le sale leche. ¿Por qué?",
+      "opciones": [
+        {
+          "id": "freno",
+          "texto": "Se perdió el freno de la prolactina",
+          "correcta": true,
+          "porque": "La dopamina frena la prolactina. Si se bloquea, la prolactina sube y puede haber galactorrea."
+        },
+        {
+          "id": "oxitocina",
+          "texto": "Aumentó la oxitocina que sale del ovario",
+          "porque": "La oxitocina de este reflejo viene de la hipófisis posterior, y expulsa la leche."
+        },
+        {
+          "id": "progesterona",
+          "texto": "Aumentó mucho la progesterona",
+          "porque": "La progesterona frena la producción de leche."
+        },
+        {
+          "id": "estrogenos",
+          "texto": "Bajaron los estrógenos del ovario",
+          "porque": "El medicamento actúa sobre la dopamina, que frena la prolactina."
+        }
+      ],
+      "fuentes": [
+        "sp-prolactina"
+      ],
+      "seccion": "producir-y-expulsar"
+    },
+    {
+      "id": "calostro",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "A las 24 horas del parto, una madre se preocupa porque solo sale un poco de líquido espeso y amarillento. ¿Qué es?",
+      "opciones": [
+        {
+          "id": "calostro",
+          "texto": "Calostro, lo esperado en esos días",
+          "correcta": true,
+          "porque": "La primera leche es escasa y espesa, con muchas proteínas y anticuerpos."
+        },
+        {
+          "id": "madura",
+          "texto": "Leche madura, producida en exceso",
+          "porque": "La madura llega después y en más cantidad."
+        },
+        {
+          "id": "infeccion",
+          "texto": "Pus, propio de una infección mamaria",
+          "porque": "El aspecto descrito es el del calostro normal."
+        },
+        {
+          "id": "fracaso",
+          "texto": "Una señal de que no tendrá leche",
+          "porque": "Que salga poco al comienzo es lo esperado."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-6",
+        "sp-leche-materna"
+      ],
+      "seccion": "del-calostro-a-la-leche-madura"
+    },
+    {
+      "id": "pezon-nuevo",
+      "tema": "anatomia-fisiologia-mama",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "El pezón de una mujer de 58 años, que siempre salía, se ha hundido en los últimos meses. ¿Cómo se interpreta?",
+      "opciones": [
+        {
+          "id": "estudiar",
+          "texto": "Es un cambio nuevo y hay que estudiarlo",
+          "correcta": true,
+          "porque": "Un pezón invertido de siempre puede ser normal, pero uno que se hunde de nuevo puede indicar enfermedad."
+        },
+        {
+          "id": "variante",
+          "texto": "Es una variante normal que no se estudia",
+          "porque": "Lo sería si estuviera así de siempre, no si es reciente."
+        },
+        {
+          "id": "menopausia",
+          "texto": "Es un efecto esperado de la menopausia",
+          "porque": "La menopausia reduce la glándula, pero no explica por sí sola este cambio."
+        },
+        {
+          "id": "ciclo",
+          "texto": "Es un cambio propio de la fase lútea",
+          "porque": "A esa edad y con meses de evolución, el ciclo no lo explica."
+        }
+      ],
+      "fuentes": [
+        "sp-glandula-mamaria"
+      ],
+      "seccion": "variantes-normales"
+    }
+  ]
+}

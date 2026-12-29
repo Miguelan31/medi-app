@@ -41,3 +41,7 @@ Al añadir Práctica, la prueba falló sin que fallara la app. Comprueba esto an
 - **Toque fuera de la pantalla:** una página creció y el botón quedó desplazado. Vuelve arriba antes de tocar el menú superior.
 - **Hoja cerrada a mitad de su entrada:** un paso normal parecía un salto porque se comparaba con el trozo visto. Se compara con
   el viaje completo.
+
+## Palabra larga fuera de la tarjeta (29 dic 2026)
+A 360 px con texto al 200 %, "gonadotropinas" se salía de la tarjeta de preguntas. `break-word` no reduce el ancho mínimo dentro
+de una rejilla: hacen falta `minmax(0, 1fr)` y `anywhere`. Mide el borde de la tarjeta, no solo el de la pantalla.

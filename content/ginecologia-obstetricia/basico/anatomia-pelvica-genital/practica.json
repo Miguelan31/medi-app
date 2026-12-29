@@ -1,0 +1,539 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "sondaje",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Al colocar una sonda vesical hay que encontrar el orificio de la uretra. ¿Dónde se busca?",
+      "opciones": [
+        {
+          "id": "entre",
+          "texto": "Entre el clítoris y el orificio de la vagina",
+          "correcta": true,
+          "porque": "El vestíbulo contiene, de adelante hacia atrás, la uretra y la vagina, con el clítoris por delante."
+        },
+        {
+          "id": "detras",
+          "texto": "Entre el orificio de la vagina y el ano",
+          "porque": "Detrás de la vagina ya no hay orificio urinario: sigue la piel hasta el ano."
+        },
+        {
+          "id": "delante",
+          "texto": "Por delante del clítoris, sobre la línea media",
+          "porque": "Por delante del clítoris está el monte del pubis."
+        },
+        {
+          "id": "lados",
+          "texto": "A los lados del orificio de la vagina",
+          "porque": "A los lados y algo por detrás se abren las glándulas de Bartholin."
+        }
+      ],
+      "fuentes": [
+        "sp-genitales-externos",
+        "openstax-27-2"
+      ],
+      "seccion": "el-vestibulo"
+    },
+    {
+      "id": "bartholin",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una mujer consulta por un bulto doloroso a un lado de la parte posterior de la entrada vaginal. ¿Qué estructura normal está en ese lugar?",
+      "opciones": [
+        {
+          "id": "bartholin",
+          "texto": "La glándula de Bartholin",
+          "correcta": true,
+          "porque": "Está a los lados y algo por detrás del orificio vaginal. En ella se pueden formar quistes y abscesos."
+        },
+        {
+          "id": "skene",
+          "texto": "La glándula de Skene",
+          "porque": "Las de Skene están a los lados de la uretra, más adelante."
+        },
+        {
+          "id": "glande",
+          "texto": "El glande y el cuerpo del clítoris",
+          "porque": "El glande está adelante, en la línea media, donde se juntan los labios menores."
+        },
+        {
+          "id": "monte",
+          "texto": "El monte del pubis",
+          "porque": "Es una almohadilla de grasa sobre el pubis, por delante de toda la vulva."
+        }
+      ],
+      "fuentes": [
+        "sp-genitales-externos",
+        "sp-bartholin"
+      ],
+      "seccion": "el-vestibulo"
+    },
+    {
+      "id": "clitoris",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué parte del clítoris se ve desde fuera?",
+      "opciones": [
+        {
+          "id": "glande",
+          "texto": "Solo el glande",
+          "correcta": true,
+          "porque": "El cuerpo y las raíces quedan ocultos bajo la piel: el órgano es mayor de lo que se ve."
+        },
+        {
+          "id": "todo",
+          "texto": "El órgano completo",
+          "porque": "La mayor parte está en profundidad."
+        },
+        {
+          "id": "raices",
+          "texto": "Solo las raíces",
+          "porque": "Las raíces son profundas y no se ven desde fuera."
+        },
+        {
+          "id": "bulbos",
+          "texto": "Solo los bulbos",
+          "porque": "Los bulbos del vestíbulo son otra estructura eréctil, también profunda."
+        }
+      ],
+      "fuentes": [
+        "sp-genitales-externos"
+      ],
+      "seccion": "vulva"
+    },
+    {
+      "id": "fornix",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Se necesita obtener líquido acumulado entre el útero y el recto a través de la vagina. ¿Por dónde es más corto el camino?",
+      "opciones": [
+        {
+          "id": "posterior",
+          "texto": "Por el fórnix posterior",
+          "correcta": true,
+          "porque": "Es el más profundo y queda junto al fondo de saco de Douglas. El procedimiento es la culdocentesis."
+        },
+        {
+          "id": "anterior",
+          "texto": "Por el fórnix anterior",
+          "porque": "El anterior mira hacia la vejiga, no hacia el recto."
+        },
+        {
+          "id": "lateral",
+          "texto": "Por un fórnix lateral",
+          "porque": "Los laterales miran hacia los lados del cuello, donde cruzan la arteria uterina y el uréter."
+        },
+        {
+          "id": "cuello",
+          "texto": "Por el conducto cervical",
+          "porque": "Ese conducto lleva a la cavidad del útero, no al fondo de saco."
+        }
+      ],
+      "fuentes": [
+        "sp-genitales-internos",
+        "sp-cavidad-pelvica"
+      ],
+      "seccion": "vagina"
+    },
+    {
+      "id": "pared-anterior",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer tiene un abultamiento en la pared anterior de la vagina que aumenta al pujar. ¿Qué órgano está descendiendo con más probabilidad?",
+      "opciones": [
+        {
+          "id": "vejiga",
+          "texto": "La vejiga, situada delante",
+          "correcta": true,
+          "porque": "La vejiga y la uretra están justo delante de la vagina. Si esa pared se debilita, la vejiga desciende."
+        },
+        {
+          "id": "recto",
+          "texto": "El recto, situado detrás",
+          "porque": "El recto está detrás: abultaría la pared posterior."
+        },
+        {
+          "id": "ovario",
+          "texto": "El ovario, situado al lado",
+          "porque": "Los ovarios están arriba, a los lados del útero, lejos de la pared anterior."
+        },
+        {
+          "id": "sigma",
+          "texto": "El colon, situado arriba",
+          "porque": "No se relaciona con la pared anterior de la vagina."
+        }
+      ],
+      "fuentes": [
+        "sp-genitales-internos",
+        "sp-prolapso"
+      ],
+      "seccion": "vagina"
+    },
+    {
+      "id": "duchas",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué las duchas vaginales pueden aumentar el riesgo de infección?",
+      "opciones": [
+        {
+          "id": "flora",
+          "texto": "Porque alteran los lactobacilos y la acidez",
+          "correcta": true,
+          "porque": "Los lactobacilos producen el ácido láctico que protege la vagina. Lavarla rompe ese equilibrio."
+        },
+        {
+          "id": "himen",
+          "texto": "Porque destruyen las glándulas de Bartholin",
+          "porque": "Esas glándulas están en el vestíbulo y no se destruyen con el lavado."
+        },
+        {
+          "id": "ciclo",
+          "texto": "Porque adelantan el desprendimiento endometrial",
+          "porque": "El desprendimiento depende de las hormonas, no del lavado."
+        },
+        {
+          "id": "cuello",
+          "texto": "Porque cierran el conducto endocervical",
+          "porque": "El lavado no cierra el conducto. Lo que cambia es el medio de la vagina."
+        }
+      ],
+      "fuentes": [
+        "openstax-27-2"
+      ],
+      "seccion": "vagina"
+    },
+    {
+      "id": "asherman",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Tras un raspado del útero, una mujer deja de menstruar y se encuentran cicatrices que unen las paredes de la cavidad. ¿Qué capa se dañó?",
+      "opciones": [
+        {
+          "id": "basal",
+          "texto": "La capa basal del endometrio",
+          "correcta": true,
+          "porque": "La basal regenera el endometrio en cada ciclo. Si se daña, pueden quedar adherencias: es el síndrome de Asherman."
+        },
+        {
+          "id": "funcional",
+          "texto": "La capa funcional del endometrio",
+          "porque": "Esa capa se pierde en cada menstruación y vuelve a crecer desde la basal."
+        },
+        {
+          "id": "perimetrio",
+          "texto": "El perimetrio que cubre el útero",
+          "porque": "Es la cubierta externa. No regenera el endometrio."
+        },
+        {
+          "id": "epitelio",
+          "texto": "El epitelio escamoso del ectocérvix",
+          "porque": "Está en el cuello, por fuera de la cavidad del útero."
+        }
+      ],
+      "fuentes": [
+        "sp-utero",
+        "openstax-27-2"
+      ],
+      "seccion": "capas"
+    },
+    {
+      "id": "zona-transformacion",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué la muestra de tamización del cuello uterino debe incluir la zona de transformación?",
+      "opciones": [
+        {
+          "id": "lesiones",
+          "texto": "Porque allí aparece la mayoría de las lesiones",
+          "correcta": true,
+          "porque": "Es donde el epitelio cilíndrico cambia a escamoso, y el sitio más frecuente de displasia y cáncer."
+        },
+        {
+          "id": "moco",
+          "texto": "Porque allí se produce el ácido láctico vaginal",
+          "porque": "El ácido láctico lo producen los lactobacilos de la vagina."
+        },
+        {
+          "id": "himen",
+          "texto": "Porque allí termina el epitelio de la vulva",
+          "porque": "La vulva está fuera de la vagina, lejos del cuello."
+        },
+        {
+          "id": "basal",
+          "texto": "Porque allí se regenera la capa funcional",
+          "porque": "La capa funcional se regenera en el endometrio, desde la basal."
+        }
+      ],
+      "fuentes": [
+        "sp-reproduccion-femenina"
+      ],
+      "seccion": "el-cuello-una-frontera-entre-dos-epitelios"
+    },
+    {
+      "id": "version-flexion",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué describe la flexión del útero?",
+      "opciones": [
+        {
+          "id": "cuerpo",
+          "texto": "La inclinación del cuerpo respecto al cuello",
+          "correcta": true,
+          "porque": "La flexión compara dos partes del propio útero."
+        },
+        {
+          "id": "utero",
+          "texto": "La inclinación del útero respecto a la vagina",
+          "porque": "Eso es la versión."
+        },
+        {
+          "id": "ligamento",
+          "texto": "La tensión del ligamento redondo al crecer",
+          "porque": "El ligamento redondo ayuda a la posición, pero no la define."
+        },
+        {
+          "id": "rotacion",
+          "texto": "El giro del ovario sobre sus ligamentos",
+          "porque": "Eso es una torsión, un problema del ovario."
+        }
+      ],
+      "fuentes": [
+        "sp-utero"
+      ],
+      "seccion": "posicion"
+    },
+    {
+      "id": "retroversion",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer sin síntomas lee en su ecografía \"útero en retroversión\". ¿Qué interpretación es correcta?",
+      "opciones": [
+        {
+          "id": "variante",
+          "texto": "Es una variante anatómica frecuente",
+          "correcta": true,
+          "porque": "El útero se inclina hacia el recto en vez de hacia la vejiga. Sin síntomas, es solo su posición."
+        },
+        {
+          "id": "prolapso",
+          "texto": "Es un prolapso que está comenzando",
+          "porque": "El prolapso es un descenso, no una inclinación hacia atrás."
+        },
+        {
+          "id": "tumor",
+          "texto": "Indica una masa que empuja el útero",
+          "porque": "La posición puede ser así de siempre; por sí sola no indica una masa."
+        },
+        {
+          "id": "asherman",
+          "texto": "Indica cicatrices dentro del útero",
+          "porque": "Las adherencias están dentro de la cavidad y no se diagnostican por la posición."
+        }
+      ],
+      "fuentes": [
+        "sp-utero",
+        "sp-genitales-internos"
+      ],
+      "seccion": "posicion"
+    },
+    {
+      "id": "ectopico",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Se confirma un embarazo en la trompa. ¿En qué parte es más probable que esté?",
+      "opciones": [
+        {
+          "id": "ampolla",
+          "texto": "En la ampolla",
+          "correcta": true,
+          "porque": "Es el lugar habitual de la fecundación y el sitio más frecuente del embarazo ectópico."
+        },
+        {
+          "id": "istmo",
+          "texto": "En el istmo",
+          "porque": "Es posible, pero menos frecuente que en la ampolla."
+        },
+        {
+          "id": "intramural",
+          "texto": "En la intramural",
+          "porque": "Es la parte que atraviesa la pared del útero. No es la más frecuente."
+        },
+        {
+          "id": "fimbrias",
+          "texto": "En las fimbrias",
+          "porque": "Captan el ovocito, pero no son el sitio más frecuente de implantación."
+        }
+      ],
+      "fuentes": [
+        "sp-trompa",
+        "sp-genitales-internos"
+      ],
+      "seccion": "trompas-uterinas"
+    },
+    {
+      "id": "cilios",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "El ovocito no puede moverse por sí mismo. ¿Qué lo lleva hacia el útero?",
+      "opciones": [
+        {
+          "id": "cilios",
+          "texto": "El batir de los cilios y el músculo de la trompa",
+          "correcta": true,
+          "porque": "Los cilios crean una corriente hacia el útero y las contracciones acercan las fimbrias al ovario."
+        },
+        {
+          "id": "ligamento",
+          "texto": "La tracción del ligamento propio del ovario",
+          "porque": "Ese ligamento une el ovario con el útero, pero no transporta el ovocito."
+        },
+        {
+          "id": "gravedad",
+          "texto": "El peso del líquido acumulado en el fondo de saco",
+          "porque": "El líquido se acumula en la parte baja y no empuja el ovocito a la trompa."
+        },
+        {
+          "id": "miometrio",
+          "texto": "Las contracciones del miometrio en cada ciclo",
+          "porque": "El miometrio es la pared del útero. El ovocito aún no ha llegado allí."
+        }
+      ],
+      "fuentes": [
+        "openstax-27-2"
+      ],
+      "seccion": "como-avanza-el-ovocito"
+    },
+    {
+      "id": "suspensorio",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Para extirpar un ovario hay que ligar los vasos ováricos. ¿Qué ligamento los contiene?",
+      "opciones": [
+        {
+          "id": "suspensorio",
+          "texto": "El suspensorio, que va a la pared pélvica",
+          "correcta": true,
+          "porque": "Lleva la arteria y la vena ováricas. También se llama infundibulopélvico."
+        },
+        {
+          "id": "propio",
+          "texto": "El propio, que va al lado del útero",
+          "porque": "Une el ovario con el útero y no lleva esos vasos."
+        },
+        {
+          "id": "redondo",
+          "texto": "El redondo, que va por la ingle al labio mayor",
+          "porque": "Va del útero al labio mayor por el conducto inguinal."
+        },
+        {
+          "id": "uterosacro",
+          "texto": "El uterosacro, que va hasta el sacro",
+          "porque": "Sostiene el cuello uterino y no llega al ovario."
+        }
+      ],
+      "fuentes": [
+        "sp-ligamento-ancho",
+        "sp-ovario"
+      ],
+      "seccion": "ovarios"
+    },
+    {
+      "id": "aorta",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "La arteria ovárica nace de la aorta, muy por encima de la pelvis. ¿Por qué?",
+      "opciones": [
+        {
+          "id": "descenso",
+          "texto": "Porque el ovario se formó en el abdomen y descendió",
+          "correcta": true,
+          "porque": "Al bajar a la pelvis conservó sus vasos de origen."
+        },
+        {
+          "id": "tamano",
+          "texto": "Porque el ovario necesita mucha más sangre que el útero",
+          "porque": "El motivo es su origen, no una mayor necesidad de sangre."
+        },
+        {
+          "id": "uterina",
+          "texto": "Porque la arteria uterina no llega a los anexos",
+          "porque": "La arteria uterina sí da ramas que llegan a la trompa y se unen con la ovárica."
+        },
+        {
+          "id": "ancho",
+          "texto": "Porque el ligamento ancho carece de vasos",
+          "porque": "El ligamento ancho sí lleva vasos entre sus dos hojas."
+        }
+      ],
+      "fuentes": [
+        "sp-genitales-internos",
+        "sp-trompa"
+      ],
+      "seccion": "ovarios"
+    },
+    {
+      "id": "douglas",
+      "tema": "anatomia-pelvica-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "En una ecografía hecha el día de la ovulación se ve un poco de líquido en el fondo de saco de Douglas. ¿Cómo se interpreta?",
+      "opciones": [
+        {
+          "id": "normal",
+          "texto": "Puede ser normal en ese momento",
+          "correcta": true,
+          "porque": "Al ovular y al menstruar puede acumularse una pequeña cantidad de líquido en ese espacio."
+        },
+        {
+          "id": "absceso",
+          "texto": "Demuestra que se formó un absceso",
+          "porque": "Un absceso puede acumular pus allí, pero un poco de líquido no lo demuestra."
+        },
+        {
+          "id": "vejiga",
+          "texto": "Procede de la vejiga perforada",
+          "porque": "La vejiga queda delante del útero. Este espacio está detrás."
+        },
+        {
+          "id": "embarazo",
+          "texto": "Confirma un embarazo reciente",
+          "porque": "El líquido no confirma un embarazo."
+        }
+      ],
+      "fuentes": [
+        "sp-cavidad-pelvica"
+      ],
+      "seccion": "dos-relaciones-que-evitan-danos"
+    }
+  ]
+}

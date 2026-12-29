@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 330" role="img" aria-labelledby="utero-t" aria-describedby="utero-d">
+<title id="utero-t">Útero, trompas y ovarios vistos de frente</title>
+<desc id="utero-d">El útero está en el centro, abierto para ver su cavidad triangular. De arriba abajo se distinguen el fondo, el cuerpo, el istmo y el cuello, que asoma en la vagina. De cada ángulo superior sale una trompa. En la de la derecha se rotulan sus partes desde el útero hacia fuera: intramural, istmo, ampolla e infundíbulo con fimbrias, junto al ovario. En el lado izquierdo, el ligamento propio une el ovario con el útero y el ligamento suspensorio lo une con la pared de la pelvis. El ligamento cardinal va del cuello a la pared.</desc>
+<path class="g-velo-tejido" d="M126 84C96 72 60 74 34 96L30 196L146 214L140 150Z"/>
+<path class="g-velo-tejido" d="M214 84C244 72 280 74 306 96L310 196L194 214L200 150Z"/>
+<path class="g-tejido-3" d="M132 86C108 66 78 60 50 74C38 80 30 92 26 104L34 102L36 112L43 102L49 110L54 98C74 84 104 88 130 100Z"/>
+<path class="g-tejido-3" d="M208 86C232 66 262 60 290 74C302 80 310 92 314 104L306 102L304 112L297 102L291 110L286 98C266 84 236 88 210 100Z"/>
+<path class="g-tejido-1" d="M170 58C196 58 216 72 216 92C216 118 204 142 196 168C192 182 194 190 196 204C198 222 190 232 170 232C150 232 142 222 144 204C146 190 148 182 144 168C136 142 124 118 124 92C124 72 144 58 170 58Z"/>
+<path class="g-tejido-2" d="M136 206C132 240 132 268 134 292H206C208 268 208 240 204 206C202 228 192 238 170 238C148 238 138 228 136 206Z"/>
+<path class="g-hueco" d="M170 86C182 86 196 86 208 92C196 108 182 138 175 170C173 184 174 200 174 230H166C166 200 167 184 165 170C158 138 144 108 132 92C144 86 158 86 170 86Z"/>
+<path class="g-luz" d="M208 92C232 76 262 70 290 86"/>
+<path class="g-ligamento" d="M124 118L92 134"/><path class="g-ligamento" d="M46 128L18 96"/><path class="g-ligamento" d="M216 118L248 134"/><path class="g-ligamento" d="M294 128L322 96"/>
+<path class="g-ligamento" d="M145 208L28 216M145 214L28 226M195 208L312 216M195 214L312 226"/>
+<ellipse class="g-tejido-4" cx="69" cy="134" rx="24" ry="14"/><ellipse class="g-tejido-4" cx="271" cy="134" rx="24" ry="14"/>
+<path class="g-guia" d="M170 66V38M211 92L204 26M236 78L240 52M264 72L276 30M306 88L322 62M106 126L104 164M24 102L24 40M60 220V240M176 214H222L236 252M196 274H236"/>
+<text class="g-etiqueta serie-texto-1" x="164" y="34" text-anchor="end">Fondo</text>
+<text class="g-etiqueta serie-texto-1" x="170" y="128" text-anchor="middle">Cuerpo</text>
+<text class="g-etiqueta serie-texto-1" x="170" y="184" text-anchor="middle">Istmo</text>
+<text class="g-nota" x="204" y="20" text-anchor="middle">Intramural</text>
+<text class="g-nota" x="240" y="47" text-anchor="middle">Istmo</text>
+<text class="g-nota" x="280" y="25" text-anchor="middle">Ampolla</text>
+<text class="g-nota" x="336" y="56" text-anchor="end">Infundíbulo</text>
+<text class="g-etiqueta" x="4" y="22">Ligamento</text><text class="g-etiqueta" x="4" y="36">suspensorio</text>
+<text class="g-etiqueta" x="80" y="178">Lig. propio</text>
+<text class="g-etiqueta serie-texto-4" x="69" y="138" text-anchor="middle">Ovario</text>
+<text class="g-etiqueta" x="60" y="254" text-anchor="middle">Lig. cardinal</text>
+<text class="g-etiqueta serie-texto-1" x="240" y="256">Cuello uterino</text>
+<text class="g-etiqueta serie-texto-2" x="240" y="278">Vagina</text>
+<text class="g-etiqueta" x="268" y="184" text-anchor="middle">Lig. ancho</text>
+</svg>

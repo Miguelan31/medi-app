@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 372" role="img" aria-labelledby="eje-t" aria-describedby="eje-d">
+<title id="eje-t">Eje hipotálamo-hipófisis-ovario</title>
+<desc id="eje-d">Tres niveles de arriba abajo. El hipotálamo libera GnRH en pulsos y estimula la hipófisis anterior. Esta libera FSH y LH, que estimulan el ovario. El ovario produce estradiol, progesterona e inhibina. A la izquierda, una línea discontinua muestra que el estradiol y la progesterona frenan el hipotálamo y la hipófisis. A la derecha, otra muestra que la inhibina frena la FSH en la hipófisis, y una línea continua, que el estradiol alto y sostenido estimula la hipófisis antes de ovular. Debajo del ovario se indican los órganos sobre los que actúan sus hormonas.</desc>
+<rect class="g-tejido-3" x="105" y="8" width="130" height="38" rx="10"/><text class="g-etiqueta serie-texto-3" x="170" y="32" text-anchor="middle">Hipotálamo</text>
+<rect class="g-tejido-4" x="105" y="112" width="130" height="38" rx="10"/><text class="g-etiqueta serie-texto-4" x="170" y="136" text-anchor="middle">Hipófisis anterior</text>
+<rect class="g-tejido-1" x="105" y="220" width="130" height="38" rx="10"/><text class="g-etiqueta serie-texto-1" x="170" y="244" text-anchor="middle">Ovario</text>
+<path class="g-flecha g-flecha-avance" d="M170 48V106M164 98L170 107L176 98M152 152V214M146 206L152 215L158 206M188 152V214M182 206L188 215L194 206M170 260V312M164 304L170 313L176 304"/>
+<text class="g-etiqueta" x="180" y="74">GnRH</text><text class="g-nota" x="180" y="89">en pulsos</text>
+<text class="g-etiqueta" x="144" y="186" text-anchor="end">FSH</text><text class="g-etiqueta" x="196" y="186">LH</text>
+<text class="g-nota" x="170" y="290" text-anchor="middle">Estradiol y progesterona</text>
+<text class="g-etiqueta" x="170" y="332" text-anchor="middle">Útero, mama, hueso y otros</text>
+<path class="g-flecha g-flecha-freno" d="M104 246H90V27H98M90 131H98"/><path class="g-tope" d="M100 19V35M100 123V139"/>
+<text class="g-etiqueta serie-texto-1" x="4" y="190">Estradiol y</text><text class="g-etiqueta serie-texto-1" x="4" y="204">progesterona</text><text class="g-nota" x="4" y="219">frenan</text>
+<path class="g-flecha g-flecha-freno" d="M236 230H256V142H242"/><path class="g-tope" d="M240 134V150"/>
+<text class="g-etiqueta serie-texto-1" x="261" y="206">Inhibina</text><text class="g-nota" x="261" y="221">frena la FSH</text>
+<path class="g-flecha g-flecha-avance" d="M236 250H335V122H242M250 116L241 122L250 128"/>
+<text class="g-etiqueta serie-texto-2" x="336" y="80" text-anchor="end">Estradiol alto</text><text class="g-nota" x="336" y="95" text-anchor="end">y sostenido:</text><text class="g-nota" x="336" y="110" text-anchor="end">estimula</text>
+<path class="g-flecha g-flecha-avance" d="M20 360H50"/><text class="g-nota" x="56" y="364">Estimula</text>
+<path class="g-flecha g-flecha-freno" d="M180 360H210"/><text class="g-nota" x="216" y="364">Frena</text>
+</svg>
