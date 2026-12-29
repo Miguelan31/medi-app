@@ -24,7 +24,14 @@ export interface FichaLeccion {
   orden: number;
   publicada?: Publicada;
   /** Banco de Práctica. Solo si está aprobado, o en modo local. */
-  practica?: { preguntas: string[]; archivo: string; borrador: boolean };
+  practica?: {
+    preguntas: string[];
+    /** Posición en `preguntas` de las que tienen alguna versión de ese tipo. */
+    casos: number[];
+    conceptos: number[];
+    archivo: string;
+    borrador: boolean;
+  };
 }
 export type FichaPublicada = FichaLeccion & { publicada: Publicada };
 

@@ -1,5 +1,6 @@
+import { reconstruir } from './actividad.ts';
 import type { Datos } from './bd.ts';
-import { VERSION, type Ajuste, type Intento, type Lectura, type Recuerdo, type Repaso, type Sesion } from './esquema.ts';
+import { VERSION, type Actividad, type Ajuste, type Intento, type Lectura, type Recuerdo, type Repaso, type Sesion } from './esquema.ts';
 import { esDia } from './dia.ts';
 import { convertir, idRepaso } from './repaso.ts';
 import { MATERIA, RETIRADAS } from './materias.ts';
@@ -23,6 +24,7 @@ export const crearCopia = (datos: Datos, ahora = new Date()): Copia => ({
   intentos: datos.intentos,
   sesiones: datos.sesiones,
   repasos: datos.repasos,
+  actividad: datos.actividad,
 });
 
 export const nombreArchivo = (copia: Copia): string => `${TIPO}-${copia.creada.slice(0, 10)}.json`;
@@ -42,16 +44,22 @@ const esAjuste = (v: unknown): v is Ajuste =>
 const esLectura = (v: unknown): v is Lectura =>
   esObjeto(v) && esTexto(v.leccion) && esTexto(v.seccion) && typeof v.dentro === 'number' &&
   typeof v.terminada === 'boolean' && esFecha(v.fecha) &&
+  (v.completada === undefined || esDia(v.completada)) &&
   (v.vistos === undefined || (Array.isArray(v.vistos) && v.vistos.every(esTexto)));
 
 const esIntento = (v: unknown): v is Intento =>
-  esObjeto(v) && esTexto(v.id) && esTexto(v.leccion) && esTexto(v.pregunta) && typeof v.acertada === 'boolean' && esFecha(v.fecha);
+  esObjeto(v) && esTexto(v.id) && esTexto(v.leccion) && esTexto(v.pregunta) && typeof v.acertada === 'boolean' && esFecha(v.fecha) &&
+  (v.versiones === undefined || (Array.isArray(v.versiones) && v.versiones.every(esTexto)));
 
 const esSesion = (v: unknown): v is Sesion =>
   esObjeto(v) && v.id === 'actual' && esFecha(v.fecha) && Array.isArray(v.preguntas) &&
   Number.isInteger(v.posicion) && (v.posicion as number) >= 0 && (v.posicion as number) <= v.preguntas.length &&
   v.preguntas.every((p: unknown) => esObjeto(p) && esTexto(p.leccion) && esTexto(p.pregunta) && Array.isArray(p.opciones) &&
-    p.opciones.every(esTexto) && (p.elegida === undefined || esTexto(p.elegida)));
+    p.opciones.every(esTexto) && (p.version === undefined || esTexto(p.version)) && (p.elegida === undefined || esTexto(p.elegida)));
+
+const esCuenta = (v: unknown): v is number => Number.isInteger(v) && (v as number) >= 0;
+const esActividad = (v: unknown): v is Actividad =>
+  esObjeto(v) && esDia(v.dia) && esCuenta(v.preguntas) && esCuenta(v.aciertos) && esCuenta(v.partes);
 
 const esPositivo = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v) && v > 0;
 const esRepaso = (v: unknown): v is Repaso =>
@@ -60,8 +68,10 @@ const esRepaso = (v: unknown): v is Repaso =>
   [1, 2, 3, 4].includes(v.nota as number) && esPositivo(v.estabilidad) && esPositivo(v.dificultad) &&
   esPositivo(v.veces) && Number.isInteger(v.fallos) && (v.fallos as number) >= 0;
 
+type SinCalcular = Omit<Datos, 'repasos' | 'actividad'>;
+
 /** Deja solo lo que sirve: una copia antigua puede traer datos de materias que la app ya no tiene. */
-function sinRetiradas({ recuerdos, ajustes, lecturas, ...practica }: Omit<Datos, 'repasos'>): Omit<Datos, 'repasos'> {
+function sinRetiradas({ recuerdos, ajustes, lecturas, ...practica }: SinCalcular): SinCalcular {
   const retiradas = new Set(recuerdos.filter((r) => RETIRADAS.includes(r.materia)).map((r) => r.leccion));
   return {
     ...practica,
@@ -95,14 +105,22 @@ export function leerCopia(texto: string): Copia {
   const [intentos, sesiones] = (datos.version as number) < 3 ? [[], []] : [datos.intentos, datos.sesiones];
   // Hasta la versión 3 no había repaso: sale de lo que se respondió.
   const repasos = (datos.version as number) < 4 ? [] : datos.repasos;
+  // Hasta la versión 4 no se contaba por día.
+  const actividad = (datos.version as number) < 5 ? [] : datos.actividad;
   if (
     !esFecha(creada) || !Array.isArray(recuerdos) || !Array.isArray(ajustes) || !Array.isArray(lecturas) ||
     !recuerdos.every(esRecuerdo) || !ajustes.every(esAjuste) || !lecturas.every(esLectura) ||
     !Array.isArray(intentos) || !Array.isArray(sesiones) || !intentos.every(esIntento) || !sesiones.every(esSesion) ||
-    !Array.isArray(repasos) || !repasos.every(esRepaso)
+    !Array.isArray(repasos) || !repasos.every(esRepaso) || !Array.isArray(actividad) || !actividad.every(esActividad)
   ) {
     throw new Error('La copia está dañada o incompleta. Prueba con otro archivo.');
   }
   const limpios = sinRetiradas({ recuerdos, ajustes, lecturas, intentos, sesiones });
-  return { tipo: TIPO, version: VERSION, creada, ...limpios, repasos: (datos.version as number) < 4 ? convertir(limpios.recuerdos, limpios.intentos) : repasos };
+  const previo = reconstruir(limpios.recuerdos, limpios.intentos, limpios.lecturas);
+  return {
+    tipo: TIPO, version: VERSION, creada, ...limpios,
+    lecturas: limpios.lecturas.map((l) => previo.lecturas.find((p) => p.leccion === l.leccion) ?? l),
+    repasos: (datos.version as number) < 4 ? convertir(limpios.recuerdos, limpios.intentos) : repasos,
+    actividad: (datos.version as number) < 5 ? previo.actividad : actividad,
+  };
 }

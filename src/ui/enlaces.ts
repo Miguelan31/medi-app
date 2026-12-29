@@ -16,6 +16,7 @@ export const enlaces = {
   /** Los repasos de hoy, uno tras otro. */
   repaso: '#/repasar/preguntas',
   progreso: '#/progreso',
+  ajustes: '#/ajustes',
   buscar: '#/buscar',
   /** Portada del tema. */
   leccion: (id: string): string => `#/leccion/${id}`,

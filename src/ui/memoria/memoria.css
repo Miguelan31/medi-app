@@ -1,0 +1,25 @@
+.memoria-ayuda { margin-top: var(--e1); font-size: var(--t-etiqueta); }
+.memoria-tema { display: flex; align-items: center; gap: var(--e3); width: 100%; min-height: 4rem; padding: var(--e3) 0; border: 0; background: none; text-align: left; }
+li + li > .memoria-tema { border-top: 1px solid var(--borde); }
+.memoria-tema > span:first-child { display: grid; flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: var(--t-etiqueta); }
+.memoria-tema strong { font-size: var(--t-cuerpo); line-height: 1.3; }
+.memoria-tema::after { content: ''; flex: none; width: 9px; height: 9px; margin-right: var(--e1); border: solid var(--texto-2); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+.frase { flex: none; font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.frase[data-frase='bien'] { color: var(--texto-2); font-weight: var(--peso-medio); }
+.frase[data-frase='toca'] { color: var(--dorado-texto); }
+.frase[data-frase='cuesta'] { color: var(--error); }
+
+.memoria-frases { border-top: 1px solid var(--borde); }
+.memoria-frases summary { display: flex; align-items: center; justify-content: space-between; min-height: var(--e12); color: var(--texto-2); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); cursor: pointer; }
+.memoria-frases summary::-webkit-details-marker { display: none; }
+.memoria-frases summary::after { content: ''; width: 9px; height: 9px; margin-right: var(--e1); border: solid var(--texto-2); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform var(--desplegar) var(--curva); }
+.memoria-frases[open]:not([data-cerrando]) summary::after { transform: rotate(-135deg); }
+.memoria-frases dl { display: grid; gap: var(--e3); padding-block: var(--e1) var(--e3); font-size: var(--t-etiqueta); }
+.memoria-frases dl > div { display: grid; grid-template-columns: 8.2em minmax(0, 1fr); gap: var(--e3); }
+.memoria-frases dd { color: var(--texto-2); }
+
+.medida-pregunta { font-weight: var(--peso-fuerte); }
+.medida-mezcla li { display: flex; justify-content: space-between; gap: var(--e3); padding-block: var(--e2); }
+.medida-mezcla li + li { border-top: 1px solid var(--borde); }
+.medida-mezcla strong { font-variant-numeric: tabular-nums; }
+.medida-error { color: var(--error); font-weight: var(--peso-medio); }

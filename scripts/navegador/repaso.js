@@ -82,12 +82,18 @@ async function migracion() {
   await prepararV3(p);
   await abrir(p, 'hoy');
   const bd = await leer(p);
-  comprobar('migra y conserva lo anterior', bd.version === 4 && Object.entries(PREVIOS).every(([a, f]) => JSON.stringify(bd[a].toSorted((x, y) => (x.id > y.id ? 1 : -1))) === JSON.stringify(f.toSorted((x, y) => (x.id > y.id ? 1 : -1)))), bd);
+  const ordenar = (filas) => JSON.stringify(filas.map(({ completada: _, ...f }) => f).toSorted((x, y) => (x.id > y.id ? 1 : -1)));
+  comprobar('migra y conserva lo anterior', bd.version === 5 && Object.entries(PREVIOS).every(([a, f]) => ordenar(bd[a]) === ordenar(f)), bd);
+  comprobar('la actividad y el día completado salen de lo guardado', JSON.stringify(bd.actividad) === '[{"dia":"2026-03-01","preguntas":3,"aciertos":2,"partes":0}]' && bd.lecturas[0].completada === '2026-03-01', bd);
   comprobar('un repaso por respuesta', bd.repasos.length === 3 && bd.repasos.find((r) => r.id === `memoria/${LECCION}/contar-ciclo`)?.nota === 1, bd.repasos);
   comprobar('Hoy propone los repasos', (await p.locator('.hoy-texto h2').textContent()) === '3 repasos');
   await p.reload();
   await p.waitForSelector('.hoy-texto h2');
   comprobar('abrir otra vez no duplica', (await leer(p)).repasos.length === 3);
+  await abrir(p, `leccion/${LECCION}/leer/idea-central`);
+  await p.waitForTimeout(700);
+  const abierta = await leer(p);
+  comprobar('abrir un tema ya completado no cuenta sus partes como leídas hoy', abierta.lecturas[0].vistos?.length > 1 && abierta.lecturas[0].completada === '2026-03-01' && abierta.actividad.every((a) => a.partes === 0), abierta);
   await c.close();
 }
 
@@ -109,7 +115,7 @@ async function migracionRota() {
   const sana = await c.newPage();
   await abrir(sana, 'hoy');
   const bd = await leer(sana);
-  comprobar('al volver a abrirla, migra', bd.version === 4 && bd.repasos.length === 3 && bd.repasos.every((r) => r.nota === 3), bd);
+  comprobar('al volver a abrirla, migra', bd.version === 5 && bd.repasos.length === 3 && bd.repasos.every((r) => r.nota === 3), bd);
   await c.close();
 
   const nuevo = await contexto();

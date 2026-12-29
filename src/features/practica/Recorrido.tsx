@@ -2,6 +2,7 @@ import { useState } from 'preact/hooks';
 import { buscarLeccion } from '../../data/contenido.ts';
 import type { Sesion } from '../../data/esquema.ts';
 import type { Banco, Clave } from '../../data/practica.ts';
+import { buscarVersion } from '../../data/versiones.ts';
 import { guardarIntento, guardarSesion } from '../../data/progreso.ts';
 import { empezarSesion } from '../../data/sesion.ts';
 import { AvancePreguntas } from '../../ui/pregunta/AvancePreguntas.tsx';
@@ -34,7 +35,8 @@ export function Recorrido({ inicial, bancos }: { inicial: Sesion; bancos: Banco[
 
   const turno = sesion.preguntas[sesion.posicion];
   const banco = bancos.find((b) => b.leccion === turno?.leccion);
-  const pregunta = banco?.preguntas.find((p) => p.id === turno?.pregunta);
+  const original = banco?.preguntas.find((p) => p.id === turno?.pregunta);
+  const pregunta = original && buscarVersion(original, turno?.version);
   if (!turno || !banco || !pregunta) {
     const repetir = (claves: Clave[]): void => void avanzar(() => empezarSesion(claves));
     return <Resultado sesion={sesion} bancos={bancos} alRepetir={repetir} enfocar={enfocar} aviso={aviso} />;
@@ -43,7 +45,7 @@ export function Recorrido({ inicial, bancos }: { inicial: Sesion; bancos: Banco[
   const comprobar = (elegida: string): void => void avanzar(async () => {
     const nueva = { ...sesion, preguntas: sesion.preguntas.map((p) => (p === turno ? { ...p, elegida } : p)) };
     const acertada = pregunta.opciones.some((o) => o.id === elegida && o.correcta === true);
-    await guardarIntento({ leccion: turno.leccion, pregunta: turno.pregunta, acertada }, nueva);
+    await guardarIntento({ leccion: turno.leccion, pregunta: turno.pregunta, version: turno.version, acertada }, nueva);
     return nueva;
   });
   const seguir = (): void => void avanzar(async () => {

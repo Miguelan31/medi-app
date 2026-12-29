@@ -8,15 +8,11 @@
 .temario .pestanas { margin-top: var(--e4); }
 
 .modulo {
-  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--e2) var(--e3);
-  padding-block: var(--e4); text-decoration: none; overflow-wrap: anywhere;
+  display: flex; align-items: center; gap: var(--e3); min-height: 4rem; padding-block: var(--e3); text-decoration: none; overflow-wrap: anywhere;
 }
 .temario-lista li + li .modulo { border-top: 1px solid var(--borde); }
-.modulo-nombre { font-size: 1.125rem; font-weight: var(--peso-fuerte); line-height: 1.25; }
+.modulo-nombre { flex: 1; min-width: 0; font-size: 1.125rem; font-weight: var(--peso-fuerte); line-height: 1.25; }
 .modulo > .secundario { font-size: var(--t-etiqueta); font-variant-numeric: tabular-nums; }
-.modulo-temas { grid-column: 1 / -1; display: flex; gap: var(--e1); }
-.modulo-temas span { flex: 1; max-width: 4rem; height: 6px; border-radius: var(--r-lomo); background: linear-gradient(90deg, var(--marca) var(--leido), var(--pista) 0); }
-.modulo-temas [data-completo] { background: var(--dorado-barra); }
 
 .adelante { border-top: 1px solid var(--borde); }
 .adelante:first-child, .temario-lista > ul:empty + .adelante { border-top: 0; }
@@ -40,7 +36,7 @@
 .tema { display: flex; align-items: center; gap: var(--e4); min-height: 4rem; padding-block: var(--e3); text-decoration: none; }
 .tema-texto { display: grid; font-size: var(--t-etiqueta); overflow-wrap: anywhere; }
 .tema-texto strong { font-size: var(--t-cuerpo); font-weight: var(--peso-fuerte); line-height: 1.3; }
-a.tema::after { content: ''; flex: none; width: 9px; height: 9px; margin: 0 var(--e1) 0 auto; border: solid var(--texto-2); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+a.tema::after, .modulo::after { content: ''; flex: none; width: 9px; height: 9px; margin: 0 var(--e1) 0 auto; border: solid var(--texto-2); border-width: 2px 2px 0 0; transform: rotate(45deg); }
 .tema-previsto { justify-content: space-between; flex-wrap: wrap; gap: 0 var(--e4); min-height: 0; }
 .tema-previsto .secundario { font-size: var(--t-etiqueta); }
 /* Vacía sin empezar, en parte llena en curso y dorada al completarse. El texto de al lado dice lo mismo. */
@@ -71,7 +67,8 @@ a.tema::after { content: ''; flex: none; width: 9px; height: 9px; margin: 0 var(
   .temario-panel .modulo { padding: var(--e3) var(--e4); border: 1px solid transparent; border-radius: var(--r-borde-libre); }
   .temario-panel li + li .modulo { border-color: transparent; }
   .temario-panel .modulo[data-elegido] { background: var(--superficie); border-color: var(--borde); }
-  .temario-panel .modulo-nombre { font-size: var(--t-cuerpo); }
+  .temario-panel .modulo::after { display: none; }
+  .temario-panel .modulo-nombre { flex: 1; min-width: 0; font-size: var(--t-cuerpo); }
   .temario-panel .adelante { margin: var(--e2) var(--e4) 0; }
   .modulo-abierto { padding: var(--e5) var(--e6) var(--e2); background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--r-panel); }
   .modulo-abierto .volver { display: none; }

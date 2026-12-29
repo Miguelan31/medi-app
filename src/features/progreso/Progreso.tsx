@@ -1,53 +1,35 @@
-import { useState } from 'preact/hooks';
-import { parte } from '../../data/avance.ts';
-import { NIVELES } from '../../data/materias.ts';
-import { useEstudio, type Estudio } from '../../data/progreso.ts';
+import { useLayoutEffect, useState } from 'preact/hooks';
+import { useEstudio } from '../../data/progreso.ts';
+import { dejarCuestionario } from '../../data/ronda.ts';
 import { useTinte } from '../../ui/flotante.ts';
-import { Medidor } from '../../ui/Medidor.tsx';
-import { Portada } from '../../ui/Portada.tsx';
+import { Pestanas } from '../../ui/Pestanas.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
-import { Aciertos } from './Aciertos.tsx';
-import { Apariencia } from './Apariencia.tsx';
-import { CopiaProgreso } from './CopiaProgreso.tsx';
-import { EfectoVidrio } from './EfectoVidrio.tsx';
-import { LoQueRecuerdas } from './LoQueRecuerdas.tsx';
-import { PorModulo } from './PorModulo.tsx';
+import { suavizar } from '../../ui/transicion.ts';
+import { Memoria } from './Memoria.tsx';
+import { Semana } from './Semana.tsx';
+import { Temas } from './Temas.tsx';
 import './progreso.css';
 
-const Completadas = ({ estudio }: { estudio: Estudio }) => (
-  <section class="progreso-grupo" aria-labelledby="completadas-titulo">
-    <h2 id="completadas-titulo">Temas completados</h2>
-    <p class="secundario">Un tema queda completado al leerlo hasta el 100 %. Las preguntas sirven de repaso.</p>
-    <ul class="panel progreso-niveles">
-      {NIVELES.map((n) => {
-        const cuenta = estudio.completadas(n.id);
-        return (
-          <li key={n.id} class="progreso-fila">
-            <Portada nivel={n.id} avance={parte(cuenta)} tamano="mini" />
-            <Medidor nombre={n.nombre} cuenta={cuenta} tono="dorado" />
-          </li>
-        );
-      })}
-    </ul>
-  </section>
-);
+const VISTAS = [{ id: 'semana', nombre: 'Semana' }, { id: 'memoria', nombre: 'Memoria' }, { id: 'temas', nombre: 'Temas' }] as const;
+type Vista = (typeof VISTAS)[number]['id'];
 
-function Resumen() {
-  const estudio = useEstudio();
-  return estudio ? <><Completadas estudio={estudio} /><PorModulo modulos={estudio.modulos} /><LoQueRecuerdas repasos={estudio.repasos} /><Aciertos aciertos={estudio.practica.aciertos} /></> : null;
-}
+/** Se recuerda mientras la app siga abierta: al volver de un cuestionario se cae en la misma pestaña. */
+let ultima: Vista = 'semana';
 
+/** Cuánto se estudió, qué se recuerda y qué se completó. */
 export function Progreso() {
-  // Al importar una copia, la clave nueva obliga a leer otra vez los datos.
-  const [lectura, setLectura] = useState(0);
+  const estudio = useEstudio();
+  const [vista, setVista] = useState(ultima);
   useTinte('progreso');
+  useLayoutEffect(dejarCuestionario, []);
+  const cambiar = (v: Vista): void => suavizar(() => setVista((ultima = v)));
   return (
     <div class="progreso">
       <TituloPagina>Progreso</TituloPagina>
-      <Resumen key={lectura} />
-      <Apariencia key={`apariencia-${lectura}`} />
-      <EfectoVidrio key={`vidrio-${lectura}`} />
-      <CopiaProgreso alImportar={() => setLectura((n) => n + 1)} />
+      <Pestanas id="progreso-vista" etiqueta="Qué ver" opciones={VISTAS} activa={vista} alElegir={cambiar} />
+      <div id="progreso-vista-panel" role="tabpanel" aria-labelledby={`progreso-vista-${vista}`}>
+        {estudio && (vista === 'semana' ? <Semana semana={estudio.semana} /> : vista === 'memoria' ? <Memoria repasos={estudio.repasos} /> : <Temas estudio={estudio} />)}
+      </div>
     </div>
   );
 }

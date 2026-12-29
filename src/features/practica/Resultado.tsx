@@ -3,6 +3,7 @@ import { useLayoutEffect, useRef } from 'preact/hooks';
 import { buscarLeccion } from '../../data/contenido.ts';
 import type { Sesion } from '../../data/esquema.ts';
 import type { Banco, Clave } from '../../data/practica.ts';
+import { buscarVersion } from '../../data/versiones.ts';
 import { Boton } from '../../ui/Boton.tsx';
 import { enlaces } from '../../ui/enlaces.ts';
 import { Medidor } from '../../ui/Medidor.tsx';
@@ -22,8 +23,9 @@ export function Resultado({ sesion, bancos, alRepetir, enfocar, aviso }: Props) 
     titulo.current?.focus({ preventScroll: true });
     scrollTo(0, 0);
   }, []);
-  const respuestas = sesion.preguntas.flatMap(({ leccion, pregunta: id, elegida }) => {
-    const pregunta = bancos.find((b) => b.leccion === leccion)?.preguntas.find((p) => p.id === id);
+  const respuestas = sesion.preguntas.flatMap(({ leccion, pregunta: id, elegida, version }) => {
+    const original = bancos.find((b) => b.leccion === leccion)?.preguntas.find((p) => p.id === id);
+    const pregunta = original && buscarVersion(original, version);
     const mia = pregunta?.opciones.find((o) => o.id === elegida);
     const correcta = pregunta?.opciones.find((o) => o.correcta);
     return pregunta && correcta ? [{ leccion, pregunta, mia, correcta }] : [];

@@ -54,7 +54,8 @@ export function porSeguir(partes: Parte[], leidas: ReadonlySet<string>, punto: s
 /** Une lo guardado con lo nuevo: ni lo leído ni lo completado se pierden, aunque otra pestaña guarde a la vez. */
 export function unirLectura(previa: Lectura | undefined, nueva: Lectura): Lectura {
   const vistos = new Set([...(previa?.vistos ?? []), ...(nueva.vistos ?? [])]);
-  return { ...nueva, terminada: nueva.terminada || Boolean(previa?.terminada), ...((previa?.vistos ?? nueva.vistos) && { vistos: [...vistos] }) };
+  const completada = previa?.completada ?? nueva.completada;
+  return { ...nueva, terminada: nueva.terminada || Boolean(previa?.terminada), ...(completada && { completada }), ...((previa?.vistos ?? nueva.vistos) && { vistos: [...vistos] }) };
 }
 
 const citasDe = (texto: Fragmento[]): string[] => texto.flatMap((f) => (typeof f === 'object' && 'citas' in f ? f.citas : []));

@@ -17,3 +17,4 @@
   /* Sube entera y sin transparencia: así el vidrio no cambia de color por el camino. */
   .dialogo-hoja:not([data-abierto]) { opacity: 1; transform: translateY(calc(100% + 2 * var(--margen-flotante) + env(safe-area-inset-bottom))); }
 }
+@media (max-width: 29.9em) { .dialogo .boton { width: 100%; } }

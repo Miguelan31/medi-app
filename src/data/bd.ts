@@ -1,4 +1,6 @@
-import { MIGRACIONES, VERSION, type Ajuste, type Intento, type Lectura, type Recuerdo, type Repaso, type Sesion } from './esquema.ts';
+import { reconstruir, sumar } from './actividad.ts';
+import { MIGRACIONES, VERSION, type Actividad, type Ajuste, type Intento, type Lectura, type Recuerdo, type Repaso, type Sesion } from './esquema.ts';
+import type { Dia } from './dia.ts';
 import { convertir } from './repaso.ts';
 
 /** Única puerta a IndexedDB: ningún otro archivo debe usarla directamente. */
@@ -11,8 +13,9 @@ interface Almacenes {
   intentos: Intento;
   sesiones: Sesion;
   repasos: Repaso;
+  actividad: Actividad;
 }
-const ALMACENES = ['recuerdos', 'ajustes', 'lecturas', 'intentos', 'sesiones', 'repasos'] as const;
+const ALMACENES = ['recuerdos', 'ajustes', 'lecturas', 'intentos', 'sesiones', 'repasos', 'actividad'] as const;
 export interface Datos {
   recuerdos: Recuerdo[];
   ajustes: Ajuste[];
@@ -20,6 +23,7 @@ export interface Datos {
   intentos: Intento[];
   sesiones: Sesion[];
   repasos: Repaso[];
+  actividad: Actividad[];
 }
 
 let conexion: Promise<IDBDatabase> | undefined;
@@ -91,17 +95,20 @@ export async function guardar<A extends keyof Almacenes>(almacen: A, fila: Almac
 }
 
 /**
- * Guarda una respuesta, su próximo repaso y, si se responde en Práctica, el punto en que queda: todo o nada.
+ * Guarda una respuesta, su próximo repaso, lo hecho en el día y, si se responde en Práctica, el punto en que queda: todo o nada.
  * El repaso se calcula dentro de la transacción con lo que haya en la base: otra pestaña pudo responderla antes.
  */
 export async function guardarRespuesta(
-  respuesta: { recuerdo: Recuerdo } | { intento: Intento }, idRepaso: string, calcular: (previo: Repaso | undefined) => Repaso, sesion?: Sesion,
+  respuesta: { recuerdo: Recuerdo } | { intento: Intento }, idRepaso: string, dia: Dia,
+  calcular: (previo: Repaso | undefined) => Repaso, sesion?: Sesion,
 ): Promise<Repaso> {
   const bd = await abrir();
-  const tx = bd.transaction(presentes(bd, ['recuerdos', 'intentos', 'sesiones', 'repasos']), 'readwrite');
+  const tx = bd.transaction(presentes(bd, ['recuerdos', 'intentos', 'sesiones', 'repasos', 'actividad']), 'readwrite');
   if ('recuerdo' in respuesta) tx.objectStore('recuerdos').put(respuesta.recuerdo);
   else tx.objectStore('intentos').put(respuesta.intento);
   if (sesion) tx.objectStore('sesiones').put(sesion);
+  const bien = 'recuerdo' in respuesta ? respuesta.recuerdo.recordada : respuesta.intento.acertada;
+  if (presentes(bd).includes('actividad')) contar(tx.objectStore('actividad'), dia, { preguntas: 1, aciertos: bien ? 1 : 0 });
   if (!presentes(bd).includes('repasos')) return terminar(tx).then(() => calcular(undefined));
   const repasos: IDBObjectStore = tx.objectStore('repasos');
   let nuevo: Repaso | undefined;
@@ -110,6 +117,20 @@ export async function guardarRespuesta(
   await terminar(tx);
   if (!nuevo) throw new Error('No se guardó el repaso');
   return nuevo;
+}
+
+function contar(filas: IDBObjectStore, dia: Dia, mas: Parameters<typeof sumar>[2]): void {
+  const previa: IDBRequest<Actividad | undefined> = filas.get(dia);
+  previa.onsuccess = () => void filas.put(sumar(previa.result, dia, mas));
+}
+
+/** Cuenta partes leídas en un día. */
+export async function contarPartes(dia: Dia, partes: number): Promise<void> {
+  const bd = await abrir();
+  if (!presentes(bd).includes('actividad')) return;
+  const tx = bd.transaction('actividad', 'readwrite');
+  contar(tx.objectStore('actividad'), dia, { partes });
+  await terminar(tx);
 }
 
 /** Cambia una fila según lo que haya en la base en ese momento: otra pestaña pudo escribirla antes. */
@@ -131,15 +152,20 @@ export async function leerTodo(): Promise<Datos> {
   const bd = await abrir();
   const tx = bd.transaction(presentes(bd));
   const conRepasos = presentes(bd).includes('repasos');
-  const [recuerdos, ajustes, lecturas, intentos, sesiones, repasos] = await Promise.all([
+  const conActividad = presentes(bd).includes('actividad');
+  const [recuerdos, ajustes, lecturas, intentos, sesiones, repasos, actividad] = await Promise.all([
     resultado<Recuerdo[]>(tx.objectStore('recuerdos').getAll()),
     resultado<Ajuste[]>(tx.objectStore('ajustes').getAll()),
     resultado<Lectura[]>(tx.objectStore('lecturas').getAll()),
     resultado<Intento[]>(tx.objectStore('intentos').getAll()),
     resultado<Sesion[]>(tx.objectStore('sesiones').getAll()),
     conRepasos ? resultado<Repaso[]>(tx.objectStore('repasos').getAll()) : undefined,
+    conActividad ? resultado<Actividad[]>(tx.objectStore('actividad').getAll()) : undefined,
   ]);
-  return { recuerdos, ajustes, lecturas, intentos, sesiones, repasos: repasos ?? convertir(recuerdos, intentos) };
+  return {
+    recuerdos, ajustes, lecturas, intentos, sesiones, repasos: repasos ?? convertir(recuerdos, intentos),
+    actividad: actividad ?? reconstruir(recuerdos, intentos, lecturas).actividad,
+  };
 }
 
 /** Reemplaza todo en una sola transacción: si algo falla, queda lo anterior. */

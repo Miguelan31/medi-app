@@ -87,6 +87,18 @@ piden interpretar, no tratar; no se repiten las preguntas de memoria. Las opcion
 El validador revisa el banco también en borrador. Rechaza además "todas las anteriores", una correcta más larga que las otras tres
 y cifras sin dos fuentes. No cambies el `id` de una pregunta ni de una opción publicadas.
 
+### Variantes
+Cada pregunta de Práctica lleva `variantes`: otras formas de preguntar **la misma idea**, para que la respuesta no se aprenda de memoria. La app muestra primero
+las que no se han visto. Son obligatorias en las lecciones nuevas; `npm run validar` dice en cuáles faltan.
+
+- Al menos 4, que con la original suman 5 versiones. De esas 5, al menos 2 son casos clínicos.
+- Cada una lleva `id` (`v1`, `v2`…, sin cambiarlo después), `tipo` (`concepto` o `caso`), `enunciado` y sus cuatro `opciones` con `porque`. `dificultad`, `fuentes`
+  y `seccion`, solo si cambian: si faltan, valen las de la pregunta.
+- Cambia de verdad: otra paciente, otro dato, la pregunta al revés, un error que corregir. No basta con cambiar la edad o el nombre.
+- La respuesta correcta no se escribe igual en todas, y las opciones falsas también cambian.
+- Un caso trae solo lo necesario para decidir y sus cifras son compatibles con la lección. Pide interpretar, no tratar.
+- `"borrador": true` en cada variante nueva: no sale en la app publicada hasta que se apruebe, aunque el banco ya esté `verificado`. Al aprobarla se quita.
+
 ## graficas.json
 
 Un objeto con una gráfica por `id`; los campos están en [`src/data/grafica.ts`](../src/data/grafica.ts) y el ejemplo en

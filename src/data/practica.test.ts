@@ -3,13 +3,13 @@ import { test } from 'node:test';
 import type { Intento, Sesion } from './esquema.ts';
 import { convertir } from './repaso.ts';
 import { resumirEstudio } from './estudio.ts';
-import type { FichaLeccion } from './ficha.ts';
-import { ajustarCantidad, crearSesion, depurarSesion, leerEleccion, resumirPractica, type Banco } from './practica.ts';
+import type { FichaConPractica, FichaLeccion } from './ficha.ts';
+import { ajustarCantidad, crearSesion, depurarSesion, elegibles, leerEleccion, resumirPractica, TIPOS_ELEGIBLES, type Banco, type TipoElegible } from './practica.ts';
 
 const FECHA = '2026-01-01';
 const ficha = (id: string, conBanco = true): FichaLeccion => ({
   id, titulo: id, nivel: 'basico', modulo: 'anatomia-fisiologia', orden: 1, publicada: { minutos: 5, partes: 3, preguntas: ['m1'], archivo: '', revisado: '', borrador: false },
-  ...(conBanco && { practica: { preguntas: ['1', '2'], archivo: '', borrador: false } }),
+  ...(conBanco && { practica: { preguntas: ['1', '2'], casos: [1], conceptos: [0], archivo: '', borrador: false } }),
 });
 const banco = (leccion: string): Banco => ({
   leccion, fuentes: [], graficas: {},
@@ -60,21 +60,29 @@ test('al continuar se quitan las preguntas que ya no existen y se conserva el lu
   assert.deepEqual([vigente.posicion, vigente.preguntas.map((p) => p.pregunta)], [1, ['1', '2']]);
 });
 
-test('separa los aciertos por tema, y solo ofrece continuar lo que no se terminó', () => {
+test('recuerda la última respuesta, y solo ofrece continuar lo que no se terminó', () => {
   const sesion: Sesion = { id: 'actual', posicion: 0, fecha: FECHA, preguntas: [{ leccion: 'x', pregunta: '1', opciones: ['a'] }] };
   const temas = [ficha('x'), ficha('y'), ficha('z', false)];
   const r = resumirPractica(temas, [intento('x', '1', true), intento('x', '2', false), intento('z', '1', false)], [sesion]);
-  assert.deepEqual(r.aciertos.map((n) => [n.nivel, n.temas.map((t) => t.cuenta)]), [['basico', [{ hechas: 1, total: 2 }]]]);
+  assert.deepEqual([...r.ultimas], [['x/1', true], ['x/2', false], ['z/1', false]]);
   assert.equal(r.aMedias, sesion);
   assert.equal(resumirPractica(temas, [], [{ ...sesion, posicion: 1 }]).aMedias, undefined);
 });
 
 test('practicar o repasar no completa lecciones ni cambia el dorado', () => {
-  const vacio = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [] };
+  const vacio = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [], actividad: [] };
   const antes = resumirEstudio([ficha('x')], vacio);
   const intentos = [intento('x', '1', true), intento('x', '2', false)];
   const despues = resumirEstudio([ficha('x')], { ...vacio, intentos, repasos: convertir([], intentos) });
   assert.deepEqual(despues.completadas('basico'), antes.completadas('basico'));
   assert.equal(despues.estadoLeccion(ficha('x')), undefined);
   assert.deepEqual(despues.repasos.temas[0]?.recuerda, { hechas: 1, total: 2 });
+});
+
+test('filtra por tipo: casos, conceptos, falladas y sin ver', () => {
+  const temas = ['x', 'y'].map((id) => ficha(id) as FichaConPractica);
+  const ultimas = new Map([['x/1', true], ['x/2', false]]);
+  const de = (tipo: TipoElegible) => elegibles(temas, tipo, ultimas).map((c) => `${c.leccion}/${c.pregunta}`);
+  assert.deepEqual((Object.keys(TIPOS_ELEGIBLES) as TipoElegible[]).map(de),
+    [['x/1', 'x/2', 'y/1', 'y/2'], ['x/2', 'y/2'], ['x/1', 'y/1'], ['x/2'], ['y/1', 'y/2']]);
 });

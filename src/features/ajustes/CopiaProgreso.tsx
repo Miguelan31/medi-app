@@ -56,8 +56,8 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
   };
 
   return (
-    <section class="panel copia" aria-labelledby="copia-titulo">
-      <h2 id="copia-titulo">Copia de tu progreso</h2>
+    <div class="ajuste copia">
+      <h3>Copia de tu progreso</h3>
       <p class="secundario lectura">
         Tu progreso vive solo en este dispositivo. Exporta una copia para guardarlo o llevarlo a otro.
       </p>
@@ -71,6 +71,6 @@ export function CopiaProgreso({ alImportar }: { alImportar: () => void }) {
         <ConfirmarImportar {...pendiente} alDescargar={exportar} alReemplazar={importar}
           alCerrar={() => setPendiente(undefined)} />
       )}
-    </section>
+    </div>
   );
 }

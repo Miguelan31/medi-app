@@ -1,4 +1,5 @@
 import { useRef } from 'preact/hooks';
+import { Ajustes } from './features/ajustes/Ajustes.tsx';
 import { Buscar } from './features/buscar/Buscar.tsx';
 import { Hoy } from './features/hoy/Hoy.tsx';
 import { Leccion } from './features/leccion/Leccion.tsx';
@@ -39,6 +40,7 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
     case 'repasar': return <Repasar />;
     case 'repaso': return <Repaso />;
     case 'progreso': return <Progreso />;
+    case 'ajustes': return <Ajustes />;
     case 'buscar': return <Buscar />;
     case 'perdida': return <Perdida />;
   }

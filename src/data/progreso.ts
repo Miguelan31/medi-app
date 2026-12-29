@@ -1,19 +1,21 @@
 import { useEffect, useState } from 'preact/hooks';
+import { reconstruir, sumar } from './actividad.ts';
 import { CLAVE_TOPE } from './agenda.ts';
 import { CLAVE_REGLA, conservarCompletados, idRecuerdo } from './avance.ts';
-import { actualizar, borrar, guardar, guardarRespuesta, leerTodo, reemplazarTodo, type Datos } from './bd.ts';
+import { actualizar, borrar, contarPartes, guardar, guardarRespuesta, leerTodo, reemplazarTodo, type Datos } from './bd.ts';
 import { temario } from './contenido.ts';
 import { diaDe } from './dia.ts';
-import type { Ajuste, Intento, Lectura, Recuerdo, Sesion } from './esquema.ts';
+import type { Actividad, Ajuste, Intento, Lectura, Recuerdo, Sesion } from './esquema.ts';
 import { CLAVE_NIVEL, CLAVE_PRACTICA, resumirEstudio, type Estudio } from './estudio.ts';
 import { MATERIA, type NivelId } from './materias.ts';
-import { unirLectura } from './partes.ts';
+import { cuantasLeidas, unirLectura } from './partes.ts';
 import type { Eleccion } from './practica.ts';
 import { idRepaso, plazos, responder, type Nota, type Pregunta } from './repaso.ts';
+import { anotarVersion } from './versiones.ts';
 
 export type { Estudio } from './estudio.ts';
 
-const VACIO: Datos = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [] };
+const VACIO: Datos = { recuerdos: [], ajustes: [], lecturas: [], intentos: [], sesiones: [], repasos: [], actividad: [] };
 
 /** Lo último leído o guardado: con ello cada pantalla aparece completa desde el primer momento. */
 let memoria: Datos | undefined;
@@ -27,7 +29,7 @@ async function releer(): Promise<Datos> {
 
 /** Una sola vez: lo que se completó respondiendo preguntas queda marcado como completado. */
 async function pasarARegla(datos: Datos): Promise<void> {
-  const nuevas = conservarCompletados(temario, datos.lecturas, datos.recuerdos);
+  const nuevas = conservarCompletados(temario, datos.lecturas, datos.recuerdos).map((l) => reconstruir([], [], [l]).lecturas[0] ?? l);
   memoria = { ...datos, lecturas: nuevas.reduce((l, n) => cambiar(l, n, (v) => v.leccion === n.leccion), datos.lecturas) };
   try {
     for (const lectura of nuevas) await guardar('lecturas', lectura);
@@ -100,19 +102,34 @@ export async function descartarSesion(): Promise<void> {
   if (memoria) memoria = { ...memoria, sesiones: [] };
 }
 
+/** Refleja en memoria lo que ya se guardó en el día. */
+const contarEnMemoria = (dia: string, mas: Parameters<typeof sumar>[2]): Actividad[] => {
+  const filas = memoria?.actividad ?? [];
+  return cambiar(filas, sumar(filas.find((a) => a.dia === dia), dia, mas), (a) => a.dia === dia);
+};
+
+/** Versiones ya vistas de una pregunta de Práctica. */
+export const versionesVistas = ({ leccion, pregunta }: { leccion: string; pregunta: string }): string[] | undefined =>
+  memoria?.intentos.find((i) => i.id === idRecuerdo(leccion, pregunta))?.versiones;
+
+/** Los repasos guardados, si los datos ya están en memoria. */
+export const repasosEnMemoria = (): Datos['repasos'] => memoria?.repasos ?? [];
+
 /**
  * Guarda la respuesta comprobada y cuándo vuelve: acertar equivale a "Bien" y fallar a "Otra vez".
  * En Práctica se guarda a la vez la práctica, que ya la incluye.
  */
-export async function guardarIntento({ leccion, pregunta, acertada }: Omit<Intento, 'id' | 'fecha'>, sesion?: Sesion): Promise<void> {
+export async function guardarIntento({ leccion, pregunta, acertada, version }: Omit<Intento, 'id' | 'fecha' | 'versiones'> & { version?: string | undefined }, sesion?: Sesion): Promise<void> {
   const ahora = new Date();
-  const intento = { leccion, pregunta, acertada, id: idRecuerdo(leccion, pregunta), fecha: ahora.toISOString() };
+  const dia = diaDe(ahora);
+  const versiones = anotarVersion(versionesVistas({ leccion, pregunta }), version);
+  const intento = { leccion, pregunta, acertada, versiones, id: idRecuerdo(leccion, pregunta), fecha: ahora.toISOString() };
   const cual: Pregunta = { tipo: 'practica', leccion, pregunta };
-  const repaso = await guardarRespuesta({ intento }, idRepaso('practica', leccion, pregunta), (r) => responder(r, cual, acertada ? 3 : 1, diaDe(ahora)), sesion);
+  const repaso = await guardarRespuesta({ intento }, idRepaso('practica', leccion, pregunta), dia, (r) => responder(r, cual, acertada ? 3 : 1, dia), sesion);
   if (memoria) {
     memoria = {
       ...memoria, intentos: cambiar(memoria.intentos, intento, (i) => i.id === intento.id),
-      repasos: cambiar(memoria.repasos, repaso, (r) => r.id === repaso.id), ...(sesion && { sesiones: [sesion] }),
+      repasos: cambiar(memoria.repasos, repaso, (r) => r.id === repaso.id), actividad: contarEnMemoria(dia, { preguntas: 1, aciertos: acertada ? 1 : 0 }), ...(sesion && { sesiones: [sesion] }),
     };
   }
 }
@@ -122,22 +139,29 @@ export const lecturaEnMemoria = (leccion: string): { lectura: Lectura | undefine
   memoria && { lectura: memoria.lecturas.find((l) => l.leccion === leccion) };
 
 export async function guardarLectura(datos: Omit<Lectura, 'fecha'>): Promise<void> {
-  const lectura = unirLectura(lecturaEnMemoria(datos.leccion)?.lectura, { ...datos, fecha: new Date().toISOString() });
+  const ahora = new Date();
+  const dia = diaDe(ahora);
+  const previa = lecturaEnMemoria(datos.leccion)?.lectura;
+  const lectura = unirLectura(previa, { ...datos, fecha: ahora.toISOString(), ...(datos.terminada && { completada: dia }) });
+  // Una lectura antigua no decía qué partes se leyeron: al abrirla se completan, pero no son de hoy.
+  const partes = previa && !previa.vistos ? 0 : Math.max(0, (cuantasLeidas(lectura) ?? 0) - (cuantasLeidas(previa) ?? 0));
   // Primero en memoria: la parte siguiente se abre antes de que termine de guardarse.
-  if (memoria) memoria = { ...memoria, lecturas: cambiar(memoria.lecturas, lectura, (l) => l.leccion === lectura.leccion) };
+  if (memoria) memoria = { ...memoria, lecturas: cambiar(memoria.lecturas, lectura, (l) => l.leccion === lectura.leccion), ...(partes > 0 && { actividad: contarEnMemoria(dia, { partes }) }) };
   await actualizar('lecturas', lectura.leccion, (guardada) => unirLectura(guardada, lectura));
+  if (partes > 0) await contarPartes(dia, partes);
 }
 
 /** Guarda una respuesta de memoria y cuándo vuelve. Es repaso: no completa el tema. */
 export async function guardarValoracion(leccion: string, pregunta: string, nota: Nota): Promise<void> {
   const ahora = new Date();
+  const dia = diaDe(ahora);
   const recuerdo: Recuerdo = { id: idRecuerdo(leccion, pregunta), leccion, materia: MATERIA.id, recordada: nota > 1, fecha: ahora.toISOString() };
   const cual: Pregunta = { tipo: 'memoria', leccion, pregunta };
-  const repaso = await guardarRespuesta({ recuerdo }, idRepaso('memoria', leccion, pregunta), (r) => responder(r, cual, nota, diaDe(ahora)));
+  const repaso = await guardarRespuesta({ recuerdo }, idRepaso('memoria', leccion, pregunta), dia, (r) => responder(r, cual, nota, dia));
   if (memoria) {
     memoria = {
       ...memoria, recuerdos: cambiar(memoria.recuerdos, recuerdo, (r) => r.id === recuerdo.id),
-      repasos: cambiar(memoria.repasos, repaso, (r) => r.id === repaso.id),
+      repasos: cambiar(memoria.repasos, repaso, (r) => r.id === repaso.id), actividad: contarEnMemoria(dia, { preguntas: 1, aciertos: nota > 1 ? 1 : 0 }),
     };
   }
 }

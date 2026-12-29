@@ -1,58 +1,69 @@
-import { tienePractica, type FichaLeccion } from '../../data/contenido.ts';
-import { Desplegable } from '../../ui/Desplegable.tsx';
+import { useLayoutEffect, useRef } from 'preact/hooks';
+import type { FichaConPractica } from '../../data/contenido.ts';
+import { nombreModulo } from '../../data/modulos.ts';
+import { porModulo } from '../../data/orden.ts';
 import { Icono } from '../../ui/Icono.tsx';
 
 interface CasillaProps {
   nombre: string;
-  detalle: string;
-  marcada: boolean;
+  detalle?: string;
+  /** `parcial`: solo algunos de sus temas. */
+  marcada: boolean | 'parcial';
   alCambiar: () => void;
 }
 
-const Casilla = ({ nombre, detalle, marcada, alCambiar }: CasillaProps) => (
-  <li>
-    <label class="tema">
-      <input type="checkbox" checked={marcada} onChange={alCambiar} />
-      <span class="tema-marca" aria-hidden="true"><Icono nombre="bien" /></span>
-      <span class="tema-texto"><span class="tema-nombre">{nombre}</span><span class="secundario">{detalle}</span></span>
+function Casilla({ nombre, detalle, marcada, alCambiar }: CasillaProps) {
+  const caja = useRef<HTMLInputElement>(null);
+  useLayoutEffect(() => {
+    if (caja.current) caja.current.indeterminate = marcada === 'parcial';
+  }, [marcada]);
+  return (
+    <label class="casilla">
+      <input ref={caja} type="checkbox" checked={marcada === true} onChange={alCambiar} />
+      <span class="casilla-marca" aria-hidden="true"><Icono nombre="bien" /></span>
+      <span class="casilla-texto"><strong>{nombre}</strong>{detalle && <span class="secundario">{detalle}</span>}</span>
     </label>
-  </li>
-);
+  );
+}
 
-const contar = (n: number): string => (n === 1 ? '1 pregunta' : `${n} preguntas`);
+/** Módulos desplegados. Se recuerdan mientras la app siga abierta. */
+const abiertos = new Set<string>();
 
 interface Props {
-  lecciones: FichaLeccion[];
+  temas: FichaConPractica[];
   elegidos: string[];
   alElegir: (temas: string[]) => void;
 }
 
-/** Los temas con preguntas se marcan; los demás solo se anuncian. */
-export function Temas({ lecciones, elegidos, alElegir }: Props) {
-  const listos = lecciones.filter(tienePractica);
-  const faltan = lecciones.filter((l) => !tienePractica(l));
-  const todos = listos.every((l) => elegidos.includes(l.id));
+/** Módulos completos o, al desplegarlos, temas sueltos. */
+export function Temas({ temas, elegidos, alElegir }: Props) {
+  const cambiar = (ids: string[], poner: boolean): void =>
+    alElegir(poner ? [...new Set([...elegidos, ...ids])] : elegidos.filter((t) => !ids.includes(t)));
   return (
-    <section class="panel practica-bloque" aria-labelledby="practica-temas">
-      <h2 id="practica-temas">Temas</h2>
-      {listos.length > 0 ? (
-        <ul class="lista">
-          <Casilla nombre="Todos los disponibles" detalle={contar(listos.reduce((n, l) => n + l.practica.preguntas.length, 0))}
-            marcada={todos} alCambiar={() => alElegir(todos ? [] : listos.map((l) => l.id))} />
-          {listos.map((l) => (
-            <Casilla key={l.id} nombre={l.titulo} detalle={`${contar(l.practica.preguntas.length)}${l.practica.borrador ? ' · borrador' : ''}`}
-              marcada={elegidos.includes(l.id)}
-              alCambiar={() => alElegir(elegidos.includes(l.id) ? elegidos.filter((t) => t !== l.id) : [...elegidos, l.id])} />
-          ))}
-        </ul>
-      ) : (
-        <p class="secundario">Las preguntas de este nivel están en preparación. Aparecerán aquí cuando estén revisadas.</p>
-      )}
-      {faltan.length > 0 && (
-        <Desplegable clase="temas-faltan" titulo={`En preparación (${faltan.length})`}>
-          <ul>{faltan.map((l) => <li key={l.id}>{l.titulo}</li>)}</ul>
-        </Desplegable>
-      )}
+    <section aria-labelledby="practica-temas">
+      <h2 id="practica-temas">¿De qué temas?</h2>
+      <ul class="practica-lista">
+        {porModulo(temas).map(({ modulo, lecciones }) => {
+          const ids = lecciones.map((l) => l.id);
+          const suyos = ids.filter((id) => elegidos.includes(id)).length;
+          const todos = suyos === ids.length;
+          return (
+            <li key={modulo} class="practica-modulo">
+              <Casilla nombre={nombreModulo(modulo)} detalle={ids.length === 1 ? '1 tema' : `${ids.length} temas`}
+                marcada={todos || (suyos > 0 && 'parcial')} alCambiar={() => cambiar(ids, !todos)} />
+              <details open={abiertos.has(modulo)} onToggle={(e) => void (e.currentTarget.open ? abiertos.add(modulo) : abiertos.delete(modulo))}>
+                <summary><span class="solo-lector">Temas de {nombreModulo(modulo)}</span></summary>
+                <ul>
+                  {lecciones.map((l) => {
+                    const marcada = elegidos.includes(l.id);
+                    return <li key={l.id}><Casilla nombre={l.titulo} marcada={marcada} alCambiar={() => cambiar([l.id], !marcada)} /></li>;
+                  })}
+                </ul>
+              </details>
+            </li>
+          );
+        })}
+      </ul>
     </section>
   );
 }

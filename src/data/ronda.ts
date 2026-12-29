@@ -1,19 +1,34 @@
 import { bancosAbiertos, cargarBancos, cargarLeccion, buscarLeccion } from './contenido.ts';
 import { diaDe, type Dia } from './dia.ts';
-import type { Repaso } from './esquema.ts';
+import type { Frase } from './dominio.ts';
 import type { Fuente, Pregunta } from './leccion.ts';
 import { mezclar, type Banco, type PreguntaPractica } from './practica.ts';
-import { actualizarProgreso, estudioEnMemoria, importaciones } from './progreso.ts';
+import { actualizarProgreso, estudioEnMemoria, importaciones, versionesVistas } from './progreso.ts';
+import { idRepaso, type Pregunta as Clave } from './repaso.ts';
+import { elegirVersion } from './versiones.ts';
 
 /** Una pregunta de la ronda, con lo necesario para mostrarla. */
 export type Turno = { id: string; leccion: string; titulo: string } & (
   | { tipo: 'memoria'; pregunta: Pregunta; fuentes: Fuente[] }
-  | { tipo: 'practica'; pregunta: PreguntaPractica; banco: Banco; orden: string[] }
+  | { tipo: 'practica'; pregunta: PreguntaPractica; version: string; banco: Banco; orden: string[] }
 );
 
-/** Los repasos de hoy, uno tras otro. */
+/** Cómo estaba todo al empezar, para mostrar al final lo que cambió. */
+export interface Antes { hoy: number; frases: Map<string, Frase> }
+
+/** Dónde se puede crear un cuestionario, y a dónde se vuelve al terminarlo. */
+export type Desde = 'repasar' | 'progreso';
+
+/** Los repasos de hoy o un cuestionario a medida, pregunta tras pregunta. */
 export interface Ronda {
   dia: Dia;
+  /** Distingue una ronda de otra con las mismas preguntas. */
+  numero: number;
+  /** Lección del cuestionario. Sin ella, son los repasos de hoy. */
+  tema?: string;
+  /** Pantalla desde la que se creó. */
+  desde: Desde;
+  antes: Antes;
   importacion: number;
   /** `practicar`: las falladas, una vez más y sin guardar nada. */
   fase: 'repasar' | 'practicar' | 'fin';
@@ -35,18 +50,26 @@ let enCamino: Promise<Ronda | undefined> | undefined;
 export const rondaActual = (): Ronda | undefined => actual;
 export const guardarRonda = (ronda: Ronda): Ronda => (actual = ronda);
 
-async function abrirTurno({ id, tipo, leccion, pregunta }: Repaso): Promise<Turno | undefined> {
+/** Una versión de la pregunta que no se haya visto. */
+function conVersion(banco: Banco, id: string, leccion: string) {
+  const original = banco.preguntas.find((q) => q.id === id);
+  if (!original) return undefined;
+  const { version, pregunta } = elegirVersion(original, versionesVistas({ leccion, pregunta: id }));
+  return { version, pregunta, orden: mezclar(pregunta.opciones.map((o) => o.id)) };
+}
+
+async function abrirTurno({ tipo, leccion, pregunta }: Clave): Promise<Turno | undefined> {
   const ficha = buscarLeccion(leccion);
   if (!ficha) return undefined;
-  const comun = { id, leccion, titulo: ficha.titulo };
+  const comun = { id: idRepaso(tipo, leccion, pregunta), leccion, titulo: ficha.titulo };
   if (tipo === 'memoria') {
     const { preguntas, fuentes } = await cargarLeccion(ficha);
     const p = preguntas.find((q) => q.id === pregunta);
     return p && { ...comun, tipo, pregunta: p, fuentes };
   }
   const [banco] = bancosAbiertos([leccion]) ?? (await cargarBancos([leccion]));
-  const p = banco?.preguntas.find((q) => q.id === pregunta);
-  return banco && p && { ...comun, tipo, pregunta: p, banco, orden: mezclar(p.opciones.map((o) => o.id)) };
+  const elegida = banco && conVersion(banco, pregunta, leccion);
+  return elegida && { ...comun, tipo, banco, ...elegida };
 }
 
 /** Sigue con la ronda de hoy o arma otra con lo que toque. Falla si no se pudo abrir ninguna pregunta. */
@@ -63,9 +86,24 @@ async function armar(): Promise<Ronda | undefined> {
   await actualizarProgreso();
   const cola = estudioEnMemoria()?.repasos.cola ?? [];
   // Terminada, se sigue mostrando su resultado mientras no haya más por repasar.
-  if (actual && vale && cola.length <= actual.faltan) return actual;
+  if (actual && vale && (actual.tema || cola.length <= actual.faltan)) return actual;
   actual = undefined;
-  if (!cola.length) return undefined;
+  return cola.length ? abrirRonda(cola) : undefined;
+}
+
+/** Un cuestionario con las preguntas elegidas de un tema. Sustituye a la ronda que hubiera: lo respondido ya está guardado. */
+export const empezarCuestionario = (tema: string, preguntas: Clave[], desde: Desde): Promise<Ronda> => abrirRonda(mezclar(preguntas), tema, desde);
+
+/** Al volver a la lista, lo que quedara de un cuestionario se deja: "Empezar" abre los repasos de hoy. */
+export function dejarCuestionario(): void {
+  if (actual?.tema) actual = undefined;
+}
+
+let rondas = 0;
+
+async function abrirRonda(cola: Clave[], tema?: string, desde: Desde = 'repasar'): Promise<Ronda> {
+  const estudio = estudioEnMemoria();
+  const antes: Antes = { hoy: estudio?.repasos.cola.length ?? 0, frases: new Map(estudio?.repasos.temas.map((t) => [t.ficha.id, t.frase])) };
   // De una en una: la primera pregunta de cada lección la descarga y las demás la encuentran abierta.
   const turnos: Turno[] = [];
   let fallo: unknown;
@@ -82,7 +120,7 @@ async function armar(): Promise<Ronda | undefined> {
   }
   if (!turnos.length) throw fallo ?? new Error('Sin preguntas');
   return guardarRonda({
-    dia, importacion: importaciones, fase: 'repasar', turnos, posicion: 0, revelada: false, elegida: undefined, total: turnos.length,
+    numero: ++rondas, dia: diaDe(new Date()), ...(tema && { tema }), desde, antes, importacion: importaciones, fase: 'repasar', turnos, posicion: 0, revelada: false, elegida: undefined, total: turnos.length,
     falladas: [], faltan: cola.length - turnos.length,
   });
 }
@@ -93,7 +131,7 @@ export function avanzar(ronda: Ronda, fallada: boolean): Ronda {
   const siguiente = { ...ronda, falladas, posicion: ronda.posicion + 1, revelada: false, elegida: undefined };
   if (siguiente.posicion < ronda.turnos.length) return siguiente;
   if (ronda.fase === 'repasar' && falladas.length) {
-    const otraVez = falladas.map((t) => (t.tipo === 'practica' ? { ...t, orden: mezclar(t.orden) } : t));
+    const otraVez = falladas.map((t) => (t.tipo === 'practica' ? { ...t, ...conVersion(t.banco, t.pregunta.id, t.leccion) } : t));
     return { ...siguiente, fase: 'practicar', turnos: otraVez, posicion: 0 };
   }
   return { ...siguiente, fase: 'fin' };

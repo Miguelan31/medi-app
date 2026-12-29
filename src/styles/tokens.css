@@ -63,6 +63,8 @@
   --sombra-flotante: 0 10px 28px rgb(13 20 26 / 0.16);
 
   /* Gráficos: cada serie se distingue también por su trazo */
+  --grafica-fuerte: #381932;
+  --grafica-media: #a5879b;
   --serie-1: #a12a55;
   --serie-2: #17605a;
   --serie-3: #3f4590;
@@ -188,6 +190,8 @@
   --hojas: #381932;
   --sombra-tomo: 0 1px 2px rgb(0 0 0 / 0.35), 0 14px 26px -8px rgb(0 0 0 / 0.55);
   --sombra-flotante: 0 12px 30px rgb(0 0 0 / 0.4);
+  --grafica-fuerte: #fff3e6;
+  --grafica-media: #ab8fa3;
   --serie-1: #ff9fbd;
   --serie-2: #7fd1c4;
   --serie-3: #bcc1fa;

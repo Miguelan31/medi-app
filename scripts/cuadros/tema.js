@@ -67,7 +67,7 @@ async function recorrer({ ancho, vidrio, cpu }) {
   const anotar = (prueba, luces, bien) => filas.push({ caso: nombre, prueba, cuadros: luces.length, bien });
   const elegir = (id) => pagina.locator(`.apariencia input[value='${id}']`).check({ force: true });
   await pagina.addInitScript(vigilar);
-  await pagina.goto(`${direccion}#/progreso`);
+  await pagina.goto(`${direccion}#/ajustes`);
   await pagina.waitForSelector('.apariencia');
   if (!vidrio) await pagina.locator('.interruptor').click();
   await (await contexto.newCDPSession(pagina)).send('Emulation.setCPUThrottlingRate', { rate: cpu });
