@@ -7,7 +7,7 @@ import { necesitaRevision } from './revision.ts';
 
 const ficha = (id: string, modulo: ModuloId, lista = false): FichaLeccion => ({
   id, titulo: id, nivel: 'basico', modulo, orden: 1,
-  ...(lista && { publicada: { minutos: 5, preguntas: ['1'], archivo: '', revisado: '', borrador: false } }),
+  ...(lista && { publicada: { minutos: 5, partes: 3, preguntas: ['1'], archivo: '', revisado: '', borrador: false } }),
 });
 const temario = [ficha('a', 'anatomia-fisiologia', true), ficha('b', 'anatomia-fisiologia'), ficha('c', 'semiologia', true), ficha('d', 'parto')];
 

@@ -19,8 +19,14 @@ const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'practica', 'repasar', 'prog
 /** Tiempo que la pantalla anterior espera a que la nueva tenga sus datos. */
 const ESPERA_MAXIMA = 600;
 
-/** Identifica la pantalla: cambiar de nivel en el temario no cuenta como pantalla nueva. */
+/** Desde aquí el Temario muestra a la vez los módulos y los temas del elegido. El mismo corte está en temario.css. */
+export const dosColumnas = (): boolean => typeof matchMedia === 'function' && matchMedia('(min-width: 64em)').matches;
+
+const enModulo = (ruta: Ruta): boolean => ruta.seccion === 'temario' && ruta.modulo !== undefined && !dosColumnas();
+
+/** Identifica la pantalla: cambiar de nivel en el temario no cuenta como pantalla nueva. Un módulo sí, si ocupa la pantalla entera. */
 export function clave(ruta: Ruta): string {
+  if (enModulo(ruta)) return 'temario-modulo';
   if (!('leccion' in ruta)) return ruta.seccion;
   const base = `${ruta.seccion}-${ruta.leccion.id}`;
   if (ruta.seccion !== 'leccion' || ruta.lugar.en === 'portada') return base;
@@ -30,6 +36,7 @@ export function clave(ruta: Ruta): string {
 function profundidad(ruta: Ruta): number {
   if (ruta.seccion === 'sesion' || ruta.seccion === 'repaso') return 1;
   if (ruta.seccion === 'leccion') return { portada: 1, parte: 2, fin: 2, consulta: 4 }[ruta.lugar.en];
+  if (enModulo(ruta)) return 0.5;
   return 'leccion' in ruta ? 3 : 0;
 }
 
@@ -87,9 +94,8 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
     if (!cambia) return;
     // El lector de pantalla y el teclado empiezan en el título de la pantalla nueva.
     titular()?.focus({ preventScroll: true });
-    // Desde Buscar se llega a un módulo ya abierto, que puede quedar abajo.
-    const modulo = destino.seccion === 'temario' && sentido !== 'atras' && destino.modulo && document.getElementById(`modulo-${destino.modulo}`);
-    if (modulo) return modulo.focus();
+    // Al llegar a un módulo, el foco va a su nombre: en computador puede quedar abajo.
+    if (destino.seccion === 'temario' && sentido !== 'atras' && destino.modulo) return document.getElementById('modulo-abierto')?.focus();
     const previa = posiciones.get(clave(destino));
     // Al avanzar se empieza por el principio, o donde diga la propia lección.
     if (sentido !== 'adelante' && !entrePartes && previa !== undefined) scrollTo(0, previa);

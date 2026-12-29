@@ -7,7 +7,7 @@ import { convertir } from './repaso.ts';
 
 const ficha = (id: string, orden: number, publicada = true): FichaLeccion => ({
   id, titulo: id, nivel: 'basico', modulo: id === 'c' ? 'semiologia' : 'anatomia-fisiologia', orden,
-  ...(publicada && { publicada: { minutos: 5, preguntas: ['1', '2'], archivo: '', revisado: '', borrador: false } }),
+  ...(publicada && { publicada: { minutos: 5, partes: 3, preguntas: ['1', '2'], archivo: '', revisado: '', borrador: false } }),
 });
 const temario = [ficha('a', 1), ficha('b', 2), ficha('c', 3, false)];
 const leida = (leccion: string, terminada: boolean) => ({ leccion, seccion: 's', dentro: 0, terminada, fecha: '2026-01-01' });
@@ -51,4 +51,15 @@ test('separa lecciones completadas y preguntas recordadas', () => {
 
 test('Hoy: solo invita a conocer la colección si no hay lecciones publicadas', () => {
   assert.equal(hoy({ lecturas: [leida('a', false)] }, [ficha('c', 3, false)]).estado, 'sin-lecciones');
+});
+
+test('Temario: en cada nivel, lo último a medias; si no hay, el primer tema sin empezar', () => {
+  const seguir = (lecturas: Datos['lecturas'], fichas = temario) =>
+    resumirEstudio(fichas, { recuerdos: [], ajustes: [], intentos: [], sesiones: [], repasos: [], lecturas }).seguir('basico');
+  const vieja = { ...leida('a', false), fecha: '2025-12-01' };
+  assert.deepEqual(seguir([vieja, leida('b', false)]), { estado: 'continuar', leccion: temario[1] });
+  assert.deepEqual(seguir([leida('a', true)]), { estado: 'empezar', leccion: temario[1] });
+  assert.equal(seguir([leida('a', true), leida('b', true)]).estado, 'al-dia');
+  assert.equal(seguir([leida('a', true)], [ficha('a', 1)]).estado, 'completo');
+  assert.equal(seguir([], [ficha('c', 3, false)]).estado, 'vacio');
 });

@@ -9,12 +9,10 @@ export interface Parte {
   bloques: Bloque[];
   /** Apartados del texto que contiene. Con sus `id` se guarda lo leído. */
   secciones: string[];
-  dibujos: number;
 }
 
 const OBJETIVOS = 'que-vas-a-poder-explicar';
 const IDEA = 'idea-central';
-const DIBUJOS: Bloque['tipo'][] = ['ilustracion', 'grafico', 'interactiva'];
 
 /** Cada apartado es una parte. Lo que se va a poder explicar cierra "Idea central". */
 export function dividir(secciones: Seccion[]): Parte[] {
@@ -25,7 +23,7 @@ export function dividir(secciones: Seccion[]): Parte[] {
     const todos: Bloque[] = une
       ? [...bloques, { tipo: 'subtitulo', id: OBJETIVOS, texto: 'Al terminar vas a poder explicar' }, ...objetivos.bloques]
       : bloques;
-    return { id, titulo, bloques: todos, secciones: une ? [OBJETIVOS, id] : [id], dibujos: todos.filter((b) => DIBUJOS.includes(b.tipo)).length };
+    return { id, titulo, bloques: todos, secciones: une ? [OBJETIVOS, id] : [id] };
   });
 }
 
@@ -41,6 +39,10 @@ export function leidasAlAbrir(partes: Parte[], lectura: Lectura | undefined): Se
   const vistos = new Set(vistosAlAbrir(partes.flatMap((p) => p.secciones), lectura));
   return new Set(partes.filter((p) => p.secciones.some((s) => vistos.has(s))).map((p) => p.id));
 }
+
+/** Cuántas partes se llevan leídas, sin abrir la lección. Las lecturas antiguas no lo guardaban: `undefined`. */
+export const cuantasLeidas = (lectura: Lectura | undefined): number | undefined =>
+  lectura?.vistos && new Set(lectura.vistos.map((id) => (id === OBJETIVOS ? IDEA : id))).size;
 
 /** La parte en que se quedó, si no la terminó; si no, la siguiente sin leer. */
 export function porSeguir(partes: Parte[], leidas: ReadonlySet<string>, punto: string | undefined): Parte | undefined {

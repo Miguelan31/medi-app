@@ -5,7 +5,7 @@ import { compilar } from '../../scripts/compilar.ts';
 import { leerFuentes, leerLecciones, leerTemarios } from '../../scripts/lecciones.ts';
 import type { Lectura } from './esquema.ts';
 import type { Leccion, Seccion } from './leccion.ts';
-import { citadas, dividir, leidasAlAbrir, parteCon, porSeguir, unirLectura } from './partes.ts';
+import { cuantasLeidas, citadas, dividir, leidasAlAbrir, parteCon, porSeguir, unirLectura } from './partes.ts';
 
 const seccion = (id: string, ...subtitulos: string[]): Seccion => ({ id, titulo: id, bloques: subtitulos.map((s) => ({ tipo: 'subtitulo', id: s, texto: s })) });
 const PARTES = dividir([seccion('que-vas-a-poder-explicar'), seccion('idea-central'), seccion('dos', 'dos-a'), seccion('tres'), seccion('resumen')]);
@@ -72,4 +72,10 @@ test('en las lecciones publicadas, cada fuente sale en alguna parte y cada pregu
     assert.deepEqual(fuentes.filter((f) => !usadas.has(f.id)).map((f) => f.id), [], id);
     assert.deepEqual(preguntas.filter((p) => !parteCon(partes, p.seccion)).map((p) => p.id), [], id);
   }
+});
+
+test('partes leídas sin abrir la lección: "Idea central" une dos apartados', () => {
+  const lectura = { leccion: 'a', seccion: 'x', dentro: 0, terminada: false, fecha: '' };
+  assert.equal(cuantasLeidas({ ...lectura, vistos: ['que-vas-a-poder-explicar', 'idea-central', 'utero'] }), 2);
+  assert.equal(cuantasLeidas(lectura), undefined);
 });

@@ -13,15 +13,14 @@
 .relieve { stroke: var(--sobre-tomo); opacity: var(--relieve); }
 .dibujo .estampa { stroke: var(--dorado); }
 .rotulo {
-  position: absolute; inset: auto 6cqi 9cqi 18cqi; font-size: 10.5cqi; font-weight: var(--peso-fuerte); line-height: 1.18;
-  letter-spacing: var(--compacto);
+  position: absolute; inset: auto 0 17cqi 10cqi; text-align: center;
+  font: var(--peso-medio) 16.5cqi / 1.1 var(--fuente-nivel);
 }
-.rotulo small { display: block; font-size: 7cqi; font-weight: var(--peso-medio); letter-spacing: 0; }
 .marco-dorado {
   position: absolute; inset: 3.8cqi 4.8cqi 6.7cqi 13.8cqi; border: max(1px, 0.7cqi) solid var(--dorado);
   border-radius: 1cqi 4.3cqi 4.3cqi 1cqi;
 }
-.tomo-sin-rotulo .dibujo { top: 50%; transform: translateY(-50%); }
+.tomo-mini .dibujo { top: 50%; transform: translateY(-50%); }
 
 .tomo-mini { width: 3.25rem; --r-borde-libre: 6px; --r-lomo: 2px; }
 .tomo-mini .dibujo path { stroke-width: 5; }

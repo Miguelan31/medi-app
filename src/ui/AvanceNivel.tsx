@@ -1,4 +1,4 @@
-import { textoLecciones, type Cuenta } from '../data/avance.ts';
+import { textoTemas, type Cuenta } from '../data/avance.ts';
 
 interface Props {
   completadas: Cuenta;
@@ -8,5 +8,5 @@ interface Props {
 
 /** Acompaña siempre al dorado: el avance nunca se comunica solo con el dibujo. */
 export const AvanceNivel = ({ completadas, nivel }: Props) => (
-  <span class="avance-nivel">{nivel && `${nivel}: `}{textoLecciones(completadas)}</span>
+  <span class="avance-nivel">{nivel && `${nivel}: `}{textoTemas(completadas)}</span>
 );

@@ -4,6 +4,7 @@ import type { Datos } from './bd.ts';
 import { diaDe } from './dia.ts';
 import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
 import { leerEleccion, resumirPractica, type Eleccion, type ResumenPractica } from './practica.ts';
+import { cuantasLeidas } from './partes.ts';
 import type { ModuloId } from './modulos.ts';
 import { porModulo } from './orden.ts';
 import { esNivel, MATERIA, type NivelId } from './materias.ts';
@@ -20,6 +21,11 @@ export type Hoy =
   | { estado: 'continuar' | 'empezar'; leccion: FichaPublicada }
   | { estado: 'al-dia' | 'sin-lecciones' };
 
+/** Por dónde seguir en un nivel. */
+export type Seguir =
+  | { estado: 'continuar' | 'empezar'; leccion: FichaPublicada }
+  | { estado: 'completo' | 'al-dia' | 'vacio' };
+
 /** Todo lo que las pantallas necesitan saber del progreso guardado. */
 export interface Estudio {
   /** Último nivel abierto. */
@@ -28,6 +34,10 @@ export interface Estudio {
   completadas: (nivel: NivelId) => Cuenta;
   /** `en-curso`: se abrió y aún no se leyó hasta el 100 %. */
   estadoLeccion: (leccion: FichaLeccion) => 'completada' | 'en-curso' | undefined;
+  /** Partes leídas de un tema en curso. `undefined` si se empezó antes de que se guardaran. */
+  leidas: (leccion: FichaPublicada) => number | undefined;
+  /** Lo último que se estaba leyendo en ese nivel o, si no hay nada a medias, el primer tema sin empezar. */
+  seguir: (nivel: NivelId) => Seguir;
   /** Preguntas de memoria cuya última respuesta fue correcta. */
   recordadas: (leccion: FichaPublicada) => number;
   repasos: Agenda;
@@ -54,10 +64,23 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
 
   const practica = resumirPractica(temario, intentos, sesiones);
 
+  const enCursoDe = (fichas: FichaPublicada[]): FichaPublicada | undefined =>
+    abiertas.map((a) => fichas.find((l) => l.id === a.leccion)).find((l) => l !== undefined);
+
+  const seguir = (n: NivelId): Seguir => {
+    const suyas = publicadas.filter((l) => l.nivel === n);
+    const enCurso = enCursoDe(suyas);
+    if (enCurso) return { estado: 'continuar', leccion: enCurso };
+    const nueva = nuevas.find((l) => l.nivel === n);
+    if (nueva) return { estado: 'empezar', leccion: nueva };
+    if (!suyas.length) return { estado: 'vacio' };
+    return { estado: suyas.length === temario.filter((l) => l.nivel === n).length ? 'completo' : 'al-dia' };
+  };
+
   const elegirHoy = (): Hoy => {
     if (publicadas.length === 0) return { estado: 'sin-lecciones' };
     if (agenda.cola.length) return { estado: 'repasar', repasos: agenda.cola.length, minutos: agenda.minutos };
-    const enCurso = abiertas.map((a) => publicadas.find((l) => l.id === a.leccion)).find((l) => l !== undefined);
+    const enCurso = enCursoDe(publicadas);
     if (enCurso) return { estado: 'continuar', leccion: enCurso };
     const siguiente = nuevas.find((l) => l.nivel === nivel) ?? nuevas[0];
     return siguiente ? { estado: 'empezar', leccion: siguiente } : { estado: 'al-dia' };
@@ -70,6 +93,8 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
       return { hechas: previstas.filter((l) => completas.has(l.id)).length, total: previstas.length };
     },
     estadoLeccion: (l) => (completas.has(l.id) ? 'completada' : empezadas.has(l.id) ? 'en-curso' : undefined),
+    leidas: (l) => cuantasLeidas(lecturas.find((x) => x.leccion === l.id)),
+    seguir,
     recordadas,
     repasos: agenda,
     practica: { ...practica, eleccion: leerEleccion(ajuste(CLAVE_PRACTICA)) },

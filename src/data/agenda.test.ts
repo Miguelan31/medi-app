@@ -10,7 +10,7 @@ const HOY = '2026-03-10';
 const IDS = Array.from({ length: 15 }, (_, i) => String(i));
 const ficha = (id: string): FichaLeccion => ({
   id, titulo: id, nivel: 'basico', modulo: 'anatomia-fisiologia', orden: 1,
-  publicada: { minutos: 5, preguntas: IDS, archivo: '', revisado: '', borrador: false }, practica: { preguntas: IDS, archivo: '', borrador: false },
+  publicada: { minutos: 5, partes: 3, preguntas: IDS, archivo: '', revisado: '', borrador: false }, practica: { preguntas: IDS, archivo: '', borrador: false },
 });
 const TEMARIO = ['a', 'b', 'c', 'd'].map(ficha);
 const fila = (leccion: string, pregunta: string, dia: string, nota: 1 | 3 = 3, tipo: 'memoria' | 'practica' = 'memoria'): Repaso =>

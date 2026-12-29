@@ -38,5 +38,5 @@ export function conservarCompletados(temario: FichaLeccion[], lecturas: Lectura[
 /** Parte dorada del dibujo, de 0 a 1. */
 export const parte = ({ hechas, total }: Cuenta): number => (total ? hechas / total : 0);
 
-export const textoLecciones = ({ hechas, total }: Cuenta): string =>
-  `${hechas} de ${total} ${total === 1 ? 'lección' : 'lecciones'}`;
+export const textoTemas = ({ hechas, total }: Cuenta): string =>
+  `${hechas} de ${total} ${total === 1 ? 'tema' : 'temas'}`;

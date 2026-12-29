@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import type { FichaLeccion } from '../src/data/contenido.ts';
+import { dividir } from '../src/data/partes.ts';
 import type { Grafica } from '../src/data/grafica.ts';
 import type { Banco, PreguntaPractica } from '../src/data/practica.ts';
 import type { Fragmento, Fuente, Leccion as Compilada, Pregunta, Seccion } from '../src/data/leccion.ts';
@@ -76,7 +77,7 @@ export function compilar(
     };
     const archivo = guardar('lecciones', compilada);
     const preguntas = compilada.preguntas.map((p) => p.id);
-    const publicada = { minutos: Number(leccion.campos.minutos), preguntas, archivo, borrador, revisado: leccion.campos.revisado ?? '' };
+    const publicada = { minutos: Number(leccion.campos.minutos), partes: dividir(compilada.secciones).length, preguntas, archivo, borrador, revisado: leccion.campos.revisado ?? '' };
     // El banco tiene su propio estado: sin aprobar no sale de aquí, aunque la lección esté publicada.
     const banco = leccion.practica as { estado?: string } | null | undefined;
     if (!banco || (banco.estado !== 'verificado' && !conBorradores)) return { ...ficha, publicada };

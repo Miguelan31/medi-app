@@ -1,7 +1,12 @@
 # Avance
 
-**Fase actual:** entrada animada e icono, en un pull request sin fusionar. La lectura por partes (pull request 15) ya está fusionada.
+**Fase actual:** Temario nuevo, en un pull request sin fusionar. La entrada animada (pull request 16) ya está fusionada.
 **Después:** por definir. No empezar sin encargo.
+
+## Hecho en el Temario nuevo
+- Arriba, el tomo y "Sigue donde vas"; debajo, los niveles y los módulos con una rayita por tema. Al elegir un módulo salen sus temas.
+- Lo que falta por publicar, en una sola fila. Los módulos ya no llevan número y la lista de partes no cuenta los dibujos.
+- Las portadas llevan el nombre del nivel en cursiva, también en Hoy y en "Tema completado".
 
 ## Hecho en la entrada animada y el icono
 - Icono nuevo: un fonendo con cara feliz. Los libros conservan su dibujo de línea.

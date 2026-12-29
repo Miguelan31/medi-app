@@ -1,4 +1,4 @@
-export interface FilaParte { id: string; titulo: string; href: string; leida: boolean; dibujos: number }
+export interface FilaParte { id: string; titulo: string; href: string; leida: boolean }
 
 interface Props {
   partes: FilaParte[];
@@ -17,7 +17,6 @@ export const ListaPartes = ({ partes, actual, alElegir }: Props) => (
           onClick={alElegir && ((e) => { e.preventDefault(); alElegir(p.href); })}>
           <span class="parte-orden" data-leida={p.leida || undefined}>{p.leida ? <><span aria-hidden="true">✓</span><span class="solo-lector">Leída. </span></> : i + 1}</span>
           <span class="parte-titulo">{p.titulo}</span>
-          {p.dibujos > 0 && <span class="parte-dibujos">{p.dibujos} {p.dibujos === 1 ? 'dibujo' : 'dibujos'}</span>}
         </a>
       </li>
     ))}

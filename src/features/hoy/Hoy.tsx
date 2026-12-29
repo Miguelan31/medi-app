@@ -1,4 +1,4 @@
-import { parte, textoLecciones } from '../../data/avance.ts';
+import { parte, textoTemas } from '../../data/avance.ts';
 import { NIVELES, nombreNivel } from '../../data/materias.ts';
 import { useEstudio, type Estudio } from '../../data/progreso.ts';
 import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
@@ -31,7 +31,7 @@ function Contenido({ estudio }: { estudio: Estudio }) {
         {NIVELES.filter((n) => n.id !== nivel).map((n) => {
           const cuenta = estudio.completadas(n.id);
           return (
-            <a key={n.id} class="lomo" href={enlaces.nivel(n.id)} data-nivel={n.id} aria-label={`${n.nombre}: ${textoLecciones(cuenta)}`}>
+            <a key={n.id} class="lomo" href={enlaces.nivel(n.id)} data-nivel={n.id} aria-label={`${n.nombre}: ${textoTemas(cuenta)}`}>
               <span class="lomo-nombre">{n.nombre}</span>
               <Dibujo avance={parte(cuenta)} simple />
               <span class="lomo-cuenta">{cuenta.hechas}/{cuenta.total}</span>

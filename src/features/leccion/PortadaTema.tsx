@@ -23,7 +23,7 @@ export function PortadaTema({ ficha, partes, encabezado }: Props) {
   const estado = completado ? 'Tema completado' : leidas.size ? `${leidas.size} de ${partes.length} partes leídas` : 'Sin partes leídas todavía';
   const actual = lectura && !completado ? sigue?.id : undefined;
   return (
-    <PlantillaLectura volver={{ href: enlaces.nivel(ficha.nivel), texto: 'Temario' }}
+    <PlantillaLectura volver={{ href: enlaces.modulo(ficha.nivel, ficha.modulo), texto: 'Temario' }}
       indice={<nav aria-label="Índice"><p>{ficha.titulo}</p><ListaPartes partes={filas} actual={actual} /></nav>}
       pie={sigue && <Boton href={enlaces.leer(ficha.id, sigue.id)}>{texto}</Boton>}>
       <header class="hoja-encabezado">{encabezado}</header>
