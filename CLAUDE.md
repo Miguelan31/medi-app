@@ -63,7 +63,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Barra con el botón de las preguntas | `src/ui/BarraAccion.tsx` |
 | Direcciones | `src/ui/enlaces.ts` y `src/rutas.ts` |
 | Pantalla nueva | `src/features/<nombre>/` y `src/app.tsx` |
-| Qué cuenta como tema completado | `src/data/avance.ts` y `src/features/leccion/usePuntoLectura.ts` |
+| Qué cuenta como tema completado | `src/data/vistos.ts`, `src/data/avance.ts` y `src/features/leccion/usePuntoLectura.ts` |
 | Qué propone Hoy | `src/data/estudio.ts` y `src/features/hoy/Propuesta.tsx` |
 | Datos guardados | `src/data/esquema.ts` (migración) y `src/data/copia.ts` (formato de copia) |
 | Exportar o importar | `src/features/progreso/` |

@@ -1,3 +1,4 @@
+import type { ComponentProps } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { parte } from '../../data/avance.ts';
 import type { FichaPublicada } from '../../data/contenido.ts';
@@ -5,6 +6,7 @@ import { nombreNivel } from '../../data/materias.ts';
 import { useEstudio } from '../../data/progreso.ts';
 import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
 import { Portada } from '../../ui/Portada.tsx';
+import { TeFaltaLeer } from './TeFaltaLeer.tsx';
 import type { Completado } from './usePuntoLectura.ts';
 import './tema-completado.css';
 
@@ -20,11 +22,19 @@ function Celebracion({ ficha }: { ficha: FichaPublicada }) {
   );
 }
 
+interface Props extends ComponentProps<typeof TeFaltaLeer> {
+  ficha: FichaPublicada;
+  completado: Completado;
+  consulta: boolean;
+  alFinal: boolean;
+}
+
 /**
- * Cierre del texto. Mientras se lee por primera vez solo guarda su sitio, para que al aparecer no mueva nada.
+ * Cierre del texto. Mientras se lee por primera vez solo guarda su sitio, para que al aparecer no mueva nada. Por eso la lista
+ * de lo que falta está desde el principio, invisible, y solo se muestra si se llega al final con apartados sin ver.
  * `consulta`: abierta desde Práctica no se completa, así que no hace falta el sitio.
  */
-export function TemaCompletado({ ficha, completado, consulta }: { ficha: FichaPublicada; completado: Completado; consulta: boolean }) {
+export function TemaCompletado({ ficha, completado, consulta, faltan, alFinal, alElegir }: Props) {
   const sitio = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   useEffect(() => {
@@ -39,5 +49,10 @@ export function TemaCompletado({ ficha, completado, consulta }: { ficha: FichaPu
   }, [completado]);
   if (completado === 'antes') return <p class="tema-completado-linea">Tema completado</p>;
   if (consulta) return null;
-  return <div ref={sitio} class="tema-completado" role="status">{visible && <Celebracion ficha={ficha} />}</div>;
+  return (
+    <div class={faltan.length > 0 && !alFinal ? 'tema-pendiente' : undefined}>
+      {faltan.length > 0 && <TeFaltaLeer faltan={faltan} alElegir={alElegir} />}
+      <div ref={sitio} class="tema-completado" role="status" hidden={faltan.length > 0}>{visible && <Celebracion ficha={ficha} />}</div>
+    </div>
+  );
 }

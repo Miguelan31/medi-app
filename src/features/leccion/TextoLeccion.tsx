@@ -35,8 +35,8 @@ export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Prop
   const texto = useRef<HTMLElement>(null);
   const leido = useRef<HTMLSpanElement>(null);
   const [cita, setCita] = useState<string[]>();
-  const { activo, ir, completado } = usePuntoLectura(ficha.id, texto, leido, parte);
   const { secciones, fuentes, preguntas } = leccion;
+  const { activo, ir, completado, faltan, alFinal } = usePuntoLectura(ficha.id, secciones.map((s) => s.id), texto, leido, parte);
   return (
     <>
       <PlantillaLectura volver={volver} titulo={ficha.titulo}
@@ -47,7 +47,8 @@ export function TextoLeccion({ ficha, leccion, parte, volver, encabezado }: Prop
             <Bloques bloques={s.bloques} fuentes={fuentes} alCitar={setCita} />
           </Apartado>
         ))}
-        <TemaCompletado ficha={ficha} completado={completado} consulta={parte !== undefined} />
+        <TemaCompletado ficha={ficha} completado={completado} consulta={parte !== undefined}
+          faltan={secciones.filter((s) => faltan.includes(s.id))} alFinal={alFinal} alElegir={ir} />
         <section class="apartado" data-seccion="fuentes">
           <FuentesPlegables cantidad={fuentes.length} titulo="h2" abierto={abiertas.has(ficha.id)}
             alCambiar={(abierto) => void (abierto ? abiertas.add(ficha.id) : abiertas.delete(ficha.id))}>

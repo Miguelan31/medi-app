@@ -15,17 +15,15 @@ const lectura = (leccion: string, terminada: boolean) => ({ leccion, seccion: 's
 const temario = [ficha('a', ['1', '2']), ficha('b'), ficha('c', [])];
 const completadas = (lecturas: Parameters<typeof leccionesCompletadas>[1]) => [...leccionesCompletadas(temario, lecturas)];
 
-test('llegar al 100 % completa; el 99 % no', () => {
+test('el porcentaje llega al 100 % donde acaba el texto', () => {
   assert.equal(porcentaje(990, 1000), 99);
   assert.equal(porcentaje(994, 1000), 99);
   assert.equal(porcentaje(1000, 1000), 100);
   assert.equal(porcentaje(1300, 1000), 100);
   assert.equal(porcentaje(-5, 1000), 0);
-  assert.equal(seCompleta(99, false), false);
-  assert.equal(seCompleta(100, false), true);
 });
 
-test('una consulta desde Práctica no completa', () => assert.equal(seCompleta(100, true), false));
+test('una consulta desde Práctica no completa', () => assert.equal(seCompleta(0, true), false));
 
 test('abrirlo no basta', () => assert.deepEqual(completadas([lectura('a', false), lectura('c', false)]), []));
 

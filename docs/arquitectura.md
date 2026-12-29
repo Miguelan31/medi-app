@@ -38,7 +38,7 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
 - `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel, última elección en Práctica y "Efecto vidrio".
-- `lecturas` (versión 2): punto de lectura de cada lección y si el tema quedó completado (`terminada`).
+- `lecturas` (versión 2): punto de lectura de cada lección y si el tema quedó completado (`terminada`). `vistos`, opcional: apartados ya vistos (`src/data/vistos.ts`).
 - `intentos` y `sesiones` (versión 3): última respuesta a cada pregunta de Práctica y la práctica en curso, con el orden de sus
   opciones. Van aparte de `recuerdos` para que Práctica no complete lecciones ni cambie el dorado.
 - Tema completado: `terminada`, que se guarda al leerlo hasta el 100 % y no se pierde. Antes contaba responder todas las preguntas: al abrir la

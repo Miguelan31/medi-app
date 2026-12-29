@@ -18,6 +18,8 @@ export interface Lectura {
   dentro: number;
   /** Tema completado: se leyó hasta el 100 %. No vuelve a `false`. */
   terminada: boolean;
+  /** Apartados ya vistos. Falta en las lecturas y copias anteriores a este dato: ver `vistosAlAbrir`. */
+  vistos?: string[];
   fecha: string;
 }
 

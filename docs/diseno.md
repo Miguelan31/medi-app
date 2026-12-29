@@ -21,7 +21,10 @@ aquí solo se explican las reglas.
 - **Dorado:** temas completados de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
   el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). En los
   lomos de Hoy, abreviado: "3/23".
-- **Tema completado:** un tema queda completado al leerlo hasta el 100 %, salvo como consulta desde Práctica, y nunca deja de estarlo.
+- **Tema completado:** un tema queda completado cuando la barra llega al 100 % y todos sus apartados pasaron por la pantalla (sin contar
+  fuentes ni preguntas). Un apartado se da por visto al llegar a su final desplazándose; saltar desde el índice no cuenta los de en medio. Si se
+  llega al final con apartados sin ver, la barra se queda en 99 % y ese sitio dice "Te falta leer:" con un enlace a cada uno; al verlos se completa.
+  No cuenta como consulta desde Práctica, y nunca deja de estarlo.
   Las preguntas son repaso. Al completarse, entre el texto y las fuentes aparece "Tema completado" con la portada de su nivel, en un
   sitio reservado que no mueve la lectura. Al volver queda solo la línea y la barra dice "Completado".
 - **Tramo nuevo:** se dibuja una vez, en "Tema completado" y cuando ya se ve, en 800 ms. Sin animación si se pide reducir movimiento.

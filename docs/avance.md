@@ -5,7 +5,7 @@
 
 ## Hecho en ilustraciones y tema completado
 - 37 ilustraciones fijas en las siete lecciones. Reemplazan a los esquemas; las gráficas interactivas siguen. Se ven sin conexión.
-- Un tema queda completado al leerlo hasta el 100 %. Las preguntas pasan a ser repaso. Lo que ya estaba completado se conserva,
+- Un tema queda completado al leerlo hasta el 100 % y ver todos sus apartados; saltar desde el índice no lo completa. Las preguntas pasan a ser repaso. Lo que ya estaba completado se conserva,
   también al importar una copia antigua.
 - "Tema completado" con el dorado de su nivel, una sola vez.
 - Impresión con colores claros, sin menú ni barras y con las figuras enteras.
