@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 5
 minutos: 14
-estado: borrador
+estado: verificado
 revisado: 2026-12-29
 fuentes: openstax-27-1, openstax-27-2, sp-desarrollo-foliculo, sp-desarrollo-sexual, sp-embriologia-gu, sp-muller, endotext-diferenciacion, endotext-genitales-atipicos, sp-insensibilidad-androgenos, sp-himen-imperforado, sp-utero-septado, sp-fecha-parto, msd-fecundacion, aafp-amenorrea
 ---

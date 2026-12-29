@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 6
 minutos: 17
-estado: borrador
+estado: verificado
 revisado: 2026-12-29
 fuentes: openstax-28-1, openstax-28-2, msd-fecundacion, sp-embriologia-semana-1, sp-embriologia-semanas-2-3, sp-embriologia-semanas-6-8, sp-embriologia-placenta, sp-fisiologia-placenta, sp-liquido-amniotico, sp-hcg, sp-fecha-parto, sp-ectopico, sp-placenta-anormal, sp-placenta-previa, sp-desprendimiento-placenta, sp-placenta-acreta, sp-ruptura-membranas, sp-corioamnionitis, sp-mola, sp-gemelos, sp-oligohidramnios, sp-polihidramnios
 ---

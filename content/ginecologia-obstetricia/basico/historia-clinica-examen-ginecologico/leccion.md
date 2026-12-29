@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 7
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-29
 fuentes: res-3280-2018, res-1995-1999, res-13437-1991, ley-1751-2015, acog-796, acog-754, nice-ng12, msd-historia, msd-examen-pelvico, sp-examen-pelvico, sp-examen-mama, sp-consentimiento, sp-masa-mamaria, sp-dismenorrea, sp-dispareunia, sp-sangrado-posmenopausico, sp-epi, sp-placenta-previa, jain-2023-figo, aafp-amenorrea, sp-menopausia, sp-ectropion, sp-fecha-parto
 ---
