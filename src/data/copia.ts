@@ -1,5 +1,5 @@
 import type { Datos } from './bd.ts';
-import { VERSION, type Ajuste, type Lectura, type Recuerdo } from './esquema.ts';
+import { VERSION, type Ajuste, type Intento, type Lectura, type Recuerdo, type Sesion } from './esquema.ts';
 import { MATERIA, RETIRADAS } from './materias.ts';
 
 /** Formato del archivo de copia. No cambies `tipo`: identifica copias antiguas. */
@@ -18,6 +18,8 @@ export const crearCopia = (datos: Datos, ahora = new Date()): Copia => ({
   recuerdos: datos.recuerdos,
   ajustes: datos.ajustes,
   lecturas: datos.lecturas,
+  intentos: datos.intentos,
+  sesiones: datos.sesiones,
 });
 
 export const nombreArchivo = (copia: Copia): string => `${TIPO}-${copia.creada.slice(0, 10)}.json`;
@@ -38,10 +40,20 @@ const esLectura = (v: unknown): v is Lectura =>
   esObjeto(v) && esTexto(v.leccion) && esTexto(v.seccion) && typeof v.dentro === 'number' &&
   typeof v.terminada === 'boolean' && esFecha(v.fecha);
 
+const esIntento = (v: unknown): v is Intento =>
+  esObjeto(v) && esTexto(v.id) && esTexto(v.leccion) && esTexto(v.pregunta) && typeof v.acertada === 'boolean' && esFecha(v.fecha);
+
+const esSesion = (v: unknown): v is Sesion =>
+  esObjeto(v) && v.id === 'actual' && esFecha(v.fecha) && Array.isArray(v.preguntas) &&
+  Number.isInteger(v.posicion) && (v.posicion as number) >= 0 && (v.posicion as number) <= v.preguntas.length &&
+  v.preguntas.every((p: unknown) => esObjeto(p) && esTexto(p.leccion) && esTexto(p.pregunta) && Array.isArray(p.opciones) &&
+    p.opciones.every(esTexto) && (p.elegida === undefined || esTexto(p.elegida)));
+
 /** Deja solo lo que sirve: una copia antigua puede traer datos de materias que la app ya no tiene. */
-function sinRetiradas({ recuerdos, ajustes, lecturas }: Datos): Datos {
+function sinRetiradas({ recuerdos, ajustes, lecturas, ...practica }: Datos): Datos {
   const retiradas = new Set(recuerdos.filter((r) => RETIRADAS.includes(r.materia)).map((r) => r.leccion));
   return {
+    ...practica,
     recuerdos: recuerdos.filter((r) => !RETIRADAS.includes(r.materia)),
     ajustes: ajustes.filter((a) => !RETIRADAS.some((id) => a.valor === id || a.clave === `nivel-${id}`)),
     lecturas: lecturas.filter((l) => !retiradas.has(l.leccion)),
@@ -68,11 +80,14 @@ export function leerCopia(texto: string): Copia {
   const { recuerdos, ajustes, creada } = datos;
   // La versión 1 no guardaba el punto de lectura.
   const lecturas = datos.version === 1 ? [] : datos.lecturas;
+  // Las versiones 1 y 2 no tenían Práctica.
+  const [intentos, sesiones] = (datos.version as number) < 3 ? [[], []] : [datos.intentos, datos.sesiones];
   if (
     !esFecha(creada) || !Array.isArray(recuerdos) || !Array.isArray(ajustes) || !Array.isArray(lecturas) ||
-    !recuerdos.every(esRecuerdo) || !ajustes.every(esAjuste) || !lecturas.every(esLectura)
+    !recuerdos.every(esRecuerdo) || !ajustes.every(esAjuste) || !lecturas.every(esLectura) ||
+    !Array.isArray(intentos) || !Array.isArray(sesiones) || !intentos.every(esIntento) || !sesiones.every(esSesion)
   ) {
     throw new Error('La copia está dañada o incompleta. Prueba con otro archivo.');
   }
-  return { tipo: TIPO, version: VERSION, creada, ...sinRetiradas({ recuerdos, ajustes, lecturas }) };
+  return { tipo: TIPO, version: VERSION, creada, ...sinRetiradas({ recuerdos, ajustes, lecturas, intentos, sesiones }) };
 }

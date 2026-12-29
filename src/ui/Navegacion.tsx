@@ -9,6 +9,7 @@ import './navegacion.css';
 const SECCIONES = [
   { id: 'hoy', nombre: 'Hoy' },
   { id: 'temario', nombre: 'Temario' },
+  { id: 'practica', nombre: 'Práctica' },
   { id: 'repasar', nombre: 'Repasar' },
   { id: 'progreso', nombre: 'Progreso' },
 ] as const;

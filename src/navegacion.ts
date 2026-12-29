@@ -1,19 +1,23 @@
 import { NOMBRE_APP } from './config.ts';
-import { cargarLeccion } from './data/contenido.ts';
-import { prepararProgreso } from './data/progreso.ts';
+import { cargarBancos, cargarLeccion } from './data/contenido.ts';
+import { prepararProgreso, sesionEnMemoria } from './data/progreso.ts';
 import { leerRuta, type Ruta } from './rutas.ts';
 import { precargarFiguras } from './ui/lectura/graficas/FiguraDiferida.tsx';
 import { transicionar, type Sentido } from './ui/transicion.ts';
 
 /** Orden de las secciones en el menú: decide hacia qué lado se mueven. */
-const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'repasar', 'progreso', 'buscar', 'perdida'];
+const ORDEN: Ruta['seccion'][] = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'buscar', 'perdida'];
 /** Tiempo que la pantalla anterior espera a que la nueva tenga sus datos. */
 const ESPERA_MAXIMA = 600;
 
 /** Identifica la pantalla: cambiar de nivel en el temario no cuenta como pantalla nueva. */
 export const clave = (ruta: Ruta): string => ('leccion' in ruta ? `${ruta.seccion}-${ruta.leccion.id}` : ruta.seccion);
 
-const profundidad = (ruta: Ruta): number => (ruta.seccion === 'leccion' ? 1 : 'leccion' in ruta ? 2 : 0);
+function profundidad(ruta: Ruta): number {
+  if (ruta.seccion === 'sesion') return 1;
+  if (ruta.seccion === 'leccion') return ruta.parte ? 2 : 1;
+  return 'leccion' in ruta ? 2 : 0;
+}
 
 export function sentidoEntre(antes: Ruta, despues: Ruta): Sentido {
   if (clave(antes) === clave(despues)) return 'quieto';
@@ -26,7 +30,8 @@ export function sentidoEntre(antes: Ruta, despues: Ruta): Sentido {
 async function preparar(ruta: Ruta): Promise<void> {
   const tareas: Promise<unknown>[] = [prepararProgreso()];
   if ('leccion' in ruta) tareas.push(cargarLeccion(ruta.leccion));
-  if (ruta.seccion === 'leccion') tareas.push(precargarFiguras());
+  if (ruta.seccion === 'sesion') tareas.push(prepararProgreso().then(() => cargarBancos(sesionEnMemoria()?.preguntas.map((p) => p.leccion) ?? [])));
+  if (ruta.seccion === 'leccion' || ruta.seccion === 'sesion') tareas.push(precargarFiguras());
   await Promise.race([Promise.allSettled(tareas), new Promise((seguir) => setTimeout(seguir, ESPERA_MAXIMA))]);
 }
 

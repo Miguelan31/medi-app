@@ -13,7 +13,7 @@ aquí solo se explican las reglas.
   sobre otro. Las tarjetas son blancas translúcidas, sin desenfoque. El desenfoque no se anima.
 - **Vidrio sólido:** si el navegador no lo admite, si el sistema pide menos transparencia o más contraste, o si se apaga
   "Efecto vidrio" en Progreso. Su opacidad (86 %) es mayor que en Figma (62 %) para cumplir AA con cualquier fondo.
-- **Menú:** flota a 14 px del borde y reparte de 4 a 5 secciones. En la lectura se esconde al bajar y vuelve al subir o al
+- **Menú:** flota a 14 px del borde y reparte sus cinco secciones. En la lectura se esconde al bajar y vuelve al subir o al
   final; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
 - **Dorado:** lecciones completadas de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
   el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). En los
@@ -23,6 +23,8 @@ aquí solo se explican las reglas.
 - **Lectura:** 17 px en celular y 18 px en computador, unos 65 caracteres por línea, sobre fondo sólido.
 - **Gráficas:** una sola tarjeta: título, dibujo, frase, "En la práctica" y "Más detalles" cerrado. A 360 px, las tres
   primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
+- **Práctica:** acierto y error llevan icono, texto y color, solo en la respuesta; nunca la pantalla entera. La corrección aparece
+  en el mismo sitio. La gráfica de una pregunta va quieta, sin su título ni nada que dé la respuesta.
 - **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos).
 - **Forma:** 3 px en el lomo, 14 px en el borde libre, 12 px en controles, 16 px en paneles, 28 px en lo que flota.
 - **Toque:** lo que se pulsa se atenúa al 60 %; los botones se encogen un poco. El foco de teclado no cambia.

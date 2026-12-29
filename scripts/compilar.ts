@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import type { FichaLeccion } from '../src/data/contenido.ts';
 import type { Grafica } from '../src/data/grafica.ts';
+import type { Banco, PreguntaPractica } from '../src/data/practica.ts';
 import type { Fragmento, Fuente, Leccion as Compilada, Pregunta, Seccion } from '../src/data/leccion.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
 import { leerSecciones } from './markdown.ts';
@@ -32,6 +33,15 @@ function compilarLeccion(leccion: Leccion, fuentes: Fuente[]): Compilada {
   };
 }
 
+/** Lo que descarga Práctica: preguntas, fuentes en el orden de la lección y solo las gráficas que usan. */
+function compilarBanco(leccion: Leccion, fuentes: Fuente[]): Banco {
+  const { preguntas } = leccion.practica as { preguntas: PreguntaPractica[] };
+  const usadas = new Set(preguntas.map((p) => p.grafica?.id));
+  const citadas = new Set(preguntas.flatMap((p) => p.fuentes));
+  const graficas = Object.entries(leccion.graficas as Record<string, Grafica>).filter(([id]) => usadas.has(id));
+  return { leccion: leccion.campos.id ?? '', preguntas, fuentes: fuentes.filter((f) => citadas.has(f.id)), graficas: Object.fromEntries(graficas) };
+}
+
 /** Los borradores solo se incluyen si se piden, es decir, en modo local. */
 export function compilar(
   previstas: Prevista[], lecciones: Leccion[], fuentes: Fuente[], conBorradores = false,
@@ -44,11 +54,21 @@ export function compilar(
     const borrador = leccion?.campos.estado !== 'verificado';
     if (!leccion || (borrador && !conBorradores)) return ficha;
     const compilada = compilarLeccion(leccion, fuentes);
-    const texto = JSON.stringify(compilada);
-    const archivo = `lecciones/${id}.${createHash('sha256').update(texto).digest('hex').slice(0, 8)}.json`;
-    archivos[archivo] = texto;
+    const guardar = (carpeta: string, datos: unknown): string => {
+      const texto = JSON.stringify(datos);
+      const archivo = `${carpeta}/${id}.${createHash('sha256').update(texto).digest('hex').slice(0, 8)}.json`;
+      archivos[archivo] = texto;
+      return archivo;
+    };
+    const archivo = guardar('lecciones', compilada);
     const preguntas = compilada.preguntas.map((p) => p.id);
-    return { ...ficha, publicada: { minutos: Number(leccion.campos.minutos), preguntas, archivo, borrador } };
+    const publicada = { minutos: Number(leccion.campos.minutos), preguntas, archivo, borrador };
+    // El banco tiene su propio estado: sin aprobar no sale de aquí, aunque la lección esté publicada.
+    const banco = leccion.practica as { estado?: string } | null | undefined;
+    if (!banco || (banco.estado !== 'verificado' && !conBorradores)) return { ...ficha, publicada };
+    const listo = compilarBanco(leccion, compilada.fuentes);
+    const practica = { preguntas: listo.preguntas.map((p) => p.id), archivo: guardar('practica', listo), borrador: banco.estado !== 'verificado' };
+    return { ...ficha, publicada, practica };
   });
   return { temario, archivos };
 }

@@ -6,6 +6,7 @@ import { useTinte } from '../../ui/flotante.ts';
 import { Medidor } from '../../ui/Medidor.tsx';
 import { Portada } from '../../ui/Portada.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
+import { Aciertos } from './Aciertos.tsx';
 import { CopiaProgreso } from './CopiaProgreso.tsx';
 import { EfectoVidrio } from './EfectoVidrio.tsx';
 import './progreso.css';
@@ -45,7 +46,7 @@ function Recordadas({ estudio }: { estudio: Estudio }) {
 
 function Resumen() {
   const estudio = useEstudio();
-  return estudio ? <><Completadas estudio={estudio} /><Recordadas estudio={estudio} /></> : null;
+  return estudio ? <><Completadas estudio={estudio} /><Recordadas estudio={estudio} /><Aciertos aciertos={estudio.practica.aciertos} /></> : null;
 }
 
 export function Progreso() {

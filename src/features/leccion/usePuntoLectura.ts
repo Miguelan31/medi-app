@@ -3,8 +3,11 @@ import { guardarLectura, lecturaEnMemoria, prepararProgreso } from '../../data/p
 
 const ESPERA_GUARDAR = 400;
 
-/** Sigue el apartado que se lee, escribe el porcentaje leído, guarda el punto y lo recupera al volver. */
-export function usePuntoLectura(id: string, texto: { current: HTMLElement | null }, leido: { current: HTMLElement | null }) {
+/**
+ * Sigue el apartado que se lee, escribe el porcentaje leído, guarda el punto y lo recupera al volver.
+ * Con `parte` es una consulta desde Práctica: abre ahí y no cambia el punto guardado.
+ */
+export function usePuntoLectura(id: string, texto: { current: HTMLElement | null }, leido: { current: HTMLElement | null }, parte?: string) {
   const [activo, setActivo] = useState<string>();
   const terminada = useRef(false);
 
@@ -34,7 +37,7 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
     const guardar = (): void => {
       clearTimeout(espera);
       espera = undefined;
-      if (punto) void guardarLectura({ leccion: id, ...punto, terminada: terminada.current }).catch(() => undefined);
+      if (punto && !parte) void guardarLectura({ leccion: id, ...punto, terminada: terminada.current }).catch(() => undefined);
     };
     const alMover = (): void => {
       cuadro ||= requestAnimationFrame(medir);
@@ -51,7 +54,9 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
       terminada.current = previa?.terminada ?? false;
       const destino = apartados.find((a) => a.dataset.seccion === previa?.seccion);
       // Una lección terminada se abre desde el principio.
-      if (previa && destino && !previa.terminada && scrollY === 0) {
+      const consulta = parte && hoja.querySelector(`[data-parte="${CSS.escape(parte)}"], [data-seccion="${CSS.escape(parte)}"] > h2`);
+      if (consulta) consulta.scrollIntoView();
+      else if (previa && destino && !previa.terminada && scrollY === 0) {
         const { top, height } = destino.getBoundingClientRect();
         scrollTo(0, top + scrollY + height * previa.dentro - linea());
       }
@@ -68,7 +73,7 @@ export function usePuntoLectura(id: string, texto: { current: HTMLElement | null
       removeEventListener('scroll', alMover);
       removeEventListener('pagehide', alOcultar);
     };
-  }, [id]);
+  }, [id, parte]);
 
   const ir = (seccion: string): void => {
     const titulo = texto.current?.querySelector<HTMLElement>(`[data-seccion="${seccion}"] h2`);

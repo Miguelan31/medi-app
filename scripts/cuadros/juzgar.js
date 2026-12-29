@@ -92,8 +92,8 @@ function pantalla(reg) {
 
 function hoja({ cuadros, alQuitar: q, despues }) {
   const fallos = [];
-  const alturas = [...cuadros, q].map((c) => c.y);
-  const total = Math.max(...alturas) - Math.min(...alturas);
+  // Abierta está en 0. Si se cierra a mitad de su entrada, cuenta el viaje entero que iba a hacer, no el trozo que se vio.
+  const total = Math.max(...[...cuadros, q].map((c) => Math.abs(c.y)));
   for (const abierto of [true, false]) {
     const fase = [...cuadros.filter((c) => c.abierto === abierto), ...(abierto ? [] : [q])];
     for (const [clave, margen] of [['v', NOTA], ['velo', NOTA], ['solido', NOTA], ['y', PIXEL]]) {

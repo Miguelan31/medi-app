@@ -6,9 +6,9 @@ import { SinLeccion } from './SinLeccion.tsx';
 import { TextoLeccion } from './TextoLeccion.tsx';
 import { useLeccion } from './useLeccion.ts';
 
-export function Leccion({ ficha }: { ficha: FichaPublicada }) {
+export function Leccion({ ficha, parte }: { ficha: FichaPublicada; parte?: string | undefined }) {
   const estado = useLeccion(ficha);
-  const volver = { href: enlaces.nivel(ficha.nivel), texto: 'Volver al temario' };
+  const volver = parte ? { href: enlaces.sesion, texto: 'Volver a la práctica' } : { href: enlaces.nivel(ficha.nivel), texto: 'Volver al temario' };
   const encabezado = (
     <>
       <p class="secundario">Lección {ficha.orden} · {nombreNivel(ficha.nivel)} · {ficha.publicada.minutos} min</p>
@@ -17,7 +17,7 @@ export function Leccion({ ficha }: { ficha: FichaPublicada }) {
     </>
   );
   if (estado.fase === 'lista') {
-    return <TextoLeccion ficha={ficha} leccion={estado.leccion} volver={volver} encabezado={encabezado} />;
+    return <TextoLeccion ficha={ficha} leccion={estado.leccion} parte={parte} volver={volver} encabezado={encabezado} />;
   }
   return <div class="pila"><a class="volver" href={volver.href}>{volver.texto}</a>{encabezado}<SinLeccion error={estado.fase === 'error'} reintentar={estado.reintentar} /></div>;
 }

@@ -1,6 +1,6 @@
 # Contenido: formato y verificación
 
-Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con `leccion.md`, `preguntas.json` y, si hace falta, `graficas.json`. La materia y los niveles válidos están
+Cada lección vive en `content/<materia>/<nivel>/<leccion>/` con `leccion.md`, `preguntas.json` y, si hace falta, `graficas.json` y `practica.json`. La materia y los niveles válidos están
 en [`src/data/materias.ts`](../src/data/materias.ts).
 
 ## Temario
@@ -53,6 +53,20 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 ```
 
 `tipo` es `comprension` o `aplicacion`. El molde usa 5 y 3. No cambies el `id` de una pregunta publicada.
+
+## practica.json
+Banco de la sección Práctica: `{ "estado": "borrador", "preguntas": [...] }`. Su `estado` es independiente del de la lección: en
+`borrador` no sale en la app publicada. Los campos están en [`src/data/practica.ts`](../src/data/practica.ts):
+
+- `id`, `tema` (id de la lección), `nivel`, `dificultad` (`baja`, `media`, `alta`), `tipo` (`concepto`, `caso`, `grafica`), `enunciado`.
+- `opciones`: cuatro, con una sola `"correcta": true`. Cada una lleva `porque`: por qué lo es o por qué no.
+- `fuentes`, de las que cita la lección, y `seccion`: el id del apartado o subtítulo que lo explica.
+- `grafica`, solo en ese tipo: qué parte de `graficas.json` se ve y una `descripcion` que no revele la respuesta.
+
+Reglas: solo datos de la lección verificada; si las fuentes difieren, el enunciado nombra el criterio ("según FIGO"); los casos
+piden interpretar, no tratar; no se repiten las preguntas de memoria. Las opciones se mezclan: ninguna justificación dice "la opción A".
+El validador revisa el banco también en borrador. Rechaza además "todas las anteriores", una correcta más larga que las otras tres
+y cifras sin dos fuentes. No cambies el `id` de una pregunta ni de una opción publicadas.
 
 ## graficas.json
 

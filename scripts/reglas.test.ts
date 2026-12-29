@@ -21,7 +21,7 @@ function leccion(campos: Record<string, string> = {}, cuerpo = 'Texto de prueba 
     },
     cuerpo,
     preguntas: [{ id: 'p1', tipo: 'comprension', pregunta: '¿?', respuesta: 'Sí', explicacion: 'Porque sí', fuentes: ['guia-a'] }],
-    graficos: {}, graficas: {},
+    graficos: {}, graficas: {}, practica: null,
   };
 }
 const errores = (l: Leccion): string => validar([l], TEMARIO, FUENTES, HOY).errores.join('\n');

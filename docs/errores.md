@@ -30,8 +30,14 @@ Mide la opacidad y la posición de cada pieza en todos los cuadros, hasta 5 desp
 vuelve, si hay un salto o si dos textos se superponen. Necesita Playwright y Chromium en el equipo; la app no los incluye.
 
 ```bash
-npm run build && node scripts/cuadros/recorrer.js
+VER_BORRADORES=1 npm run build && node scripts/cuadros/recorrer.js
 ```
 
 Tarda varios minutos. Para una muestra rápida: `node scripts/cuadros/recorrer.js dist 0.15`. Si cambias la prueba, ejecútala también
 sobre una versión con el error: si no falla, no sirve.
+
+## Falsos avisos de la prueba (29 dic 2026)
+Al añadir Práctica, la prueba falló sin que fallara la app. Comprueba esto antes de tocar una animación:
+- **Toque fuera de la pantalla:** una página creció y el botón quedó desplazado. Vuelve arriba antes de tocar el menú superior.
+- **Hoja cerrada a mitad de su entrada:** un paso normal parecía un salto porque se comparaba con el trozo visto. Se compara con
+  el viaje completo.

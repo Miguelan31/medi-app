@@ -21,6 +21,32 @@ export interface Lectura {
   fecha: string;
 }
 
+/** Última respuesta a una pregunta de Práctica. Aparte de `Recuerdo`: no cuenta para completar lecciones. */
+export interface Intento {
+  /** `leccion/pregunta`, ver `idRecuerdo`. */
+  id: string;
+  leccion: string;
+  pregunta: string;
+  acertada: boolean;
+  fecha: string;
+}
+
+/** Práctica en curso o recién terminada. Solo hay una. */
+export interface Sesion {
+  id: 'actual';
+  /** Pregunta que se está viendo. Igual al total cuando ya se terminó. */
+  posicion: number;
+  preguntas: {
+    leccion: string;
+    pregunta: string;
+    /** Ids de las opciones, en el orden en que se muestran. */
+    opciones: string[];
+    /** Opción comprobada. Sin ella, falta responder. */
+    elegida?: string;
+  }[];
+  fecha: string;
+}
+
 export interface Ajuste {
   clave: string;
   valor: string;
@@ -37,6 +63,10 @@ export const MIGRACIONES: ReadonlyArray<(bd: IDBDatabase, tx: IDBTransaction) =>
   },
   (bd) => {
     bd.createObjectStore('lecturas', { keyPath: 'leccion' });
+  },
+  (bd) => {
+    bd.createObjectStore('intentos', { keyPath: 'id' });
+    bd.createObjectStore('sesiones', { keyPath: 'id' });
   },
 ];
 

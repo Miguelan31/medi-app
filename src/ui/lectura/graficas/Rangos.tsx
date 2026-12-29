@@ -2,6 +2,7 @@ import { useId, useState } from 'preact/hooks';
 import type { GraficaRangos } from '../../../data/grafica.ts';
 import type { Fuente } from '../../../data/leccion.ts';
 import type { AlCitar } from '../Texto.tsx';
+import { Barras } from './Barras.tsx';
 import { Apartados, Citar, Marco } from './Marco.tsx';
 
 interface Props {
@@ -9,8 +10,6 @@ interface Props {
   fuentes: Fuente[];
   alCitar: AlCitar;
 }
-
-const coma = (n: number): string => String(n).replace('.', ',');
 
 /** El resultado del ejemplo, junto a su barra. */
 const Veredicto = ({ dentro }: { dentro: boolean }) => (
@@ -22,11 +21,9 @@ const Veredicto = ({ dentro }: { dentro: boolean }) => (
 
 /** Barras en una misma escala. Con ejemplos, una línea muestra dónde cae el valor elegido. */
 export function Rangos({ grafica, fuentes, alCitar }: Props) {
-  const { eje, rangos, ejemplos, unidad } = grafica;
+  const { rangos, ejemplos, unidad } = grafica;
   const id = useId();
   const [ejemplo, setEjemplo] = useState(ejemplos?.valores[0]);
-  const parte = (valor: number): number => ((valor - eje.desde) / (eje.hasta - eje.desde)) * 100;
-  const en = (valor: number): string => `${parte(valor)}%`;
 
   return (
     <Marco textos={grafica} nota={grafica.nota} fuentes={fuentes} alCitar={alCitar}
@@ -50,25 +47,9 @@ export function Rangos({ grafica, fuentes, alCitar }: Props) {
           ))}
         </fieldset>
       )}
-      <div class="rangos">
-        {rangos.map((r) => (
-          <div key={r.id} class="rango">
-            <p class="rango-nombre">
-              <span><strong>{r.nombre}</strong> <Citar respaldo={r.respaldo} fuentes={fuentes} alCitar={alCitar} /></span>
-              {ejemplo && <Veredicto dentro={ejemplo.valor >= r.desde && ejemplo.valor <= r.hasta} />}
-              {r.promedio !== undefined && <span>promedio {coma(r.promedio)} {unidad}</span>}
-            </p>
-            <span class="rango-pista" aria-hidden="true">
-              <span class="rango-barra" style={{ left: en(r.desde), right: `calc(100% - ${en(r.hasta)})` }} />
-              {r.promedio !== undefined && <span class="rango-promedio" style={{ left: en(r.promedio) }} />}
-              {ejemplo && <span class="rango-ejemplo" style={{ '--en': parte(ejemplo.valor) }} />}
-              {[r.desde, r.hasta].map((v) => <span key={v} class="rango-extremo" style={{ left: en(v) }}>{v}</span>)}
-            </span>
-          </div>
-        ))}
-        <div class="rango-eje" aria-hidden="true">{eje.marcas.map((m) => <span key={m} style={{ left: en(m) }}>{m}</span>)}</div>
-        <p class="rango-unidad" aria-hidden="true">{unidad}</p>
-      </div>
+      <Barras grafica={grafica} valor={ejemplo?.valor}
+        cita={(r) => <Citar respaldo={r.respaldo} fuentes={fuentes} alCitar={alCitar} />}
+        alLado={(r) => ejemplo && <Veredicto dentro={ejemplo.valor >= r.desde && ejemplo.valor <= r.hasta} />} />
     </Marco>
   );
 }

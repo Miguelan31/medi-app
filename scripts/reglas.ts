@@ -1,6 +1,7 @@
 import { esNivel, MATERIA } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
 import { revisarGraficas } from './reglas-graficas.ts';
+import { revisarPractica } from './reglas-practica.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
 
 /** Reglas explicadas en docs/contenido.md. Cada función devuelve los problemas encontrados. */
@@ -165,6 +166,8 @@ export function validar(lecciones: Leccion[], temario: Prevista[], fuentes: Fuen
       ...revisarGraficas(leccion),
       ...revisarPreguntas(leccion, registro),
     ].map(conRuta);
+    // Las preguntas de Práctica se revisan siempre, también en borrador: así llegan bien hechas a quien las aprueba.
+    errores.push(...revisarPractica(leccion, registro).map(conRuta));
     // A un borrador le puede faltar todo lo demás: solo se avisa.
     (estado === 'verificado' ? errores : avisos).push(...problemas);
   }

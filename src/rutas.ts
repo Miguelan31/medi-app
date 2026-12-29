@@ -2,9 +2,11 @@ import { buscarLeccion, type FichaPublicada } from './data/contenido.ts';
 import { esNivel, MATERIA, RETIRADAS, type NivelId } from './data/materias.ts';
 
 export type Ruta =
-  | { seccion: 'hoy' | 'repasar' | 'progreso' | 'buscar' }
+  | { seccion: 'hoy' | 'repasar' | 'progreso' | 'buscar' | 'practica' | 'sesion' }
   | { seccion: 'temario'; nivel?: NivelId }
-  | { seccion: 'leccion' | 'preguntas' | 'pendientes'; leccion: FichaPublicada }
+  /** `parte` abre la lección en ese apartado; se llega desde una pregunta de Práctica. */
+  | { seccion: 'leccion'; leccion: FichaPublicada; parte?: string }
+  | { seccion: 'preguntas' | 'pendientes'; leccion: FichaPublicada }
   | { seccion: 'perdida' };
 
 export function leerRuta(hash: string): Ruta {
@@ -17,9 +19,12 @@ export function leerRuta(hash: string): Ruta {
     if (!pedido) return { seccion };
     if (esNivel(pedido)) return { seccion, nivel: pedido };
   }
-  const leccion = seccion === 'leccion' && sobra === undefined ? buscarLeccion(id) : undefined;
+  if (seccion === 'practica' && id === 'preguntas' && !nivel) return { seccion: 'sesion' };
+  const leccion = seccion === 'leccion' ? buscarLeccion(id) : undefined;
+  if (leccion && nivel === 'parte' && sobra) return { seccion: 'leccion', leccion, parte: sobra };
+  if (sobra !== undefined) return { seccion: 'perdida' };
   if (leccion && !nivel) return { seccion: 'leccion', leccion };
   if (leccion && (nivel === 'preguntas' || nivel === 'pendientes')) return { seccion: nivel, leccion };
-  const simple = (['hoy', 'repasar', 'progreso', 'buscar'] as const).find((s) => s === seccion);
+  const simple = (['hoy', 'practica', 'repasar', 'progreso', 'buscar'] as const).find((s) => s === seccion);
   return simple && !id ? { seccion: simple } : { seccion: 'perdida' };
 }

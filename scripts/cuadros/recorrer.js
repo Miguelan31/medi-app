@@ -1,12 +1,13 @@
 /**
  * Prueba cuadro a cuadro de todas las animaciones, sobre una versión ya compilada.
- * Uso: npm run build && node scripts/cuadros/recorrer.js [carpeta] [repeticiones, de 0 a 1]
+ * Uso: VER_BORRADORES=1 npm run build && node scripts/cuadros/recorrer.js [carpeta] [repeticiones, de 0 a 1]
  * Necesita Playwright y Chromium instalados en el equipo; no son dependencias de la app.
  */
 import { createRequire } from 'node:module';
 import { availableParallelism } from 'node:os';
 import { juzgar } from './juzgar.js';
 import { medidor } from './medidor.js';
+import { recorrerPractica } from './practica.js';
 import { servir } from './servidor.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -14,7 +15,7 @@ const [carpeta = 'dist', escala = '1'] = process.argv.slice(2);
 const COMBINACIONES = [360, 1280].flatMap((ancho) => [1, 4].flatMap((cpu) => [true, false].map((vidrio) => ({ ancho, cpu, vidrio }))));
 /** Veces por combinación: en total, 304 apartados, 104 lecciones, 104 fuentes y 104 gráficas y pestañas. */
 const veces = (n) => Math.max(1, Math.round(n * Number(escala)));
-const TOTAL = { apartados: veces(38), leccion: veces(13), fuentes: veces(13), graficas: veces(13) };
+const TOTAL = { apartados: veces(38), leccion: veces(13), fuentes: veces(13), graficas: veces(13), practica: veces(6) };
 
 const { servidor, direccion } = await servir(carpeta);
 const cuenta = {};
@@ -33,6 +34,8 @@ async function recorrer({ ancho, cpu, vidrio }) {
   await p.goto(`${direccion}#/progreso`);
   await p.waitForSelector('.interruptor input');
   if (!vidrio) await p.locator('.interruptor').click();
+  // El interruptor puede quedar más abajo: sin volver arriba, Buscar estaría fuera de la pantalla.
+  await p.evaluate(() => scrollTo(0, 0));
   await p.waitForTimeout(300);
   await (await contexto.newCDPSession(p)).send('Emulation.setCPUThrottlingRate', { rate: cpu });
 
@@ -76,7 +79,7 @@ async function recorrer({ ancho, cpu, vidrio }) {
     await p.evaluate(() => window.__registros.splice(0));
   };
 
-  const menu = ['hoy', 'temario', 'repasar', 'progreso', 'buscar'].map((s) => `.nav-enlace[href="#/${s}"]`);
+  const menu = ['hoy', 'temario', 'practica', 'repasar', 'progreso', 'buscar'].map((s) => `.nav-enlace[href="#/${s}"]`);
   await llegar('#/hoy', '.hoy');
   let abierto = 0;
   /** Siempre otro apartado, unas veces hacia delante y otras hacia atrás. */
@@ -161,6 +164,7 @@ async function recorrer({ ancho, cpu, vidrio }) {
       await pulsar(`${enGrafica ? '.figura ' : ''}[role=tab][aria-selected=false]${enGrafica || i % 2 ? '' : ':last-child'}`);
     });
   }
+  await recorrerPractica({ p, probar, pulsar, quieto, espera, llegar, veces: TOTAL.practica });
   console.log(`Listo: ${ancho} px, CPU ${cpu}x, vidrio ${vidrio ? 'sí' : 'no'}`);
   await navegador.close();
 }

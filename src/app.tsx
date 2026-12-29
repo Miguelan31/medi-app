@@ -3,6 +3,8 @@ import { Buscar } from './features/buscar/Buscar.tsx';
 import { Hoy } from './features/hoy/Hoy.tsx';
 import { Leccion } from './features/leccion/Leccion.tsx';
 import { Preguntas } from './features/leccion/Preguntas.tsx';
+import { Practica } from './features/practica/Practica.tsx';
+import { Sesion } from './features/practica/Sesion.tsx';
 import { Progreso } from './features/progreso/Progreso.tsx';
 import { Repasar } from './features/repasar/Repasar.tsx';
 import { Temario } from './features/temario/Temario.tsx';
@@ -29,9 +31,11 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
   switch (ruta.seccion) {
     case 'hoy': return <Hoy />;
     case 'temario': return <Temario nivel={ruta.nivel} />;
-    case 'leccion': return <Leccion ficha={ruta.leccion} />;
+    case 'leccion': return <Leccion ficha={ruta.leccion} parte={ruta.parte} />;
     case 'preguntas': return <Preguntas key="todas" ficha={ruta.leccion} />;
     case 'pendientes': return <Preguntas key="pendientes" ficha={ruta.leccion} soloPendientes />;
+    case 'practica': return <Practica />;
+    case 'sesion': return <Sesion />;
     case 'repasar': return <Repasar />;
     case 'progreso': return <Progreso />;
     case 'buscar': return <Buscar />;
@@ -41,14 +45,20 @@ function Pantalla({ ruta }: { ruta: Ruta }) {
 
 const EN_LECCION = ['leccion', 'preguntas', 'pendientes'];
 
+/** Sección del menú que se marca en cada pantalla. */
+function seccionDe(ruta: Ruta): string {
+  if (ruta.seccion === 'sesion' || (ruta.seccion === 'leccion' && ruta.parte)) return 'practica';
+  return EN_LECCION.includes(ruta.seccion) ? 'temario' : ruta.seccion;
+}
+
 export function App({ ruta }: { ruta: Ruta }) {
   const principal = useRef<HTMLElement>(null);
   const enLeccion = EN_LECCION.includes(ruta.seccion);
   return (
-    <div class={enLeccion ? 'marco marco-leccion' : 'marco'}>
+    <div class={enLeccion || ruta.seccion === 'sesion' ? 'marco marco-leccion' : 'marco'}>
       <div class="fondo" />
       <button type="button" class="saltar" onClick={() => principal.current?.focus()}>Saltar al contenido</button>
-      <Navegacion actual={enLeccion ? 'temario' : ruta.seccion} leyendo={ruta.seccion === 'leccion'} />
+      <Navegacion actual={seccionDe(ruta)} leyendo={ruta.seccion === 'leccion'} />
       <main ref={principal} tabIndex={-1}><div key={clave(ruta)} class="pagina entra"><Pantalla ruta={ruta} /><PieAviso /></div></main>
       <AvisoActualizacion />
     </div>

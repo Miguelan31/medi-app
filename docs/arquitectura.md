@@ -17,6 +17,9 @@ y queda guardado para usarla sin internet.
 Los borradores solo se ven con `npm run dev`. `VER_BORRADORES=1` los incluye en una compilación local de prueba; la
 publicación no usa esa opción.
 
+El banco de Práctica (`practica.json`) se compila en un archivo aparte y tiene su propio `estado`: sin aprobar no sale, aunque
+la lección esté publicada. Se descarga al empezar la primera práctica del tema y queda guardado.
+
 Las gráficas interactivas son datos (`graficas.json`), no código: `src/data/grafica.ts` define su forma y
 `scripts/reglas-graficas.ts` impide compilar un dato sin fuente y apartado.
 
@@ -30,8 +33,10 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
-- `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel y "Efecto vidrio".
+- `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel, última elección en Práctica y "Efecto vidrio".
 - `lecturas` (versión 2): punto de lectura de cada lección y si se respondieron todas sus preguntas.
+- `intentos` y `sesiones` (versión 3): última respuesta a cada pregunta de Práctica y la práctica en curso, con el orden de sus
+  opciones. Van aparte de `recuerdos` para que Práctica no complete lecciones ni cambie el dorado.
 - Lección completada: `terminada` guardada o todas sus preguntas respondidas, aunque alguna se fallara
   (`src/data/avance.ts`). No se pierde después. Se calcula con los datos de siempre, así que no necesitó migración.
 - Lecciones completadas y preguntas recordadas son medidas separadas.

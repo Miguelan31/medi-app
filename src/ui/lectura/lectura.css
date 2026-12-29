@@ -24,7 +24,7 @@
 .hoja .etiqueta-borrador { justify-self: start; padding: var(--e1) var(--e3); border: 1px solid var(--borde-control); border-radius: var(--r-control); font-weight: var(--peso-medio); }
 .apartado { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e4); overflow-wrap: anywhere; }
 .apartado h2 { font-size: min(1.5rem, 11vw); }
-.apartado h2:focus { outline: none; }
+.apartado h2:focus, .apartado h3:focus { outline: none; }
 .apartado h3 { margin: var(--e3) 0 0; font-size: 1.125em; line-height: 1.3; font-weight: var(--peso-fuerte); }
 .apartado strong { font-weight: var(--peso-fuerte); }
 .puntos { display: grid; gap: var(--e3); padding-left: 1.4em; list-style: revert; margin: 0; }

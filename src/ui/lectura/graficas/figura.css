@@ -44,6 +44,10 @@
 .comparacion-barra span { display: grid; place-items: center; min-height: 2.5rem; padding: 2px; border-right: 2px solid var(--superficie); background: var(--banda); text-align: center; line-height: 1.2; }
 .comparacion-barra .comparacion-resalta { background: var(--materia); color: var(--sobre-tomo); }
 
+/* En una pregunta: el dibujo va quieto y sin controles. */
+.figura-pregunta { width: 100%; max-width: 30rem; }
+.lienzo-quieto { cursor: auto; touch-action: auto; }
+
 /* Rangos */
 .rangos { display: grid; gap: var(--e4); padding-inline: var(--e2); }
 .rango { display: grid; gap: var(--e2); }

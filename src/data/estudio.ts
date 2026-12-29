@@ -1,10 +1,14 @@
 import { idRecuerdo, leccionesCompletadas, type Cuenta } from './avance.ts';
 import type { Datos } from './bd.ts';
 import { estaPublicada, type FichaLeccion, type FichaPublicada } from './ficha.ts';
+import { leerEleccion, resumirPractica, type Eleccion, type ResumenPractica } from './practica.ts';
 import { esNivel, MATERIA, type NivelId } from './materias.ts';
 
 /** Ajuste con el último nivel abierto. */
 export const CLAVE_NIVEL = `nivel-${MATERIA.id}`;
+
+/** Ajuste con la última elección en Práctica. */
+export const CLAVE_PRACTICA = 'practica-eleccion';
 
 /** Lo que propone Hoy, en orden de prioridad. */
 export type Hoy =
@@ -26,12 +30,13 @@ export interface Estudio {
   practicadas: FichaPublicada[];
   /** Ids de las preguntas de una lección cuya última respuesta fue "No la recordé". */
   pendientes: (leccion: FichaPublicada) => string[];
-  /** Preguntas por repasar en toda la app. */
+  practica: ResumenPractica & { eleccion: Eleccion | undefined };
+  /** Preguntas por repasar en toda la app, incluidas las falladas en Práctica. */
   porRepasar: number;
   hoy: Hoy;
 }
 
-export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, lecturas }: Datos): Estudio {
+export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, lecturas, intentos, sesiones }: Datos): Estudio {
   const guardado = ajustes.find((a) => a.clave === CLAVE_NIVEL)?.valor;
   const nivel = esNivel(guardado) ? guardado : 'basico';
   const sabidas = new Set(recuerdos.filter((r) => r.recordada).map((r) => r.id));
@@ -49,6 +54,8 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
     l.publicada.preguntas.filter((p) => sabidas.has(idRecuerdo(l.id, p))).length;
   const sumar = (lecciones: FichaPublicada[], contar: (l: FichaPublicada) => number): number =>
     lecciones.reduce((total, l) => total + contar(l), 0);
+
+  const practica = resumirPractica(temario, intentos, sesiones);
 
   const elegirHoy = (): Hoy => {
     if (publicadas.length === 0) return { estado: 'sin-lecciones' };
@@ -71,7 +78,8 @@ export function resumirEstudio(temario: FichaLeccion[], { recuerdos, ajustes, le
     recordadas,
     practicadas: publicadas.filter((l) => l.publicada.preguntas.some((p) => vistas.has(idRecuerdo(l.id, p)))),
     pendientes,
-    porRepasar: sumar(publicadas, (l) => pendientes(l).length),
+    practica: { ...practica, eleccion: leerEleccion(ajustes.find((a) => a.clave === CLAVE_PRACTICA)?.valor) },
+    porRepasar: sumar(publicadas, (l) => pendientes(l).length) + practica.falladas.reduce((n, f) => n + f.preguntas.length, 0),
     hoy: elegirHoy(),
   };
 }

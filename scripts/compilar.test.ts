@@ -7,7 +7,7 @@ import { leerFragmentos, leerSecciones } from './markdown.ts';
 const TEMARIO = leerTemario('ginecologia-obstetricia', '## Básico\n1. a | A\n2. b | B');
 const leccion = (id: string, estado: string): Leccion => ({
   ruta: [], campos: { id, estado, minutos: '5', fuentes: 'x' }, cuerpo: '## Uno\n\nSECRETO',
-  preguntas: [{ id: 'p1' }], graficos: {}, graficas: {},
+  preguntas: [{ id: 'p1' }], graficos: {}, graficas: {}, practica: null,
 });
 
 test('un borrador nunca llega a la app publicada', () => {
@@ -17,6 +17,15 @@ test('un borrador nunca llega a la app publicada', () => {
   assert.equal(Object.keys(publicada.archivos).length, 1);
   const local = compilar(TEMARIO, lecciones, [], true);
   assert.deepEqual(local.temario.map((l) => l.publicada?.borrador), [true, false]);
+});
+
+test('el banco de Práctica en borrador no llega a la app publicada, aunque su lección sí', () => {
+  const con = (estado: string) => [{ ...leccion('b', 'verificado'), practica: { estado, preguntas: [{ id: 'q', enunciado: 'BANCO', opciones: [], fuentes: [] }] } }];
+  const publicada = compilar(TEMARIO, con('borrador'), []);
+  assert.ok(publicada.temario[1]?.publicada && !publicada.temario[1].practica);
+  assert.doesNotMatch(JSON.stringify(publicada), /BANCO|"q"/);
+  assert.equal(compilar(TEMARIO, con('borrador'), [], true).temario[1]?.practica?.borrador, true);
+  assert.deepEqual(compilar(TEMARIO, con('verificado'), []).temario[1]?.practica?.preguntas, ['q']);
 });
 
 test('agrupa citas seguidas y quita la marca de dato crítico', () => {
