@@ -121,11 +121,15 @@ export function medidor() {
     cerrar.call(this);
   };
 
-  /** Desplegables: su alto en cada cuadro y justo antes de volver al natural. */
+  /** Desplegables: su alto en cada cuadro y justo antes de volver al natural. Solo la parte que cabe en pantalla: es la que se anima. */
+  const altoVisible = (e) => {
+    const { top, height } = e.getBoundingClientRect();
+    return Math.min(height, Math.max(0, innerHeight - top));
+  };
   const quitar = Element.prototype.removeAttribute;
   Element.prototype.removeAttribute = function (nombre) {
     if (nombre === 'data-moviendo' && this.registro) {
-      this.registro.fin = this.getBoundingClientRect().height;
+      this.registro.fin = altoVisible(this);
       this.registro.final = this.registro.antes;
     }
     quitar.call(this, nombre);
@@ -142,7 +146,7 @@ export function medidor() {
     void (async () => {
       while (reg.despues.length < DESPUES && !reg.cortada) {
         await cuadro();
-        const h = this.getBoundingClientRect().height;
+        const h = altoVisible(this);
         if (reg.fin === undefined) reg.cuadros.push({ t: ahora(), h, meta: parseFloat(caja.style.height) });
         else reg.despues.push(h);
       }

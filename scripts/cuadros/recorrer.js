@@ -150,6 +150,12 @@ async function recorrer({ ancho, cpu, vidrio }) {
       if (i % 3 === 2) { await espera(i * 9); await tocar('.figura-detalles summary'); }
     });
   }
+  for (let i = 0; i < TOTAL.fuentes; i++) {
+    await probar('Fuentes de la lección', async () => {
+      await pulsar('.fuentes-plegable summary');
+      if (i % 3 === 2) { await espera(i * 9); await tocar('.fuentes-plegable summary'); }
+    });
+  }
   await llegar('#/temario/basico', '.album');
   for (let i = 0; i < TOTAL.fuentes; i++) {
     // Se abren y se cierran por turnos; uno de cada tres se toca otra vez a mitad de camino.
