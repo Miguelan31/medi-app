@@ -1,11 +1,11 @@
 # Avance
 
-**Fase actual:** 3, pull request B: sección Práctica, lista para revisar. Falta que apruebes las 15 preguntas.
+**Fase actual:** 3, pull request B: sección Práctica, lista para revisar, con las 15 preguntas aprobadas.
 
 ## Hecho en la fase 3, pull request B
 - Sección Práctica: nivel, temas y cantidad, corrección inmediata, resultado por tema y continuar o descartar.
-- Banco de 15 preguntas de "Ciclo menstrual" en `borrador`: **no aparece en la app publicada**. Mientras tanto, Práctica dice
-  "En preparación". Para aprobarlo se cambia `estado` a `verificado` en su `practica.json`.
+- Banco de 15 preguntas de "Ciclo menstrual" aprobado el 29 dic 2026 (`verificado`): sale en la app publicada
+  al fusionar. Los temas sin banco dicen "En preparación".
 - Las falladas pasan a Repasar y Progreso muestra "Aciertos en Práctica". El dorado no cambia.
 - Datos versión 3 y copias de las versiones 1 y 2 compatibles, con pruebas.
 
@@ -26,7 +26,7 @@
 
 ## Pendiente de la fase 3
 - Probar las transiciones, el vidrio y el teclado en pantalla en un celular real, y las gráficas con un lector de pantalla.
-- Revisar y aprobar el banco de preguntas de Práctica.
+- Probar Práctica en un celular real.
 
 ## Hecho en la fase 2
 - Temario de Ginecología (68 lecciones previstas) y avance por nivel.
