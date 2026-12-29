@@ -2,6 +2,12 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## Un círculo de más en los tipos sin preguntas de Práctica (29 dic 2026)
+- **Qué se vio:** en los tipos que no se podían elegir aparecía el control del navegador encima de la fila.
+- **Causa:** la opacidad de lo desactivado (0,55) se aplicaba también al control, que debe quedar invisible.
+- **Arreglo:** esa opacidad ya no alcanza al `input` (`src/features/practica/practica.css`).
+- **Qué lo evita:** `scripts/navegador/cuestionario.js` mira que el control siga invisible.
+
 ## Partes leídas de más al abrir un tema antiguo (29 dic 2026)
 - **Qué se vio:** al abrir un tema completado hace tiempo, Progreso sumaba todas sus partes a "Partes leídas esta semana".
 - **Causa:** las lecturas antiguas no guardaban qué partes se leyeron. Al abrirlas se completan, y ese cambio se contaba como lectura de hoy.

@@ -1,6 +1,6 @@
 # Avance
 
-**Fase actual:** variantes de Práctica, lote 1 (eje y ciclo menstrual), aprobado, en un pull request sin fusionar. Práctica, Repasar, Progreso y Ajustes (pull request 18) ya está fusionado.
+**Fase actual:** arreglo de "¿De qué temas?" en Práctica, en un pull request sin fusionar. El lote 1 de variantes (pull request 19) ya está fusionado.
 **Después:** los lotes 2 (anatomía pélvica y mama), 3 (embriología y fecundación) y 4 (historia clínica), y el grupo 2 de contenido. No empezar sin aviso.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes

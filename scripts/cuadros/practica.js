@@ -3,6 +3,10 @@ export async function recorrerPractica({ p, probar, pulsar, quieto, espera, lleg
   await llegar('#/practica', '.practica-panel');
   if (!(await p.locator('.practica-modulo').count())) return void console.log('Práctica: sin preguntas en esta versión, no se prueba.');
   for (let i = 0; i < veces; i++) {
+    await probar('Práctica, desplegar un módulo', async () => {
+      await pulsar('.modulo-temas summary');
+      if (i % 3 === 2) { await espera(i * 9); await pulsar('.modulo-temas summary'); }
+    });
     await probar('Práctica, hoja de cantidad', async () => {
       await pulsar('.ficha-ancha');
       await p.waitForSelector('dialog[open]');
