@@ -1,7 +1,7 @@
 # Avance
 
 **Fase actual:** variantes de Práctica, lote 1 (eje y ciclo menstrual), en un pull request sin fusionar. Práctica, Repasar, Progreso y Ajustes (pull request 18) ya está fusionado.
-**Después:** aprobar el lote 1 y quitar su `borrador`; luego los lotes 2 (anatomía pélvica y mama), 3 (embriología y fecundación) y 4 (historia clínica). No empezar sin aviso.
+**Después:** aprobar el lote 1 y quitar su `borrador`; luego los lotes 2 (anatomía pélvica y mama), 3 (embriología y fecundación) y 4 (historia clínica), y el grupo 2 de contenido. No empezar sin aviso.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
