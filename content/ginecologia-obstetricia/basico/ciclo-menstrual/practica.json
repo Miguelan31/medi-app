@@ -35,7 +35,134 @@
         "endotext-ciclo",
         "statpearls-ciclo"
       ],
-      "seccion": "que-hace-cada-hormona"
+      "seccion": "que-hace-cada-hormona",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 27 años consulta por falta de menstruación. Tiene la FSH muy baja y la LH conservada. ¿Qué paso falla dentro del folículo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El cambio de andrógenos a estrógenos",
+              "correcta": true,
+              "porque": "La FSH activa la aromatasa, la enzima que hace ese cambio."
+            },
+            {
+              "id": "b",
+              "texto": "La producción de andrógenos en la teca",
+              "porque": "Depende de la LH, que aquí está conservada."
+            },
+            {
+              "id": "c",
+              "texto": "El cambio de estrógenos a andrógenos",
+              "porque": "La aromatasa trabaja en sentido contrario: de andrógenos a estrógenos."
+            },
+            {
+              "id": "d",
+              "texto": "La producción de FSH en la granulosa",
+              "porque": "La FSH la fabrica la hipófisis, no el folículo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 35 años consulta por ciclos irregulares. Sus folículos tienen andrógenos de sobra y poco estradiol. Su LH es normal. ¿Qué señal pudo faltar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La de la FSH, que activa la aromatasa",
+              "correcta": true,
+              "porque": "Sin aromatasa activa, los andrógenos no se convierten en estradiol."
+            },
+            {
+              "id": "b",
+              "texto": "La de la LH, que estimula la teca",
+              "porque": "La LH es normal y hay andrógenos de sobra: ese paso funciona."
+            },
+            {
+              "id": "c",
+              "texto": "La de la hCG, que mantiene el cuerpo lúteo",
+              "porque": "La hCG aparece con el embarazo y no actúa en este paso."
+            },
+            {
+              "id": "d",
+              "texto": "La de la progesterona, que cambia el endometrio",
+              "porque": "La progesterona actúa después de ovular y no activa la aromatasa."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cómo se reparten el trabajo la LH y la FSH para que el folículo produzca estrógenos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La LH impulsa los andrógenos; la FSH, su cambio a estrógenos",
+              "correcta": true,
+              "porque": "La LH actúa en la teca y la FSH activa la aromatasa."
+            },
+            {
+              "id": "b",
+              "texto": "La FSH impulsa los andrógenos; la LH, su cambio a estrógenos",
+              "porque": "Los papeles están cambiados."
+            },
+            {
+              "id": "c",
+              "texto": "La LH y la FSH impulsan los andrógenos; la inhibina los cambia",
+              "porque": "La inhibina frena la FSH. El cambio lo hace la aromatasa."
+            },
+            {
+              "id": "d",
+              "texto": "La LH fabrica los estrógenos; la FSH los envía al endometrio",
+              "porque": "La FSH no transporta hormonas: actúa en el folículo."
+            }
+          ],
+          "fuentes": [
+            "endotext-ciclo",
+            "statpearls-ciclo",
+            "statpearls-ovulacion"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Una sustancia bloquea la aromatasa durante la fase folicular. ¿Qué efecto esperas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Menos estradiol y un endometrio que crece menos",
+              "correcta": true,
+              "porque": "Sin esa enzima no se forman estrógenos, que son los que hacen crecer el endometrio."
+            },
+            {
+              "id": "b",
+              "texto": "Menos andrógenos y un endometrio que crece más",
+              "porque": "Los andrógenos no se gastan, así que no disminuyen, y falta el estradiol."
+            },
+            {
+              "id": "c",
+              "texto": "Más estradiol y un endometrio que crece mucho más",
+              "porque": "La aromatasa es necesaria para formar estradiol: bloquearla lo reduce."
+            },
+            {
+              "id": "d",
+              "texto": "Más progesterona y un endometrio ya secretor",
+              "porque": "La progesterona la produce el cuerpo lúteo, después de ovular."
+            }
+          ],
+          "fuentes": [
+            "endotext-ciclo",
+            "statpearls-ciclo"
+          ]
+        }
+      ]
     },
     {
       "id": "atresia",
@@ -71,7 +198,125 @@
         "endotext-ciclo",
         "statpearls-ovulacion"
       ],
-      "seccion": "fase-folicular"
+      "seccion": "fase-folicular",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 29 años consulta porque busca un embarazo. En la fase folicular, su ecografía muestra un folículo mucho mayor que los demás. ¿Qué esperas que pase con los pequeños?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que degeneren al bajar la FSH",
+              "correcta": true,
+              "porque": "El dominante produce estradiol que, con la inhibina, hace bajar la FSH. Los demás dependen más de ella."
+            },
+            {
+              "id": "b",
+              "texto": "Que se rompan a la vez que el grande",
+              "porque": "La ovulación es la rotura del folículo dominante."
+            },
+            {
+              "id": "c",
+              "texto": "Que se conviertan en cuerpos lúteos",
+              "porque": "El cuerpo lúteo se forma con lo que queda del folículo que ovula."
+            },
+            {
+              "id": "d",
+              "texto": "Que crezcan más gracias a la inhibina",
+              "porque": "La inhibina frena la FSH y por eso los perjudica."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 34 años consulta porque busca un embarazo. Un medicamento le mantiene alta la FSH durante toda la fase folicular. ¿Qué cambio esperas en el ovario?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sigan creciendo varios folículos",
+              "correcta": true,
+              "porque": "Los demás folículos dejan de crecer porque baja la FSH. Si no baja, pueden continuar."
+            },
+            {
+              "id": "b",
+              "texto": "Que degeneren todos antes de tiempo",
+              "porque": "La atresia ocurre cuando la FSH baja, no cuando se mantiene alta."
+            },
+            {
+              "id": "c",
+              "texto": "Que solo crezca uno, como siempre",
+              "porque": "Que quede uno depende de que la FSH baje, y aquí no baja."
+            },
+            {
+              "id": "d",
+              "texto": "Que se forme el cuerpo lúteo sin ovular",
+              "porque": "El cuerpo lúteo se forma con el folículo que ya ovuló."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué produce el folículo dominante que termina frenando a los demás?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Estradiol e inhibina, que bajan la FSH",
+              "correcta": true,
+              "porque": "Con menos FSH, los folículos que dependen más de ella degeneran."
+            },
+            {
+              "id": "b",
+              "texto": "Progesterona y hCG, que bajan la LH",
+              "porque": "La hCG es del embarazo, y la progesterona aumenta después de ovular."
+            },
+            {
+              "id": "c",
+              "texto": "Andrógenos y FSH, que suben la inhibina",
+              "porque": "La FSH la produce la hipófisis, no el folículo."
+            },
+            {
+              "id": "d",
+              "texto": "Estradiol y LH, que rompen los demás",
+              "porque": "La LH viene de la hipófisis, y los demás folículos no se rompen: degeneran."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Al bajar la FSH, casi todos los folículos degeneran. ¿Por qué el dominante no?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque depende menos de la FSH que los otros",
+              "correcta": true,
+              "porque": "Los demás dependen más de ella y por eso son los que dejan de crecer."
+            },
+            {
+              "id": "b",
+              "texto": "Porque fabrica su propia FSH dentro del folículo",
+              "porque": "La FSH la fabrica la hipófisis."
+            },
+            {
+              "id": "c",
+              "texto": "Porque ya se transformó en el cuerpo lúteo",
+              "porque": "Esa transformación llega después de la ovulación."
+            },
+            {
+              "id": "d",
+              "texto": "Porque lo protege la hCG de la fase folicular",
+              "porque": "La hCG aparece si hay embarazo y actúa sobre el cuerpo lúteo."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "inhibinas",
@@ -106,7 +351,125 @@
       "fuentes": [
         "endotext-ciclo"
       ],
-      "seccion": "que-hace-cada-hormona"
+      "seccion": "que-hace-cada-hormona",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 26 años consulta porque busca un embarazo. Le miden las inhibinas el día 5 de su ciclo. ¿Cuál esperas que predomine y por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La B, porque está en la fase folicular",
+              "correcta": true,
+              "porque": "La inhibina B predomina en la fase folicular, que empieza el día 1."
+            },
+            {
+              "id": "b",
+              "texto": "La A, porque está en la fase folicular",
+              "porque": "La fase es correcta, pero en ella predomina la inhibina B."
+            },
+            {
+              "id": "c",
+              "texto": "La A, porque está en la fase lútea",
+              "porque": "La inhibina A es la de la fase lútea, pero el día 5 pertenece a la folicular."
+            },
+            {
+              "id": "d",
+              "texto": "La B, porque está en la fase lútea",
+              "porque": "La fase lútea empieza tras la ovulación. El día 5 es folicular."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 31 años, con ciclos de 28 días, consulta por un análisis: predomina la inhibina A. ¿En qué momento está y qué efecto tiene sobre la FSH?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Después de ovular, y la FSH está frenada",
+              "correcta": true,
+              "porque": "La inhibina A predomina en la fase lútea y, como la B, frena la FSH."
+            },
+            {
+              "id": "b",
+              "texto": "Después de ovular, y la FSH está estimulada",
+              "porque": "El momento es correcto, pero las inhibinas frenan la FSH."
+            },
+            {
+              "id": "c",
+              "texto": "Durante el sangrado, y la FSH está frenada",
+              "porque": "El sangrado pertenece a la fase folicular, en la que predomina la inhibina B."
+            },
+            {
+              "id": "d",
+              "texto": "Justo antes de ovular, y la FSH está estimulada",
+              "porque": "Antes de ovular predomina la inhibina B, y ninguna estimula la FSH."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En qué se parecen y en qué se diferencian las inhibinas A y B?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Las dos frenan la FSH, pero predominan en fases distintas",
+              "correcta": true,
+              "porque": "La B predomina en la folicular y la A, en la lútea."
+            },
+            {
+              "id": "b",
+              "texto": "Las dos predominan a la vez, pero solo la B frena la FSH",
+              "porque": "Las dos frenan la FSH, y cada una predomina en una fase."
+            },
+            {
+              "id": "c",
+              "texto": "Las dos estimulan la FSH, pero predominan en fases distintas",
+              "porque": "Las fases son distintas, pero su efecto es frenar."
+            },
+            {
+              "id": "d",
+              "texto": "Las dos frenan la FSH, pero solo la A se produce en el ovario",
+              "porque": "Las dos son proteínas del ovario."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pasaría con la FSH si el ovario no produjera inhibina B en la fase folicular?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Bajaría menos, porque perdería un freno",
+              "correcta": true,
+              "porque": "La inhibina B y el estradiol hacen bajar la FSH. Sin una de las dos, el freno es menor."
+            },
+            {
+              "id": "b",
+              "texto": "Bajaría más, porque perdería un estímulo",
+              "porque": "La inhibina no estimula la FSH: la frena."
+            },
+            {
+              "id": "c",
+              "texto": "Desaparecería, porque se fabrica con ella",
+              "porque": "La FSH la fabrica la hipófisis, sin necesitar la inhibina."
+            },
+            {
+              "id": "d",
+              "texto": "No cambiaría, porque la B actúa en la fase lútea",
+              "porque": "La que predomina en la fase lútea es la inhibina A."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "hcg-cuerpo-luteo",
@@ -142,7 +505,125 @@
         "statpearls-ciclo",
         "msd-endocrino"
       ],
-      "seccion": "fase-lutea"
+      "seccion": "fase-lutea",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 30 años consulta por un retraso, y su prueba de embarazo es positiva. ¿Por qué no ha caído su progesterona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la hCG mantiene su cuerpo lúteo",
+              "correcta": true,
+              "porque": "La hCG lo mantiene activo, y sigue produciendo progesterona."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la FSH formó otro cuerpo lúteo",
+              "porque": "La FSH hace crecer folículos. El cuerpo lúteo se forma al ovular."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el endometrio empezó a producirla",
+              "porque": "El endometrio responde a la progesterona. La produce el cuerpo lúteo."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la inhibina B sostiene su nivel",
+              "porque": "La inhibina B frena la FSH y no mantiene el cuerpo lúteo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 25 años consulta porque busca un embarazo. Ovuló hace unas dos semanas, su prueba de embarazo es negativa y hoy empieza a sangrar. ¿Qué pasó con el cuerpo lúteo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Involucionó, porque no hubo hCG",
+              "correcta": true,
+              "porque": "Sin embarazo no hay hCG, y el cuerpo lúteo se apaga. Caen la progesterona y el estradiol."
+            },
+            {
+              "id": "b",
+              "texto": "Siguió activo, y por eso sangra",
+              "porque": "Si siguiera activo, la progesterona mantendría el endometrio."
+            },
+            {
+              "id": "c",
+              "texto": "Se rompió y liberó otro ovocito",
+              "porque": "Quien libera el ovocito es el folículo. El cuerpo lúteo se forma después."
+            },
+            {
+              "id": "d",
+              "texto": "Se convirtió en el nuevo folículo",
+              "porque": "Los folículos del ciclo siguiente son otros, que crecen con la FSH."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "En un ciclo sin embarazo, el cuerpo lúteo involuciona. ¿Qué señal lo habría evitado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un aumento de la hCG",
+              "correcta": true,
+              "porque": "Es la hormona que mantiene activo el cuerpo lúteo cuando hay embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Un aumento de la inhibina B",
+              "porque": "Frena la FSH y predomina en la fase folicular."
+            },
+            {
+              "id": "c",
+              "texto": "Un aumento de la FSH",
+              "porque": "La subida de FSH del final del ciclo sirve para que crezcan los folículos del ciclo siguiente."
+            },
+            {
+              "id": "d",
+              "texto": "Un aumento de los andrógenos",
+              "porque": "Los andrógenos son la materia prima de los estrógenos, no la señal que mantiene el cuerpo lúteo."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Alguien explica: \"La hCG sirve al comienzo del embarazo porque hace crecer folículos nuevos\". ¿Cuál es su papel real?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mantener el cuerpo lúteo, que produce progesterona",
+              "correcta": true,
+              "porque": "Así no caen las hormonas y el endometrio no se desprende."
+            },
+            {
+              "id": "b",
+              "texto": "Mantener el folículo dominante, que produce la LH",
+              "porque": "La LH la produce la hipófisis, y el folículo dominante ya ovuló."
+            },
+            {
+              "id": "c",
+              "texto": "Romper el folículo dominante, para que salga el ovocito",
+              "porque": "Eso lo desencadena la descarga de LH, antes del embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Apagar el cuerpo lúteo, para que baje la progesterona",
+              "porque": "Es lo contrario: lo mantiene activo."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "efectos-progesterona",
@@ -179,7 +660,125 @@
         "msd-endocrino",
         "endotext-ciclo"
       ],
-      "seccion": "que-hace-cada-hormona"
+      "seccion": "que-hace-cada-hormona",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 28 años quiere conocer mejor su ciclo y se toma la temperatura en reposo cada mañana. Esta semana ha subido un poco y su moco es espeso. ¿En qué fase está probablemente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la lútea, por la progesterona",
+              "correcta": true,
+              "porque": "Después de ovular, la progesterona eleva un poco la temperatura y espesa el moco."
+            },
+            {
+              "id": "b",
+              "texto": "En la folicular, por el estradiol",
+              "porque": "El estradiol vuelve el moco abundante y elástico, y no es el que eleva la temperatura."
+            },
+            {
+              "id": "c",
+              "texto": "En la folicular, por la progesterona",
+              "porque": "La hormona es esa, pero predomina después de ovular."
+            },
+            {
+              "id": "d",
+              "texto": "En la lútea, por la inhibina B",
+              "porque": "La inhibina B predomina en la folicular y frena la FSH."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 33 años busca un embarazo. Nota el moco abundante y elástico. Su temperatura en reposo todavía no ha subido. ¿Qué sugiere?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que predomina el estradiol y aún no actúa la progesterona",
+              "correcta": true,
+              "porque": "El moco elástico es efecto del estradiol. La temperatura sube con la progesterona, después de ovular."
+            },
+            {
+              "id": "b",
+              "texto": "Que predomina la progesterona y ya se formó el cuerpo lúteo",
+              "porque": "La progesterona espesaría el moco y elevaría la temperatura."
+            },
+            {
+              "id": "c",
+              "texto": "Que predomina la progesterona y la temperatura subirá al sangrar",
+              "porque": "La temperatura sube después de ovular, no al sangrar."
+            },
+            {
+              "id": "d",
+              "texto": "Que el estradiol ya cayó y está por empezar la menstruación",
+              "porque": "Con el estradiol bajo, el moco no sería abundante y elástico."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cómo cambia el moco del cuello uterino antes y después de la ovulación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Antes, elástico por el estradiol; después, espeso",
+              "correcta": true,
+              "porque": "El estradiol facilita el paso de los espermatozoides. Después, la progesterona espesa el moco."
+            },
+            {
+              "id": "b",
+              "texto": "Antes, espeso por el estradiol; después, elástico",
+              "porque": "Es al revés: el estradiol lo vuelve elástico."
+            },
+            {
+              "id": "c",
+              "texto": "Antes, espeso por la progesterona; después, elástico",
+              "porque": "La progesterona predomina después de ovular."
+            },
+            {
+              "id": "d",
+              "texto": "Antes y después, elástico por la progesterona",
+              "porque": "La progesterona lo espesa, así que no se mantiene elástico."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "En un ciclo sin ovulación falta la progesterona. ¿Qué cambios de la segunda mitad del ciclo no se verán?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La ligera subida de temperatura y el moco espeso",
+              "correcta": true,
+              "porque": "Los dos son efectos de la progesterona que produce el cuerpo lúteo."
+            },
+            {
+              "id": "b",
+              "texto": "La ligera bajada de temperatura y el moco espeso",
+              "porque": "La progesterona eleva un poco la temperatura. No la baja."
+            },
+            {
+              "id": "c",
+              "texto": "La ligera subida de temperatura y el moco elástico",
+              "porque": "La subida sí falta, pero el moco elástico es efecto del estradiol."
+            },
+            {
+              "id": "d",
+              "texto": "La ligera bajada de temperatura y el moco elástico",
+              "porque": "La progesterona no produce ninguno de los dos."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "caso-duracion",
@@ -216,7 +815,125 @@
         "msd-parametros",
         "statpearls-ciclo"
       ],
-      "seccion": "parametros-normales-segun-figo"
+      "seccion": "parametros-normales-segun-figo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 36 años sangra 8 días cada 30, siempre igual, y describe la cantidad como normal. Pregunta si su sangrado es prolongado según FIGO. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No: el límite normal es de 8 días",
+              "correcta": true,
+              "porque": "FIGO considera normal hasta 8 días. Prolongado es más de 8."
+            },
+            {
+              "id": "b",
+              "texto": "Sí: el límite normal es de 5 días",
+              "porque": "El límite de FIGO no es de 5 días, sino de 8."
+            },
+            {
+              "id": "c",
+              "texto": "Sí: a partir de 7 días es prolongado",
+              "porque": "Con FIGO se acepta hasta 8 días."
+            },
+            {
+              "id": "d",
+              "texto": "No: FIGO no da un límite de duración",
+              "porque": "Sí lo da: hasta 8 días."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 41 años sangraba 6 días y ahora sangra 11. Su ciclo llega cada 26 días y describe la cantidad como normal. Según FIGO, ¿cómo lo describes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sangrado prolongado, con frecuencia normal",
+              "correcta": true,
+              "porque": "Más de 8 días es prolongado. Un ciclo cada 26 días está entre 24 y 38."
+            },
+            {
+              "id": "b",
+              "texto": "Sangrado prolongado, con ciclos frecuentes",
+              "porque": "La duración está bien descrita, pero frecuente es menos de 24 días."
+            },
+            {
+              "id": "c",
+              "texto": "Sangrado abundante, con frecuencia normal",
+              "porque": "Abundante se refiere a la cantidad, que ella describe como normal."
+            },
+            {
+              "id": "d",
+              "texto": "Sangrado de duración normal, pero irregular",
+              "porque": "Con 11 días supera el límite de 8. La regularidad compara la duración de los ciclos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Según FIGO, ¿cuál de estos sangrados es prolongado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Uno de 9 días, descrito como escaso",
+              "correcta": true,
+              "porque": "Pasa de 8 días. La cantidad no cambia esa clasificación."
+            },
+            {
+              "id": "b",
+              "texto": "Uno de 8 días, descrito como abundante",
+              "porque": "Llega al límite, pero no lo pasa. Ser abundante es otro parámetro."
+            },
+            {
+              "id": "c",
+              "texto": "Uno de 5 días, descrito como abundante",
+              "porque": "Dura menos de 8 días. Lo alterado aquí es el volumen."
+            },
+            {
+              "id": "d",
+              "texto": "Uno de 7 días, en un ciclo de 40 días",
+              "porque": "La duración es normal. Lo alterado es la frecuencia."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Alguien razona: \"Sangra 10 días, pero poca cantidad, así que todo es normal\". ¿Qué error comete?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Usa el volumen para juzgar la duración",
+              "correcta": true,
+              "porque": "Son parámetros distintos. Con 10 días, el sangrado es prolongado aunque sea leve."
+            },
+            {
+              "id": "b",
+              "texto": "Usa la frecuencia para juzgar el volumen",
+              "porque": "No menciona cada cuánto llega el ciclo."
+            },
+            {
+              "id": "c",
+              "texto": "Usa la regularidad para juzgar la duración",
+              "porque": "No compara la duración de varios ciclos."
+            },
+            {
+              "id": "d",
+              "texto": "Usa la duración para juzgar la frecuencia",
+              "porque": "No saca conclusiones sobre la frecuencia, sino sobre los días de sangrado."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "caso-regularidad-edad",
@@ -252,7 +969,125 @@
         "jain-2023-figo",
         "statpearls-ciclo"
       ],
-      "seccion": "parametros-normales-segun-figo"
+      "seccion": "parametros-normales-segun-figo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 35 años consulta porque sus ciclos cambian: duraron 25, 29 y 33 días. Según FIGO, ¿cómo es su regularidad y por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Irregular: varía 8 días y a su edad el límite es 7",
+              "correcta": true,
+              "porque": "De 33 a 25 hay 8 días. De 26 a 41 años se aceptan hasta 7."
+            },
+            {
+              "id": "b",
+              "texto": "Regular: varía 8 días y a su edad el límite es 9",
+              "porque": "El límite de 9 días es de 18 a 25 y de 42 a 45 años."
+            },
+            {
+              "id": "c",
+              "texto": "Regular: todos sus ciclos están entre 24 y 38 días",
+              "porque": "Eso valora la frecuencia. La regularidad mira la diferencia entre ciclos."
+            },
+            {
+              "id": "d",
+              "texto": "Irregular: ninguno de sus ciclos dura 28 días",
+              "porque": "FIGO no exige 28 días. Lo que cuenta es cuánto varían."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 44 años consulta porque sus ciclos duraron 25, 28 y 34 días. Según FIGO, ¿cómo es su regularidad y por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Normal: 9 días es lo máximo a su edad",
+              "correcta": true,
+              "porque": "De 34 a 25 hay 9 días, y de 42 a 45 años se aceptan hasta 9."
+            },
+            {
+              "id": "b",
+              "texto": "Irregular: pasa del límite de 7 días",
+              "porque": "Ese límite es para la edad de 26 a 41 años."
+            },
+            {
+              "id": "c",
+              "texto": "Irregular: a su edad los ciclos no son regulares",
+              "porque": "De 42 a 45 años FIGO sí da un límite, y ella lo cumple."
+            },
+            {
+              "id": "d",
+              "texto": "Normal: a su edad no hay ningún límite",
+              "porque": "La conclusión coincide, pero sí hay límite: hasta 9 días."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Dos personas, de 23 y de 33 años, tienen la misma diferencia de 8 días entre su ciclo más corto y el más largo. Según FIGO, ¿cómo se interpreta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Normal a los 23 e irregular a los 33",
+              "correcta": true,
+              "porque": "De 18 a 25 años se aceptan hasta 9 días. De 26 a 41, hasta 7."
+            },
+            {
+              "id": "b",
+              "texto": "Irregular a los 23 y normal a los 33",
+              "porque": "Es al revés: el límite es más amplio a los 23."
+            },
+            {
+              "id": "c",
+              "texto": "Normal en las dos, porque no llega a 9",
+              "porque": "El límite de 9 días no se aplica a los 33 años."
+            },
+            {
+              "id": "d",
+              "texto": "Irregular en las dos, porque pasa de 7",
+              "porque": "El límite de 7 días no se aplica a los 23 años."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué necesitas saber para valorar la regularidad según FIGO?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La edad, y cuánto duran el ciclo más corto y el más largo",
+              "correcta": true,
+              "porque": "Se calcula la diferencia entre los dos y se compara con el límite de esa edad."
+            },
+            {
+              "id": "b",
+              "texto": "La edad, y cuántos días dura el sangrado de cada ciclo",
+              "porque": "Los días de sangrado son otro parámetro: la duración."
+            },
+            {
+              "id": "c",
+              "texto": "La duración del último ciclo, y si fue de 28 días o no",
+              "porque": "Con un solo ciclo no se puede calcular ninguna diferencia."
+            },
+            {
+              "id": "d",
+              "texto": "La duración promedio de los ciclos, y la cantidad de sangrado",
+              "porque": "El promedio no muestra cuánto varían, y la cantidad es otro parámetro."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "caso-volumen",
@@ -290,7 +1125,125 @@
         "statpearls-ciclo",
         "endotext-ciclo"
       ],
-      "seccion": "parametros-normales-segun-figo"
+      "seccion": "parametros-normales-segun-figo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 38 años acude a revisión. Describe su sangrado como normal y dice que no afecta su vida. En un estudio le midieron 90 mL. Según FIGO, ¿cómo se describe su volumen?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Como normal, porque así lo percibe",
+              "correcta": true,
+              "porque": "FIGO describe el volumen según lo que cuenta la persona."
+            },
+            {
+              "id": "b",
+              "texto": "Como abundante, porque pasa de 80 mL",
+              "porque": "El límite de 80 mL se usa en investigación. FIGO se basa en la percepción."
+            },
+            {
+              "id": "c",
+              "texto": "Como prolongado, porque pasa de 80 mL",
+              "porque": "Prolongado se refiere a los días de sangrado, no a la cantidad."
+            },
+            {
+              "id": "d",
+              "texto": "Como leve, porque no afecta su vida",
+              "porque": "Ella no lo describe como leve, sino como normal."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 29 años consulta porque su sangrado le parece muy escaso. Dura 4 días y llega cada 28. Según FIGO, ¿cómo se describe el volumen?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Como leve, porque ella lo percibe así",
+              "correcta": true,
+              "porque": "El volumen se describe según la percepción de la persona."
+            },
+            {
+              "id": "b",
+              "texto": "Como normal, porque dura menos de 8 días",
+              "porque": "Los días informan sobre la duración, no sobre el volumen."
+            },
+            {
+              "id": "c",
+              "texto": "Como normal, porque llega cada 28 días",
+              "porque": "Eso informa sobre la frecuencia, que es otro parámetro."
+            },
+            {
+              "id": "d",
+              "texto": "Como infrecuente, porque sangra muy poco",
+              "porque": "Infrecuente significa que pasan más de 38 días entre ciclos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pregunta sirve para valorar el volumen del sangrado según FIGO?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "¿Cómo describiría la cantidad?",
+              "correcta": true,
+              "porque": "FIGO se basa en lo que percibe la persona."
+            },
+            {
+              "id": "b",
+              "texto": "¿Cuántos mililitros ha medido?",
+              "porque": "No hace falta medirlo. Los mililitros se usan en investigación."
+            },
+            {
+              "id": "c",
+              "texto": "¿Cuántos días dura el sangrado?",
+              "porque": "Esa pregunta valora la duración."
+            },
+            {
+              "id": "d",
+              "texto": "¿Cada cuántos días le llega?",
+              "porque": "Esa pregunta valora la frecuencia."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Para qué se usa el límite de 80 mL y para qué la percepción de la persona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los 80 mL, en investigación; la percepción, en la consulta",
+              "correcta": true,
+              "porque": "En la consulta importa cómo afecta el sangrado a la vida de la persona."
+            },
+            {
+              "id": "b",
+              "texto": "Los 80 mL, en la consulta; la percepción, en investigación",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "Los 80 mL, para la frecuencia; la percepción, para la duración",
+              "porque": "Los dos se refieren al volumen, no a la frecuencia ni a los días."
+            },
+            {
+              "id": "d",
+              "texto": "Los 80 mL, según FIGO; la percepción, según otros textos",
+              "porque": "FIGO describe el volumen con la percepción de la persona."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "caso-infrecuente",
@@ -326,7 +1279,125 @@
         "jain-2023-figo",
         "statpearls-ciclo"
       ],
-      "seccion": "parametros-normales-segun-figo"
+      "seccion": "parametros-normales-segun-figo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 30 años consulta porque tiene un ciclo cada 21 días. Entre el más corto y el más largo hay 3 días de diferencia. Según FIGO, ¿cómo son sus ciclos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Frecuentes y regulares",
+              "correcta": true,
+              "porque": "Menos de 24 días es frecuente. Una diferencia de 3 días está dentro de los 7 que se aceptan a su edad."
+            },
+            {
+              "id": "b",
+              "texto": "Infrecuentes y regulares",
+              "porque": "Infrecuente es más de 38 días entre ciclos."
+            },
+            {
+              "id": "c",
+              "texto": "Frecuentes e irregulares",
+              "porque": "Son frecuentes, pero 3 días de diferencia es poco: son regulares."
+            },
+            {
+              "id": "d",
+              "texto": "Normales y regulares",
+              "porque": "Son regulares, pero la frecuencia normal de FIGO empieza en 24 días."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 39 años consulta porque tiene ciclos que van de 40 a 52 días. Según FIGO, ¿qué parámetros están fuera de lo normal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La frecuencia y la regularidad",
+              "correcta": true,
+              "porque": "Todos pasan de 38 días, y la diferencia de 12 supera los 7 que se aceptan a su edad."
+            },
+            {
+              "id": "b",
+              "texto": "Solo la frecuencia de los ciclos",
+              "porque": "La frecuencia está alterada, pero una diferencia de 12 días también lo está."
+            },
+            {
+              "id": "c",
+              "texto": "Solo la regularidad de los ciclos",
+              "porque": "La regularidad está alterada, pero más de 38 días también es infrecuente."
+            },
+            {
+              "id": "d",
+              "texto": "La duración y el volumen del sangrado",
+              "porque": "No hay datos sobre los días ni sobre la cantidad de sangrado."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Puede un ciclo ser regular y, a la vez, estar fuera de lo normal según FIGO?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí: cada 42 días exactos es regular, pero infrecuente",
+              "correcta": true,
+              "porque": "No varía, pero pasa de 38 días. La regularidad y la frecuencia se valoran por separado."
+            },
+            {
+              "id": "b",
+              "texto": "Sí: cada 30 días exactos es regular, pero frecuente",
+              "porque": "Un ciclo de 30 días tiene frecuencia normal: está entre 24 y 38."
+            },
+            {
+              "id": "c",
+              "texto": "No: si siempre dura lo mismo, su frecuencia es normal",
+              "porque": "Puede durar siempre lo mismo y quedar fuera de 24 a 38 días."
+            },
+            {
+              "id": "d",
+              "texto": "No: con más de 38 días, un ciclo ya cuenta como irregular",
+              "porque": "Más de 38 días es infrecuente. Irregular es que varíe demasiado."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué diferencia hay entre la frecuencia y la regularidad del ciclo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La frecuencia es cada cuánto llega; la regularidad, cuánto varía",
+              "correcta": true,
+              "porque": "Por eso un ciclo puede fallar en una y no en la otra."
+            },
+            {
+              "id": "b",
+              "texto": "La frecuencia es cuánto varía; la regularidad, cada cuánto llega",
+              "porque": "Las definiciones están cambiadas."
+            },
+            {
+              "id": "c",
+              "texto": "La frecuencia es cuántos días se sangra; la regularidad, cuánta cantidad",
+              "porque": "Esos son la duración y el volumen."
+            },
+            {
+              "id": "d",
+              "texto": "La frecuencia es cada cuánto llega; la regularidad, si dura 28 días",
+              "porque": "La regularidad no exige 28 días: compara el ciclo más corto con el más largo."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "caso-anovulatorio",
@@ -362,7 +1433,130 @@
         "statpearls-ciclo",
         "endotext-ciclo"
       ],
-      "seccion": "errores-frecuentes"
+      "seccion": "errores-frecuentes",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 48 años, cerca de la menopausia, consulta porque sus sangrados se han vuelto irregulares. ¿Qué explicación hormonal es común en esta etapa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La ovulación falla y falta la progesterona",
+              "correcta": true,
+              "porque": "Sin ovulación no se forma cuerpo lúteo, y el endometrio puede desprenderse de forma irregular."
+            },
+            {
+              "id": "b",
+              "texto": "Ovula más veces y sobra la progesterona",
+              "porque": "Cerca de la menopausia lo frecuente es que la ovulación falle."
+            },
+            {
+              "id": "c",
+              "texto": "El cuerpo lúteo dura más y falta el estradiol",
+              "porque": "Si no se ovula, no hay cuerpo lúteo que pueda durar más."
+            },
+            {
+              "id": "d",
+              "texto": "La hCG aumenta y mantiene el endometrio",
+              "porque": "La hCG aparece con el embarazo, no por acercarse la menopausia."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente de 13 años tuvo su primera menstruación hace poco. Su madre dice que, si sangra, es que ya ovula. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Puede sangrar sin haber ovulado",
+              "correcta": true,
+              "porque": "Los ciclos sin ovulación son comunes poco después de la primera menstruación."
+            },
+            {
+              "id": "b",
+              "texto": "Solo sangra si ha ovulado antes",
+              "porque": "Un ciclo anovulatorio también puede terminar en sangrado."
+            },
+            {
+              "id": "c",
+              "texto": "El sangrado es la salida del ovocito",
+              "porque": "El sangrado es el desprendimiento del endometrio. El ovocito sale al ovular."
+            },
+            {
+              "id": "d",
+              "texto": "Solo ovula mientras está sangrando",
+              "porque": "La ovulación no ocurre durante la menstruación, sino al final de la fase folicular."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué falta en un ciclo anovulatorio?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El cuerpo lúteo y su progesterona",
+              "correcta": true,
+              "porque": "Se forma con lo que queda del folículo después de ovular. Sin ovulación, no aparece."
+            },
+            {
+              "id": "b",
+              "texto": "El endometrio y su desprendimiento",
+              "porque": "El endometrio existe y puede desprenderse, aunque de forma irregular."
+            },
+            {
+              "id": "c",
+              "texto": "Los folículos y todo su estradiol",
+              "porque": "Puede haber folículos que producen estradiol. Lo que no hay es ovulación."
+            },
+            {
+              "id": "d",
+              "texto": "La hipófisis y sus gonadotropinas",
+              "porque": "La hipófisis está presente. Lo que falta es la ovulación."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En qué se diferencian el sangrado de un ciclo con ovulación y el de uno sin ella?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En el primero cae la progesterona; en el segundo no llegó a subir",
+              "correcta": true,
+              "porque": "Sin cuerpo lúteo no hay subida ni caída de la progesterona, y el endometrio se desprende de forma irregular."
+            },
+            {
+              "id": "b",
+              "texto": "En el segundo cae la progesterona; en el primero no llegó a subir",
+              "porque": "Es al revés: la progesterona sube cuando hubo ovulación."
+            },
+            {
+              "id": "c",
+              "texto": "En el primero se desprende el endometrio; en el segundo sangra el ovario",
+              "porque": "En los dos casos el sangrado viene del endometrio."
+            },
+            {
+              "id": "d",
+              "texto": "En el primero hay hCG; en el segundo la hormona que falta es la FSH",
+              "porque": "La hCG es del embarazo. Lo que falta sin ovulación es progesterona."
+            }
+          ],
+          "fuentes": [
+            "statpearls-ciclo",
+            "endotext-ciclo",
+            "jain-2023-figo"
+          ]
+        }
+      ]
     },
     {
       "id": "caso-progesterona-lutea",
@@ -398,7 +1592,135 @@
         "msd-endocrino",
         "endotext-ciclo"
       ],
-      "seccion": "fase-lutea"
+      "seccion": "fase-lutea",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 30 años con ciclos regulares de 28 días consulta por un análisis hecho el día 3 de sangrado. ¿Cómo esperas su progesterona y por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Baja: el cuerpo lúteo anterior ya se apagó",
+              "correcta": true,
+              "porque": "Sin embarazo, el cuerpo lúteo involuciona y la progesterona cae. Por eso sangra."
+            },
+            {
+              "id": "b",
+              "texto": "Alta: el cuerpo lúteo está en plena actividad",
+              "porque": "Está activo en la fase lútea, no durante la menstruación."
+            },
+            {
+              "id": "c",
+              "texto": "Alta: la progesterona es la que provoca el sangrado",
+              "porque": "Lo que lo provoca es su caída."
+            },
+            {
+              "id": "d",
+              "texto": "Baja: solo aumenta durante el embarazo",
+              "porque": "También aumenta en la fase lútea de cada ciclo con ovulación."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 34 años, con ciclos regulares de 35 días, busca un embarazo. Le quieren medir la progesterona en su punto más alto. ¿Cuándo conviene hacerlo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cerca de una semana después de ovular",
+              "correcta": true,
+              "porque": "El máximo depende de la ovulación, no de un día fijo del calendario."
+            },
+            {
+              "id": "b",
+              "texto": "El día 14, porque todas ovulan ese día",
+              "porque": "El día 14 es una aproximación para ciclos de 28 días, y el máximo llega después de ovular."
+            },
+            {
+              "id": "c",
+              "texto": "El día del pico de LH, porque suben juntas",
+              "porque": "El pico de LH llega antes de la ovulación. La progesterona alcanza su máximo después."
+            },
+            {
+              "id": "d",
+              "texto": "El primer día de sangrado, cuando ya se acumuló",
+              "porque": "Ese día la progesterona ya cayó."
+            }
+          ],
+          "fuentes": [
+            "msd-endocrino",
+            "endotext-ciclo",
+            "bull-2019"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En qué orden ocurren estos hechos en un ciclo con ovulación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pico de LH, ovulación, máximo de progesterona",
+              "correcta": true,
+              "porque": "Desde el pico de LH pasan horas hasta la ovulación. El máximo de progesterona llega cerca de una semana después."
+            },
+            {
+              "id": "b",
+              "texto": "Ovulación, pico de LH, máximo de progesterona",
+              "porque": "La LH desencadena la ovulación, así que su pico va antes."
+            },
+            {
+              "id": "c",
+              "texto": "Máximo de progesterona, pico de LH, ovulación",
+              "porque": "La progesterona alcanza su máximo con el cuerpo lúteo, que se forma después de ovular."
+            },
+            {
+              "id": "d",
+              "texto": "Pico de LH, máximo de progesterona, ovulación",
+              "porque": "El máximo de progesterona llega después de la ovulación, no antes."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Una semana después de ovular, la progesterona está cerca de su máximo. ¿Qué la produce?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Lo que queda del folículo que ovuló",
+              "correcta": true,
+              "porque": "Se transforma en cuerpo lúteo, que produce sobre todo progesterona."
+            },
+            {
+              "id": "b",
+              "texto": "El folículo que ovulará en el próximo ciclo",
+              "porque": "Los folículos del ciclo siguiente empiezan a crecer al final, con la subida de la FSH."
+            },
+            {
+              "id": "c",
+              "texto": "El endometrio en plena fase secretora",
+              "porque": "El endometrio responde a la progesterona, pero no es quien la aporta al ciclo."
+            },
+            {
+              "id": "d",
+              "texto": "La hipófisis, al recibir más estradiol",
+              "porque": "La hipófisis produce FSH y LH. La progesterona viene del ovario."
+            }
+          ],
+          "fuentes": [
+            "endotext-ciclo",
+            "statpearls-ovulacion",
+            "msd-endocrino"
+          ]
+        }
+      ]
     },
     {
       "id": "grafica-curva-a",
@@ -448,7 +1770,135 @@
         "msd-endocrino",
         "endotext-ciclo"
       ],
-      "seccion": "fase-lutea"
+      "seccion": "fase-lutea",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 32 años consulta porque busca un embarazo. Le miden una hormona a lo largo de un ciclo. Es baja antes de ovular, muy alta una semana después y cae antes de sangrar. ¿Cuál es?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La progesterona, del cuerpo lúteo",
+              "correcta": true,
+              "porque": "Sube después de ovular, llega a su máximo en una semana y cae cuando el cuerpo lúteo involuciona."
+            },
+            {
+              "id": "b",
+              "texto": "La LH, de la hipófisis anterior",
+              "porque": "La LH tiene un pico breve justo antes de ovular."
+            },
+            {
+              "id": "c",
+              "texto": "El estradiol, del folículo dominante",
+              "porque": "El estradiol ya es alto antes de ovular."
+            },
+            {
+              "id": "d",
+              "texto": "La FSH, que hace crecer los folículos",
+              "porque": "La FSH es baja en la fase lútea y solo sube un poco al final."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 27 años consulta por sus análisis. Una hormona tiene un pico breve y alto poco antes de ovular, y después vuelve a ser baja. ¿Cuál es?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La LH, que desencadena la ovulación",
+              "correcta": true,
+              "porque": "Su ascenso brusco provoca la rotura del folículo."
+            },
+            {
+              "id": "b",
+              "texto": "La progesterona, que prepara el endometrio",
+              "porque": "La progesterona sube después de ovular y se mantiene alta varios días."
+            },
+            {
+              "id": "c",
+              "texto": "La inhibina A, que frena la FSH",
+              "porque": "La inhibina A predomina en la fase lútea, después de ovular."
+            },
+            {
+              "id": "d",
+              "texto": "La hCG, que mantiene el cuerpo lúteo",
+              "porque": "La hCG aparece si hay embarazo."
+            }
+          ],
+          "fuentes": [
+            "endotext-ciclo",
+            "statpearls-ovulacion"
+          ],
+          "seccion": "ovulacion"
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuándo llegan a su punto más alto el estradiol y la progesterona en un ciclo con ovulación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El estradiol, antes de ovular; la progesterona, después",
+              "correcta": true,
+              "porque": "El folículo dominante eleva el estradiol. El cuerpo lúteo, la progesterona."
+            },
+            {
+              "id": "b",
+              "texto": "La progesterona, antes de ovular; el estradiol, después",
+              "porque": "Es al revés. En la fase lútea el estradiol vuelve a subir, pero menos."
+            },
+            {
+              "id": "c",
+              "texto": "Los dos antes de ovular, junto con el pico de la LH",
+              "porque": "La progesterona alcanza su máximo cerca de una semana después de ovular."
+            },
+            {
+              "id": "d",
+              "texto": "Los dos durante el sangrado, al empezar el ciclo",
+              "porque": "Durante el sangrado las dos están bajas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un ciclo transcurre sin ovulación. ¿Cómo sería la curva de la progesterona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Baja, sin la subida de la segunda mitad",
+              "correcta": true,
+              "porque": "Sin ovulación no se forma cuerpo lúteo, que es el que la produce."
+            },
+            {
+              "id": "b",
+              "texto": "Alta, con una subida antes de lo habitual",
+              "porque": "La subida depende del cuerpo lúteo, que no se forma."
+            },
+            {
+              "id": "c",
+              "texto": "Igual, porque no depende de la ovulación",
+              "porque": "Depende de ella: el cuerpo lúteo se forma al ovular."
+            },
+            {
+              "id": "d",
+              "texto": "Alta, porque el folículo no llega a romperse",
+              "porque": "Un folículo que no ovula no se transforma en cuerpo lúteo."
+            }
+          ],
+          "fuentes": [
+            "statpearls-ciclo",
+            "endotext-ciclo"
+          ],
+          "seccion": "errores-frecuentes"
+        }
+      ]
     },
     {
       "id": "grafica-fsh",
@@ -493,7 +1943,130 @@
         "endotext-ciclo",
         "statpearls-ovulacion"
       ],
-      "seccion": "fase-folicular"
+      "seccion": "fase-folicular",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 29 años consulta por un análisis. Está al final de su ciclo, sin embarazo, y su FSH empieza a subir un poco. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que empieza a crecer otro grupo de folículos",
+              "correcta": true,
+              "porque": "Esa subida permite que crezcan los folículos del próximo ciclo."
+            },
+            {
+              "id": "b",
+              "texto": "Que va a ovular en las próximas horas",
+              "porque": "La ovulación la anuncia el ascenso brusco de la LH, a mitad del ciclo."
+            },
+            {
+              "id": "c",
+              "texto": "Que su cuerpo lúteo está ahora en plena actividad",
+              "porque": "Al final del ciclo sin embarazo, el cuerpo lúteo involuciona."
+            },
+            {
+              "id": "d",
+              "texto": "Que su endometrio empieza la fase secretora",
+              "porque": "Esa fase empieza después de ovular. Al final del ciclo está terminando."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 31 años consulta por el efecto de un medicamento que impide que la FSH suba al final del ciclo. ¿Qué esperas en el ciclo siguiente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no arranque bien un nuevo grupo de folículos",
+              "correcta": true,
+              "porque": "Los folículos necesitan esa subida de FSH para crecer."
+            },
+            {
+              "id": "b",
+              "texto": "Que crezcan más folículos de lo habitual",
+              "porque": "Con menos FSH crecen menos, no más."
+            },
+            {
+              "id": "c",
+              "texto": "Que el cuerpo lúteo siga activo durante otro ciclo",
+              "porque": "El cuerpo lúteo lo mantiene la hCG, no la falta de FSH."
+            },
+            {
+              "id": "d",
+              "texto": "Que la ovulación se adelante varios días",
+              "porque": "Sin folículos que maduren, la ovulación no se adelanta."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué puede subir la FSH al final de la fase lútea, si no hay embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque caen las hormonas del ovario que la frenaban",
+              "correcta": true,
+              "porque": "El cuerpo lúteo involuciona, y bajan la progesterona y el estradiol."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la progesterona, ya muy alta, la estimula ahora",
+              "porque": "La progesterona frena, y al final de la fase lútea está cayendo."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el estradiol se mantiene alto unos 2 días",
+              "porque": "Eso ocurre antes de ovular y provoca la descarga de LH."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la hCG le ordena preparar otro ciclo",
+              "porque": "Sin embarazo no hay hCG."
+            }
+          ],
+          "fuentes": [
+            "statpearls-ciclo",
+            "msd-endocrino"
+          ],
+          "seccion": "freno-y-acelerador"
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Alguien afirma: \"Los folículos de un ciclo reciben su primer impulso a mitad de ese ciclo\". ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Llega antes: la FSH sube al final del ciclo anterior",
+              "correcta": true,
+              "porque": "Esa pequeña subida permite que crezca el nuevo grupo de folículos."
+            },
+            {
+              "id": "b",
+              "texto": "Llega después: la progesterona los activa tras ovular",
+              "porque": "La progesterona actúa sobre el endometrio. A los folículos los hace crecer la FSH."
+            },
+            {
+              "id": "c",
+              "texto": "Llega entonces: la descarga de LH los hace crecer",
+              "porque": "La descarga de LH provoca la ovulación del dominante."
+            },
+            {
+              "id": "d",
+              "texto": "Llega con el embarazo: la hCG los hace crecer a todos",
+              "porque": "La hCG mantiene el cuerpo lúteo."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "grafica-ciclos-largos",
@@ -533,7 +2106,137 @@
       "fuentes": [
         "bull-2019"
       ],
-      "seccion": "errores-frecuentes"
+      "seccion": "errores-frecuentes",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 30 años con ciclos de 40 días pregunta si ovula el día 14. ¿Qué es lo más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que ovule más tarde, por una fase folicular larga",
+              "correcta": true,
+              "porque": "En los ciclos largos se alarga sobre todo la fase folicular, que termina con la ovulación."
+            },
+            {
+              "id": "b",
+              "texto": "Que ovule el día 14, con una fase lútea más larga",
+              "porque": "La fase lútea cambia poco. La que se alarga es la folicular."
+            },
+            {
+              "id": "c",
+              "texto": "Que ovule antes del día 14, por ser un ciclo largo",
+              "porque": "Al alargarse la fase folicular, la ovulación se retrasa."
+            },
+            {
+              "id": "d",
+              "texto": "Que ovule justo a la mitad, con dos fases iguales",
+              "porque": "Las fases no se alargan por igual: crece sobre todo la folicular."
+            }
+          ],
+          "fuentes": [
+            "bull-2019",
+            "henry-2024"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 26 años consulta porque tuvo un ciclo de 29 días y el siguiente, de 35. ¿Dónde es más probable que esté la diferencia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Entre el día 1 y la ovulación",
+              "correcta": true,
+              "porque": "Es la fase folicular, la que más varía de un ciclo a otro."
+            },
+            {
+              "id": "b",
+              "texto": "Entre la ovulación y el sangrado",
+              "porque": "Es la fase lútea, que también cambia, pero menos."
+            },
+            {
+              "id": "c",
+              "texto": "En los días que duró el sangrado",
+              "porque": "El sangrado es solo el comienzo de la fase folicular y no explica por sí solo la diferencia."
+            },
+            {
+              "id": "d",
+              "texto": "Entre el pico de LH y la ovulación",
+              "porque": "Ese intervalo es de horas, no de días."
+            }
+          ],
+          "fuentes": [
+            "bull-2019",
+            "henry-2024"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Compara un ciclo de 28 días con uno de 40. ¿Qué tramo durará casi lo mismo en los dos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De la ovulación a la siguiente regla",
+              "correcta": true,
+              "porque": "Es la fase lútea, que cambia menos."
+            },
+            {
+              "id": "b",
+              "texto": "Del primer día de sangrado a la ovulación",
+              "porque": "Es la fase folicular, la que explica casi toda la diferencia."
+            },
+            {
+              "id": "c",
+              "texto": "Del final del sangrado a la ovulación",
+              "porque": "Es parte de la fase folicular, que se alarga en los ciclos largos."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno: los dos tramos se alargan igual",
+              "porque": "No se alargan igual: la folicular crece mucho y la lútea, casi nada."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Alguien afirma: \"La fase lútea dura siempre 14 días y solo cambia la folicular\". ¿Cómo lo precisas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cambian las dos, aunque más la folicular",
+              "correcta": true,
+              "porque": "La lútea varía menos, pero también cambia, incluso en la misma persona."
+            },
+            {
+              "id": "b",
+              "texto": "Cambian las dos, aunque más la lútea",
+              "porque": "La que más varía es la folicular."
+            },
+            {
+              "id": "c",
+              "texto": "Cambia solo la lútea, y la folicular es fija",
+              "porque": "La folicular es la que más cambia."
+            },
+            {
+              "id": "d",
+              "texto": "No cambia ninguna: las dos duran 14 días",
+              "porque": "Los estudios muestran que las dos varían."
+            }
+          ],
+          "fuentes": [
+            "bull-2019",
+            "henry-2024"
+          ]
+        }
+      ]
     },
     {
       "id": "grafica-dos-rangos",
@@ -576,7 +2279,125 @@
         "endotext-ciclo",
         "bull-2019"
       ],
-      "seccion": "dos-rangos-que-vas-a-encontrar"
+      "seccion": "dos-rangos-que-vas-a-encontrar",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 34 años consulta por sus ciclos de 37 días. Un texto los llama normales y otro, largos. ¿Cómo se explica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El primero usa de 24 a 38 días; el segundo, de 21 a 35",
+              "correcta": true,
+              "porque": "Con el rango de FIGO, 37 es normal. Con el de otros textos, pasa de 35."
+            },
+            {
+              "id": "b",
+              "texto": "El primero usa de 21 a 35 días; el segundo, de 24 a 38",
+              "porque": "Es al revés: 37 está dentro de 24 a 38 y fuera de 21 a 35."
+            },
+            {
+              "id": "c",
+              "texto": "Los dos usan de 24 a 38 días, pero uno se equivoca al contar",
+              "porque": "Con ese rango, 37 días sería normal en los dos textos."
+            },
+            {
+              "id": "d",
+              "texto": "Los dos usan de 21 a 35 días, pero cambia según la edad",
+              "porque": "Con ese rango, 37 días sería largo en los dos textos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una persona de 28 años consulta porque su ciclo llega cada 22 días. ¿Cómo se clasifica con FIGO y con los textos que usan de 21 a 35 días?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Frecuente con FIGO y normal con los otros",
+              "correcta": true,
+              "porque": "FIGO empieza en 24 días, y los otros textos, en 21."
+            },
+            {
+              "id": "b",
+              "texto": "Normal con FIGO y frecuente con los otros",
+              "porque": "Es al revés: el rango que incluye 22 días es el de 21 a 35."
+            },
+            {
+              "id": "c",
+              "texto": "Frecuente con FIGO y también con los otros",
+              "porque": "Con FIGO sí es frecuente, pero 22 está dentro de 21 a 35."
+            },
+            {
+              "id": "d",
+              "texto": "Infrecuente con FIGO y normal con los otros",
+              "porque": "Infrecuente es más de 38 días. Con 22, el ciclo es frecuente."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué ciclo es normal tanto con el rango de FIGO como con el de 21 a 35 días?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Uno de 25 días",
+              "correcta": true,
+              "porque": "Está dentro de 24 a 38 y también de 21 a 35."
+            },
+            {
+              "id": "b",
+              "texto": "Uno de 22 días",
+              "porque": "Está dentro de 21 a 35, pero FIGO empieza en 24."
+            },
+            {
+              "id": "c",
+              "texto": "Uno de 36 días",
+              "porque": "Está dentro del rango de FIGO, pero pasa de 35."
+            },
+            {
+              "id": "d",
+              "texto": "Uno de 39 días",
+              "porque": "Pasa del límite superior de los dos rangos."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué conviene decir de dónde sale el rango cuando se afirma que un ciclo es normal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque un mismo ciclo puede ser normal en uno y largo en otro",
+              "correcta": true,
+              "porque": "Un ciclo de 37 días es normal con FIGO y largo con el rango de 21 a 35."
+            },
+            {
+              "id": "b",
+              "texto": "Porque los dos rangos no comparten ninguna duración en días",
+              "porque": "Comparten muchas: de 24 a 35 días."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el rango de FIGO mide el sangrado y el otro mide el ciclo",
+              "porque": "Los dos se refieren a la duración del ciclo."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el rango de FIGO es más amplio en los dos extremos",
+              "porque": "No en los dos: llega más arriba, pero empieza en 24 y el otro, en 21."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
