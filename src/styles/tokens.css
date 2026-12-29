@@ -5,60 +5,60 @@
   font-display: swap;
 }
 
-/* Colores semánticos: el modo oscuro solo tendrá que redefinir este bloque. */
+/* Modo claro. Dos colores de marca, ciruela y leche; el modo oscuro, más abajo, es su inverso. */
 :root {
   color-scheme: light;
-  --fondo: #e9ebee;
-  --superficie: #ffffff;
-  --navegacion: #f7f8f9;
-  --suave: #edeff2;
-  --borde: #d5d8dd;
-  --borde-control: #7b828e;
-  --texto: #15181e;
-  --texto-2: #555b66;
-  --accion: #15181e;
-  --accion-activa: #333944;
-  --sobre-accion: #ffffff;
+  --fondo: #fff3e6;
+  --superficie: #fffcf8;
+  --navegacion: #fff8f0;
+  --suave: #f6e6d9;
+  --borde: #e2cfc6;
+  --borde-control: #8e7480;
+  --pista: var(--borde); /* Parte vacía de una barra de avance */
+  --texto: #381932;
+  --texto-2: #654c5e;
+  --accion: #381932;
+  --accion-activa: #512a49;
+  --sobre-accion: #fff3e6;
   --error: #a3231b;
-  --exito: #1d5c38;
-  --error-fondo: #faeae7;
-  --exito-fondo: #e7f1ea;
-  --dorado-texto: #6f4a00;
-  --velo: rgb(21 24 30 / 0.5);
+  --exito: #1f5a3b;
+  --error-fondo: #fbe5df;
+  --exito-fondo: #e6efe2;
+  --dorado-texto: #6b4a00;
+  --velo: rgb(36 15 32 / 0.5);
+  /* Texto y elementos activos con el color de la marca. Lo que va encima usa --sobre-accion. */
+  --marca: #381932;
 
   /* Fondo: degradado fijo con el tinte de la sección */
-  --tinte: #dfe3ea;
-  --fondo-final: #dfe3ea;
-  --tarjeta: rgb(255 255 255 / 0.66);
-  --tarjeta-borde: rgb(255 255 255 / 0.9);
+  --tinte: #f1e2da;
+  --fondo-final: #f8e8db;
+  --tarjeta: rgb(255 255 255 / 0.58);
+  --tarjeta-borde: rgb(255 255 255 / 0.85);
 
   /* Vidrio: la opacidad asegura contraste AA con cualquier contenido detrás */
-  --vidrio: rgb(255 255 255 / 0.86);
+  --vidrio: rgb(255 252 248 / 0.88);
   --vidrio-borde: rgb(255 255 255 / 0.9);
   --vidrio-desenfoque: blur(13px);
-  --vidrio-texto: #3a404b;
-  --seccion: var(--materia);
-  --seccion-fondo: rgb(122 31 61 / 0.1);
+  --vidrio-texto: #5a4053;
+  --seccion: #381932;
+  --seccion-fondo: rgb(56 25 50 / 0.1);
 
-  /* Tomos */
-  --materia: #7a1f3d;
-  --lomo: #5a142b;
+  /* Tomos. --materia y --lomo son solo suyos y los da cada nivel. */
   --dorado: #f2c675;
-  --dorado-barra: #a56a12;
-  --sobre-tomo: #ffffff;
-  --relieve: 0.3;
-  --bisagra: rgb(0 0 0 / 0.22);
-  --balda: rgb(150 158 170 / 0.4);
-  --hojas: #f7f8f9;
+  --dorado-barra: #a46911;
+  --sobre-tomo: #fff3e6;
+  --relieve: 0.34;
+  --balda: rgb(56 25 50 / 0.2);
+  --hojas: #fff3e6;
   --sombra-tomo: 0 1px 2px rgb(21 24 30 / 0.2), 0 12px 22px -6px rgb(13 20 26 / 0.32);
   --sombra-flotante: 0 10px 28px rgb(13 20 26 / 0.16);
 
   /* Gráficos: cada serie se distingue también por su trazo */
-  --serie-1: #7a1f3d;
+  --serie-1: #a12a55;
   --serie-2: #17605a;
-  --serie-3: #343a73;
+  --serie-3: #3f4590;
   --serie-4: #8a5310;
-  --banda: #e9ebee;
+  --banda: #f6e6d9;
 
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
@@ -114,29 +114,83 @@
   --curva-salida: cubic-bezier(0.4, 0, 0.8, 0.4);
 }
 
-/* Tres tonos del granate, uno por tomo. Con texto blanco y con dorado cumplen AA. */
-[data-nivel='basico'] { --materia: #9a3152; --lomo: #78223e; }
-[data-nivel='intermedio'] { --materia: #7a1f3d; --lomo: #5a142b; }
-[data-nivel='avanzado'] { --materia: #4a0d22; --lomo: #300614; }
+/* Tres tonos de ciruela, uno por tomo. */
+[data-nivel='basico'] { --materia: #381932; --lomo: #260f22; }
+[data-nivel='intermedio'] { --materia: #5b2b51; --lomo: #472040; }
+[data-nivel='avanzado'] { --materia: #80466f; --lomo: #6a385c; }
 
-/* El fondo de cada pantalla toma un tinte claro; lectura y preguntas, un color sólido. */
-[data-tinte='materia'] { --tinte: #e9cbd6; }
-[data-tinte='progreso'] { --tinte: #eadcc4; }
-[data-tinte='solido'] { --tinte: var(--fondo); --fondo-final: var(--fondo); }
+/* Modo oscuro. `data-tema` siempre está resuelto: lo pone src/arranque.js antes del primer dibujo. */
+[data-tema='oscuro'] {
+  color-scheme: dark;
+  --fondo: #381932;
+  --superficie: #47253f;
+  --navegacion: #381932;
+  --suave: #573250;
+  --borde: #633e5b;
+  --borde-control: #ab8fa3;
+  --texto: #fff3e6;
+  --texto-2: #d6c3cb;
+  --accion: #fff3e6;
+  --accion-activa: #ebdccf;
+  --sobre-accion: #381932;
+  --error: #ffb4a8;
+  --exito: #9bd8b0;
+  --error-fondo: #66293a;
+  --exito-fondo: #33484a;
+  --dorado-texto: #f2c675;
+  --velo: rgb(15 6 13 / 0.62);
+  --marca: #fff3e6;
+  --tinte: #47233f;
+  --fondo-final: #27101f;
+  --tarjeta: rgb(255 243 230 / 0.07);
+  --tarjeta-borde: rgb(255 243 230 / 0.12);
+  --vidrio: rgb(71 37 63 / 0.9);
+  --vidrio-borde: rgb(255 243 230 / 0.16);
+  --vidrio-texto: #e3d3d6;
+  --seccion: #fff3e6;
+  --seccion-fondo: rgb(255 243 230 / 0.14);
+  --dorado: #8a5608;
+  --dorado-barra: #f2c675;
+  --sobre-tomo: #381932;
+  --relieve: 0.3;
+  --balda: rgb(255 243 230 / 0.2);
+  --hojas: #381932;
+  --sombra-tomo: 0 1px 2px rgb(0 0 0 / 0.35), 0 14px 26px -8px rgb(0 0 0 / 0.55);
+  --sombra-flotante: 0 12px 30px rgb(0 0 0 / 0.4);
+  --serie-1: #ff9fbd;
+  --serie-2: #7fd1c4;
+  --serie-3: #bcc1fa;
+  --serie-4: #f0bc7a;
+  --banda: #573250;
+}
+[data-tema='oscuro'] [data-nivel='basico'] { --materia: #fff3e6; --lomo: #e6d3c4; }
+[data-tema='oscuro'] [data-nivel='intermedio'] { --materia: #ebd9cc; --lomo: #d0bbae; }
+[data-tema='oscuro'] [data-nivel='avanzado'] { --materia: #d5bfb6; --lomo: #b9a29a; }
 
-/* Sin vidrio: por elección, por preferencia del sistema o porque el navegador no lo admite. */
-[data-vidrio='no'] { --vidrio: #ffffff; --vidrio-borde: #d5d8dd; --vidrio-desenfoque: none; --tarjeta: #ffffff; --tarjeta-borde: #d5d8dd; }
+/* El fondo de cada pantalla toma un tinte; lectura y preguntas, un color sólido. */
+[data-tinte='materia'] { --tinte: #ebd5d3; }
+[data-tinte='progreso'] { --tinte: #f3ddb4; }
+[data-tema='oscuro'][data-tinte='materia'] { --tinte: #4b2743; }
+[data-tema='oscuro'][data-tinte='progreso'] { --tinte: #4f3338; }
+:root[data-tinte='solido'] { --tinte: var(--fondo); --fondo-final: var(--fondo); }
+
+/* Sin vidrio: por elección, por preferencia del sistema o porque el navegador no lo admite. Sirve para los dos modos. */
+:root[data-vidrio='no'] {
+  --vidrio: var(--superficie); --vidrio-borde: var(--borde); --vidrio-desenfoque: none; --tarjeta: var(--superficie); --tarjeta-borde: var(--borde);
+}
 @media (prefers-reduced-transparency: reduce) {
-  :root { --vidrio: #ffffff; --vidrio-borde: #d5d8dd; --vidrio-desenfoque: none; --tarjeta: #ffffff; --tarjeta-borde: #d5d8dd; }
+  :root:root {
+    --vidrio: var(--superficie); --vidrio-borde: var(--borde); --vidrio-desenfoque: none; --tarjeta: var(--superficie); --tarjeta-borde: var(--borde);
+  }
 }
 @media (prefers-contrast: more) {
-  :root {
-    --vidrio: #ffffff; --vidrio-borde: #15181e; --vidrio-desenfoque: none; --tarjeta: #ffffff; --tarjeta-borde: #555b66;
-    --vidrio-texto: #15181e; --texto-2: #333944; --borde: #7b828e;
+  :root:root:root {
+    --vidrio: var(--superficie); --vidrio-borde: var(--texto); --vidrio-desenfoque: none; --tarjeta: var(--superficie); --tarjeta-borde: var(--texto-2);
+    --vidrio-texto: var(--texto); --texto-2: var(--accion-activa); --borde: var(--borde-control); --pista: var(--suave);
   }
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  :root { --vidrio: #ffffff; --vidrio-borde: #d5d8dd; }
+  :root:root { --vidrio: var(--superficie); --vidrio-borde: var(--borde); }
 }
 
 @media (min-width: 56.25em) { :root { --t-lectura: 1.125rem; } }

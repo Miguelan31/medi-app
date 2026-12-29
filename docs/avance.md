@@ -1,6 +1,16 @@
 # Avance
 
-**Fase actual:** 4, Ginecología y Obstetricia completa. Partes 1 y 2 fusionadas. Grupo 1 aprobado, en el pull request 10, sin fusionar.
+**Fase actual:** nueva marca y modo oscuro, en un pull request sin fusionar. El grupo 1 de la fase 4 (pull request 10) ya está fusionado.
+**Después:** el motor de estudio. No empezar sin encargo.
+
+## Hecho en la nueva marca y el modo oscuro
+- Paleta Ciruela y Leche en claro y oscuro, `--marca` separada de `--materia`, y versiones sin vidrio, con menos transparencia y con
+  más contraste en los dos modos.
+- "Apariencia" en Progreso: Automático, Claro y Oscuro. Viaja en la copia y las copias antiguas siguen sirviendo.
+- Icono, manifiesto y pantalla de arranque nuevos.
+- Pruebas nuevas: ningún color fuera de tokens, contraste en ambos modos y `scripts/cuadros/tema.js` (arranque y cambio de modo).
+- Un valor ajustado: `--dorado-barra` en claro, de #A56A12 a #A46911, para pasar de 2,99 a 3,03 sobre la barra vacía.
+- **Falta probar en un celular real:** pantalla de arranque instalada, barra del sistema e icono.
 
 ## Hecho en el grupo 1 (módulo 2 y semiología, `verificado`)
 - Tres lecciones: Embriología del aparato genital (14 min), Fecundación, implantación y placenta (17 min) e Historia clínica

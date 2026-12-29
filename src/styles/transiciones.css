@@ -15,6 +15,10 @@
 }
 @media (min-width: 56.25em) { .cabecera { view-transition-name: menu; } }
 
+/* Cambio entre claro y oscuro: nada va aparte y la pantalla entera se funde de una vez, a ritmo constante. */
+:root[data-fundido] :is(.pagina, .zona-aviso, .cabecera, .cabecera-fila, .secciones, .lectura-barra, .barra-accion) { view-transition-name: none; }
+:root[data-fundido]::view-transition-old(root), :root[data-fundido]::view-transition-new(root) { animation-timing-function: linear; }
+
 /* Se puede tocar otra sección sin esperar a que termine. */
 ::view-transition { pointer-events: none; }
 ::view-transition-group(*) { animation: none; }

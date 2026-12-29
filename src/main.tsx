@@ -6,11 +6,14 @@ import './styles/movimiento.css';
 import './styles/transiciones.css';
 import { aplicarVidrio } from './data/vidrio.ts';
 import { vigilarBarra } from './ui/barra.ts';
+import { aplicarApariencia, vigilarSistema } from './ui/tema.ts';
 import { App } from './app.tsx';
 import { iniciarNavegacion } from './navegacion.ts';
 
 const raiz = document.getElementById('app');
 void aplicarVidrio();
+void aplicarApariencia();
+vigilarSistema();
 vigilarBarra();
 // En iPhone, el estado presionado de CSS solo funciona si la página escucha los toques.
 addEventListener('touchstart', () => undefined, { passive: true });

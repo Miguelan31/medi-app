@@ -25,7 +25,9 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Cambio | Archivo |
 | --- | --- |
 | Nombre de la app o aviso médico | `src/config.ts` |
-| Color, tamaño, espacio, tiempo | `src/styles/tokens.css` |
+| Color, tamaño, espacio, tiempo | `src/styles/tokens.css` (los colores, en los dos modos) |
+| Claro, oscuro y automático | `src/data/apariencia.ts`, `src/ui/tema.ts` y `src/arranque.js` (primer dibujo) |
+| Contraste y colores fuera de tokens | `scripts/contraste.ts` y `scripts/colores.test.ts` |
 | Niveles | `src/data/materias.ts` (y su tono en tokens) |
 | Módulos: nombres y orden | `src/data/modulos.ts` y `content/ginecologia-obstetricia/temario.md` |
 | Qué puntos cubre cada lección, y su estado | `docs/cobertura.md` (lo revisa `scripts/cobertura.ts`) |
@@ -64,5 +66,5 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Reglas de las lecciones | `scripts/reglas.ts`, `scripts/reglas-registro.ts`, `scripts/reglas-graficas.ts`, `scripts/reglas-practica.ts`, su prueba y `docs/contenido.md` |
 | Qué lecciones llegan a la app | `scripts/compilar.ts` |
 | Ruta base, instalación, sin internet | `vite.config.ts` |
-| Icono | `public/icono.svg` (y las versiones PNG) |
+| Icono | `scripts/iconos.js` (dibuja el SVG y los PNG con los colores de tokens) |
 | Publicación | `.github/workflows/publicar.yml` |

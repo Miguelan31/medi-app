@@ -1,17 +1,19 @@
 .grafico { margin: 0; display: grid; gap: var(--e3); }
 .grafico svg { display: block; width: 100%; max-width: 32rem; margin-inline: auto; font-family: var(--fuente); overflow: visible; }
+/* Los esquemas van sobre el fondo de lectura, sin tarjeta: el halo usa ese fondo para no notarse. */
+.grafico svg { --halo: var(--fondo); }
 .grafico figcaption { font-size: var(--t-etiqueta); line-height: 1.5; color: var(--texto-2); }
 .g-titulo { font-weight: var(--peso-fuerte); fill: var(--texto); }
 .g-nota { fill: var(--texto-2); }
 .g-fase { font-weight: var(--peso-medio); fill: var(--texto-2); }
-.g-fase-activa { fill: var(--sobre-tomo); }
-.g-etiqueta { font-weight: var(--peso-fuerte); }
+.g-fase-activa { fill: var(--sobre-accion); }
+.g-etiqueta { font-weight: var(--peso-fuerte); fill: var(--texto); }
 .g-titulo, .g-nota, .g-fase { font-size: 11.5px; }
 /* Halo: el texto va encima de la línea del momento y se lee aunque coincidan. */
-.g-titulo, .g-nota, .g-etiqueta { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
+.g-titulo, .g-nota, .g-etiqueta { paint-order: stroke; stroke: var(--halo, var(--superficie)); stroke-width: 4px; stroke-linejoin: round; }
 .g-etiqueta { font-size: 12px; }
 .g-banda { fill: var(--banda); stroke: var(--superficie); stroke-width: 1.5; }
-.g-activa { fill: var(--materia); }
+.g-activa { fill: var(--marca); }
 .g-velo { fill: var(--superficie); opacity: 0.62; }
 .g-capa, .g-velo, .g-activa { transition: opacity var(--normal) var(--curva); }
 .g-oculta { opacity: 0; }

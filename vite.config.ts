@@ -1,11 +1,12 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { arranque, leerColores } from './scripts/colores.ts';
 import { contenido } from './scripts/contenido-vite.ts';
 import { DESCRIPCION, NOMBRE_APP } from './src/config.ts';
 
 /** Debe ser igual al nombre del repositorio, porque así es la dirección en GitHub Pages. */
 const BASE = '/medi-app/';
-const COLOR_NAVEGACION = '#F7F8F9';
+const COLORES = leerColores();
 
 export default defineConfig({
   base: BASE,
@@ -18,7 +19,9 @@ export default defineConfig({
         html
           .replaceAll('%NOMBRE_APP%', NOMBRE_APP)
           .replaceAll('%DESCRIPCION%', DESCRIPCION)
-          .replaceAll('%COLOR_NAVEGACION%', COLOR_NAVEGACION),
+          .replaceAll('%NAVEGACION_CLARO%', COLORES.claro.navegacion)
+          .replaceAll('%NAVEGACION_OSCURO%', COLORES.oscuro.navegacion)
+          .replace('%ARRANQUE%', () => arranque(COLORES)),
     },
     VitePWA({
       registerType: 'prompt',
@@ -30,8 +33,9 @@ export default defineConfig({
         description: DESCRIPCION,
         lang: 'es',
         display: 'standalone',
-        background_color: '#E9EBEE',
-        theme_color: COLOR_NAVEGACION,
+        // Pantalla de arranque: ciruela, el mismo fondo del icono adaptable, que lleva el libro en leche.
+        background_color: COLORES.claro.marca,
+        theme_color: COLORES.claro.marca,
         icons: [
           { src: 'icono-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icono-512.png', sizes: '512x512', type: 'image/png' },
