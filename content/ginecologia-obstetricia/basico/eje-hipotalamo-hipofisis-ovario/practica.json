@@ -38,7 +38,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 31 años consulta por el resultado de una resonancia: tiene una lesión limitada a la hipófisis posterior. El hipotálamo y la hipófisis anterior funcionan bien. ¿Qué función esperas alterada?",
           "opciones": [
@@ -67,7 +66,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 45 años acude a control porque perdió la función de la hipófisis anterior. La posterior está intacta. ¿Qué hormona hipofisaria debería seguir liberando?",
           "opciones": [
@@ -96,7 +94,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un compañero afirma: \"La hipófisis posterior fabrica la oxitocina\". ¿Cómo lo corriges?",
           "opciones": [
@@ -125,7 +122,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia a la hipófisis anterior de la posterior?",
           "opciones": [
@@ -192,7 +188,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años con retraso menstrual se hace una prueba que busca la hCG. ¿Qué debe reconocer la prueba para no confundirla con la LH?",
           "opciones": [
@@ -221,7 +216,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 34 años consulta porque le informaron una hCG elevada y no está embarazada. El laboratorio descubre que su análisis detectaba la subunidad alfa. ¿Qué pudo estar midiendo?",
           "opciones": [
@@ -250,7 +244,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué tienen en común la FSH, la LH y la hCG?",
           "opciones": [
@@ -279,7 +272,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un reactivo se une solo a la subunidad alfa. ¿Qué detectará en una muestra con FSH, LH y hCG?",
           "opciones": [
@@ -346,7 +338,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 38 años consulta por falta de menstruación. La prueba de embarazo es negativa y una lesión interrumpe la vía entre el hipotálamo y la hipófisis. ¿Qué patrón esperas?",
           "opciones": [
@@ -375,7 +366,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años consulta porque tiene la prolactina alta desde que toma un medicamento que bloquea la dopamina. ¿Cómo se explica?",
           "opciones": [
@@ -409,7 +399,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Se interrumpe la vía entre el hipotálamo y la hipófisis. ¿Por qué la prolactina y la FSH cambian en sentidos opuestos?",
           "opciones": [
@@ -438,7 +427,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante dice: \"Si se corta la vía que une el hipotálamo con la hipófisis, bajan todas las hormonas de la hipófisis anterior\". ¿Qué olvida?",
           "opciones": [
@@ -505,7 +493,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años consulta por sus ciclos y le hacen un registro hormonal en plena fase lútea. Sus pulsos de GnRH son lentos. ¿Qué hormona los vuelve lentos y qué gonadotropina favorecen?",
           "opciones": [
@@ -534,7 +521,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 24 años acude a control por síndrome de ovario poliquístico. Tiene pulsos rápidos de GnRH. ¿Qué hormona de la hipófisis favorece ese ritmo?",
           "opciones": [
@@ -563,7 +549,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Los pulsos de GnRH pasan de rápidos a lentos, sin detenerse. ¿Qué cambia en la hipófisis?",
           "opciones": [
@@ -592,7 +577,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué ritmo de la GnRH está bien emparejado con lo que consigue?",
           "opciones": [
@@ -659,7 +643,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 35 años acude a control por endometriosis. Lleva un tiempo con un agonista de la GnRH, que actúa sin pausa. ¿Qué esperas encontrar?",
           "opciones": [
@@ -688,7 +671,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 40 años consulta por un análisis. Acaba de empezar un agonista de la GnRH por sus miomas, y la FSH y la LH suben en lugar de bajar. ¿Cómo lo interpretas?",
           "opciones": [
@@ -717,7 +699,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En monos sin GnRH propia, ¿qué ocurrió al administrarla de forma continua?",
           "opciones": [
@@ -749,7 +730,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"Cuanta más GnRH reciba la hipófisis, más FSH y LH fabricará\". ¿Qué hecho lo desmiente?",
           "opciones": [
@@ -815,7 +795,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 33 años acude a control de su tratamiento, un medicamento que actúa sobre el receptor de la GnRH. La FSH y la LH bajan desde el principio, sin subida previa. ¿Qué tipo de medicamento es?",
           "opciones": [
@@ -848,7 +827,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 37 años acude a control por miomas. Recibe un medicamento que actúa sobre el receptor de la GnRH. La FSH y la LH subieron al principio y ahora están bajas. ¿Qué tipo de medicamento es?",
           "opciones": [
@@ -877,7 +855,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué coinciden, pasado el comienzo del tratamiento, un agonista de la GnRH que actúa sin pausa y un antagonista?",
           "opciones": [
@@ -906,7 +883,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Se quiere frenar el eje sin que la FSH y la LH suban al inicio. ¿Qué mecanismo lo consigue?",
           "opciones": [
@@ -976,7 +952,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 52 años consulta por sofocos. Le hablan de un medicamento que actúa sobre una señal de las neuronas KNDy. ¿Qué receptor bloquea?",
           "opciones": [
@@ -1005,7 +980,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 54 años toma por sus sofocos un medicamento que bloquea el receptor de la neurocinina B. Pregunta si le devuelve los estrógenos. ¿Qué es correcto?",
           "opciones": [
@@ -1038,7 +1012,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Se bloquea el receptor de la neurocinina B. ¿Qué pierden las neuronas KNDy?",
           "opciones": [
@@ -1071,7 +1044,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Para qué se usan los medicamentos que bloquean el receptor de la neurocinina B, a diferencia de los agonistas de la GnRH?",
           "opciones": [
@@ -1142,7 +1114,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 23 años acude a control por síndrome de ovario poliquístico. Produce muchos andrógenos en el ovario. ¿Qué células los fabrican y qué hormona las estimula?",
           "opciones": [
@@ -1176,7 +1147,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 28 años consulta por falta de menstruación. No produce FSH ni LH. Si recibiera solo FSH, su estradiol seguiría bajo. ¿Qué faltaría en el folículo?",
           "opciones": [
@@ -1205,7 +1175,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué recorrido es correcto en el folículo?",
           "opciones": [
@@ -1234,7 +1203,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante escribe: \"La granulosa fabrica sola el estradiol, sin ayuda de otra célula\". ¿Qué olvida?",
           "opciones": [
@@ -1301,7 +1269,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 16 años consulta porque no ha empezado a menstruar. El estudio muestra que la aromatasa de sus ovarios no funciona. ¿Qué sustancia esperas que se acumule en el folículo?",
           "opciones": [
@@ -1330,7 +1297,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 20 años consulta por falta de menstruación. Tiene los andrógenos del ovario altos y el estradiol bajo. La FSH y la LH llegan bien y la teca funciona. ¿Dónde está el fallo más probable?",
           "opciones": [
@@ -1359,7 +1325,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "A un ovario sin aromatasa le llega más LH. ¿Qué cambia?",
           "opciones": [
@@ -1388,7 +1353,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Dos ovarios fabrican poco estradiol: a uno no le llega LH y al otro le falta la aromatasa. ¿Qué los distingue?",
           "opciones": [
@@ -1460,7 +1424,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 49 años consulta porque sus ciclos se separan cada vez más. Tiene la FSH alta. La prueba de embarazo es negativa. ¿Qué cambio en el ovario lo explica mejor?",
           "opciones": [
@@ -1489,7 +1452,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 60 años consulta por un análisis: dejó de menstruar hace tiempo y su FSH sigue alta. ¿Qué lo explica?",
           "opciones": [
@@ -1518,7 +1480,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una sustancia bloquea solo el efecto de la inhibina. ¿Qué esperas?",
           "opciones": [
@@ -1551,7 +1512,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante concluye: \"Tiene la FSH alta, así que su ovario trabaja mucho\". ¿Qué le corriges?",
           "opciones": [
@@ -1622,7 +1582,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 25 años toma un anticonceptivo combinado. Cree que ovula igual, \"pero el óvulo se pierde\". ¿Qué le aclaras?",
           "opciones": [
@@ -1651,7 +1610,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años acude a revisión y toma un anticonceptivo combinado. ¿Cómo esperas su LH a mitad del ciclo, comparada con la de un ciclo sin píldora?",
           "opciones": [
@@ -1680,7 +1638,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué mecanismo natural aprovecha el anticonceptivo combinado?",
           "opciones": [
@@ -1714,7 +1671,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien razona: \"Si la píldora lleva un estrógeno, debería disparar la LH, como antes de ovular\". ¿Qué falla?",
           "opciones": [
@@ -1786,7 +1742,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años consulta por un cambio en su flujo. Tiene ciclos regulares y no toma hormonas. Hace unos días su moco del cuello uterino era elástico y ahora es espeso. ¿Qué es lo más probable?",
           "opciones": [
@@ -1815,7 +1770,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años que busca un embarazo pregunta qué moco facilita el paso de los espermatozoides y a qué se debe. ¿Qué respuesta es correcta?",
           "opciones": [
@@ -1844,7 +1798,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué hormona está bien emparejada con su efecto sobre el moco del cuello uterino?",
           "opciones": [
@@ -1873,7 +1826,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un progestágeno actúa como la progesterona. ¿Qué efecto esperas sobre el moco del cuello uterino?",
           "opciones": [
@@ -1940,7 +1892,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 18 años consulta porque no ha iniciado la pubertad y no percibe olores. ¿Qué esperas en sus gonadotropinas y por qué?",
           "opciones": [
@@ -1974,7 +1925,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 17 años consulta porque no ha iniciado la pubertad. Su estradiol y su FSH están bajos. ¿Qué dato apoyaría más un síndrome de Kallmann?",
           "opciones": [
@@ -2003,7 +1953,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué una sola alteración del desarrollo puede afectar a la vez al olfato y a la pubertad?",
           "opciones": [
@@ -2032,7 +1981,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En el síndrome de Kallmann, ¿qué nivel del eje falla primero?",
           "opciones": [
@@ -2104,7 +2052,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una corredora de 21 años con una dieta estricta consulta porque dejó de menstruar. No está embarazada, el estradiol está bajo y la FSH, en el límite inferior. ¿Qué interpretación encaja mejor?",
           "opciones": [
@@ -2138,7 +2085,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años consulta porque lleva meses sin menstruar. No está embarazada, el estradiol está bajo y la FSH, alta. ¿Dónde está la falla?",
           "opciones": [
@@ -2171,7 +2117,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una mujer que no está embarazada tiene el estradiol bajo. Si su hipotálamo y su hipófisis funcionan bien, ¿cómo debería estar la FSH?",
           "opciones": [
@@ -2204,7 +2149,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien dice: \"La FSH está normal, así que el eje está bien\". ¿Qué otro valor hay que mirar antes de aceptarlo?",
           "opciones": [
@@ -2276,7 +2220,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 36 años consulta porque no menstrúa. No está embarazada ni amamanta, y tiene un tumor que produce prolactina. ¿Cómo esperas la FSH y la LH?",
           "opciones": [
@@ -2305,7 +2248,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 28 años consulta porque dejó de menstruar tras empezar un medicamento que bloquea la dopamina. No está embarazada. ¿Qué cadena lo explica?",
           "opciones": [
@@ -2334,7 +2276,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué tienen en común la lactancia y un tumor que produce prolactina?",
           "opciones": [
@@ -2363,7 +2304,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"Al amamantar a menudo no se menstrúa porque el ovario se agota\". ¿Cómo lo corriges?",
           "opciones": [

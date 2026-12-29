@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años consulta por falta de menstruación. Tiene la FSH muy baja y la LH conservada. ¿Qué paso falla dentro del folículo?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 35 años consulta por ciclos irregulares. Sus folículos tienen andrógenos de sobra y poco estradiol. Su LH es normal. ¿Qué señal pudo faltar?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se reparten el trabajo la LH y la FSH para que el folículo produzca estrógenos?",
           "opciones": [
@@ -131,7 +128,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una sustancia bloquea la aromatasa durante la fase folicular. ¿Qué efecto esperas?",
           "opciones": [
@@ -202,7 +198,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años consulta porque busca un embarazo. En la fase folicular, su ecografía muestra un folículo mucho mayor que los demás. ¿Qué esperas que pase con los pequeños?",
           "opciones": [
@@ -231,7 +226,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 34 años consulta porque busca un embarazo. Un medicamento le mantiene alta la FSH durante toda la fase folicular. ¿Qué cambio esperas en el ovario?",
           "opciones": [
@@ -260,7 +254,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué produce el folículo dominante que termina frenando a los demás?",
           "opciones": [
@@ -289,7 +282,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Al bajar la FSH, casi todos los folículos degeneran. ¿Por qué el dominante no?",
           "opciones": [
@@ -355,7 +347,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años consulta porque busca un embarazo. Le miden las inhibinas el día 5 de su ciclo. ¿Cuál esperas que predomine y por qué?",
           "opciones": [
@@ -384,7 +375,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 31 años, con ciclos de 28 días, consulta por un análisis: predomina la inhibina A. ¿En qué momento está y qué efecto tiene sobre la FSH?",
           "opciones": [
@@ -407,13 +397,12 @@
             {
               "id": "d",
               "texto": "Justo antes de ovular, y la FSH está estimulada",
-              "porque": "Antes de ovular predomina la inhibina B, y ninguna estimula la FSH."
+              "porque": "La inhibina A predomina después de ovular, y ninguna inhibina estimula la FSH: las dos la frenan."
             }
           ]
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué se parecen y en qué se diferencian las inhibinas A y B?",
           "opciones": [
@@ -442,7 +431,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pasaría con la FSH si el ovario no produjera inhibina B en la fase folicular?",
           "opciones": [
@@ -509,7 +497,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años consulta por un retraso, y su prueba de embarazo es positiva. ¿Por qué no ha caído su progesterona?",
           "opciones": [
@@ -538,7 +525,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 25 años consulta porque busca un embarazo. Ovuló hace unas dos semanas, su prueba de embarazo es negativa y hoy empieza a sangrar. ¿Qué pasó con el cuerpo lúteo?",
           "opciones": [
@@ -567,7 +553,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En un ciclo sin embarazo, el cuerpo lúteo involuciona. ¿Qué señal lo habría evitado?",
           "opciones": [
@@ -596,7 +581,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien explica: \"La hCG sirve al comienzo del embarazo porque hace crecer folículos nuevos\". ¿Cuál es su papel real?",
           "opciones": [
@@ -664,7 +648,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 28 años quiere conocer mejor su ciclo y se toma la temperatura en reposo cada mañana. Esta semana ha subido un poco y su moco es espeso. ¿En qué fase está probablemente?",
           "opciones": [
@@ -693,7 +676,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 33 años busca un embarazo. Nota el moco abundante y elástico. Su temperatura en reposo todavía no ha subido. ¿Qué sugiere?",
           "opciones": [
@@ -722,7 +704,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo cambia el moco del cuello uterino antes y después de la ovulación?",
           "opciones": [
@@ -751,7 +732,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En un ciclo sin ovulación falta la progesterona. ¿Qué cambios de la segunda mitad del ciclo no se verán?",
           "opciones": [
@@ -819,7 +799,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 36 años sangra 8 días cada 30, siempre igual, y describe la cantidad como normal. Pregunta si su sangrado es prolongado según FIGO. ¿Qué es correcto?",
           "opciones": [
@@ -848,7 +827,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 41 años sangraba 6 días y ahora sangra 11. Su ciclo llega cada 26 días y describe la cantidad como normal. Según FIGO, ¿cómo lo describes?",
           "opciones": [
@@ -877,7 +855,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según FIGO, ¿cuál de estos sangrados es prolongado?",
           "opciones": [
@@ -906,7 +883,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien razona: \"Sangra 10 días, pero poca cantidad, así que todo es normal\". ¿Qué error comete?",
           "opciones": [
@@ -973,7 +949,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 35 años consulta porque sus ciclos cambian: duraron 25, 29 y 33 días. Según FIGO, ¿cómo es su regularidad y por qué?",
           "opciones": [
@@ -1002,7 +977,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 44 años consulta porque sus ciclos duraron 25, 28 y 34 días. Según FIGO, ¿cómo es su regularidad y por qué?",
           "opciones": [
@@ -1031,7 +1005,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Dos personas, de 23 y de 33 años, tienen la misma diferencia de 8 días entre su ciclo más corto y el más largo. Según FIGO, ¿cómo se interpreta?",
           "opciones": [
@@ -1060,7 +1033,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué necesitas saber para valorar la regularidad según FIGO?",
           "opciones": [
@@ -1129,7 +1101,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 38 años acude a revisión. Describe su sangrado como normal y dice que no afecta su vida. En un estudio le midieron 90 mL. Según FIGO, ¿cómo se describe su volumen?",
           "opciones": [
@@ -1158,7 +1129,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 29 años consulta porque su sangrado le parece muy escaso. Dura 4 días y llega cada 28. Según FIGO, ¿cómo se describe el volumen?",
           "opciones": [
@@ -1187,7 +1157,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pregunta sirve para valorar el volumen del sangrado según FIGO?",
           "opciones": [
@@ -1216,7 +1185,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Para qué se usa el límite de 80 mL y para qué la percepción de la persona?",
           "opciones": [
@@ -1283,7 +1251,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 30 años consulta porque tiene un ciclo cada 21 días. Entre el más corto y el más largo hay 3 días de diferencia. Según FIGO, ¿cómo son sus ciclos?",
           "opciones": [
@@ -1312,7 +1279,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 39 años consulta porque tiene ciclos que van de 40 a 52 días. Según FIGO, ¿qué parámetros están fuera de lo normal?",
           "opciones": [
@@ -1341,7 +1307,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Puede un ciclo ser regular y, a la vez, estar fuera de lo normal según FIGO?",
           "opciones": [
@@ -1370,7 +1335,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia hay entre la frecuencia y la regularidad del ciclo?",
           "opciones": [
@@ -1437,7 +1401,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 48 años, cerca de la menopausia, consulta porque sus sangrados se han vuelto irregulares. ¿Qué explicación hormonal es común en esta etapa?",
           "opciones": [
@@ -1466,7 +1429,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente de 13 años tuvo su primera menstruación hace poco. Su madre dice que, si sangra, es que ya ovula. ¿Qué es correcto?",
           "opciones": [
@@ -1495,7 +1457,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué falta en un ciclo anovulatorio?",
           "opciones": [
@@ -1524,7 +1485,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué se diferencian el sangrado de un ciclo con ovulación y el de uno sin ella?",
           "opciones": [
@@ -1596,7 +1556,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años con ciclos regulares de 28 días consulta por un análisis hecho el día 3 de sangrado. ¿Cómo esperas su progesterona y por qué?",
           "opciones": [
@@ -1625,7 +1584,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 34 años, con ciclos regulares de 35 días, busca un embarazo. Le quieren medir la progesterona en su punto más alto. ¿Cuándo conviene hacerlo?",
           "opciones": [
@@ -1659,7 +1617,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué orden ocurren estos hechos en un ciclo con ovulación?",
           "opciones": [
@@ -1688,7 +1645,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una semana después de ovular, la progesterona está cerca de su máximo. ¿Qué la produce?",
           "opciones": [
@@ -1774,7 +1730,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años consulta porque busca un embarazo. Le miden una hormona a lo largo de un ciclo. Es baja antes de ovular, muy alta una semana después y cae antes de sangrar. ¿Cuál es?",
           "opciones": [
@@ -1803,7 +1758,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años consulta por sus análisis. Una hormona tiene un pico breve y alto poco antes de ovular, y después vuelve a ser baja. ¿Cuál es?",
           "opciones": [
@@ -1837,7 +1791,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuándo llegan a su punto más alto el estradiol y la progesterona en un ciclo con ovulación?",
           "opciones": [
@@ -1866,7 +1819,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un ciclo transcurre sin ovulación. ¿Cómo sería la curva de la progesterona?",
           "opciones": [
@@ -1947,7 +1899,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años consulta por un análisis. Está al final de su ciclo, sin embarazo, y su FSH empieza a subir un poco. ¿Qué significa?",
           "opciones": [
@@ -1976,7 +1927,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 31 años consulta por el efecto de un medicamento que impide que la FSH suba al final del ciclo. ¿Qué esperas en el ciclo siguiente?",
           "opciones": [
@@ -2005,7 +1955,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué puede subir la FSH al final de la fase lútea, si no hay embarazo?",
           "opciones": [
@@ -2039,9 +1988,8 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
-          "enunciado": "Alguien afirma: \"Los folículos de un ciclo reciben su primer impulso a mitad de ese ciclo\". ¿Qué es lo correcto?",
+          "enunciado": "Alguien afirma: \"La FSH impulsa a los folículos de un ciclo a partir de la mitad de ese ciclo\". ¿Qué es lo correcto?",
           "opciones": [
             {
               "id": "a",
@@ -2110,7 +2058,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años con ciclos de 40 días pregunta si ovula el día 14. ¿Qué es lo más probable?",
           "opciones": [
@@ -2143,7 +2090,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años consulta porque tuvo un ciclo de 29 días y el siguiente, de 35. ¿Dónde es más probable que esté la diferencia?",
           "opciones": [
@@ -2176,7 +2122,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Compara un ciclo de 28 días con uno de 40. ¿Qué tramo durará casi lo mismo en los dos?",
           "opciones": [
@@ -2205,7 +2150,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"La fase lútea dura siempre 14 días y solo cambia la folicular\". ¿Cómo lo precisas?",
           "opciones": [
@@ -2283,7 +2227,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 34 años consulta por sus ciclos de 37 días. Un texto los llama normales y otro, largos. ¿Cómo se explica?",
           "opciones": [
@@ -2312,7 +2255,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona de 28 años consulta porque su ciclo llega cada 22 días. ¿Cómo se clasifica con FIGO y con los textos que usan de 21 a 35 días?",
           "opciones": [
@@ -2341,7 +2283,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué ciclo es normal tanto con el rango de FIGO como con el de 21 a 35 días?",
           "opciones": [
@@ -2370,7 +2311,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué conviene decir de dónde sale el rango cuando se afirma que un ciclo es normal?",
           "opciones": [
