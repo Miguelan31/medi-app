@@ -1,0 +1,535 @@
+{
+  "estado": "borrador",
+  "preguntas": [
+    {
+      "id": "cuerpo-polar",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué ventaja tiene que el ovocito reparta su citoplasma de forma desigual?",
+      "opciones": [
+        {
+          "id": "reservas",
+          "texto": "Conserva reservas para nutrir al embrión",
+          "correcta": true,
+          "porque": "El embrión se nutre de ese citoplasma hasta que se implanta."
+        },
+        {
+          "id": "cromosomas",
+          "texto": "Duplica los cromosomas que aporta el ovocito",
+          "porque": "Cada división reduce el material; el ovocito aporta un solo juego."
+        },
+        {
+          "id": "numero",
+          "texto": "Aumenta el número de ovocitos de cada ciclo",
+          "porque": "El cuerpo polar no es otro ovocito útil."
+        },
+        {
+          "id": "zona",
+          "texto": "Evita que entre más de un espermatozoide",
+          "porque": "De eso se encargan los bloqueos que siguen a la fusión."
+        }
+      ],
+      "fuentes": [
+        "openstax-27-2"
+      ],
+      "seccion": "ovogenesis"
+    },
+    {
+      "id": "reserva",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué la producción de espermatozoides puede durar toda la vida adulta y la reserva de ovocitos no?",
+      "opciones": [
+        {
+          "id": "renueva",
+          "texto": "Las espermatogonias se dividen y se renuevan",
+          "correcta": true,
+          "porque": "Se mantienen como células madre; las ovogonias ya no lo hacen después de nacer."
+        },
+        {
+          "id": "meiosis",
+          "texto": "La espermatogénesis no necesita la meiosis",
+          "porque": "Sí la necesita: así se obtienen células con 23 cromosomas."
+        },
+        {
+          "id": "nacer",
+          "texto": "Los espermatozoides se forman antes de nacer",
+          "porque": "La espermatogénesis empieza en la pubertad."
+        },
+        {
+          "id": "mitad",
+          "texto": "Cada ovocito primario da origen a cuatro óvulos",
+          "porque": "Da un solo ovocito grande y cuerpos polares."
+        }
+      ],
+      "fuentes": [
+        "openstax-27-1",
+        "openstax-27-2"
+      ],
+      "seccion": "espermatogenesis"
+    },
+    {
+      "id": "origen-germinales",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿De dónde vienen las células germinales primordiales?",
+      "opciones": [
+        {
+          "id": "saco",
+          "texto": "Del saco vitelino, y viajan hasta la gónada",
+          "correcta": true,
+          "porque": "Migran hasta las crestas gonadales."
+        },
+        {
+          "id": "cresta",
+          "texto": "De la cresta gonadal, donde nacen y se quedan",
+          "porque": "La cresta es el destino, no el origen."
+        },
+        {
+          "id": "wolff",
+          "texto": "Del conducto de Wolff, junto al riñón primitivo",
+          "porque": "Ese conducto forma parte de la vía genital masculina."
+        },
+        {
+          "id": "seno",
+          "texto": "Del seno urogenital, y suben hasta la gónada",
+          "porque": "El seno urogenital forma la uretra y el vestíbulo."
+        }
+      ],
+      "fuentes": [
+        "sp-embriologia-gu",
+        "sp-desarrollo-sexual"
+      ],
+      "seccion": "el-origen-comun"
+    },
+    {
+      "id": "sox9",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "En un embrión 46,XY, ¿qué efecto tiene el gen SRY?",
+      "opciones": [
+        {
+          "id": "sertoli",
+          "texto": "Activa a SOX9 y aparecen las células de Sertoli",
+          "correcta": true,
+          "porque": "Esas células organizan el testículo y producen AMH."
+        },
+        {
+          "id": "foxl2",
+          "texto": "Activa a FOXL2 y se estabiliza el testículo",
+          "porque": "FOXL2 pertenece a la vía del ovario."
+        },
+        {
+          "id": "dht",
+          "texto": "Transforma la testosterona en dihidrotestosterona",
+          "porque": "Eso lo hace la enzima 5α-reductasa."
+        },
+        {
+          "id": "leydig",
+          "texto": "Bloquea las células de Leydig hasta la pubertad",
+          "porque": "Las células de Leydig producen testosterona ya en el feto."
+        }
+      ],
+      "fuentes": [
+        "sp-desarrollo-sexual"
+      ],
+      "seccion": "el-camino-del-testiculo"
+    },
+    {
+      "id": "ovario-activo",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué dato contradice que el ovario se forme \"por defecto\"?",
+      "opciones": [
+        {
+          "id": "genes",
+          "texto": "WNT4 y FOXL2 deben frenar la vía del testículo",
+          "correcta": true,
+          "porque": "Sin esa vía activa, la gónada no se estabiliza como ovario."
+        },
+        {
+          "id": "amh",
+          "texto": "La AMH debe estar presente para formar folículos",
+          "porque": "La AMH del testículo fetal elimina los conductos de Müller."
+        },
+        {
+          "id": "testosterona",
+          "texto": "La testosterona debe activar los genes del ovario",
+          "porque": "La testosterona fetal dirige la vía masculina."
+        },
+        {
+          "id": "sry",
+          "texto": "El gen SRY debe activarse y apagarse después",
+          "porque": "SRY inicia el testículo, no el ovario."
+        }
+      ],
+      "fuentes": [
+        "endotext-diferenciacion"
+      ],
+      "seccion": "el-camino-del-ovario"
+    },
+    {
+      "id": "sin-amh",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Un feto 46,XY produce testosterona, pero su AMH no funciona. ¿Qué órganos internos esperas?",
+      "opciones": [
+        {
+          "id": "ambos",
+          "texto": "Útero y trompas, además de conducto deferente",
+          "correcta": true,
+          "porque": "Nadie elimina los conductos de Müller y la testosterona conserva los de Wolff."
+        },
+        {
+          "id": "ninguno",
+          "texto": "Ni útero ni conducto deferente de ningún lado",
+          "porque": "Eso exigiría AMH activa y falta de testosterona."
+        },
+        {
+          "id": "solo-utero",
+          "texto": "Útero y trompas, pero sin conducto deferente",
+          "porque": "La testosterona sí actúa y conserva los conductos de Wolff."
+        },
+        {
+          "id": "solo-deferente",
+          "texto": "Conducto deferente, pero sin útero ni trompas",
+          "porque": "Es lo habitual cuando la AMH sí funciona."
+        }
+      ],
+      "fuentes": [
+        "endotext-diferenciacion"
+      ],
+      "seccion": "los-conductos-internos"
+    },
+    {
+      "id": "reductasa",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué parte del desarrollo masculino depende sobre todo de la dihidrotestosterona?",
+      "opciones": [
+        {
+          "id": "externos",
+          "texto": "La forma de los genitales externos",
+          "correcta": true,
+          "porque": "Allí la 5α-reductasa transforma la testosterona en DHT."
+        },
+        {
+          "id": "muller",
+          "texto": "La desaparición de los conductos de Müller",
+          "porque": "Depende de la hormona antimülleriana."
+        },
+        {
+          "id": "wolff",
+          "texto": "La conservación de los conductos de Wolff",
+          "porque": "Los conserva la propia testosterona."
+        },
+        {
+          "id": "sertoli",
+          "texto": "La aparición de las células de Sertoli",
+          "porque": "Depende de SRY y SOX9."
+        }
+      ],
+      "fuentes": [
+        "endotext-diferenciacion",
+        "sp-embriologia-gu"
+      ],
+      "seccion": "los-genitales-externos"
+    },
+    {
+      "id": "homologo-escroto",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué estructura femenina tiene el mismo origen que el escroto?",
+      "opciones": [
+        {
+          "id": "mayores",
+          "texto": "Los labios mayores",
+          "correcta": true,
+          "porque": "Ambos vienen de los pliegues labioescrotales."
+        },
+        {
+          "id": "menores",
+          "texto": "Los labios menores",
+          "porque": "Son homólogos del cuerpo del pene."
+        },
+        {
+          "id": "clitoris",
+          "texto": "El clítoris",
+          "porque": "Viene del tubérculo genital, como el glande."
+        },
+        {
+          "id": "bartholin",
+          "texto": "El vestíbulo vaginal",
+          "porque": "Viene del seno urogenital, como la uretra."
+        }
+      ],
+      "fuentes": [
+        "sp-embriologia-gu"
+      ],
+      "seccion": "los-genitales-externos"
+    },
+    {
+      "id": "tabique",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una ecografía muestra un útero de contorno externo normal con un tabique que divide la cavidad. ¿Qué paso falló?",
+      "opciones": [
+        {
+          "id": "reabsorcion",
+          "texto": "La reabsorción del tabique central",
+          "correcta": true,
+          "porque": "Los conductos se unieron, pero no desapareció la pared entre ellos."
+        },
+        {
+          "id": "fusion",
+          "texto": "La fusión de las partes bajas",
+          "porque": "Entonces habría dos cuernos separados por fuera."
+        },
+        {
+          "id": "formacion",
+          "texto": "La formación de uno de los conductos",
+          "porque": "Quedaría un útero de un solo lado."
+        },
+        {
+          "id": "seno",
+          "texto": "La unión con el seno urogenital",
+          "porque": "Afectaría la vagina o el himen, no la cavidad uterina."
+        }
+      ],
+      "fuentes": [
+        "sp-utero-septado"
+      ],
+      "seccion": "el-utero-segun-el-paso-que-fallo"
+    },
+    {
+      "id": "didelfo",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una paciente tiene dos cuernos uterinos completos y separados. ¿Qué mecanismo lo explica?",
+      "opciones": [
+        {
+          "id": "no-fusion",
+          "texto": "Los conductos de Müller no se fusionaron",
+          "correcta": true,
+          "porque": "Cada conducto formó su propio cuerno: útero didelfo."
+        },
+        {
+          "id": "un-lado",
+          "texto": "Un conducto de Müller no llegó a formarse",
+          "porque": "Eso deja un útero unicorne."
+        },
+        {
+          "id": "tabique",
+          "texto": "El tabique central no llegó a reabsorberse",
+          "porque": "Eso deja un útero septado, con contorno externo normal."
+        },
+        {
+          "id": "wolff",
+          "texto": "Los conductos de Wolff no desaparecieron",
+          "porque": "Sus restos no forman cuernos uterinos."
+        }
+      ],
+      "fuentes": [
+        "sp-muller"
+      ],
+      "seccion": "el-utero-segun-el-paso-que-fallo"
+    },
+    {
+      "id": "vagina-origen",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué se puede afirmar hoy sobre el origen de la vagina?",
+      "opciones": [
+        {
+          "id": "doble",
+          "texto": "Lo más aceptado es un origen doble, aún en discusión",
+          "correcta": true,
+          "porque": "La parte alta vendría de Müller y la baja, del seno urogenital."
+        },
+        {
+          "id": "muller",
+          "texto": "Está demostrado que toda procede de los conductos de Müller",
+          "porque": "La parte baja se atribuye al seno urogenital."
+        },
+        {
+          "id": "seno",
+          "texto": "Está demostrado que toda procede del seno urogenital",
+          "porque": "La parte alta se atribuye a los conductos de Müller."
+        },
+        {
+          "id": "wolff",
+          "texto": "Lo más aceptado es que procede de los conductos de Wolff",
+          "porque": "En el desarrollo femenino esos conductos desaparecen casi por completo."
+        }
+      ],
+      "fuentes": [
+        "endotext-diferenciacion"
+      ],
+      "seccion": "el-origen-de-la-vagina"
+    },
+    {
+      "id": "cais",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una joven de aspecto femenino no ha menstruado. Es 46,XY, tiene testículos y no tiene útero. ¿Por qué falta el útero?",
+      "opciones": [
+        {
+          "id": "amh",
+          "texto": "La AMH eliminó los conductos de Müller",
+          "correcta": true,
+          "porque": "Los tejidos no responden a andrógenos, pero sí a la AMH."
+        },
+        {
+          "id": "andro",
+          "texto": "Los andrógenos eliminaron los conductos de Müller",
+          "porque": "Los andrógenos no hacen eso, y aquí además no actúan."
+        },
+        {
+          "id": "estro",
+          "texto": "Faltaron estrógenos para formar los conductos",
+          "porque": "Los conductos de Müller se forman sin depender de ellos."
+        },
+        {
+          "id": "sry",
+          "texto": "Faltó el gen SRY para formar los conductos",
+          "porque": "SRY dirige la gónada; aquí se formaron testículos."
+        }
+      ],
+      "fuentes": [
+        "sp-insensibilidad-androgenos",
+        "endotext-diferenciacion"
+      ],
+      "seccion": "cuando-las-senales-no-coinciden"
+    },
+    {
+      "id": "semanas",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Un informe dice \"8 semanas desde la última menstruación\". ¿Cuántas son, aproximadamente, desde la fecundación?",
+      "opciones": [
+        {
+          "id": "seis",
+          "texto": "6 semanas",
+          "correcta": true,
+          "porque": "La fecundación ocurre unas 2 semanas después de empezar el ciclo."
+        },
+        {
+          "id": "ocho",
+          "texto": "8 semanas",
+          "porque": "Las dos cuentas no empiezan el mismo día."
+        },
+        {
+          "id": "diez",
+          "texto": "10 semanas",
+          "porque": "Se resta, no se suma, para llegar a la fecundación."
+        },
+        {
+          "id": "cuatro",
+          "texto": "4 semanas",
+          "porque": "La diferencia es de unas 2 semanas, no de 4."
+        }
+      ],
+      "fuentes": [
+        "sp-fecha-parto",
+        "msd-fecundacion"
+      ],
+      "seccion": "como-se-cuentan-las-semanas"
+    },
+    {
+      "id": "primer-paso-amenorrea",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una adolescente nunca ha menstruado y ya tiene mamas desarrolladas. ¿Qué se descarta primero?",
+      "opciones": [
+        {
+          "id": "embarazo",
+          "texto": "Un embarazo en curso",
+          "correcta": true,
+          "porque": "Puede haber ovulado antes de su primera menstruación."
+        },
+        {
+          "id": "himen",
+          "texto": "Un himen imperforado",
+          "porque": "Es posible, sobre todo si hay dolor cíclico, pero se estudia después."
+        },
+        {
+          "id": "ausente",
+          "texto": "La ausencia del útero",
+          "porque": "Es posible, pero se busca una vez descartado el embarazo."
+        },
+        {
+          "id": "andro",
+          "texto": "Una insensibilidad a andrógenos",
+          "porque": "Es posible, pero mucho menos inmediato de descartar."
+        }
+      ],
+      "fuentes": [
+        "aafp-amenorrea"
+      ],
+      "seccion": "cuando-la-vagina-no-se-abre"
+    },
+    {
+      "id": "retencion",
+      "tema": "embriologia-aparato-genital",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una joven sin menstruación tiene dolor cíclico y una masa azulada en la entrada de la vagina. ¿Qué explica el color?",
+      "opciones": [
+        {
+          "id": "sangre",
+          "texto": "Sangre menstrual retenida detrás del himen",
+          "correcta": true,
+          "porque": "La sangre se acumula en la vagina y abomba el himen."
+        },
+        {
+          "id": "bartholin",
+          "texto": "Moco retenido en una glándula de Bartholin",
+          "porque": "Produce un bulto a un lado de la entrada, no en el centro."
+        },
+        {
+          "id": "prolapso",
+          "texto": "Pared de la vejiga que baja por la vagina",
+          "porque": "No explica la amenorrea ni el dolor que vuelve cada mes."
+        },
+        {
+          "id": "gartner",
+          "texto": "Líquido retenido en un resto de Wolff",
+          "porque": "Se ve en la pared lateral y no guarda relación con el ciclo."
+        }
+      ],
+      "fuentes": [
+        "sp-himen-imperforado"
+      ],
+      "seccion": "cuando-la-vagina-no-se-abre"
+    }
+  ]
+}

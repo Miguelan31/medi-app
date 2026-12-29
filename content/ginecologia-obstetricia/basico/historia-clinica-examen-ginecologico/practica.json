@@ -1,0 +1,535 @@
+{
+  "estado": "borrador",
+  "preguntas": [
+    {
+      "id": "sin-sintomas",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer sin síntomas ni factores de riesgo pregunta si debe hacerse un examen pélvico de rutina. Según ACOG, ¿qué corresponde?",
+      "opciones": [
+        {
+          "id": "compartida",
+          "texto": "Hablar de beneficios y daños, y decidir juntas",
+          "correcta": true,
+          "porque": "No hay datos suficientes para recomendarlo ni desaconsejarlo."
+        },
+        {
+          "id": "anual",
+          "texto": "Hacerlo cada año para detectar el cáncer de ovario",
+          "porque": "No ha demostrado servir para eso."
+        },
+        {
+          "id": "nunca",
+          "texto": "No hacerlo, porque daña más de lo que beneficia",
+          "porque": "Los datos no alcanzan para afirmar eso."
+        },
+        {
+          "id": "anticoncepcion",
+          "texto": "Hacerlo solo si va a tomar anticonceptivos orales",
+          "porque": "Las pastillas no exigen un examen pélvico."
+        }
+      ],
+      "fuentes": [
+        "acog-754"
+      ],
+      "seccion": "cuando-hacerlo"
+    },
+    {
+      "id": "chaperone",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué función tiene el acompañante clínico durante el examen?",
+      "opciones": [
+        {
+          "id": "presencia",
+          "texto": "Presenciar el examen y dar un entorno seguro",
+          "correcta": true,
+          "porque": "Es una persona del equipo que observa el examen."
+        },
+        {
+          "id": "decidir",
+          "texto": "Autorizar el examen si la paciente tiene dudas",
+          "porque": "Solo la paciente puede consentir."
+        },
+        {
+          "id": "familia",
+          "texto": "Representar a la familia durante la consulta",
+          "porque": "Ese puede ser el acompañante que elija la paciente."
+        },
+        {
+          "id": "registro",
+          "texto": "Reemplazar la nota del examen en la historia",
+          "porque": "El examen se registra siempre."
+        }
+      ],
+      "fuentes": [
+        "acog-796",
+        "msd-examen-pelvico"
+      ],
+      "seccion": "acompanamiento"
+    },
+    {
+      "id": "adolescente",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una adolescente llega con su madre. Según la Resolución 3280 de 2018, ¿cómo se organiza la consulta?",
+      "opciones": [
+        {
+          "id": "solas",
+          "texto": "La primera parte, de preferencia a solas con ella",
+          "correcta": true,
+          "porque": "Reconoce su autonomía; después hay un espacio conjunto."
+        },
+        {
+          "id": "madre",
+          "texto": "Toda la consulta con la madre, por ser menor de edad",
+          "porque": "La norma prefiere empezar a solas."
+        },
+        {
+          "id": "sin-madre",
+          "texto": "Toda la consulta sin la madre, aunque ella la pida",
+          "porque": "La madre puede estar si la adolescente lo desea."
+        },
+        {
+          "id": "examen",
+          "texto": "Primero el examen físico y después la conversación",
+          "porque": "La norma describe empezar por la conversación."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018"
+      ],
+      "seccion": "acompanamiento"
+    },
+    {
+      "id": "gravidez",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una paciente tuvo un parto de gemelos, un ectópico y un aborto. ¿Cuál es su gravidez?",
+      "opciones": [
+        {
+          "id": "tres",
+          "texto": "Tres",
+          "correcta": true,
+          "porque": "Cada embarazo cuenta una vez, sin importar cómo terminó."
+        },
+        {
+          "id": "cuatro",
+          "texto": "Cuatro",
+          "porque": "Los gemelos cuentan como un solo embarazo."
+        },
+        {
+          "id": "uno",
+          "texto": "Uno",
+          "porque": "El ectópico y el aborto también son embarazos."
+        },
+        {
+          "id": "dos",
+          "texto": "Dos",
+          "porque": "Falta contar uno de los embarazos que no llegaron al parto."
+        }
+      ],
+      "fuentes": [
+        "msd-historia"
+      ],
+      "seccion": "antecedentes-obstetricos"
+    },
+    {
+      "id": "siglas",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo deben escribirse los antecedentes en la historia clínica, según la Resolución 1995 de 1999?",
+      "opciones": [
+        {
+          "id": "completas",
+          "texto": "Con palabras completas y sin siglas",
+          "correcta": true,
+          "porque": "La norma pide además fecha, hora, nombre y firma."
+        },
+        {
+          "id": "siglas",
+          "texto": "Con las siglas que use cada servicio",
+          "porque": "El artículo 5 no permite usar siglas."
+        },
+        {
+          "id": "final",
+          "texto": "Al final del turno y en una sola nota",
+          "porque": "Se registra durante la atención o justo después."
+        },
+        {
+          "id": "espacios",
+          "texto": "Con espacios libres para completar luego",
+          "porque": "No se permiten espacios en blanco."
+        }
+      ],
+      "fuentes": [
+        "res-1995-1999"
+      ],
+      "seccion": "como-se-registra"
+    },
+    {
+      "id": "dispareunia",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una paciente tiene dolor genital repetido durante las relaciones sexuales. ¿Qué término lo describe?",
+      "opciones": [
+        {
+          "id": "dispareunia",
+          "texto": "Dispareunia",
+          "correcta": true,
+          "porque": "Es el dolor genital antes, durante o después de la relación."
+        },
+        {
+          "id": "dismenorrea",
+          "texto": "Dismenorrea",
+          "porque": "Es el dolor durante la menstruación."
+        },
+        {
+          "id": "disuria",
+          "texto": "Disuria",
+          "porque": "Es el dolor al orinar."
+        },
+        {
+          "id": "amenorrea",
+          "texto": "Amenorrea",
+          "porque": "Es la falta de menstruación."
+        }
+      ],
+      "fuentes": [
+        "sp-dispareunia"
+      ],
+      "seccion": "terminologia-ginecologica"
+    },
+    {
+      "id": "figo",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué FIGO recomienda describir el sangrado en vez de llamarlo \"menorragia\"?",
+      "opciones": [
+        {
+          "id": "confusa",
+          "texto": "Porque la palabra se usaba con sentidos distintos",
+          "correcta": true,
+          "porque": "Describir frecuencia, duración, regularidad y volumen evita la confusión."
+        },
+        {
+          "id": "frecuencia",
+          "texto": "Porque la palabra se refiere solo a la frecuencia",
+          "porque": "Se usaba para un sangrado abundante, no para su frecuencia."
+        },
+        {
+          "id": "cancer",
+          "texto": "Porque la palabra ya indica un cáncer de endometrio",
+          "porque": "Describía un síntoma, no una causa."
+        },
+        {
+          "id": "volumen",
+          "texto": "Porque el volumen no se puede valorar en la consulta",
+          "porque": "Se pregunta y se describe: es una de las cuatro características."
+        }
+      ],
+      "fuentes": [
+        "jain-2023-figo"
+      ],
+      "seccion": "terminologia-ginecologica"
+    },
+    {
+      "id": "mama-col",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Según la Resolución 3280 de 2018, ¿desde qué edad se hace el examen clínico anual de la mama en mujeres sin síntomas?",
+      "opciones": [
+        {
+          "id": "cuarenta",
+          "texto": "40 años",
+          "correcta": true,
+          "porque": "La norma lo pide cada año desde esa edad."
+        },
+        {
+          "id": "cincuenta",
+          "texto": "50 años",
+          "porque": "Es la edad en que empieza la mamografía."
+        },
+        {
+          "id": "veinticinco",
+          "texto": "25 años",
+          "porque": "No es la edad que fija la norma colombiana."
+        },
+        {
+          "id": "sesenta",
+          "texto": "60 años",
+          "porque": "A esa edad ya debería estar en tamización."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018"
+      ],
+      "seccion": "cuando"
+    },
+    {
+      "id": "bulto-doloroso",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer de 38 años tiene un bulto nuevo en la mama, y le duele. ¿Qué interpretación es correcta?",
+      "opciones": [
+        {
+          "id": "estudiar",
+          "texto": "Debe estudiarse: el dolor no descarta un cáncer",
+          "correcta": true,
+          "porque": "La evaluación incluye examen e imágenes."
+        },
+        {
+          "id": "benigno",
+          "texto": "Es benigno, porque los tumores malignos nunca duelen",
+          "porque": "Un bulto sin explicación se estudia con o sin dolor."
+        },
+        {
+          "id": "esperar",
+          "texto": "Es hormonal, y basta con esperar dos o tres ciclos",
+          "porque": "No se puede suponer sin estudiarlo."
+        },
+        {
+          "id": "edad",
+          "texto": "Es benigno, porque la tamización empieza más tarde",
+          "porque": "La tamización es para mujeres sin síntomas."
+        }
+      ],
+      "fuentes": [
+        "sp-masa-mamaria",
+        "nice-ng12"
+      ],
+      "seccion": "signos-de-alarma"
+    },
+    {
+      "id": "lado-sano",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una paciente nota un bulto en la mama derecha. ¿Por dónde empiezas la palpación?",
+      "opciones": [
+        {
+          "id": "izquierda",
+          "texto": "Por la mama izquierda",
+          "correcta": true,
+          "porque": "Permite conocer primero su tejido normal."
+        },
+        {
+          "id": "bulto",
+          "texto": "Por el sitio del bulto",
+          "porque": "Se examina después de la mama sana."
+        },
+        {
+          "id": "axila",
+          "texto": "Por la axila derecha",
+          "porque": "Los ganglios se palpan después de la mama."
+        },
+        {
+          "id": "pezon",
+          "texto": "Por el pezón derecho",
+          "porque": "Se revisa después de palpar el tejido mamario."
+        }
+      ],
+      "fuentes": [
+        "sp-examen-mama"
+      ],
+      "seccion": "como"
+    },
+    {
+      "id": "uretra",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Al introducir el espéculo, ¿por qué se dirige hacia atrás?",
+      "opciones": [
+        {
+          "id": "uretra",
+          "texto": "Para no presionar la uretra",
+          "correcta": true,
+          "porque": "La uretra está delante de la vagina."
+        },
+        {
+          "id": "recto",
+          "texto": "Para palpar al mismo tiempo el recto",
+          "porque": "El recto se explora con el tacto rectovaginal."
+        },
+        {
+          "id": "utero",
+          "texto": "Para empujar el útero hacia el abdomen",
+          "porque": "El útero se eleva con los dedos en el tacto bimanual."
+        },
+        {
+          "id": "ovarios",
+          "texto": "Para acercar los ovarios a la vagina",
+          "porque": "Los ovarios se exploran con el tacto bimanual."
+        }
+      ],
+      "fuentes": [
+        "sp-examen-pelvico"
+      ],
+      "seccion": "especulo"
+    },
+    {
+      "id": "cuello-retro",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "No logras ver el cuello. Sabes que el útero está en retroversión. ¿Hacia dónde esperas que mire?",
+      "opciones": [
+        {
+          "id": "delante",
+          "texto": "Hacia delante",
+          "correcta": true,
+          "porque": "Al inclinarse el cuerpo hacia atrás, el cuello mira hacia delante."
+        },
+        {
+          "id": "atras",
+          "texto": "Hacia atrás",
+          "porque": "Eso ocurre con el útero en anteversión."
+        },
+        {
+          "id": "derecha",
+          "texto": "Hacia un lado",
+          "porque": "La retroversión no lo desvía a un lado."
+        },
+        {
+          "id": "arriba",
+          "texto": "Hacia el centro",
+          "porque": "El cuello acompaña la inclinación del cuerpo del útero."
+        }
+      ],
+      "fuentes": [
+        "sp-examen-pelvico"
+      ],
+      "seccion": "especulo"
+    },
+    {
+      "id": "lesion-citologia",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Ves una lesión sospechosa en el cuello. La citología del año pasado fue normal. ¿Qué corresponde?",
+      "opciones": [
+        {
+          "id": "estudiar",
+          "texto": "Estudiarla ya, porque una lesión visible no debe esperar",
+          "correcta": true,
+          "porque": "Una citología normal no descarta lo que se está viendo."
+        },
+        {
+          "id": "tranquilizar",
+          "texto": "Tranquilizarla, porque la citología descarta el cáncer",
+          "porque": "La tamización es para personas sin signos."
+        },
+        {
+          "id": "repetir",
+          "texto": "Repetir la citología y esperar el resultado para decidir",
+          "porque": "La evaluación no debe esperar la prueba de tamización."
+        },
+        {
+          "id": "ano",
+          "texto": "Citarla cuando le toque la siguiente tamización",
+          "porque": "Retrasaría el diagnóstico de una lesión visible."
+        }
+      ],
+      "fuentes": [
+        "msd-examen-pelvico",
+        "res-3280-2018"
+      ],
+      "seccion": "especulo"
+    },
+    {
+      "id": "fijo",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "En el tacto bimanual el útero tiene tamaño normal, pero no se mueve. ¿Qué lo explica mejor?",
+      "opciones": [
+        {
+          "id": "adherencias",
+          "texto": "Adherencias, por ejemplo por endometriosis",
+          "correcta": true,
+          "porque": "El útero normal es móvil; las adherencias lo fijan."
+        },
+        {
+          "id": "miomas",
+          "texto": "Miomas pequeños en la pared del útero",
+          "porque": "Suelen dar un contorno irregular, no fijarlo."
+        },
+        {
+          "id": "anteversion",
+          "texto": "Una posición del útero en anteversión",
+          "porque": "Es la posición más común y no lo inmoviliza."
+        },
+        {
+          "id": "menopausia",
+          "texto": "La disminución de tamaño tras la menopausia",
+          "porque": "Reduce el tamaño, no la movilidad."
+        }
+      ],
+      "fuentes": [
+        "msd-examen-pelvico",
+        "sp-examen-pelvico"
+      ],
+      "seccion": "tacto-bimanual"
+    },
+    {
+      "id": "dolor-cuello",
+      "tema": "historia-clinica-examen-ginecologico",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer con retraso menstrual tiene dolor al mover el cuello. ¿Qué debe descartarse primero?",
+      "opciones": [
+        {
+          "id": "ectopico",
+          "texto": "Un embarazo ectópico",
+          "correcta": true,
+          "porque": "El retraso y el dolor obligan a hacer una prueba de embarazo."
+        },
+        {
+          "id": "epi",
+          "texto": "Una infección pélvica",
+          "porque": "Es posible, pero su estudio incluye descartar antes un embarazo."
+        },
+        {
+          "id": "mioma",
+          "texto": "Un mioma uterino",
+          "porque": "No explica bien el retraso menstrual."
+        },
+        {
+          "id": "ectropion",
+          "texto": "Un ectropión del cuello",
+          "porque": "No causa dolor al mover el cuello."
+        }
+      ],
+      "fuentes": [
+        "msd-examen-pelvico",
+        "sp-epi"
+      ],
+      "seccion": "tacto-bimanual"
+    }
+  ]
+}
