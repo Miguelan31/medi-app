@@ -43,6 +43,9 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 - `estado`: `borrador` o `verificado`. La app publicada solo muestra las verificadas.
 - `fuentes`: identificadores del [registro de fuentes](fuentes.md).
 - Se admite: `##` apartado, `###` subtítulo, párrafos, listas `-` y `1.`, tablas, `**negrita**` y gráficos.
+- Ilustración: `![Pie](ilustracion:id)`, con `id.svg` (los nombres y las líneas, como texto real, y una sola `<image href="id.webp">`)
+  e `id.webp` (el dibujo, 300 KB como máximo) en la carpeta de la lección. El `<title>` del SVG es el texto alternativo. Usa las clases `il-*`
+  de `src/ui/lectura/ilustracion.css`. Los scripts que las dibujan están en `docs/ilustraciones/`.
 - Gráfico: `![Pie visible](archivo.svg)`, con el SVG en la misma carpeta. Debe ser propio, llevar `<title>` y `<desc>`,
   usar las clases `g-*` de `src/ui/lectura/grafico.css` y leerse a 360 px.
 - Gráfica interactiva: `![Descripción](grafica:id)`, con ese `id` en `graficas.json`.
@@ -93,14 +96,21 @@ esquema, `esquema: true` lo avisa junto al dibujo y la nota lo explica.
 | Hechos o etapas en orden | Línea de tiempo | Crear cuando una lección la necesite |
 | Qué hacer según el caso | Algoritmo de decisión | Crear cuando una lección la necesite |
 | Diferencias entre dos o más cuadros | Tabla de comparación | Usar una tabla |
-| Dónde está una estructura | Esquema anatómico | SVG propio en la carpeta |
+| Dónde está una estructura, un proceso o una maniobra | Ilustración fija | `ilustracion:id` |
 
 No pongas una gráfica si una frase o una tabla lo explica igual de bien.
 
+## Ilustraciones
+- Toda lección lleva ilustraciones fijas junto al texto que explican: una por cada estructura, proceso, relación o maniobra que
+  cueste imaginar. Nada decorativo.
+- Si falta alguna, la lección se entrega con un esquema limpio y se anota en [avance.md](avance.md) como "ilustración pendiente",
+  con lo que debe mostrar y los nombres que lleva.
+- Ningún nombre de la figura puede contradecir la lección. Si pasa, la figura no se publica.
+
 ## Lección completa
 Cubre todos sus puntos de [cobertura.md](cobertura.md) con profundidad universitaria: explica el porqué, no solo define.
-- Anatomía y fisiología: estructura, relaciones, función y utilidad clínica. En anatomía hace falta un esquema SVG propio,
-  exacto, rotulado y contrastado con la fuente.
+- Anatomía y fisiología: estructura, relaciones, función y utilidad clínica. En anatomía, las ilustraciones deben ser
+  propias, exactas, rotuladas y contrastadas con la fuente.
 - Enfermedades, los que correspondan: definición, epidemiología, causas, fisiopatología, clínica, diagnóstico y diferencial,
   tratamiento, complicaciones, seguimiento, prevención, signos de alarma y cuándo remitir.
 - 8 preguntas de memoria y 15 de Práctica. Tablas legibles a 360 px.
@@ -136,7 +146,7 @@ Comprueba siempre si hay una versión más reciente. Ya confirmadas:
 
 ## Qué comprueba el validador
 `npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; lugar distinto
-al del temario; gráficos ausentes; datos de una gráfica sin fuente y apartado; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
+al del temario; gráficos ausentes; ilustraciones sin su `.svg` o su `.webp`, o de más de 300 KB; datos de una gráfica sin fuente y apartado; citas sin registrar o fuentes sin citar; datos críticos sin respaldo suficiente;
 cifras o leyes sin marcar, también en las respuestas; o preguntas
 incompletas. A los borradores solo les avisa, salvo que fallen la carpeta, el `id` o el `estado`.
 También avisa si una lección lleva más de 24 meses sin revisión (la app lo muestra al abrirla) y si un punto de la cobertura queda sin lección.

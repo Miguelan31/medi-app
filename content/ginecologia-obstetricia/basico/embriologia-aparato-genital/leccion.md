@@ -77,7 +77,9 @@ Hasta la semana 8, todos los embriones tienen dos pares de conductos [^endotext-
 - **Conductos de Müller**, o paramesonéfricos.
 - **Conductos de Wolff**, o mesonéfricos.
 
-![Los dos pares de conductos y lo que queda de ellos según las hormonas. Esquema sin escala.](conductos.svg)
+![Al principio, todo embrión tiene los dos pares de conductos. Sin escala.](ilustracion:conductos-inicio)
+
+![Qué queda de cada par según las hormonas. Sin escala.](ilustracion:conductos-destino)
 
 | Señal | Müller | Wolff |
 | --- | --- | --- |
@@ -102,7 +104,7 @@ El **himen** marca el límite entre la vagina y lo que queda del seno urogenital
 
 Son iguales en los dos sexos hasta cerca de la semana 9 [^sp-desarrollo-sexual][^endotext-diferenciacion]. Si hay testosterona, la enzima **5α-reductasa** la convierte allí mismo en **dihidrotestosterona** (DHT), que los masculiniza [^sp-embriologia-gu][^endotext-diferenciacion].
 
-![Genitales externos antes de diferenciarse y en su forma femenina. El mismo color indica el mismo origen. Esquema sin escala.](externos.svg)
+![Los genitales externos antes de diferenciarse y en su forma femenina. El mismo color indica el mismo origen. Sin escala.](ilustracion:genitales-externos)
 
 | Esbozo | Con poca o ninguna DHT | Con DHT |
 | --- | --- | --- |
@@ -117,7 +119,7 @@ Las estructuras de una misma fila son **homólogas**: tienen el mismo origen.
 
 ### El útero según el paso que falló
 
-![Formas del útero según el paso que falló. Esquema sin escala.](utero.svg)
+![Formas del útero según el paso que falló. Sin escala.](ilustracion:formas-del-utero)
 
 | Paso | Falla completa | Falla parcial |
 | --- | --- | --- |

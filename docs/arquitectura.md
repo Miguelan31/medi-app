@@ -38,12 +38,13 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 ## Datos
 - IndexedDB, base `medi-app`, solo desde `src/data/bd.ts`.
 - `recuerdos`: una fila por pregunta practicada. `ajustes`: último nivel, última elección en Práctica y "Efecto vidrio".
-- `lecturas` (versión 2): punto de lectura de cada lección y si se respondieron todas sus preguntas.
+- `lecturas` (versión 2): punto de lectura de cada lección y si el tema quedó completado (`terminada`). `vistos`, opcional: apartados ya vistos (`src/data/vistos.ts`).
 - `intentos` y `sesiones` (versión 3): última respuesta a cada pregunta de Práctica y la práctica en curso, con el orden de sus
   opciones. Van aparte de `recuerdos` para que Práctica no complete lecciones ni cambie el dorado.
-- Lección completada: `terminada` guardada o todas sus preguntas respondidas, aunque alguna se fallara
-  (`src/data/avance.ts`). No se pierde después. Se calcula con los datos de siempre, así que no necesitó migración.
-- Lecciones completadas y preguntas recordadas son medidas separadas.
+- Tema completado: `terminada`, que se guarda al leerlo hasta el 100 % y no se pierde. Antes contaba responder todas las preguntas: al abrir la
+  app, o al importar una copia antigua, eso se marca una vez (ajuste `completado-al-leer`). No necesitó migración.
+- Las ilustraciones (`.webp`) se copian con su huella en el nombre y entran en la caché de instalación (unos 2,6 MB).
+- Temas completados y preguntas recordadas son medidas separadas.
 - La versión es el número de migraciones de `src/data/esquema.ts`. Se añaden al final; nunca se editan.
 - `materia` se conserva en `recuerdos` para no migrar. Lo de las materias retiradas (`RETIRADAS`) se ignora al importar.
 - Si cambia un almacén, `leerCopia` debe seguir aceptando las copias anteriores, con una prueba por versión.

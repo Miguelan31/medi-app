@@ -32,6 +32,7 @@ function leerBloque(texto: string, graficos: Record<string, string>, graficas: R
   const interactiva = graficas[GRAFICA.exec(texto)?.[1] ?? ''];
   if (interactiva) return { tipo: 'interactiva', grafica: interactiva };
   const grafico = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(texto);
+  if (grafico?.[2]?.startsWith('ilustracion:')) return { tipo: 'ilustracion', pie: grafico[1] ?? '', svg: graficos[grafico[2]] ?? '' };
   if (grafico) return { tipo: 'grafico', pie: grafico[1] ?? '', svg: graficos[grafico[2] ?? ''] ?? '' };
   if (primera.startsWith('|')) return { tipo: 'tabla', cabecera: celdas(primera), filas: resto.map(celdas) };
   if (/^(?:-|\d+\.) /.test(primera)) {

@@ -21,6 +21,13 @@ test('lo exportado se puede importar sin perder nada', () => {
   assert.equal(nombreArchivo(copia), 'medi-app-progreso-2026-01-02.json');
 });
 
+test('los apartados vistos viajan en la copia; una sin ellos también sirve', () => {
+  const con = (extra: object): string => JSON.stringify({ ...copia, lecturas: [{ ...lectura, ...extra }] });
+  assert.deepEqual(leerCopia(con({ vistos: ['uno'] })).lecturas, [{ ...lectura, vistos: ['uno'] }]);
+  assert.deepEqual(leerCopia(con({})).lecturas, [lectura]);
+  assert.throws(() => leerCopia(con({ vistos: [1] })), /dañada/);
+});
+
 test('importa una copia de la versión 1 e ignora las materias retiradas', () => {
   // Archivo tal como lo exportaba la fase 1: no lo actualices al cambiar el formato.
   const antigua = `{

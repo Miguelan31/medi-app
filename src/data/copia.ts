@@ -38,7 +38,8 @@ const esAjuste = (v: unknown): v is Ajuste =>
 
 const esLectura = (v: unknown): v is Lectura =>
   esObjeto(v) && esTexto(v.leccion) && esTexto(v.seccion) && typeof v.dentro === 'number' &&
-  typeof v.terminada === 'boolean' && esFecha(v.fecha);
+  typeof v.terminada === 'boolean' && esFecha(v.fecha) &&
+  (v.vistos === undefined || (Array.isArray(v.vistos) && v.vistos.every(esTexto)));
 
 const esIntento = (v: unknown): v is Intento =>
   esObjeto(v) && esTexto(v.id) && esTexto(v.leccion) && esTexto(v.pregunta) && typeof v.acertada === 'boolean' && esFecha(v.fecha);

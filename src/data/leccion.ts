@@ -9,6 +9,8 @@ export type Bloque =
   | { tipo: 'lista'; ordenada: boolean; puntos: Fragmento[][] }
   | { tipo: 'tabla'; cabecera: Fragmento[][]; filas: Fragmento[][][] }
   | { tipo: 'grafico'; svg: string; pie: string }
+  /** SVG con sus nombres. La ruta del dibujo está en `data-href`: se pone al acercarse. */
+  | { tipo: 'ilustracion'; svg: string; pie: string }
   | { tipo: 'interactiva'; grafica: Grafica };
 
 export interface Seccion {

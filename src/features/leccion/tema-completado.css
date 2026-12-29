@@ -1,0 +1,20 @@
+/* El alto está reservado desde el principio: aparecer no mueve la lectura. */
+.tema-completado { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e4); min-height: var(--alto-completado); }
+.tema-completado .tomo { flex: none; width: var(--ancho-completado); }
+.tema-completado > div { flex: 1 1 11rem; }
+/* Con letra muy ampliada, el texto baja bajo la portada. */
+@media (max-width: 18em) { .tema-completado { min-height: 13rem; } }
+.tema-completado > * { animation: aparecer var(--normal) var(--curva); }
+.tema-completado-titulo, .tema-completado-linea { font-weight: var(--peso-fuerte); }
+.tema-completado-titulo { font-size: var(--t-h2); line-height: 1.3; }
+.tema-completado-linea { padding-block: var(--e3); }
+/* Reserva el alto de la lista: al mostrarse no mueve la lectura. */
+.tema-completado[hidden] { display: none; }
+.tema-pendiente { visibility: hidden; }
+.falta-leer { min-height: var(--alto-completado); }
+.falta-leer .tema-completado-linea { padding-block: 0 var(--e1); }
+.falta-leer button {
+  min-height: var(--tactil); padding: var(--e2) 0; border: 0; background: none; text-align: left; line-height: 1.35;
+  font-weight: var(--peso-medio); text-decoration: underline; text-underline-offset: 4px;
+}
+@media print { .tema-completado, .falta-leer { display: none; } }

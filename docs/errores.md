@@ -2,6 +2,15 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## Tablas montadas sobre el texto al imprimir (29 dic 2026)
+- **Qué se vio:** en el PDF de una lección, la última fila de algunas tablas y algún párrafo quedaban encima de lo siguiente.
+- **Causa:** dos cosas que Chrome no cuenta al pasar de página: el encabezado que repite en una tabla partida (`thead`) y lo que crece
+  dentro de una cuadrícula (`display: grid`).
+- **Arreglo:** en papel, el encabezado no se repite y la lección usa bloques seguidos (`src/styles/imprimir.css`), que se importa al
+  final de `src/main.tsx`: si no, los estilos de la lectura lo pisan.
+- **Por qué no se detectó:** antes de este cambio, la impresión no se revisaba página por página.
+- **Qué lo evita:** guardar una lección con tablas como PDF y mirar todas sus páginas. Todavía es una revisión manual.
+
 ## Lista larga que se abría casi de golpe (29 dic 2026)
 - **Qué se vio:** al plegar las fuentes de una lección, abrirlas movía hasta 950 px en un solo cuadro.
 - **Causa:** `Desplegable` animaba el alto entero (unos 3000 px) en 240 ms, aunque en pantalla caben unos 400.

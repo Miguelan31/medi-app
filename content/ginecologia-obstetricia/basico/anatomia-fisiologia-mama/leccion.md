@@ -33,7 +33,7 @@ De la superficie a la profundidad se encuentran:
 
 **Utilidad clínica:** una mama normal se mueve sobre el músculo gracias al espacio retromamario. En el examen se anota si la piel o un bulto están fijos al tejido de debajo [^sp-examen-mama].
 
-![La mama en un corte de perfil, con el frente a la izquierda. Esquema sin escala.](corte.svg)
+![La mama en un corte de perfil, con el frente a la izquierda. Sin escala.](ilustracion:mama)
 
 ## Cómo está hecha por dentro
 
@@ -45,6 +45,8 @@ De la superficie a la profundidad se encuentran:
 | **Lobulillo** | Grupo de alvéolos que drena a un mismo conducto [^openstax-28-6] | Unidad que produce |
 | **Lóbulo** | Conjunto de lobulillos, dispuesto como un radio alrededor del pezón [^openstax-28-6][^sp-glandula-mamaria] | Cada uno tiene su conducto [^sp-mama] |
 | **Conducto galactóforo** | Tubo que lleva la leche hasta el pezón [^openstax-27-2] | Transporta |
+
+![Un alvéolo abierto: los lactocitos fabrican la leche y las células mioepiteliales la empujan. Sin escala.](ilustracion:alveolo)
 
 La célula mioepitelial explica algo que suele confundir: **producir leche y expulsarla son dos pasos distintos**, con células y hormonas distintas.
 
@@ -60,6 +62,8 @@ Conviene conocer las dos versiones: la clásica sigue en muchos textos y exámen
 
 - **Grasa:** ocupa buena parte de la mama y determina su tamaño. **El tamaño no determina cuánta leche se produce** [^openstax-27-2][^ramsay-2005].
 - **Ligamentos de Cooper:** bandas fibrosas que van de la piel a la fascia del pectoral y sostienen la mama [^sp-mama][^sp-examen-mama]. Con la edad se aflojan y la mama desciende, lo que se llama **ptosis** [^sp-mama].
+
+![Lo que rodea y sostiene a la mama. Sin escala.](ilustracion:sosten-de-la-mama)
 
 **Utilidad clínica:** los ligamentos de Cooper se insertan en la piel. Si un cáncer los retrae, tiran de ella y aparece un **hoyuelo** [^sp-glandula-mamaria]. Si el tumor obstruye los vasos linfáticos, la piel se hincha y toma aspecto de cáscara de naranja, la **piel de naranja** [^sp-glandula-mamaria].
 
@@ -82,7 +86,7 @@ La **linfa** es el líquido que recogen los tejidos y que filtran los ganglios. 
 - **Ganglios axilares:** reciben la mayor parte, alrededor del 75 % [^sp-glandula-mamaria][^sp-mama]. {critico}
 - **Ganglios mamarios internos** o paraesternales, junto al esternón: reciben casi todo el resto, sobre todo de la mitad interna [^sp-glandula-mamaria]. Algunos comunican con el lado contrario [^sp-glandula-mamaria].
 
-![Cuadrantes de la mama derecha, vista de frente, y sus dos caminos de drenaje linfático. Esquema sin escala.](cuadrantes.svg)
+![Mama derecha vista de frente, con sus dos caminos principales de drenaje linfático. Sin escala.](ilustracion:drenaje-de-la-mama)
 
 **Utilidad clínica:** estos ganglios son sitios frecuentes de metástasis del cáncer de mama [^sp-glandula-mamaria]. Por eso el examen de la mama incluye la axila. Se estudia en [Cáncer de mama](leccion:cancer-mama).
 
@@ -93,6 +97,8 @@ La piel recibe ramas de los nervios intercostales segundo a sexto. La sensibilid
 ## Cómo se describe un hallazgo
 
 Dos líneas que se cruzan en el pezón dividen la mama en cuatro **cuadrantes**: superior externo, superior interno, inferior externo e inferior interno. También se usa la esfera del reloj [^sp-examen-mama][^sp-glandula-mamaria].
+
+![Los cuatro cuadrantes de la mama derecha, vista de frente. Sin escala.](ilustracion:cuadrantes)
 
 El **cuadrante superior externo** contiene más tejido que los demás y es donde más a menudo aparece el cáncer [^sp-examen-mama][^sp-glandula-mamaria].
 

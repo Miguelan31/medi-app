@@ -28,7 +28,21 @@ function revisarCampos({ campos }: Leccion, hoy: Date): string[] {
   return p;
 }
 
-function revisarTexto({ campos, cuerpo, graficos }: Leccion, fuentes: Map<string, Fuente>): string[] {
+/** 300 KB: se guardan todas para usarlas sin internet. */
+const PESO_MAXIMO = 300 * 1024;
+
+function revisarIlustracion(id: string, { graficos, imagenes }: Leccion): string[] {
+  const [svg, imagen] = [graficos[`${id}.svg`], imagenes[`${id}.webp`]];
+  const p: string[] = [];
+  if (!svg) p.push(`falta "${id}.svg" de la ilustración`);
+  else if (!svg.includes(`<image href="${id}.webp"`) || !/<title[^>]*>[^<]+<\/title>/.test(svg)) p.push(`"${id}.svg" necesita <title> y una <image> con "${id}.webp"`);
+  if (!imagen) p.push(`falta "${id}.webp" de la ilustración`);
+  else if (imagen.peso > PESO_MAXIMO) p.push(`"${id}.webp" pasa de 300 KB`);
+  return p;
+}
+
+function revisarTexto(leccion: Leccion, fuentes: Map<string, Fuente>): string[] {
+  const { campos, cuerpo, graficos } = leccion;
   const p: string[] = [];
   const declaradas = new Set(lista(campos.fuentes));
   const usadas = new Set<string>();
@@ -37,7 +51,8 @@ function revisarTexto({ campos, cuerpo, graficos }: Leccion, fuentes: Map<string
   const bloques = cuerpo.split(/\r?\n\s*\r?\n|\r?\n(?=\s*(?:[-*]|\d+\.|\|)\s*)/).map((b) => b.trim());
   if (!bloques.some((b) => b && !b.startsWith('#'))) p.push('la lección no tiene texto');
   for (const [, nombre = ''] of cuerpo.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
-    if (!nombre.startsWith('grafica:') && !graficos[nombre]) p.push(`falta el gráfico "${nombre}"`);
+    if (nombre.startsWith('ilustracion:')) p.push(...revisarIlustracion(nombre.slice(12), leccion));
+    else if (!nombre.startsWith('grafica:') && !graficos[nombre]) p.push(`falta el gráfico "${nombre}"`);
   }
   for (const bloque of bloques) {
     const citas = new Set([...bloque.matchAll(/\[\^([^\]]+)\]/g)].map((m) => m[1] ?? ''));

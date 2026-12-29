@@ -9,6 +9,8 @@ import { vigilarBarra } from './ui/barra.ts';
 import { aplicarApariencia, vigilarSistema } from './ui/tema.ts';
 import { App } from './app.tsx';
 import { iniciarNavegacion } from './navegacion.ts';
+// Al final: en papel manda sobre los estilos de cada pantalla.
+import './styles/imprimir.css';
 
 const raiz = document.getElementById('app');
 void aplicarVidrio();

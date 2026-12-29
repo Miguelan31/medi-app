@@ -1,8 +1,17 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { esTipoFuente, type Fuente } from '../src/data/leccion.ts';
 import { NIVELES, type NivelId } from '../src/data/materias.ts';
 import { MODULOS, type ModuloId } from '../src/data/modulos.ts';
+
+export interface Imagen {
+  /** Dónde está, para copiarla al compilar. */
+  origen: string;
+  peso: number;
+  /** Cambia con el contenido: así una imagen nueva nunca se confunde con la guardada. */
+  huella: string;
+}
 
 /** Lectura de `content/` y del registro de fuentes. No decide si algo es válido. */
 export interface Leccion {
@@ -18,6 +27,8 @@ export interface Leccion {
   practica: unknown;
   /** Archivos SVG de la carpeta, por nombre. */
   graficos: Record<string, string>;
+  /** Dibujos WebP de las ilustraciones, por nombre. */
+  imagenes: Record<string, Imagen>;
 }
 /** Lección prevista en content/<materia>/temario.md. */
 export interface Prevista {
@@ -53,6 +64,14 @@ function leerJson(archivo: string): unknown {
 function leerGraficos(carpeta: string): Record<string, string> {
   const nombres = readdirSync(carpeta).filter((n) => n.endsWith('.svg'));
   return Object.fromEntries(nombres.map((n) => [n, readFileSync(join(carpeta, n), 'utf8').trim()]));
+}
+
+function leerImagenes(carpeta: string): Record<string, Imagen> {
+  return Object.fromEntries(readdirSync(carpeta).filter((n) => n.endsWith('.webp')).map((n) => {
+    const origen = join(carpeta, n);
+    const datos = readFileSync(origen);
+    return [n, { origen, peso: datos.length, huella: createHash('sha256').update(datos).digest('hex').slice(0, 8) }];
+  }));
 }
 
 /** Lee `## Nivel`, `### 1. Módulo` y sus puntos `1. id | Título`. */
@@ -91,6 +110,7 @@ export function leerLecciones(carpeta: string): Leccion[] {
       graficas: existsSync(join(e.parentPath, 'graficas.json')) ? leerJson(join(e.parentPath, 'graficas.json')) : {},
       practica: existsSync(join(e.parentPath, 'practica.json')) ? leerJson(join(e.parentPath, 'practica.json')) : null,
       graficos: leerGraficos(e.parentPath),
+      imagenes: leerImagenes(e.parentPath),
     }))
     .sort((a, b) => a.ruta.join('/').localeCompare(b.ruta.join('/')));
 }

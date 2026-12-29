@@ -21,6 +21,7 @@ Si algo rompe contraste, tamaño táctil o rendimiento, dilo antes de cambiarlo.
 
 **Dibujos y dorado**
 - Dibujo nuevo en `src/ui/dibujos.ts`; en pequeño, menos trazos y más gruesos. Al 100 %, marco dorado.
+- *(Regla cambiada el 29 dic 2026: un tema se completa al leerlo hasta el 100 %; ver [diseno.md](diseno.md).)*
 - El dorado mide lecciones completadas del nivel abierto sobre las previstas. Una lección se completa al abrirla y responder
   todas sus preguntas de memoria, aunque falle alguna, y no se pierde al fallar después.
 - Siempre con texto: "3 de 13 lecciones". El tramo nuevo se dibuja una vez, en menos de un segundo.

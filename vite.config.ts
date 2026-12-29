@@ -26,7 +26,7 @@ export default defineConfig({
     VitePWA({
       registerType: 'prompt',
       injectRegister: false,
-      workbox: { globPatterns: ['**/*.{js,css,html,woff2,svg,png}'] },
+      workbox: { globPatterns: ['**/*.{js,css,html,woff2,svg,png,webp}'] },
       manifest: {
         name: NOMBRE_APP,
         short_name: NOMBRE_APP,

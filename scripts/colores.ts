@@ -30,5 +30,5 @@ export function leerColores(css = leer('../src/styles/tokens.css')): Colores {
 
 /** Lo que index.html necesita antes del primer dibujo: decidir el modo y tener ya su fondo. */
 export const arranque = ({ claro, oscuro }: Colores): string =>
-  `<style>html{color-scheme:light;background:${claro.fondo}}html[data-tema=oscuro]{color-scheme:dark;background:${oscuro.fondo}}</style>\n` +
+  `<style>html{color-scheme:light;background:${claro.fondo}}@media screen{html[data-tema=oscuro]{color-scheme:dark;background:${oscuro.fondo}}}</style>\n` +
   `    <script>${leer('../src/arranque.js').replace(/^\s*\/\/.*$/gm, '').replace(/\n\s*/g, '\n').trim()}</script>`;

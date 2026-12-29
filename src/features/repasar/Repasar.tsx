@@ -29,8 +29,8 @@ export function Repasar() {
         <div class="panel repasar-vacio">
           <EstadoVacio titulo="No tienes nada pendiente"
             accion={<Boton href={enlaces.temario}>Abrir el temario</Boton>}>
-            Cuando respondas las preguntas de una lección, podrás repetirlas desde aquí. Al responderlas todas,
-            la lección queda completada y vuelve dorado un tramo de su tomo.
+            Cuando respondas las preguntas de una lección, podrás repetirlas desde aquí. Son un repaso: el
+            tema queda completado al leerlo hasta el 100 %.
           </EstadoVacio>
         </div>
       ))}

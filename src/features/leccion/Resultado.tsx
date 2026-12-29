@@ -14,22 +14,20 @@ interface Props {
   ficha: FichaPublicada;
   total: number;
   pendientes: Pregunta[];
-  completada: boolean;
   alRepetir: () => void;
 }
 
-export function Resultado({ ficha, total, pendientes, completada, alRepetir }: Props) {
+export function Resultado({ ficha, total, pendientes, alRepetir }: Props) {
   const estudio = useEstudio();
   if (!estudio) return null;
   const cuenta = estudio.completadas(ficha.nivel);
-  const antes = parte({ ...cuenta, hechas: cuenta.hechas - 1 });
   const alTemario = enlaces.nivel(ficha.nivel);
   const siguiente = siguienteDe(temario, ficha.id);
   const repetir = pendientes.length === 1 ? 'Repetir la pendiente' : `Repetir las ${pendientes.length} pendientes`;
   return (
     <ResumenPreguntas total={total} pendientes={pendientes}
-      portada={<Portada nivel={ficha.nivel} avance={parte(cuenta)} desde={completada ? antes : undefined} />}
-      avance={<>{completada && <p>Lección completada.</p>}<AvanceNivel completadas={cuenta} nivel={nombreNivel(ficha.nivel)} /></>}
+      portada={<Portada nivel={ficha.nivel} avance={parte(cuenta)} />}
+      avance={<AvanceNivel completadas={cuenta} nivel={nombreNivel(ficha.nivel)} />}
       siguiente={siguiente?.titulo}
       acciones={pendientes.length ? (
         <><Boton onClick={alRepetir}>{repetir}</Boton>{siguiente && <Boton variante="secundario" href={enlaces.leccion(siguiente.id)}>Siguiente lección</Boton>}<Boton variante="secundario" href={alTemario}>Volver al temario</Boton></>

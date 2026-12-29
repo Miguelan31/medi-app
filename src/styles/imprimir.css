@@ -1,0 +1,14 @@
+/* En papel: sin menú ni barras, y figuras enteras. Los colores claros los asegura tokens.css: el modo oscuro es solo de pantalla. */
+@media print {
+  .cabecera, .secciones, .lectura-barra, .lectura-indice, .barra-accion, .zona-aviso { display: none !important; }
+  .marco, .pagina, .marco-leccion .pagina { display: block; margin: 0; padding: 0; }
+  body { width: auto; }
+  /* Al pasar de página, ni una cuadrícula ni el encabezado repetido de una tabla corren lo que sigue, y se encima. */
+  .tabla thead { display: table-row-group; }
+  .lectura-pagina, .hoja, .apartado, .puntos, .fuentes { display: block; }
+  .hoja > * + * { margin-top: var(--e12); }
+  .puntos > * + *, .fuentes > * + * { margin-top: var(--e3); }
+  .apartado > * + * { margin-top: var(--e4); }
+  .ilustracion, .grafico, .figura, .tabla tr { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+}
