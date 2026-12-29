@@ -33,5 +33,6 @@ npm run comprobar  # tipos, pruebas, contenido, compilación y peso
 | [docs/diseno.md](docs/diseno.md) | Sistema visual |
 | [docs/arquitectura.md](docs/arquitectura.md) | Estructura, datos y decisiones técnicas |
 | [docs/contenido.md](docs/contenido.md) | Formato y verificación de lecciones |
+| [docs/errores.md](docs/errores.md) | Errores corregidos y la prueba que evita cada uno |
 | [docs/fuentes.md](docs/fuentes.md) | Registro de fuentes |
 | [docs/avance.md](docs/avance.md) | Fase actual y pendientes |

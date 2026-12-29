@@ -25,6 +25,8 @@ aquí solo se explican las reglas.
   primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
 - **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos).
 - **Forma:** 3 px en el lomo, 14 px en el borde libre, 12 px en controles, 16 px en paneles, 28 px en lo que flota.
+- **Toque:** lo que se pulsa se atenúa al 60 %; los botones se encogen un poco. El foco de teclado no cambia.
+- **Cambio de pantalla:** 240 ms. La que sale se va en el primer tercio y la que entra empieza cuando la otra casi no se ve.
 - **Movimiento:** de 150 a 280 ms, solo `transform` y `opacity`, salvo el trazo dorado y el alto de los desplegables.
   Se anula con "reducir movimiento". Un toque a mitad de una animación la corta y se atiende.
 - **Cambio de pantalla:** la que sale y la que entra se mueven juntas (View Transitions o, si no hay, un fundido). El fondo,

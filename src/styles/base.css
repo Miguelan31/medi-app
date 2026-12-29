@@ -1,5 +1,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html {
+  /* El recuadro azul de Android se cambia por el estado presionado de más abajo. */
+  -webkit-tap-highlight-color: transparent;
   -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fondo);
   /* Desde el borde derecho de la ventana hasta donde termina la página, se vea o no la barra de desplazamiento. */
   --derecha: calc(100% - 100vw + var(--barra, 0px));
@@ -21,6 +23,9 @@ p { text-wrap: pretty; }
 a { color: inherit; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
+/* Al tocar, la pieza se atenúa. `:where` no suma peso: quien tiene su propio movimiento, como .boton, lo conserva. */
+:where(a, button, summary, label) { transition: opacity var(--rapido) var(--curva); }
+:where(a, button, summary, label):where(:not(.boton, [aria-disabled='true'])):active { opacity: var(--presionado); }
 :focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; border-radius: var(--r-lomo); }
 h1:focus, main:focus { outline: none; }
 
