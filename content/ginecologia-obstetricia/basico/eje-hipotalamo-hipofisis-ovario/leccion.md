@@ -5,9 +5,9 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 3
 minutos: 14
-estado: borrador
+estado: verificado
 revisado: 2026-12-29
-fuentes: openstax-17-3, openstax-27-2, endotext-gnrh, endotext-ovario, endotext-ciclo, sp-gnrh, sp-fsh, sp-lh, sp-progesterona, sp-prolactina, sp-amenorrea, endotext-amenorrea, sp-menopausia, sp-anticonceptivos-orales, sp-ectropion, msd-endocrino
+fuentes: openstax-17-3, openstax-27-2, endotext-gnrh, endotext-ovario, endotext-ciclo, sp-gnrh, sp-fsh, sp-lh, sp-progesterona, sp-prolactina, sp-amenorrea, endotext-amenorrea, aafp-amenorrea, sp-menopausia, sp-anticonceptivos-orales, sp-ectropion, msd-endocrino
 ---
 
 ## Qué vas a poder explicar
@@ -146,14 +146,16 @@ El hipotálamo también recibe información sobre la energía, el estrés y otra
 
 ## Cómo localizar el problema
 
-Cuando una persona no menstrúa y el estradiol está bajo, la FSH ayuda a saber dónde está la falla:
+Ante una falta de menstruación, **primero se descarta un embarazo** con una prueba [^aafp-amenorrea].
+
+Descartado el embarazo, si el estradiol está bajo, la FSH ayuda a saber dónde está la falla:
 
 | FSH | Estradiol | Interpretación |
 | --- | --- | --- |
-| **Alta** | Bajo | Falla el **ovario**: el cerebro grita y nadie responde [^sp-amenorrea][^sp-fsh] |
-| **Baja o normal** | Bajo | Falla el **hipotálamo o la hipófisis**: no llega la orden [^sp-amenorrea][^endotext-amenorrea] |
+| **Alta** | Bajo | Falla el **ovario**: el cerebro grita y nadie responde [^sp-amenorrea] |
+| **Baja o normal** | Bajo | Falla el **hipotálamo o la hipófisis**: no llega la orden [^endotext-amenorrea] |
 
-Una FSH "normal" con estradiol bajo no tranquiliza: con tan poco freno, debería estar alta. Por eso el grupo de causas hipotalámicas e hipofisarias incluye valores normales y bajos [^endotext-amenorrea], y ningún valor de este eje se lee solo.
+Una FSH "normal" con estradiol bajo no tranquiliza: con tan poco freno, debería estar alta. Por eso el grupo de causas hipotalámicas e hipofisarias incluye valores normales y bajos [^endotext-amenorrea]. En la amenorrea hipotalámica funcional lo habitual es una FSH baja o en el límite inferior de lo normal [^aafp-amenorrea]. Así que ningún valor de este eje se lee solo.
 
 No se dan aquí valores numéricos porque cambian con el laboratorio, la edad y el día del ciclo. El estudio completo se explica en [Amenorreas](leccion:amenorreas).
 
@@ -165,7 +167,7 @@ Un ejemplo de falla hipotalámica es el **síndrome de Kallmann**. En el embrió
 
 **"Los estrógenos siempre frenan la LH."** Altos y sostenidos, la disparan [^endotext-ciclo][^openstax-27-2].
 
-**"FSH alta quiere decir ovario muy activo."** Suele significar lo contrario: el ovario no responde y falta el freno [^sp-fsh][^sp-amenorrea].
+**"FSH alta quiere decir ovario muy activo."** Suele significar lo contrario: el ovario no responde y falta el freno [^sp-fsh].
 
 **"La hipófisis posterior fabrica oxitocina."** La guarda y la libera. La fabrica el hipotálamo [^openstax-17-3].
 
@@ -177,4 +179,4 @@ Un ejemplo de falla hipotalámica es el **síndrome de Kallmann**. En el embrió
 2. El ritmo es el mensaje: rápido favorece la LH, lento la FSH y continuo apaga ambas [^sp-fsh][^endotext-gnrh].
 3. La LH hace que la teca fabrique andrógenos; la FSH, que la granulosa los convierta en estradiol [^endotext-ovario].
 4. Los estrógenos frenan el eje, salvo antes de ovular, cuando lo aceleran [^endotext-gnrh][^openstax-27-2].
-5. Con estradiol bajo, una FSH alta señala al ovario; una baja o normal, al hipotálamo o a la hipófisis [^sp-amenorrea][^endotext-amenorrea].
+5. Descartado el embarazo y con estradiol bajo, una FSH alta señala al ovario [^sp-amenorrea]; una baja o normal, al hipotálamo o a la hipófisis [^endotext-amenorrea].

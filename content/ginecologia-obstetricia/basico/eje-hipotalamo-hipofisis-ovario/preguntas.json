@@ -57,7 +57,7 @@
   {
     "id": "caso-fsh-alta",
     "tipo": "aplicacion",
-    "pregunta": "Una mujer de 32 años lleva meses sin menstruar. Tiene la FSH alta y el estradiol bajo. ¿En qué nivel está el problema?",
+    "pregunta": "Una mujer de 32 años lleva meses sin menstruar. La prueba de embarazo es negativa. Tiene la FSH alta y el estradiol bajo. ¿En qué nivel está el problema?",
     "respuesta": "En el ovario.",
     "explicacion": "No responde a la FSH y, sin su freno, la hipófisis aumenta la orden.",
     "fuentes": [
@@ -68,13 +68,12 @@
   {
     "id": "caso-atleta",
     "tipo": "aplicacion",
-    "pregunta": "Una corredora que come poco deja de menstruar. ¿Qué hormonas esperas encontrar bajas y dónde empieza la cadena?",
+    "pregunta": "Una corredora que come poco deja de menstruar y su prueba de embarazo es negativa. ¿Qué hormonas esperas encontrar bajas y dónde empieza la cadena?",
     "respuesta": "GnRH, FSH, LH y estradiol. Empieza en el hipotálamo.",
     "explicacion": "La falta de energía reduce los pulsos de GnRH. La FSH también puede salir en rango normal.",
     "fuentes": [
-      "sp-amenorrea",
       "sp-fsh",
-      "endotext-amenorrea"
+      "aafp-amenorrea"
     ]
   },
   {

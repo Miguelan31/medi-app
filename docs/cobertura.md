@@ -12,14 +12,14 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Vulva | anatomia-pelvica-genital | vulva | Borrador |
-| Vagina | anatomia-pelvica-genital | vagina | Borrador |
-| Útero | anatomia-pelvica-genital | utero | Borrador |
-| Trompas uterinas | anatomia-pelvica-genital | trompas-uterinas | Borrador |
-| Ovarios | anatomia-pelvica-genital | ovarios | Borrador |
-| Estructura y fisiología de la mama | anatomia-fisiologia-mama | como-esta-hecha-por-dentro | Borrador |
-| Eje hipotálamo-hipófisis-ovario y su regulación | eje-hipotalamo-hipofisis-ovario | los-tres-niveles | Borrador |
-| Hormonas sexuales | eje-hipotalamo-hipofisis-ovario | que-hacen-las-hormonas-sexuales | Borrador |
+| Vulva | anatomia-pelvica-genital | vulva | Verificado |
+| Vagina | anatomia-pelvica-genital | vagina | Verificado |
+| Útero | anatomia-pelvica-genital | utero | Verificado |
+| Trompas uterinas | anatomia-pelvica-genital | trompas-uterinas | Verificado |
+| Ovarios | anatomia-pelvica-genital | ovarios | Verificado |
+| Estructura y fisiología de la mama | anatomia-fisiologia-mama | como-esta-hecha-por-dentro | Verificado |
+| Eje hipotálamo-hipófisis-ovario y su regulación | eje-hipotalamo-hipofisis-ovario | los-tres-niveles | Verificado |
+| Hormonas sexuales | eje-hipotalamo-hipofisis-ovario | que-hacen-las-hormonas-sexuales | Verificado |
 | Fases del ciclo menstrual | ciclo-menstrual | que-ocurre-en-el-ovario | Verificado |
 | Cambios del endometrio | ciclo-menstrual | que-ocurre-en-el-endometrio | Verificado |
 | Correlación hormonal y clínica | foliculogenesis-ovulacion-regulacion-hormonal |  | En preparación |

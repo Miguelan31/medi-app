@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "cola",
@@ -234,14 +234,14 @@
           "porque": "No son un camino principal de drenaje de la mama."
         },
         {
-          "id": "popliteos",
-          "texto": "Los poplíteos, por detrás de la rodilla",
-          "porque": "Drenan la pierna."
+          "id": "supraclaviculares",
+          "texto": "Los supraclaviculares, sobre la clavícula",
+          "porque": "Solo reciben una pequeña parte de la linfa de la mama. La mitad interna drena a los mamarios internos."
         },
         {
-          "id": "submandibulares",
-          "texto": "Los submandibulares, bajo la mandíbula",
-          "porque": "Drenan parte de la cara y la boca."
+          "id": "intercostales",
+          "texto": "Los intercostales posteriores, entre las costillas",
+          "porque": "Reciben una pequeña parte de la linfa de la mama; no son el camino principal de la mitad interna."
         }
       ],
       "fuentes": [

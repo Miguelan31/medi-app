@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 1
 minutos: 20
-estado: borrador
+estado: verificado
 revisado: 2026-12-29
 fuentes: openstax-27-2, openstax-8-3, sp-genitales-externos, sp-genitales-internos, sp-reproduccion-femenina, sp-bartholin, sp-utero, sp-ectropion, sp-trompa, sp-ovario, sp-cavidad-pelvica, sp-ligamento-ancho, sp-ligamento-cardinal, sp-arteria-uterina, sp-torsion-ovarica, sp-epi, sp-sondaje, sp-legrado, sp-prolapso, sp-examen-pelvico
 ---

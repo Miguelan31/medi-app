@@ -5,9 +5,9 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 2
 minutos: 14
-estado: borrador
+estado: verificado
 revisado: 2026-12-29
-fuentes: openstax-27-2, openstax-27-3, openstax-28-6, sp-mama, sp-glandula-mamaria, sp-histologia-mama, sp-examen-mama, sp-leche-materna, sp-prolactina, ramsay-2005, msd-endocrino
+fuentes: openstax-27-2, openstax-27-3, openstax-28-6, sp-mama, sp-glandula-mamaria, sp-histologia-mama, sp-examen-mama, sp-leche-materna, sp-prolactina, ramsay-2005, msd-endocrino, sp-adenopatias
 ---
 
 ## Qué vas a poder explicar
@@ -22,7 +22,7 @@ La mama es una **glándula sudorípara modificada** que se especializó en produ
 
 ## Dónde está y con qué se relaciona
 
-La mama descansa en la pared anterior del tórax. Va, en altura, de la **segunda a la sexta costilla** y, a lo ancho, del borde del esternón a la línea media de la axila [^sp-glandula-mamaria][^sp-mama]. Una prolongación, la **cola axilar** o de Spence, entra en la axila [^sp-glandula-mamaria][^sp-mama]. Por eso un bulto en la axila puede ser tejido mamario.
+La mama descansa en la pared anterior del tórax. Va, en altura, de la **segunda a la sexta costilla** y, a lo ancho, del borde del esternón a la línea media de la axila [^sp-glandula-mamaria][^sp-mama]. Una prolongación, la **cola axilar** o de Spence, entra en la axila [^sp-glandula-mamaria][^sp-mama]. Por eso un bulto en la axila puede ser tejido mamario. También puede ser un **ganglio** aumentado de tamaño, por una infección o por un cáncer, incluido el de mama. **Un bulto nuevo en la axila debe estudiarse** [^sp-adenopatias].
 
 De la superficie a la profundidad se encuentran:
 

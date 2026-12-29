@@ -130,6 +130,9 @@ Comprueba siempre si hay una versión más reciente. Ya confirmadas:
    se leyó legalmente el texto.
 9. Antes de entregar, cada dato crítico se relee contra su fuente en una segunda pasada.
 10. Lecciones y bancos quedan en `borrador` hasta que la persona responsable los apruebe.
+11. Cada cita debe respaldar por sí sola la frase a la que acompaña.
+12. Un dato clínico incluye el paso de seguridad previo: descartar embarazo, signos de alarma o cuándo estudiar un hallazgo.
+13. Ninguna opción incorrecta debe poder descartarse sin saber del tema.
 
 ## Qué comprueba el validador
 `npm run validar` falla si una lección verificada tiene campos, fuentes o fecha ausentes o incorrectos; lugar distinto

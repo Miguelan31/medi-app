@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "posterior",
@@ -471,7 +471,7 @@
       "nivel": "basico",
       "dificultad": "alta",
       "tipo": "caso",
-      "enunciado": "Una mujer sin menstruación tiene el estradiol bajo y la FSH \"dentro de lo normal\". ¿Qué interpretación es la más adecuada?",
+      "enunciado": "Una mujer sin menstruación y con prueba de embarazo negativa tiene el estradiol bajo y la FSH \"dentro de lo normal\". ¿Qué interpretación es la más adecuada?",
       "opciones": [
         {
           "id": "central",
@@ -497,7 +497,7 @@
       ],
       "fuentes": [
         "endotext-amenorrea",
-        "sp-amenorrea"
+        "aafp-amenorrea"
       ],
       "seccion": "como-localizar-el-problema"
     },
