@@ -8,7 +8,7 @@ import { ajustarCantidad, crearSesion, depurarSesion, leerEleccion, resumirPract
 
 const FECHA = '2026-01-01';
 const ficha = (id: string, conBanco = true): FichaLeccion => ({
-  id, titulo: id, nivel: 'basico', modulo: 'anatomia-fisiologia', orden: 1, publicada: { minutos: 5, preguntas: ['m1'], archivo: '', revisado: '', borrador: false },
+  id, titulo: id, nivel: 'basico', modulo: 'anatomia-fisiologia', orden: 1, publicada: { minutos: 5, partes: 3, preguntas: ['m1'], archivo: '', revisado: '', borrador: false },
   ...(conBanco && { practica: { preguntas: ['1', '2'], archivo: '', borrador: false } }),
 });
 const banco = (leccion: string): Banco => ({

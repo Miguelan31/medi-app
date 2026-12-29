@@ -19,7 +19,7 @@ aquí solo se explican las reglas.
 - **Menú:** flota a 14 px del borde y reparte sus cinco secciones. Mientras se lee, la barra de la lectura ocupa su
   lugar; con teclado en pantalla se esconde y con el foco dentro nunca. Su alto real fija el espacio inferior.
 - **Dorado:** temas completados de cada nivel sobre las previstas. Cubre esa proporción del largo del dibujo, en
-  el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 lecciones"). En los
+  el orden de `src/ui/dibujos.ts`; al 100 % aparece el marco. Siempre va con texto ("3 de 13 temas"). En los
   lomos de Hoy, abreviado: "3/23".
 - **Tema completado:** una parte queda leída al llegar a su final, y el tema se completa con todas leídas. Saltar desde el índice no cuenta las de en
   medio, ni leer como consulta desde una pregunta. Es la pantalla que sigue a la última parte: la portada de su nivel, las preguntas, que son repaso, y el
@@ -48,7 +48,11 @@ aquí solo se explican las reglas.
 - **Notas:** Otra vez, Difícil, Bien y Fácil, todas iguales y con cuándo vuelve la pregunta. En celular, dos filas. Al terminar, las falladas salen
   una vez más, solo para practicar.
 - **Progreso:** cada medida lleva una línea que dice qué cuenta. Sin porcentajes.
-- **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos).
+- **Tipografía:** Schibsted Grotesk, pesos 400, 500, 700 y 800 (marca y títulos). Una excepción: el nombre del nivel en las portadas va en una cursiva
+  clásica (`--fuente-nivel`, Playfair Display recortada a esas letras, 2,5 KB). No se usa en nada más; con otro nombre de nivel hay que recortarla de nuevo.
+- **Temario:** arriba, el tomo del nivel y por dónde seguir en él; debajo, los niveles y sus módulos, con una rayita por tema. Solo destaca lo que se puede
+  estudiar: lo demás queda en una fila, "Más adelante". En celular, un módulo ocupa la pantalla; desde 64 em, los módulos y sus temas se ven a la vez.
+  El alto del bloque de arriba está reservado para que los niveles no se muevan al cambiar de uno a otro. Los módulos no se numeran.
 - **Forma:** 3 px en el lomo, 14 px en el borde libre, 12 px en controles, 16 px en paneles, 28 px en lo que flota.
 - **Toque:** lo que se pulsa se atenúa al 60 %; los botones se encogen un poco. El foco de teclado no cambia.
 - **Cambio de pantalla:** 240 ms. La que sale se va en el primer tercio y la que entra empieza cuando la otra casi no se ve.
@@ -62,12 +66,12 @@ aquí solo se explican las reglas.
 
 | Componente | Uso |
 | --- | --- |
-| `Portada` | Tomo `normal` o `mini`. Es decorativa: acompáñala siempre del nombre en texto |
+| `Portada` | Tomo `normal`, con su nivel escrito, o `mini`. Es decorativa: acompáñala siempre del nombre en texto |
 | `Dibujo` | Trazo en relieve; el dorado avanza trazo a trazo; `simple` para tamaños pequeños |
 | `Boton` | `principal` (uno por pantalla), `secundario` y `texto` |
 | `Navegacion` | Menú flotante en celular; panel lateral flotante desde 900 px |
-| `FilaLeccion` | Orden, título, minutos y estado; con o sin enlace |
-| `AvanceNivel` | "Básico: 3 de 13 lecciones", siempre junto al dorado |
+| `FilaLeccion` | Orden, título y minutos, con o sin enlace; en Buscar |
+| `AvanceNivel` | "Básico: 3 de 13 temas", siempre junto al dorado |
 | `Medidor` | Nombre, barra y "3 de 13" |
 | `Pestanas` | Pestañas con flechas, Inicio y Fin |
 | `BarraAccion` | Botón principal de una pregunta; en celular sustituye al menú |
@@ -77,7 +81,7 @@ aquí solo se explican las reglas.
 | `pregunta/` | Pregunta de Práctica con su corrección, y la barra de avance; las usan Práctica y Repasar |
 | `EstadoVacio` | Qué aparecerá aquí y cuál es el siguiente paso |
 | `Dialogo` | Hojas y ventanas. Se cierran con el botón, tocando fuera, Escape o Atrás |
-| `Desplegable` | Contenido que se abre bajo su título: módulos del Temario y listas largas. Anima solo lo que cabe en pantalla |
+| `Desplegable` | Contenido que se abre bajo su título: "Más adelante" en el Temario y listas largas. Anima solo lo que cabe en pantalla |
 | `lectura/FuentesPlegables` | Fila "Fuentes · 20" con encabezado real; se usa en la lección y en la corrección de Práctica |
 
 ## Tamaños

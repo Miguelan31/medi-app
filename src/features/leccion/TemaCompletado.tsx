@@ -15,7 +15,7 @@ export function TemaCompletado({ ficha }: { ficha: FichaPublicada }) {
   const [recien] = useState(() => porCelebrar(ficha.id));
   return (
     <div class="tema-completado">
-      {cuenta && <Portada nivel={ficha.nivel} avance={parte(cuenta)} {...(recien && { desde: parte({ ...cuenta, hechas: cuenta.hechas - 1 }) })} rotulo={false} />}
+      {cuenta && <Portada nivel={ficha.nivel} avance={parte(cuenta)} {...(recien && { desde: parte({ ...cuenta, hechas: cuenta.hechas - 1 }) })} />}
       <TituloPagina>Tema completado</TituloPagina>
       {cuenta && <p><AvanceNivel completadas={cuenta} nivel={nombreNivel(ficha.nivel)} /></p>}
     </div>

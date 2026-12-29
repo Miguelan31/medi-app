@@ -22,5 +22,5 @@ export type ModuloId = (typeof MODULOS)[number]['id'];
 
 export const buscarModulo = (id: string | undefined): (typeof MODULOS)[number] | undefined => MODULOS.find((m) => m.id === id);
 
-/** "1. Anatomía y fisiología", como se escribe en el temario. */
-export const nombreModulo = (id: ModuloId): string => `${MODULOS.findIndex((m) => m.id === id) + 1}. ${buscarModulo(id)?.nombre ?? id}`;
+/** Sin número: no todos los niveles tienen todos los módulos, y la numeración daría saltos. */
+export const nombreModulo = (id: ModuloId): string => buscarModulo(id)?.nombre ?? id;

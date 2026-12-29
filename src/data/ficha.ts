@@ -4,6 +4,8 @@ import type { ModuloId } from './modulos.ts';
 /** Datos de una lección que ya se puede abrir. */
 export interface Publicada {
   minutos: number;
+  /** Cuántas partes tiene, para decir por dónde se va. */
+  partes: number;
   /** Ids de sus preguntas. */
   preguntas: string[];
   archivo: string;

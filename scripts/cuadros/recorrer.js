@@ -97,14 +97,15 @@ async function recorrer({ ancho, cpu, vidrio }) {
   }
 
   const leccion = 'a[href="#/leccion/ciclo-menstrual"]';
-  await llegar('#/temario/basico', '.album');
+  // En celular los temas salen al abrir su módulo; en computador ya están a la vista.
+  await llegar('#/temario/basico/anatomia-fisiologia', '.temario');
   for (let i = 0; i < TOTAL.leccion; i++) {
     await probar('Lección, entrar y salir', async () => {
       await pulsar(leccion);
       await p.waitForSelector('.hoja');
       if (i % 4 !== 3) await quieto();
       await p.evaluate(() => { history.back(); });
-      await p.waitForSelector('.album');
+      await p.waitForSelector('.temario');
     });
   }
   for (let i = 0; i < TOTAL.leccion; i++) {
@@ -125,7 +126,7 @@ async function recorrer({ ancho, cpu, vidrio }) {
       await p.waitForSelector('.tarjeta-respuesta', { state: 'detached' });
       await quieto();
       await p.evaluate(() => { history.go(-2); });
-      await p.waitForSelector('.album');
+      await p.waitForSelector('.temario');
     });
   }
 
@@ -177,18 +178,24 @@ async function recorrer({ ancho, cpu, vidrio }) {
       if (i % 3 === 2) { await espera(i * 9); await tocar('.fuentes-plegable summary'); }
     });
   }
-  await llegar('#/temario/basico', '.album');
+  await llegar('#/temario/basico', '.temario');
   for (let i = 0; i < TOTAL.fuentes; i++) {
-    // Se abren y se cierran por turnos; uno de cada tres se toca otra vez a mitad de camino.
-    const modulo = `.modulo:nth-of-type(${1 + (Math.floor(i / 2) % 4)}) summary`;
-    await probar('Módulos del temario', async () => {
-      await pulsar(modulo);
-      if (i % 3 === 2) { await espera(i * 9); await tocar(modulo); }
+    await probar(celular ? 'Módulo, entrar y salir' : 'Módulo, elegir', async () => {
+      await pulsar(`.temario-lista li:nth-of-type(${1 + ((i + 1) % 3)}) .modulo`);
+      if (!celular) return espera(60);
+      await p.waitForSelector('.temario[data-modulo]');
+      if (i % 3 !== 2) await quieto();
+      await p.evaluate(() => { history.back(); });
+      await p.waitForSelector('.temario:not([data-modulo])');
+    });
+    await probar('Más adelante', async () => {
+      await pulsar('.adelante summary');
+      if (i % 3 === 2) { await espera(i * 9); await tocar('.adelante summary'); }
     });
   }
   await llegar('#/leccion/ciclo-menstrual/leer/que-hace-cada-hormona', '.figura-detalles');
   for (let i = 0; i < TOTAL.graficas; i++) {
-    if (i === Math.ceil(TOTAL.graficas / 2)) await llegar('#/temario/basico', '.album');
+    if (i === Math.ceil(TOTAL.graficas / 2)) await llegar('#/temario/basico', '.temario');
     const enGrafica = i < TOTAL.graficas / 2;
     await probar('Gráficas y pestañas', async () => {
       if (enGrafica && i % 3 === 2) {

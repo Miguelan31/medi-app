@@ -5,6 +5,14 @@
   font-display: swap;
 }
 
+/* Solo para el nombre del nivel en las portadas: trae únicamente las letras de "Básico", "Intermedio" y "Avanzado". */
+@font-face {
+  font-family: 'Nivel';
+  src: url('../fuentes/nivel.woff2') format('woff2');
+  font-weight: 500;
+  font-display: block;
+}
+
 /* Modo claro. Dos colores de marca, ciruela y leche; el modo oscuro, más abajo, es su inverso. */
 :root {
   color-scheme: light;
@@ -45,6 +53,7 @@
 
   /* Tomos. --materia y --lomo son solo suyos y los da cada nivel. */
   --dorado: #f2c675;
+  --sobre-dorado: #381932;
   --dorado-barra: #a46911;
   --sobre-tomo: #fff3e6;
   --relieve: 0.34;
@@ -74,6 +83,7 @@
 
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
+  --fuente-nivel: 'Nivel', serif;
   --t-pie: 0.75rem;
   --t-etiqueta: 0.875rem;
   --t-cuerpo: 1rem;
@@ -170,6 +180,7 @@
   --seccion: #fff3e6;
   --seccion-fondo: rgb(255 243 230 / 0.14);
   --dorado: #8a5608;
+  --sobre-dorado: #fff3e6;
   --dorado-barra: #f2c675;
   --sobre-tomo: #381932;
   --relieve: 0.3;
