@@ -14,7 +14,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | 4. `desarrollo-fisiologia-fetal` | Escrito, en borrador |
 | 5. `nutricion-medicamentos-embarazo` | Escrito, en borrador |
 | 6. `etapas-mecanismos-parto` | Escrito, en borrador |
-| 7. `signos-alarma-ginecologicos-obstetricos` | Pendiente |
+| 7. `signos-alarma-ginecologicos-obstetricos` | Escrito, en borrador |
 
 ### Gráficos pendientes de la tanda 2
 Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se entiende sin ellos.
@@ -58,6 +58,13 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 - `movimientos-cardinales` ("Los movimientos del bebé"). Idea: la cabeza gira porque la entrada es ancha de lado a lado y la salida, de adelante hacia atrás. Evita confundir la rotación interna con la externa y hacia dónde mira la cara. Nombres: encajamiento, descenso, flexión, rotación interna, extensión, rotación externa, expulsión; pubis, espalda de la madre, nuca, mentón, hombros. Datos: mira a un costado, luego a la espalda y al final a un muslo. Fuentes: `glowm-mecanismo-parto`, `medline-presentacion`, `sp-parto-normal`. Conviene moverla: pasar de un paso al siguiente, con la cabeza y los hombros en colores distintos.
 - `signos-desprendimiento-placenta` ("El alumbramiento"). Idea: tres señales avisan que la placenta se soltó. Evita tirar del cordón antes de tiempo. Nombres: chorro de sangre, cordón más largo, útero redondo y firme, placenta. Fuentes: `sp-parto-normal`, `nice-ng235`. Basta fija: antes y después.
 - `cordon-visible-postura` ("Si se ve el cordón"). Idea: con la cadera en alto, el bebé pesa menos sobre el cordón. Evita sentarla, dejarla de pie o tocar el cordón. Nombres: codos y pecho en el suelo, cadera en alto; de lado, almohadas bajo la cadera. Silueta con ropa. Fuentes: `rcog-prolapso-cordon`, `sp-prolapso-cordon`. Basta fija, con las dos posturas.
+
+**Tema 7, `signos-alarma-ginecologicos-obstetricos`.** Figuras sencillas y vestidas; ninguno necesita mostrar un cuerpo desnudo.
+- `cinco-preguntas-urgencia` ("Cinco preguntas, siempre en el mismo orden"). Idea: primero se mira cómo está ella y después se busca la causa. Evita empezar por el síntoma más llamativo. Nombres: cómo se ve; signos vitales; ¿embarazo?; cuánto sangra; cómo es el dolor. Datos: los de la lección. Fuentes: `msd-dolor-pelvico`, `msd-sangrado-vaginal`. Conviene tocarla: cada paso abre qué se pregunta.
+- `presion-cae-tarde` ("Los números que alertan"). Idea: al perder sangre, el pulso sube primero y la presión cae de golpe al final. Evita creer que una presión normal descarta una hemorragia. Nombres: pulso (línea que sube pronto); presión sistólica (línea que se sostiene y cae); piel fría y pálida; punto donde el pulso supera la presión. Datos: índice de choque mayor de 1; líneas sin cifras de tiempo, como idea general. Fuentes: `sp-choque-hemorragico`, `oms-hemorragia-2025`. Conviene moverla: arrastrar la pérdida de sangre.
+- `ya-hoy-en-dias` ("Ya, hoy o en días"). Idea: la pregunta es cuánto puede esperar. Evita mandar todo a urgencias o dejar lo grave para mañana. Nombres: ya; hoy; en días; esperable; flecha "se suma otra señal" de hoy a ya. Datos: ejemplos de las tablas de la lección. Fuentes: `cdc-alarma-materna`, `gpc-embarazo-2013`. Conviene tocarla: repartir señales en su grupo.
+- `sangrado-segunda-mitad-comparar` ("Sangrado en la segunda mitad"). Idea: dónde está el problema explica si duele y si la sangre se ve. Evita el tacto vaginal y confiar en un sangrado escaso. Nombres: placenta previa (sobre el cuello); desprendimiento (sangre detrás de la placenta); ruptura (pared abierta); vasa previa (vaso del bebé sobre el cuello). Datos: con dolor o sin dolor. Fuentes: `msd-sangrado-tardio`, `sp-desprendimiento-placenta`. Conviene tocarla: pasar de una a otra.
+- `convulsion-de-lado` ("Presión alta y convulsión"). Idea: de lado, algo blando bajo la cabeza y nada en la boca. Evita sujetarla o meterle algo entre los dientes. Nombres: de lado; boca hacia el suelo; algo blando bajo la cabeza; objetos apartados; reloj; 123. Datos: ninguno numérico. Fuentes: `cdc-convulsiones`, `sp-eclampsia`. Basta fija.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.

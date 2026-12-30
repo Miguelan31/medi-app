@@ -245,9 +245,9 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Signos de alarma | signos-alarma-ginecologicos-obstetricos |  | En preparación |
-| Sangrado vaginal | signos-alarma-ginecologicos-obstetricos |  | En preparación |
-| Hemorragia del primer trimestre | signos-alarma-ginecologicos-obstetricos |  | En preparación |
+| Signos de alarma | signos-alarma-ginecologicos-obstetricos | ya-hoy-o-en-dias | Borrador |
+| Sangrado vaginal | signos-alarma-ginecologicos-obstetricos | sangrado-fuera-del-embarazo | Borrador |
+| Hemorragia del primer trimestre | signos-alarma-ginecologicos-obstetricos | sangrado-en-el-primer-trimestre | Borrador |
 | Abdomen agudo | dolor-pelvico-agudo-torsion-ovarica |  | En preparación |
 | Código rojo | hemorragia-posparto-codigo-rojo |  | En preparación |
 | Choque hemorrágico | choque-hemorragico-reanimacion-materna |  | En preparación |
@@ -315,4 +315,4 @@ lección ya escrita o si el estado no es el real.
 | Ética: objeción de conciencia | interrupcion-voluntaria-embarazo-atencion-marco-legal |  | En preparación |
 | Ética: autonomía en el parto | parto-respetado-violencia-obstetrica |  | En preparación |
 | Razonamiento clínico: del síntoma al diagnóstico | sintomas-ginecologicos-diagnostico-diferencial |  | En preparación |
-| Razonamiento clínico: reconocer una urgencia | signos-alarma-ginecologicos-obstetricos |  | En preparación |
+| Razonamiento clínico: reconocer una urgencia | signos-alarma-ginecologicos-obstetricos | cinco-preguntas-siempre-en-el-mismo-orden | Borrador |

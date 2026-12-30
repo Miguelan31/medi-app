@@ -1,0 +1,97 @@
+[
+  {
+    "id": "orden-cinco-preguntas",
+    "tipo": "comprension",
+    "seccion": "cinco-preguntas-siempre-en-el-mismo-orden",
+    "pregunta": "¿Cuáles son las cinco preguntas que ordenan una posible urgencia, y por qué se siguen en orden?",
+    "respuesta": "Cómo se ve, qué dicen los signos vitales, si puede estar embarazada o lo estuvo en el último año, cuánto sangra y cómo es el dolor.",
+    "explicacion": "El orden evita quedarse con el síntoma más llamativo y pasar por alto el más grave. La prueba de embarazo se hace a toda persona en edad fértil con sangrado o dolor pélvico.",
+    "fuentes": [
+      "msd-dolor-pelvico",
+      "msd-sangrado-vaginal"
+    ]
+  },
+  {
+    "id": "presion-normal",
+    "tipo": "comprension",
+    "seccion": "los-numeros-que-alertan",
+    "pregunta": "¿Por qué una presión normal no descarta una hemorragia, y qué cambia antes?",
+    "respuesta": "Porque el cuerpo la sostiene acelerando el corazón y cerrando los vasos de la piel. Antes cambian el pulso, la respiración y la piel, que se pone fría y pálida.",
+    "explicacion": "Si el pulso es más alto que la presión sistólica, el índice de choque pasa de 1 y es una alerta. En el embarazo hay más sangre de reserva, así que se nota aún más tarde.",
+    "fuentes": [
+      "sp-choque-hemorragico",
+      "oms-hemorragia-2025"
+    ]
+  },
+  {
+    "id": "ya-hoy-dias",
+    "tipo": "comprension",
+    "seccion": "ya-hoy-o-en-dias",
+    "pregunta": "¿Qué diferencia hay entre \"ya\", \"hoy\" y \"en días\"?",
+    "respuesta": "\"Ya\" puede empeorar en minutos u horas: 123 o urgencias en este momento. \"Hoy\" es salir para urgencias apenas pueda, también de noche. \"En días\" es una cita prioritaria, con ella bien y sin otras señales.",
+    "explicacion": "Lo que es \"ya\" u \"hoy\" no se resuelve por teléfono ni se cita para otro día. El teléfono solo sirve para pedir ayuda mientras se mueve. Lo esperable se explica, y se dice qué lo haría cambiar.",
+    "fuentes": [
+      "cdc-alarma-materna",
+      "gpc-embarazo-2013"
+    ]
+  },
+  {
+    "id": "primer-trimestre-descartar",
+    "tipo": "comprension",
+    "seccion": "sangrado-en-el-primer-trimestre",
+    "pregunta": "En un sangrado del primer trimestre, ¿qué se descarta primero y cómo?",
+    "respuesta": "El embarazo ectópico, con ecografía y hCG en sangre, después de tomar los signos vitales.",
+    "explicacion": "No es la causa más frecuente, que es la pérdida, pero sí la más peligrosa. Puede sangrar poco y doler poco. Ver el embarazo dentro del útero baja mucho la sospecha.",
+    "fuentes": [
+      "msd-sangrado-temprano",
+      "sp-sangrado-vaginal"
+    ]
+  },
+  {
+    "id": "segunda-mitad-tacto",
+    "tipo": "comprension",
+    "seccion": "sangrado-en-la-segunda-mitad",
+    "pregunta": "¿Por qué no se hace tacto vaginal ante un sangrado de la segunda mitad del embarazo?",
+    "respuesta": "Porque si la placenta cubre la salida del útero, tocarla puede causar una hemorragia grave. Primero la ecografía muestra dónde están la placenta y sus vasos.",
+    "explicacion": "Sin dolor, se piensa en la placenta o sus vasos sobre el cuello. Con dolor, en un desprendimiento o una ruptura del útero, donde la sangre puede quedar por dentro.",
+    "fuentes": [
+      "msd-sangrado-tardio",
+      "sp-placenta-previa"
+    ]
+  },
+  {
+    "id": "convulsion-que-hacer",
+    "tipo": "aplicacion",
+    "seccion": "presion-alta-y-convulsion",
+    "pregunta": "Estás con una embarazada que empieza a convulsionar. ¿Qué haces y qué no haces?",
+    "respuesta": "Llamo al 123, miro la hora, la pongo de lado, aparto lo que pueda golpearla y pongo algo blando bajo su cabeza. No la sujeto ni le meto nada en la boca, y no la dejo sola.",
+    "explicacion": "No se le da agua ni comida hasta que esté bien despierta. Siempre es una emergencia, aunque la convulsión pare sola y aunque tenga epilepsia.",
+    "fuentes": [
+      "cdc-convulsiones",
+      "sp-eclampsia"
+    ]
+  },
+  {
+    "id": "posparto-un-ano",
+    "tipo": "aplicacion",
+    "seccion": "despues-del-parto-hasta-un-ano",
+    "pregunta": "Una mujer consulta en urgencias por falta de aire. ¿Qué pregunta sobre embarazos no puede faltar, y por qué?",
+    "respuesta": "Si tuvo un parto, una cesárea o una pérdida en el último año. El riesgo sigue después de que termina el puerperio, y muchas no lo cuentan.",
+    "explicacion": "La falta de aire o el dolor en el pecho después de un parto hacen pensar en un coágulo o en el corazón, y se atienden ya. {critico}",
+    "fuentes": [
+      "cdc-alarma-materna"
+    ]
+  },
+  {
+    "id": "ideas-de-dano",
+    "tipo": "aplicacion",
+    "seccion": "cuando-la-alarma-es-el-animo",
+    "pregunta": "Alguien te cuenta, a solas, que ha pensado en no seguir viviendo. ¿Qué haces?",
+    "respuesta": "Le agradezco que lo cuente, no la dejo sola y busco ayuda en ese momento. Si el peligro es inmediato, urgencias o el 123.",
+    "explicacion": "Preguntar de forma directa no le mete la idea. La línea 106 orienta en salud mental las 24 horas, pero no reemplaza a urgencias. {critico}",
+    "fuentes": [
+      "oms-suicidio",
+      "minsalud-lineas-2026"
+    ]
+  }
+]
