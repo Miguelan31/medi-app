@@ -200,3 +200,5 @@ Suele dar sangrado en el primer trimestre, náuseas intensas y hCG muy alta. Des
 3. Los órganos se esbozan entre las semanas 3 y 8 desde la fecundación [^openstax-28-2][^sp-embriologia-semanas-6-8].
 4. Las sangres no se mezclan: el intercambio ocurre a través de las vellosidades [^openstax-28-2].
 5. Un sangrado en la segunda mitad del embarazo exige localizar la placenta antes de cualquier tacto vaginal [^sp-placenta-previa][^sp-desprendimiento-placenta].
+
+![Reto: qué hacer ante un sangrado en la segunda mitad del embarazo](grafica:reto)

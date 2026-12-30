@@ -7,7 +7,7 @@ orden: 12
 minutos: 17
 estado: verificado
 revisado: 2026-12-30
-fuentes: oms-vph, nci-cancer-cuello, nci-vph, oms-cancer-cuello, oms-vph-2022, sp-vph, msd-vph, nci-vacuna-vph, cdc-vph-its, minsalud-vph, minsalud-pai-2026, minsalud-esquema-2026, sp-nic, sp-cancer-cuello, msd-cancer-cuello, seer-terminos, nci-pdq-cuello, msd-cancer-bases, vph-integracion-2025, nci-anticonceptivos, colaboracion-aco-2007, medline-tumor, nci-cancer, tumores-benignos-2025, sp-leiomiosarcoma, msd-tumor, sp-mioma, nci-grado, seer-tipos, seer-tumores, msd-miomas, res-3280-2018, msd-vacuna-vph, cdc-vph-vacuna, kff-vph-2026, oms-gacvs-vph, nice-ng12, msd-examen-pelvico, sp-consentimiento, nci-resultados
+fuentes: oms-vph, nci-cancer-cuello, nci-vph, oms-cancer-cuello, oms-vph-2022, sp-vph, msd-vph, nci-vacuna-vph, cdc-vph-its, minsalud-vph, minsalud-pai-2026, minsalud-esquema-2026, sp-nic, iarc-nic, sp-cancer-cuello, msd-cancer-cuello, seer-terminos, nci-pdq-cuello, msd-cancer-bases, vph-integracion-2025, nci-anticonceptivos, colaboracion-aco-2007, medline-tumor, nci-cancer, tumores-benignos-2025, sp-leiomiosarcoma, msd-tumor, sp-mioma, nci-grado, seer-tipos, seer-tumores, msd-miomas, res-3280-2018, msd-vacuna-vph, cdc-vph-vacuna, kff-vph-2026, oms-gacvs-vph, nice-ng12, msd-examen-pelvico, sp-consentimiento, nci-resultados
 ---
 
 ## Qué vas a poder explicar
@@ -47,7 +47,7 @@ También puede tenerlo quien solo ha tenido una pareja en su vida [^cdc-vph-its]
 
 ## La mayoría desaparece sola
 
-![Qué pasa con diez infecciones por VPH en uno a dos años. La cifra cambia según el estudio.](aclaramiento.svg)
+![De cada 10 infecciones, de 7 a 9 se van solas](grafica:aclaramiento)
 
 Entre el 70 y el 90 % de las infecciones no da síntomas y desaparece sin tratamiento en 1 a 2 años, según el documento de la OMS de 2022 [^oms-vph-2022]. Su hoja informativa actual habla del 90 % [^oms-vph]. {critico}
 
@@ -66,7 +66,7 @@ Quien la controla es el sistema inmune [^nci-vph][^oms-vph]. No hay ningún medi
 
 El virus entra por una pequeña rotura del epitelio y llega a las **células basales**, las más profundas y las que se dividen [^sp-vph]. En el cuello uterino, casi todos los cánceres nacen en la **zona de transformación**, donde un epitelio reemplaza a otro [^msd-cancer-cuello][^sp-cancer-cuello]. Su ubicación está en [Anatomía pélvica y genital](leccion:anatomia-pelvica-genital).
 
-![El camino de la infección al cáncer, y sus dos salidas. Esquema simplificado.](camino-cancer.svg)
+![El camino de la infección al cáncer, en cuatro etapas](grafica:camino)
 
 1. **Infección.** Casi siempre se va sola [^oms-vph-2022][^nci-cancer-cuello].
 2. **Persistencia.** El virus se queda y las células empiezan a cambiar [^nci-vph][^oms-vph-2022].
@@ -77,10 +77,14 @@ Desde la infección hasta el cáncer suelen pasar de 15 a 20 años. Con las defe
 
 ### Los nombres de las lesiones
 
-| Grado {en-fila} | En la citología | En la biopsia | Qué suele pasar |
-| --- | --- | --- | --- |
-| Bajo | LIE de bajo grado [^sp-nic][^nci-pdq-cuello] | NIC 1 [^sp-nic][^nci-pdq-cuello] | Lo más probable es que desaparezca [^nci-pdq-cuello][^sp-nic] |
-| Alto | LIE de alto grado [^sp-nic][^nci-pdq-cuello] | NIC 2 y NIC 3 [^sp-nic][^nci-pdq-cuello] | Es más probable que persista o avance [^nci-pdq-cuello][^sp-nic] |
+![El grado dice hasta dónde suben las células anormales](grafica:grados)
+
+| Dónde se dice {contraste} | Bajo grado | Alto grado |
+| --- | --- | --- |
+| En la citología | LIE de bajo grado [^sp-nic][^nci-pdq-cuello] | LIE de alto grado [^sp-nic][^nci-pdq-cuello] |
+| En la biopsia | NIC 1 [^sp-nic][^nci-pdq-cuello] | NIC 2 y NIC 3 [^sp-nic][^nci-pdq-cuello] |
+| Hasta dónde llegan | El tercio de abajo del epitelio [^iarc-nic] | El tercio del medio en NIC 2; el de arriba en NIC 3 [^iarc-nic] |
+| Qué suele pasar | Lo más probable es que desaparezca [^nci-pdq-cuello][^sp-nic] | Es más probable que persista o avance [^nci-pdq-cuello][^sp-nic] |
 
 LIE es "lesión intraepitelial escamosa". NIC es "neoplasia intraepitelial cervical". "Intraepitelial" significa que no ha salido del epitelio.
 
@@ -90,7 +94,7 @@ Qué se hace con cada una está en [Lesiones precancerosas del cuello uterino](l
 
 La célula tiene dos frenos que le impiden dividirse sin control: **p53** y **pRb**. El virus fabrica dos proteínas que los quitan [^sp-vph][^sp-cancer-cuello].
 
-![E6 y E7 quitan los dos frenos de la célula. Esquema simplificado.](e6-e7.svg)
+![El virus quita los dos frenos de la célula](grafica:e6-e7)
 
 - **E6 quita p53.** p53 detiene a la célula con el ADN dañado, o hace que muera [^msd-cancer-bases]. Sin ella, la célula dañada sobrevive [^msd-cancer-bases][^vph-integracion-2025].
 - **E7 quita pRb.** pRb frena la división. Sin ella, la célula se divide cuando no debe [^msd-cancer-bases][^vph-integracion-2025].
@@ -127,14 +131,12 @@ También se asocian a **menos** cáncer de ovario y de endometrio [^nci-anticonc
 
 Un **tumor** o neoplasia es una masa de células que crecen más de lo debido [^medline-tumor][^nci-cancer]. Puede ser benigno o maligno. **Cáncer** es el maligno [^medline-tumor][^seer-terminos].
 
-![Dos tumores del músculo del útero: uno empuja y el otro invade. Esquema simplificado.](benigno-maligno.svg)
-
-| Rasgo {en-fila} | Benigno | Maligno |
+| Rasgo {contraste} {dibujo:tumores} | Benigno | Maligno |
 | --- | --- | --- |
 | Crecimiento | Suele ser lento [^tumores-benignos-2025] | A menudo más rápido, aunque algunos crecen despacio [^tumores-benignos-2025][^nci-cancer] |
 | Bordes | Suelen ser definidos: empuja lo que tiene al lado [^sp-leiomiosarcoma][^msd-tumor] | A menudo irregulares: se mete entre lo que tiene al lado [^sp-leiomiosarcoma] |
-| Invasión | No invade [^nci-cancer][^seer-terminos] | Invade los tejidos vecinos [^nci-cancer][^seer-terminos] |
-| Metástasis | No da [^nci-cancer][^msd-tumor] | Puede dar, por la sangre o la linfa [^seer-terminos][^msd-tumor] |
+| Invasión {clave} | No invade [^nci-cancer][^seer-terminos] | Invade los tejidos vecinos [^nci-cancer][^seer-terminos] |
+| Metástasis {clave} | No da [^nci-cancer][^msd-tumor] | Puede dar, por la sangre o la linfa [^seer-terminos][^msd-tumor] |
 | Diferenciación | Las células se parecen al tejido de origen [^sp-mioma] | Se parecen poco o mucho: de eso depende el grado [^nci-grado][^msd-tumor] |
 | Al quitarlo | No suele volver [^nci-cancer] | A veces vuelve [^nci-cancer] |
 
@@ -152,11 +154,7 @@ Un **tumor** o neoplasia es una masa de células que crecen más de lo debido [^
 
 El comienzo de la palabra dice de qué tejido nace [^seer-tumores]:
 
-| Prefijo {en-fila} | Tejido | Benigno | Maligno |
-| --- | --- | --- | --- |
-| **Adeno-** | Glándula | Adenoma [^seer-tumores] | Adenocarcinoma [^seer-tumores] |
-| **Osteo-** | Hueso | Osteoma [^seer-tumores] | Osteosarcoma [^seer-tumores] |
-| **Leiomio-** | Músculo liso, como el del útero | Leiomioma [^seer-tumores] | Leiomiosarcoma [^seer-tumores] |
+![El nombre dice de qué tejido nace y si es maligno](grafica:nombres)
 
 **Cuidado con las excepciones:** el linfoma y el mieloma terminan en -oma y son malignos [^seer-tipos].
 
@@ -196,7 +194,7 @@ Según el esquema nacional del Ministerio de Salud, actualizado en julio de 2026
 
 ### Otros criterios
 
-| Quién lo dice {en-fila} | Personas sanas | Con las defensas bajas |
+| Quién lo dice {frente} | Personas sanas | Con las defensas bajas |
 | --- | --- | --- |
 | OMS (2022) | Prioridad: niñas de 9 a 14 años. Dos dosis; una sola es alternativa de los 9 a los 20 [^oms-vph-2022] {critico} | Dos como mínimo y, si se puede, tres [^oms-vph-2022] |
 | Estados Unidos (CDC, 2024) | Rutina a los 11 o 12 años y hasta los 26. Dos dosis si empieza antes de los 15; tres si empieza a los 15 o después [^cdc-vph-vacuna] {critico} | Tres [^cdc-vph-vacuna] |
@@ -281,3 +279,5 @@ El resultado se entrega en privado, con tiempo para preguntas. No se minimiza: u
 3. El tumor maligno invade y puede dar metástasis; el benigno, no. Pero un benigno también puede hacer daño [^nci-cancer][^seer-terminos].
 4. La vacuna previene infecciones nuevas. No trata las que ya hay ni reemplaza la tamización [^nci-vacuna-vph][^oms-vph-2022].
 5. Una lesión visible o un sangrado que persiste se estudia aunque la prueba sea normal [^msd-cancer-cuello][^oms-cancer-cuello].
+
+![Reto: en cuál de los cuatro ya es cáncer](grafica:reto)

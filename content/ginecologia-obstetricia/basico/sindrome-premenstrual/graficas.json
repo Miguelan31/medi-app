@@ -1,0 +1,407 @@
+{
+ "sensibilidad": {
+  "titulo": "Las hormonas son parecidas; cambia la respuesta",
+  "leer": "Cambia entre las dos respuestas. El cambio hormonal es el mismo.",
+  "practica": "Medir hormonas no sirve para hacer el diagnóstico.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-premenstrual"
+   }
+  ],
+  "nota": "Es la hipótesis principal: la causa completa aún no se conoce. Los puntos de luz son un símbolo, no algo que se vea en una imagen del cerebro.",
+  "elige": "Elige una respuesta",
+  "tipo": "alternar",
+  "imagen": "sensibilidad",
+  "cuadros": 2,
+  "situaciones": [
+   {
+    "boton": "Sin síntomas",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Respuesta habitual",
+      "texto": "El cerebro se adapta a los cambios de la fase lútea"
+     }
+    ],
+    "final": {
+     "titulo": "Nota poco o nada",
+     "texto": "Sigue con su vida de siempre."
+    },
+    "respaldo": [
+     {
+      "fuente": "sp-premenstrual"
+     },
+     {
+      "fuente": "alopregnanolona-2020"
+     }
+    ]
+   },
+   {
+    "boton": "Con síntomas",
+    "llego": true,
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "Más sensibilidad",
+      "texto": "Al mismo cambio. Se estudian el GABA y la serotonina"
+     }
+    ],
+    "final": {
+     "titulo": "Aparecen los síntomas",
+     "texto": "Pueden limitar su vida diaria."
+    },
+    "respaldo": [
+     {
+      "fuente": "sp-premenstrual"
+     },
+     {
+      "fuente": "alopregnanolona-2020"
+     },
+     {
+      "fuente": "msd-premenstrual"
+     }
+    ]
+   }
+  ]
+ },
+ "tres-patrones": {
+  "titulo": "Los días sin síntomas son la pista",
+  "leer": "Toca un patrón. La altura dice cuánto molestan los síntomas durante dos ciclos.",
+  "practica": "Pregunta: \"Después de la regla, ¿tienes días en los que te sientes bien?\".",
+  "practicaRespaldo": [
+   {
+    "fuente": "aafp-acog-premenstrual"
+   },
+   {
+    "fuente": "exacerbacion-premenstrual-2024"
+   }
+  ],
+  "nota": "Son curvas de ejemplo: la forma importa, no los valores.",
+  "elige": "Elige un patrón",
+  "tipo": "patrones",
+  "hasta": 56,
+  "franjas": {
+   "nombre": "Regla",
+   "tramos": [
+    [
+     0,
+     5
+    ],
+    [
+     28,
+     33
+    ]
+   ]
+  },
+  "patrones": [
+   {
+    "nombre": "Solo antes de la regla",
+    "estado": "Hay días libres",
+    "texto": "Sugiere un trastorno premenstrual.",
+    "cinta": "rosa",
+    "curva": [
+     [
+      0,
+      72
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      18,
+      5
+     ],
+     [
+      27,
+      90
+     ],
+     [
+      33,
+      5
+     ],
+     [
+      46,
+      5
+     ],
+     [
+      55,
+      90
+     ],
+     [
+      56,
+      90
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "aafp-acog-premenstrual"
+     },
+     {
+      "fuente": "exacerbacion-premenstrual-2024"
+     }
+    ]
+   },
+   {
+    "nombre": "Siempre, y peor antes de la regla",
+    "estado": "Nunca se van",
+    "texto": "Sugiere que empeora otra enfermedad: hay que tratar esa.",
+    "cinta": "azul",
+    "curva": [
+     [
+      0,
+      80
+     ],
+     [
+      5,
+      45
+     ],
+     [
+      18,
+      45
+     ],
+     [
+      27,
+      92
+     ],
+     [
+      33,
+      45
+     ],
+     [
+      46,
+      45
+     ],
+     [
+      55,
+      92
+     ],
+     [
+      56,
+      92
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "exacerbacion-premenstrual-2024"
+     },
+     {
+      "fuente": "aafp-acog-premenstrual"
+     }
+    ]
+   },
+   {
+    "nombre": "Sin relación con el ciclo",
+    "estado": "Van y vienen sin orden",
+    "texto": "Sugiere otra causa.",
+    "cinta": "oro",
+    "curva": [
+     [
+      0,
+      20
+     ],
+     [
+      9,
+      74
+     ],
+     [
+      17,
+      22
+     ],
+     [
+      25,
+      50
+     ],
+     [
+      31,
+      16
+     ],
+     [
+      41,
+      82
+     ],
+     [
+      48,
+      30
+     ],
+     [
+      56,
+      54
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "aafp-acog-premenstrual"
+     }
+    ]
+   }
+  ]
+ },
+ "pasos-tratamiento": {
+  "tipo": "etapas",
+  "titulo": "Se empieza por lo más sencillo, salvo si es grave",
+  "leer": "Toca los números del 1 al 3. Van de lo más sencillo a lo más complejo.",
+  "practica": "La elección depende de qué molesta más, de cuánto limita y de lo que ella prefiere.",
+  "practicaRespaldo": [
+   {
+    "fuente": "aafp-acog-premenstrual"
+   },
+   {
+    "fuente": "aafp-isrs-2026"
+   }
+  ],
+  "nota": "En cualquier paso se pregunta por ideas de hacerse daño: está en la parte anterior.",
+  "descripcion": "Paso del tratamiento.",
+  "etapas": [
+   {
+    "nombre": "Para todas",
+    "texto": "Explicar y validar, dormir bien, ejercicio regular y comida equilibrada.",
+    "corto": "Explicar, sueño, ejercicio, calcio y terapia.",
+    "respaldo": [
+     {
+      "fuente": "msd-premenstrual"
+     },
+     {
+      "fuente": "sp-premenstrual"
+     },
+     {
+      "fuente": "aafp-premenstrual-2016"
+     },
+     {
+      "fuente": "aafp-acog-premenstrual"
+     }
+    ],
+    "clave": "También ayudan la terapia cognitivo-conductual y, un poco, el calcio.",
+    "objeto": "conversar"
+   },
+   {
+    "nombre": "Medicamentos",
+    "texto": "ISRS si predomina el ánimo. Anticonceptivos combinados si predomina lo físico.",
+    "corto": "ISRS o anticonceptivos combinados.",
+    "respaldo": [
+     {
+      "fuente": "aafp-isrs-2026"
+     },
+     {
+      "fuente": "sp-premenstrual"
+     },
+     {
+      "fuente": "aafp-acog-premenstrual"
+     }
+    ],
+    "clave": "Se puede empezar aquí si los síntomas son graves.",
+    "objeto": "medicamento"
+   },
+   {
+    "nombre": "Con especialista",
+    "texto": "Análogos de GnRH, que frenan el ovario, si es grave y nada funciona.",
+    "corto": "Análogos de GnRH. Quitar los ovarios, último recurso.",
+    "respaldo": [
+     {
+      "fuente": "cochrane-gnrh-2025"
+     },
+     {
+      "fuente": "sp-premenstrual"
+     },
+     {
+      "fuente": "msd-premenstrual"
+     }
+    ],
+    "clave": "Quitar los ovarios es el último recurso.",
+    "objeto": "fonendo"
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Es premenstrual o piensas en otra causa?",
+  "leer": "Fíjate en el calendario, no en el síntoma.",
+  "practica": "Pide un registro diario de al menos 2 ciclos: con él se ve si hay días libres.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-premenstrual"
+   },
+   {
+    "fuente": "aafp-premenstrual-2016"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Patrón premenstrual",
+    "Otra causa"
+   ],
+   "cartas": [
+    {
+     "nombre": "Irritable la semana antes; bien después de la regla",
+     "grupo": 0,
+     "porque": "Llega antes, cede con la regla y deja días libres.",
+     "respaldo": [
+      {
+       "fuente": "aafp-acog-premenstrual"
+      },
+      {
+       "fuente": "aafp-premenstrual-2016"
+      }
+     ]
+    },
+    {
+     "nombre": "Triste todo el mes y peor antes de la regla",
+     "grupo": 1,
+     "porque": "No hay días libres: se piensa en una depresión que empeora.",
+     "respaldo": [
+      {
+       "fuente": "exacerbacion-premenstrual-2024"
+      },
+      {
+       "fuente": "aafp-acog-premenstrual"
+      }
+     ]
+    },
+    {
+     "nombre": "Hinchazón y dolor de mamas que se van con la regla",
+     "grupo": 0,
+     "porque": "Los síntomas del cuerpo también cuentan si siguen el calendario.",
+     "respaldo": [
+      {
+       "fuente": "sp-premenstrual"
+      },
+      {
+       "fuente": "aafp-premenstrual-2016"
+      }
+     ]
+    },
+    {
+     "nombre": "Temporadas de euforia y mucha energía",
+     "grupo": 1,
+     "porque": "Hacen pensar en un trastorno bipolar, que se ha confundido con el premenstrual.",
+     "respaldo": [
+      {
+       "fuente": "rcog-gtg48"
+      }
+     ]
+    },
+    {
+     "nombre": "Síntomas que suben y bajan sin orden",
+     "grupo": 1,
+     "porque": "Sin relación con el ciclo, la causa es otra.",
+     "respaldo": [
+      {
+       "fuente": "aafp-acog-premenstrual"
+      }
+     ]
+    },
+    {
+     "nombre": "Hormonas normales y síntomas solo antes de la regla",
+     "grupo": 0,
+     "porque": "Los niveles suelen ser normales. Cambia cómo responde el cerebro.",
+     "respaldo": [
+      {
+       "fuente": "sp-premenstrual"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Enciende el eje o lo frena?",
+  "leer": "Piensa qué le pasa a la FSH o a la LH.",
+  "practica": "Para saber qué hormona subirá o bajará, pregúntate primero quién frena a quién.",
+  "practicaRespaldo": [
+   {
+    "fuente": "openstax-27-2"
+   },
+   {
+    "fuente": "msd-endocrino"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Lo enciende",
+    "Lo frena"
+   ],
+   "cartas": [
+    {
+     "nombre": "GnRH en pulsos",
+     "grupo": 0,
+     "porque": "La hipófisis responde al ritmo: las gonadotropinas salen con cada pulso.",
+     "respaldo": [
+      {
+       "fuente": "msd-endocrino"
+      },
+      {
+       "fuente": "endotext-gnrh"
+      }
+     ]
+    },
+    {
+     "nombre": "GnRH continua, sin pausas",
+     "grupo": 1,
+     "porque": "Primero estimula y después apaga la FSH y la LH.",
+     "respaldo": [
+      {
+       "fuente": "sp-fsh"
+      },
+      {
+       "fuente": "endotext-gnrh"
+      }
+     ]
+    },
+    {
+     "nombre": "Estradiol muy alto y sostenido",
+     "grupo": 0,
+     "porque": "Antes de ovular, el freno se vuelve acelerador y dispara la LH.",
+     "respaldo": [
+      {
+       "fuente": "endotext-ciclo"
+      }
+     ]
+    },
+    {
+     "nombre": "Inhibina del ovario",
+     "grupo": 1,
+     "porque": "Frena la FSH.",
+     "respaldo": [
+      {
+       "fuente": "endotext-ciclo"
+      },
+      {
+       "fuente": "sp-fsh"
+      }
+     ]
+    },
+    {
+     "nombre": "Prolactina alta",
+     "grupo": 1,
+     "porque": "Frena la GnRH. Por eso muchas mujeres no menstrúan mientras amamantan.",
+     "respaldo": [
+      {
+       "fuente": "sp-prolactina"
+      },
+      {
+       "fuente": "endotext-gnrh"
+      }
+     ]
+    },
+    {
+     "nombre": "Comer menos de lo que se gasta",
+     "grupo": 1,
+     "porque": "Reduce los pulsos de GnRH: es la amenorrea hipotalámica funcional.",
+     "respaldo": [
+      {
+       "fuente": "sp-amenorrea"
+      },
+      {
+       "fuente": "sp-fsh"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,12 +1,14 @@
+import type { GraficaExplorar } from './explorar.ts';
+
 /** Datos de las gráficas de una lección (`graficas.json`). No contienen nada sobre su apariencia. */
 export interface Respaldo {
   /** Id del registro de fuentes. */
   fuente: string;
-  /** Apartado exacto de la fuente, con su título original. */
-  seccion: string;
+  /** Apartado exacto de la fuente, con su título original. En las gráficas para explorar puede faltar si esa misma parte del texto ya cita la fuente. */
+  seccion?: string;
 }
 
-interface Comun {
+export interface Comun {
   /** Dice la conclusión, no el tema. */
   titulo: string;
   leer: string;
@@ -156,4 +158,4 @@ export interface GraficaParametros extends Comun {
   nota: string;
 }
 
-export type Grafica = GraficaCurvas | GraficaRangos | GraficaParametros;
+export type Grafica = GraficaCurvas | GraficaRangos | GraficaParametros | GraficaExplorar;

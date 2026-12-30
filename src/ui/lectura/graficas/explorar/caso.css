@@ -1,0 +1,23 @@
+/* Se arma un caso: la muestra, la respuesta y lo que cuenta la persona. */
+.caso { display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; border: 1px solid var(--borde); border-radius: var(--r-panel); background: var(--superficie); }
+.caso-muestra { position: relative; display: grid; justify-items: center; padding: var(--e3); }
+.caso-muestra > p { justify-self: start; min-height: 1.5em; font-weight: var(--peso-fuerte); }
+/* La muestra es apaisada: se recorta el aire de arriba y de abajo de su cuadro. */
+.caso-muestra > .objeto { width: min(21rem, 108%); aspect-ratio: 1.5; object-fit: cover; }
+.caso-muestras { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--e1); width: 100%; }
+.caso-muestras button { display: grid; place-items: center; min-height: var(--e12); padding: 0; overflow: hidden; border: 2px solid transparent; border-radius: var(--r-control); background: var(--suave); }
+.caso-muestras .objeto { transform: scale(1.4); }
+.caso-muestras button[aria-pressed='true'] { border-color: var(--accion); background: none; }
+.caso-respuesta { display: grid; align-content: start; gap: 2px; min-height: 7.8em; padding: var(--e3) var(--e4); background: color-mix(in srgb, var(--serie-2) 16%, var(--superficie)); font-size: 0.9375rem; line-height: 1.4; }
+.caso-respuesta strong { color: var(--serie-2); font-size: 1.375rem; font-weight: var(--peso-marca); letter-spacing: -0.02em; line-height: 1.2; }
+.caso-respuesta[data-estudia] { background: color-mix(in srgb, var(--serie-1) 16%, var(--superficie)); }
+.caso-respuesta[data-estudia] strong { color: var(--serie-1); }
+.caso-signos > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px var(--e2); padding: var(--e3); border-top: 1px solid var(--borde); }
+.caso-signos p { grid-column: 1 / -1; color: var(--texto-2); font-size: var(--t-etiqueta); }
+.caso-signos button { min-height: var(--tactil); padding: 6px var(--e2); border: 1px solid var(--borde-control); border-radius: var(--r-control); background: none; font-size: var(--t-etiqueta); font-weight: var(--peso-medio); line-height: 1.2; }
+.caso-signos button[aria-pressed='true'] { border-color: var(--serie-2); background: color-mix(in srgb, var(--serie-2) 16%, var(--superficie)); box-shadow: inset 0 0 0 1px var(--serie-2); }
+.caso-signos button[data-estudia][aria-pressed='true'] { border-color: var(--serie-1); background: color-mix(in srgb, var(--serie-1) 16%, var(--superficie)); box-shadow: inset 0 0 0 1px var(--serie-1); }
+@container (min-width: 34em) {
+  .caso { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto 1fr; }
+  .caso-muestra { grid-row: 1 / 3; align-content: center; }
+}

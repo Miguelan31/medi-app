@@ -47,6 +47,11 @@ export function medirPaleta(p: Paleta, tintes: string[]): Medida[] {
   medir('sobre-accion', 'accion-activa', 4.5, [solido('accion-activa')]);
   medir('sobre-accion', 'marca', 4.5, [solido('marca')]);
   for (const texto of ['consulta-texto', 'consulta-titulo']) medir(texto, 'consulta', 4.5, [solido('consulta')]);
+  for (const texto of ['escena-texto', 'escena-texto-2', 'escena-acento', 'escena-si', 'escena-no']) medir(texto, 'escena', 4.5, [solido('escena')]);
+  medir('escena-texto', 'escena-alta', 4.5, [solido('escena-alta')]);
+  // Lo lleno se distingue de lo vacío, y lo que queda a medias, también.
+  medir('escena-acento', 'escena-punto', 3, [solido('escena-punto')]);
+  medir('dibujo-tinta', 'escena-acento', 4.5, [solido('escena-acento')]);
   medir('dibujo-papel', 'dibujo-tinta', 4.5, [solido('dibujo-tinta')]);
   medir('texto', 'navegacion', 4.5, [solido('navegacion')]);
   for (const estado of ['error', 'exito']) {

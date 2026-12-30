@@ -61,6 +61,6 @@ export const Marco = ({ textos, nota, fuentes, alCitar, children, frase, datos }
 /** "Número y organización de la fuente, apartado", para la lista de datos. */
 export const Apartados = ({ respaldo, fuentes }: { respaldo: Respaldo[]; fuentes: Fuente[] }) => (
   <span class="secundario">
-    {respaldo.map((r) => `${fuentes.findIndex((f) => f.id === r.fuente) + 1}. ${fuentes.find((f) => f.id === r.fuente)?.organizacion.split(',')[0] ?? ''}, ${r.seccion}`).join(' · ')}
+    {respaldo.map((r) => `${fuentes.findIndex((f) => f.id === r.fuente) + 1}. ${fuentes.find((f) => f.id === r.fuente)?.organizacion.split(',')[0] ?? ''}${r.seccion ? `, ${r.seccion}` : ''}`).join(' · ')}
   </span>
 );

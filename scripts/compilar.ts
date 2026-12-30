@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import type { FichaLeccion } from '../src/data/contenido.ts';
 import { dividir } from '../src/data/partes.ts';
 import type { Grafica } from '../src/data/grafica.ts';
+import { conRutas } from './dibujos-graficas.ts';
 import type { Banco, PreguntaPractica } from '../src/data/practica.ts';
 import { esDeClase, versionesDe, type Clase } from '../src/data/versiones.ts';
 import type { Fragmento, Fuente, Leccion as Compilada, Pregunta, Seccion } from '../src/data/leccion.ts';
@@ -26,6 +27,17 @@ const ilustraciones = ({ campos, graficos, imagenes }: Leccion): Record<string, 
     return [`ilustracion:${id}`, (graficos[`${id}.svg`] ?? '').replace(`href="${nombre}"`, `data-href="${rutaImagen(campos.id ?? '', id, huella)}"`)];
   }));
 
+/** Rutas de los dibujos que encabezan una tabla. */
+const dibujosDeTabla = ({ campos, imagenes }: Leccion): Record<string, string> =>
+  Object.fromEntries(Object.entries(imagenes).map(([nombre, { huella }]) => {
+    const id = nombre.replace(/\.webp$/, '');
+    return [`dibujo:${id}`, rutaImagen(campos.id ?? '', id, huella)];
+  }));
+
+/** Las gráficas con la ruta definitiva de sus dibujos. */
+const graficasDe = ({ campos, graficas, imagenes }: Leccion): Record<string, Grafica> =>
+  conRutas(graficas as Record<string, Grafica>, (id) => rutaImagen(campos.id ?? '', id, imagenes[`${id}.webp`]?.huella ?? ''));
+
 function fragmentos(secciones: Seccion[]): Fragmento[] {
   return secciones.flatMap((s) => s.bloques).flatMap((b) => {
     if (b.tipo === 'parrafo') return b.texto;
@@ -35,7 +47,7 @@ function fragmentos(secciones: Seccion[]): Fragmento[] {
 }
 
 function compilarLeccion(leccion: Leccion, fuentes: Fuente[]): Compilada {
-  const secciones = leerSecciones(leccion.cuerpo, { ...leccion.graficos, ...ilustraciones(leccion) }, leccion.graficas as Record<string, Grafica>);
+  const secciones = leerSecciones(leccion.cuerpo, { ...leccion.graficos, ...ilustraciones(leccion), ...dibujosDeTabla(leccion) }, graficasDe(leccion));
   // Las fuentes se numeran en el orden en que aparecen en el texto.
   const citadas = fragmentos(secciones).flatMap((f) => (typeof f === 'object' && 'citas' in f ? f.citas : []));
   const orden = [...new Set([...citadas, ...lista(leccion.campos.fuentes)])];

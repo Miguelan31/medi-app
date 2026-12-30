@@ -131,3 +131,5 @@ Con el volumen pasa algo parecido. En investigación se usa un límite de 80 mL 
 3. El estradiol alto y sostenido cambia de freno a acelerador y dispara la LH; la ovulación llega unas 36 horas después del inicio de ese ascenso [^endotext-ciclo][^statpearls-ciclo]. {critico}
 4. La caída de la progesterona, cuando no hay embarazo, desencadena la menstruación [^jain-2023-figo][^endotext-ciclo].
 5. Según FIGO, recogido en Jain y en el Manual MSD, lo normal es un ciclo cada 24 a 38 días y un sangrado de hasta 8 días [^jain-2023-figo][^msd-parametros]. {critico}
+
+![Reto: qué ciclo está dentro de lo normal](grafica:reto)
