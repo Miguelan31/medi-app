@@ -1,0 +1,97 @@
+[
+  {
+    "id": "por-que-se-diluye",
+    "tipo": "comprension",
+    "seccion": "la-sangre-se-diluye",
+    "pregunta": "¿Por qué baja la hemoglobina en un embarazo sano, si ella tiene más glóbulos rojos que antes?",
+    "respuesta": "Porque el plasma, la parte líquida, aumenta más que los glóbulos rojos.",
+    "explicacion": "El plasma sube cerca de un 50 % y los glóbulos rojos entre un 20 y un 30 %. Hay más células, pero repartidas en mucho más líquido.",
+    "fuentes": [
+      "msd-fisiologia-embarazo",
+      "glowm-hematologia"
+    ]
+  },
+  {
+    "id": "respiracion-que-cambia",
+    "tipo": "comprension",
+    "seccion": "respira-mas-hondo-no-mas-rapido",
+    "pregunta": "¿Qué cambia y qué no cambia en la respiración durante el embarazo?",
+    "respuesta": "Respira más hondo; la frecuencia casi no cambia.",
+    "explicacion": "Por eso no se le atribuye al embarazo una respiración rápida: más de 20 por minuto es una señal de alarma.",
+    "fuentes": [
+      "green-2020",
+      "soma-pillay-2016"
+    ]
+  },
+  {
+    "id": "creatinina-que-baja",
+    "tipo": "comprension",
+    "seccion": "los-rinones-filtran-mas",
+    "pregunta": "¿Por qué una creatinina \"dentro del rango\" del laboratorio puede ser mala señal en una embarazada?",
+    "respuesta": "Porque en el embarazo los riñones filtran más y la creatinina baja. El rango del laboratorio suele ser de mujeres no embarazadas.",
+    "explicacion": "Más de 0,87 mg/dL ya se estudia, aunque el laboratorio acepte hasta cerca de 1,0.",
+    "fuentes": [
+      "wiles-2019",
+      "skinner-2024"
+    ]
+  },
+  {
+    "id": "sangre-y-coagulos",
+    "tipo": "comprension",
+    "seccion": "la-sangre-coagula-con-mas-facilidad",
+    "pregunta": "¿Para qué sirve que la sangre coagule con más facilidad en el embarazo, y qué riesgo trae?",
+    "respuesta": "Ayuda a cerrar los vasos del útero después del parto. El precio es un riesgo mayor de trombosis en las venas.",
+    "explicacion": "El riesgo empieza en el primer trimestre y es más alto después del parto.",
+    "fuentes": [
+      "soma-pillay-2016",
+      "rcog-37b"
+    ]
+  },
+  {
+    "id": "fosfatasa-alta",
+    "tipo": "comprension",
+    "seccion": "los-valores-que-cambian",
+    "pregunta": "¿Por qué sube la fosfatasa alcalina en el tercer trimestre, y qué pruebas del hígado no deben subir?",
+    "respuesta": "La fabrica la placenta. La bilirrubina y las transaminasas no suben en un embarazo normal.",
+    "explicacion": "Si estas dos últimas están altas, no se le atribuye al embarazo: se busca la causa.",
+    "fuentes": [
+      "msd-fisiologia-embarazo",
+      "sp-higado-embarazo"
+    ]
+  },
+  {
+    "id": "anemia-en-la-altura",
+    "tipo": "aplicacion",
+    "seccion": "si-vive-en-un-lugar-alto-el-corte-sube",
+    "pregunta": "Tiene 12,0 g/dL de hemoglobina en el segundo trimestre y vive a 2 600 metros, donde se suman 1,8 al corte. ¿Tiene anemia según la OMS?",
+    "respuesta": "Sí. Su corte es 10,5 + 1,8 = 12,3 g/dL, y está por debajo.",
+    "explicacion": "A nivel del mar no la tendría. Hay que buscar la causa y tratarla, no llamarla \"la anemia normal del embarazo\".",
+    "fuentes": [
+      "oms-hemoglobina-2024"
+    ]
+  },
+  {
+    "id": "presion-en-la-semana-22",
+    "tipo": "aplicacion",
+    "seccion": "la-presion-baja-un-poco-y-luego-vuelve",
+    "pregunta": "En la semana 22 tiene 142/88 y se siente bien. Un compañero dice que \"la presión sube un poco con el embarazo\". ¿Qué respondes y qué haces?",
+    "respuesta": "Que es al revés: a esa altura lo normal es que baje un poco. Se repite bien tomada y se valora ese mismo día.",
+    "explicacion": "Basta con que uno de los dos números llegue al límite de 140/90. Sentirse bien no descarta una preeclampsia.",
+    "fuentes": [
+      "res-3280-2018",
+      "nice-ng133"
+    ]
+  },
+  {
+    "id": "una-sola-pierna",
+    "tipo": "aplicacion",
+    "seccion": "la-sangre-coagula-con-mas-facilidad",
+    "pregunta": "Está en la semana 30 y desde ayer tiene la pierna izquierda hinchada y dolorosa; la derecha está igual que siempre. ¿Qué sospechas y qué haces?",
+    "respuesta": "Una trombosis venosa. Va a urgencias ese mismo día para una ecografía de las venas.",
+    "explicacion": "La hinchazón esperable suele ser de los dos pies y aliviar con el descanso. Si además le falta el aire o le duele el pecho, es una emergencia inmediata.",
+    "fuentes": [
+      "rcog-37b",
+      "nhs-trombosis"
+    ]
+  }
+]

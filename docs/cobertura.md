@@ -168,8 +168,8 @@ lección ya escrita o si el estado no es el real.
 | Cordón umbilical | desarrollo-fisiologia-fetal |  | En preparación |
 | Desarrollo por semanas | desarrollo-fisiologia-fetal |  | En preparación |
 | Circulación fetal | desarrollo-fisiologia-fetal |  | En preparación |
-| Cambios cardiovasculares maternos | cambios-maternos-embarazo |  | En preparación |
-| Cambios respiratorios maternos | cambios-maternos-embarazo |  | En preparación |
+| Cambios cardiovasculares maternos | cambios-maternos-embarazo | el-corazon-bombea-mas | Borrador |
+| Cambios respiratorios maternos | cambios-maternos-embarazo | respira-mas-hondo-no-mas-rapido | Borrador |
 
 ## 11. Control prenatal y bienestar fetal
 

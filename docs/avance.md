@@ -10,7 +10,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | --- | --- |
 | 1. `semiologia-terminologia-obstetrica` | Escrito, en borrador |
 | 2. `diagnostico-embarazo-edad-gestacional` | Escrito, en borrador |
-| 3. `cambios-maternos-embarazo` | Pendiente |
+| 3. `cambios-maternos-embarazo` | Escrito, en borrador |
 | 4. `desarrollo-fisiologia-fetal` | Pendiente |
 | 5. `nutricion-medicamentos-embarazo` | Pendiente |
 | 6. `etapas-mecanismos-parto` | Pendiente |
@@ -31,6 +31,12 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 - `rueda-fecha-parto` ("La fecha probable de parto"). Idea: la fecha sale de la última regla y se corre si los ciclos regulares no son de 28 días. Evita sumar 280 días a todas por igual. Nombres: última regla, duración del ciclo, fecha probable. Datos: 280 días más la diferencia con 28; ejemplo del 1 de junio de 2026 con ciclos de 21, 28 y 35 (1, 8 y 15 de marzo de 2027). Fuentes: `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: cambiar la fecha y el ciclo.
 - `margen-datacion` ("Si la ecografía no coincide con la regla"). Idea: el margen para cambiar la fecha crece con las semanas, y la misma diferencia puede cambiarla o no. Evita aplicar un solo margen. Nombres y datos: hasta 8+6, más de 5 días; 9+0 a 15+6, más de 7; 16+0 a 21+6, más de 10; 22+0 a 27+6, más de 14; desde 28+0, más de 21. Fuente: `acog-700`. Conviene tocarla: elegir semana y diferencia, y ver qué fecha se usa.
 - `hcg-no-ubica` ("Qué no dice un número de hCG"). Idea: el mismo valor de hCG puede venir de un embarazo en el útero o de un ectópico. Evita descartar un ectópico por una hCG baja o que sube bien. Nombres: útero, trompa, saco en el útero, saco en la trompa, y el mismo número en los dos. Solo útero y trompas, sin cuerpo. Fuentes: `nice-ng126`, `msd-ectopico`. Basta fija.
+
+**Tema 3, `cambios-maternos-embarazo`.** Curvas y esquemas de órganos sueltos; ninguno necesita mostrar un cuerpo.
+- `sangre-se-diluye` ("La sangre se diluye"). Idea: hay más glóbulos rojos, pero en mucho más líquido. Evita creer que ella perdió glóbulos rojos, y excusar una hemoglobina por debajo del corte. Nombres: plasma, glóbulos rojos, antes y en el embarazo. Datos: plasma, cerca de 50 % más; glóbulos rojos, de 20 a 30 % más. Fuentes: `msd-fisiologia-embarazo`, `glowm-hematologia`. Conviene moverla: pasar de antes a durante.
+- `presion-embarazo` ("La presión baja un poco y luego vuelve"). Idea: la bajada es pequeña y la línea nunca se acerca a 140/90. Evita llamar normal a una presión alta. Nombres: sistólica, diastólica, semanas, límite de 140/90. Datos (valores centrales): 114/70 en la semana 12, 113/69 cerca de la 19, 121/78 en la 40. Fuente: `green-2020`; el límite, `nice-ng133` y `res-3280-2018`. Conviene tocarla: elegir la semana y ver los dos números.
+- `respirar-hondo` ("Respira más hondo, no más rápido"). Idea: cada respiración trae más aire, y el número por minuto casi no cambia. Evita atribuir al embarazo una respiración rápida. Nombres: aire por respiración, respiraciones por minuto, pCO₂. Datos: 15 por minuto como valor central; alarma desde más de 20; pCO₂ de 27 a 32 mmHg. Fuentes: `green-2020`, `soma-pillay-2016`, `socn-disnea-2026`. Conviene moverla: dos ondas en paralelo.
+- `esperable-o-alarma` ("Esperable o alarma"). Idea: la misma molestia puede ser normal o grave según cómo es. Evita decidir solo por el nombre del síntoma. Nombres: falta de aire, hinchazón, mareo, palpitaciones, dolor de cabeza, picazón, y para cada una sus dos columnas. Fuentes: las de la tabla. Conviene tocarla: abrir una molestia y comparar.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
