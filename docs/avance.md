@@ -1,14 +1,14 @@
 # Avance
 
-**Fase actual:** al volver tras 10 minutos fuera, la app empieza en Hoy y ofrece "Sigue donde estabas", en un pull request sin fusionar. El lote 3 de variantes (pull request 23) ya está fusionado.
-**Después:** el lote 4 (historia clínica) y el grupo 2 de contenido. No empezar sin aviso.
+**Fase actual:** variantes de Práctica, lote 4 (historia clínica), el último, en borrador, en un pull request sin fusionar. "Sigue donde estabas" (pull request 24) ya está fusionado.
+**Después:** aprobar el lote 4 y quitar su `borrador`; luego el grupo 2 de contenido. No empezar sin aviso.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
 - Cuestionario a medida desde Repasar o Progreso, con el número que se quiera. Al final dice qué cambió, y todo se actualiza.
 - Progreso con tres gráficas y Ajustes aparte. Los módulos del Temario ya no llevan rayitas.
 - Actividad por día (versión 5 de los datos). Lo de antes se recupera hasta donde se guardó; las copias antiguas siguen sirviendo.
-- La app ya turna variantes de cada pregunta. Escritas y aprobadas 90 de 105: lotes 1, 2 y 3. Cada lote tiene 120 variantes, 60 de ellas casos clínicos.
+- La app ya turna variantes de cada pregunta. Escritas las 105: lotes 1, 2 y 3, aprobados, y lote 4, en borrador. Son 420 variantes, la mitad casos clínicos.
 - Las preguntas de memoria no llevan variantes.
 - **Falta probar en un celular real.**
 

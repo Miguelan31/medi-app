@@ -34,7 +34,141 @@
       "fuentes": [
         "acog-754"
       ],
-      "seccion": "cuando-hacerlo"
+      "seccion": "cuando-hacerlo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 45 años, sin síntomas ni factores de riesgo, pide un examen pélvico para \"descartar un cáncer de ovario\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No sirve para detectarlo a tiempo; hacerlo se decide en conjunto",
+              "correcta": true,
+              "porque": "Se conversan beneficios y daños. Si aparecen síntomas, sí hay que consultar."
+            },
+            {
+              "id": "b",
+              "texto": "Sirve para descartarlo si los ovarios no se llegan a palpar",
+              "porque": "Los ovarios a menudo no se palpan, y eso no descarta un cáncer."
+            },
+            {
+              "id": "c",
+              "texto": "Sirve para detectarlo a tiempo, siempre que se repita todos los años",
+              "porque": "No ha demostrado detectarlo a tiempo, aunque se repita."
+            },
+            {
+              "id": "d",
+              "texto": "No se le puede hacer, porque sin síntomas está prohibido",
+              "porque": "No está prohibido: sin síntomas, la decisión se comparte."
+            }
+          ],
+          "fuentes": [
+            "acog-754",
+            "msd-examen-pelvico"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 29 años pide pastillas anticonceptivas. No tiene síntomas y prefiere que no le hagan un examen pélvico. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se pueden formular sin ese examen",
+              "correcta": true,
+              "porque": "Hace falta para colocar un dispositivo intrauterino, no para las pastillas. La historia clínica sí se completa."
+            },
+            {
+              "id": "b",
+              "texto": "Se formulan solo si acepta el tacto bimanual",
+              "porque": "El tacto no es un requisito, y ella puede rechazarlo."
+            },
+            {
+              "id": "c",
+              "texto": "Se formulan solo después de ver el cuello",
+              "porque": "El espéculo no es un requisito para formularlas."
+            },
+            {
+              "id": "d",
+              "texto": "Se le niegan hasta que acepte examinarse",
+              "porque": "Rechazar un examen no le quita el derecho a la atención."
+            }
+          ],
+          "fuentes": [
+            "msd-examen-pelvico",
+            "acog-754"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En cuál de estas situaciones hay una indicación para proponer un examen pélvico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un sangrado anormal en una mujer que consulta",
+              "correcta": true,
+              "porque": "Es un síntoma que lo justifica. Se hace solo si ella acepta."
+            },
+            {
+              "id": "b",
+              "texto": "El comienzo de unas pastillas anticonceptivas",
+              "porque": "No hace falta para formularlas."
+            },
+            {
+              "id": "c",
+              "texto": "La búsqueda temprana de un cáncer de ovario",
+              "porque": "El examen no sirve para detectarlo a tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "Un control de rutina en una mujer sin síntomas",
+              "porque": "Sin síntomas ni riesgo no hay una indicación clara: la decisión se comparte."
+            }
+          ],
+          "fuentes": [
+            "msd-examen-pelvico",
+            "acog-754"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un estudiante afirma: \"Toda consulta ginecológica incluye un examen pélvico\". ¿Qué corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se hace con un motivo o por decisión compartida",
+              "correcta": true,
+              "porque": "Y siempre con el permiso de la persona."
+            },
+            {
+              "id": "b",
+              "texto": "Se hace siempre, aunque la persona no lo acepte",
+              "porque": "Nadie está obligado a aceptarlo."
+            },
+            {
+              "id": "c",
+              "texto": "Se hace solo cuando ya se sabe el diagnóstico",
+              "porque": "Los síntomas bastan para proponerlo."
+            },
+            {
+              "id": "d",
+              "texto": "Se hace solo para formular anticonceptivos orales",
+              "porque": "No hace falta para formularlos."
+            }
+          ],
+          "fuentes": [
+            "acog-754",
+            "msd-examen-pelvico"
+          ]
+        }
+      ]
     },
     {
       "id": "chaperone",
@@ -70,7 +204,125 @@
         "acog-796",
         "msd-examen-pelvico"
       ],
-      "seccion": "acompanamiento"
+      "seccion": "acompanamiento",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 24 años acepta un examen pélvico y pide que entre su hermana. ¿La hermana reemplaza al acompañante clínico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No: la hermana la apoya; el acompañante clínico es del equipo",
+              "correcta": true,
+              "porque": "Son dos figuras distintas. Se le ofrecen las dos."
+            },
+            {
+              "id": "b",
+              "texto": "Sí: cualquier persona que esté presente en el examen cumple esa función",
+              "porque": "El acompañante clínico es una persona del equipo de salud."
+            },
+            {
+              "id": "c",
+              "texto": "No: la hermana debe salir para que haya privacidad",
+              "porque": "Puede quedarse, porque la paciente lo desea."
+            },
+            {
+              "id": "d",
+              "texto": "Sí: además, la hermana puede autorizar cada parte del examen",
+              "porque": "Solo la paciente autoriza cada parte."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Durante un examen pélvico, una mujer de 37 años pide parar. La acompañante clínica opina que falta poco y que conviene terminar. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Parar: solo la paciente decide si se sigue",
+              "correcta": true,
+              "porque": "El acompañante clínico presencia, no autoriza. Después se conversa cómo continuar, si ella quiere."
+            },
+            {
+              "id": "b",
+              "texto": "Seguir: la acompañante clínica lo autoriza",
+              "porque": "Su función es presenciar el examen, no consentir por la paciente."
+            },
+            {
+              "id": "c",
+              "texto": "Seguir: la paciente ya había aceptado al comienzo",
+              "porque": "Puede retirar su permiso en cualquier momento."
+            },
+            {
+              "id": "d",
+              "texto": "Parar: pero solo si la acompañante está de acuerdo",
+              "porque": "Basta con que la paciente lo pida."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se ofrece también un acompañante clínico en el examen de mama?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque se recomienda para mamas, genitales y recto",
+              "correcta": true,
+              "porque": "No se limita al examen pélvico. Se ofrece según lo que prefiera la paciente."
+            },
+            {
+              "id": "b",
+              "texto": "Porque una sola persona no puede palpar las dos mamas",
+              "porque": "Presencia el examen. No hace falta para palpar."
+            },
+            {
+              "id": "c",
+              "texto": "Porque debe dar el consentimiento si ella duda",
+              "porque": "Solo la paciente puede consentir."
+            },
+            {
+              "id": "d",
+              "texto": "Porque reemplaza a la persona de confianza de la paciente",
+              "porque": "Son figuras distintas, y pueden estar las dos."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué diferencia al acompañante de la paciente del acompañante clínico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Al primero lo elige ella; el segundo es del equipo",
+              "correcta": true,
+              "porque": "Uno da apoyo. El otro presencia el examen como parte de un entorno seguro."
+            },
+            {
+              "id": "b",
+              "texto": "El primero es del equipo; al segundo lo elige ella",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "El primero da el permiso; el segundo hace el examen",
+              "porque": "El permiso lo da la paciente, y ninguno de los dos examina."
+            },
+            {
+              "id": "d",
+              "texto": "El primero está en la consulta; el segundo, solo en cirugía",
+              "porque": "El acompañante clínico está en exámenes de mama, genitales y recto."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "adolescente",
@@ -105,7 +357,129 @@
       "fuentes": [
         "res-3280-2018"
       ],
-      "seccion": "acompanamiento"
+      "seccion": "acompanamiento",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente de 15 años llega con su padre, que responde por ella y no quiere salir. Según la Resolución 3280 de 2018, ¿qué conviene hacer?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Proponer que la primera parte sea a solas con ella",
+              "correcta": true,
+              "porque": "Es lo que la norma prefiere. Después puede haber un espacio con el padre."
+            },
+            {
+              "id": "b",
+              "texto": "Seguir con el padre, porque responde por una menor",
+              "porque": "La norma prefiere una primera parte a solas con ella."
+            },
+            {
+              "id": "c",
+              "texto": "Suspender la consulta hasta que ella venga sola",
+              "porque": "No hay que negarle la atención: basta con proponer un espacio a solas."
+            },
+            {
+              "id": "d",
+              "texto": "Pasar al examen físico para que el padre salga",
+              "porque": "Primero se conversa, y el examen necesita el permiso de ella."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente de 16 años ya conversó a solas contigo. Acepta el examen físico y pide que entre su madre. Según la Resolución 3280 de 2018, ¿qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la madre entre, porque ella lo desea",
+              "correcta": true,
+              "porque": "La adolescente decide si la acompaña. Cada parte se le explica a ella."
+            },
+            {
+              "id": "b",
+              "texto": "Que la madre espere, porque el examen es privado",
+              "porque": "La privacidad no impide que esté quien ella elige."
+            },
+            {
+              "id": "c",
+              "texto": "Que la madre entre y autorice cada parte por ella",
+              "porque": "El permiso para cada parte se le pide a la adolescente."
+            },
+            {
+              "id": "d",
+              "texto": "Que la madre entre solo durante la conversación",
+              "porque": "Puede estar también en el examen físico si ella lo desea."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Según la Resolución 3280 de 2018, ¿de qué depende que el padre o la madre estén en el examen físico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De lo que desee la adolescente",
+              "correcta": true,
+              "porque": "Se le pregunta a ella, preferiblemente a solas."
+            },
+            {
+              "id": "b",
+              "texto": "De lo que decida el padre o la madre",
+              "porque": "Pueden estar si la adolescente lo desea."
+            },
+            {
+              "id": "c",
+              "texto": "De la costumbre de cada consultorio",
+              "porque": "La norma se apoya en el deseo de la adolescente."
+            },
+            {
+              "id": "d",
+              "texto": "De que el examen sea corto o largo",
+              "porque": "La duración no cambia quién decide."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Para qué sirve que la primera parte de la consulta con una adolescente sea a solas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para preguntarle en privado lo más sensible",
+              "correcta": true,
+              "porque": "La historia sexual y social se pregunta en privado y explicando por qué."
+            },
+            {
+              "id": "b",
+              "texto": "Para examinarla sin tener que pedirle permiso",
+              "porque": "El permiso se pide siempre, y para cada parte."
+            },
+            {
+              "id": "c",
+              "texto": "Para impedir que la familia participe después",
+              "porque": "Después puede haber un espacio conjunto."
+            },
+            {
+              "id": "d",
+              "texto": "Para que otra persona cuente su historia",
+              "porque": "La cuenta ella: por eso se empieza a solas."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "msd-historia"
+          ]
+        }
+      ]
     },
     {
       "id": "gravidez",
@@ -140,7 +514,125 @@
       "fuentes": [
         "msd-historia"
       ],
-      "seccion": "antecedentes-obstetricos"
+      "seccion": "antecedentes-obstetricos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 35 años tiene un embarazo confirmado. Antes tuvo un parto a término y una mola. ¿Cuál es su gravidez?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tres: el actual, el parto y la mola",
+              "correcta": true,
+              "porque": "Cuentan todos los embarazos confirmados, terminen como terminen."
+            },
+            {
+              "id": "b",
+              "texto": "Dos: el actual y el parto, sin la mola",
+              "porque": "La mola también fue un embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Dos: el parto y la mola, sin el actual",
+              "porque": "El embarazo actual también cuenta."
+            },
+            {
+              "id": "d",
+              "texto": "Uno: solo el que terminó en un parto",
+              "porque": "Eso se acerca a la paridad, no a la gravidez."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 40 años tuvo dos partos a término, uno de ellos de gemelos, y un aborto. Sus tres hijos viven. ¿Cómo se anota con el sistema TPAL?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "G3 P2-0-1-3",
+              "correcta": true,
+              "porque": "Tres embarazos: dos partos a término, ninguno pretérmino, un aborto y tres hijos vivos."
+            },
+            {
+              "id": "b",
+              "texto": "G4 P3-0-1-3",
+              "porque": "Los gemelos cuentan como un solo embarazo y un solo parto."
+            },
+            {
+              "id": "c",
+              "texto": "G3 P3-0-1-3",
+              "porque": "Los partos a término fueron dos, aunque uno fue de gemelos."
+            },
+            {
+              "id": "d",
+              "texto": "G3 P2-0-1-2",
+              "porque": "El último número son los hijos vivos, y son tres."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué cuenta la gravidez?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los embarazos confirmados, terminen como terminen",
+              "correcta": true,
+              "porque": "Incluye partos, abortos, ectópicos y molas."
+            },
+            {
+              "id": "b",
+              "texto": "Los partos después de cierta edad gestacional",
+              "porque": "Eso es la paridad."
+            },
+            {
+              "id": "c",
+              "texto": "Los hijos vivos, contando a cada gemelo",
+              "porque": "Los hijos vivos se anotan aparte, en el último número del TPAL."
+            },
+            {
+              "id": "d",
+              "texto": "Los embarazos confirmados, menos los ectópicos y molas",
+              "porque": "Esos también cuentan."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "En una nota se lee G4 P1-1-2-3. ¿Cómo puede haber tres hijos vivos con solo dos partos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Uno de los partos fue de gemelos",
+              "correcta": true,
+              "porque": "Es un solo parto, aunque nazcan dos."
+            },
+            {
+              "id": "b",
+              "texto": "Uno de los abortos se sumó a los hijos",
+              "porque": "Los abortos van en el tercer número y no suman hijos vivos."
+            },
+            {
+              "id": "c",
+              "texto": "Hubo un tercer parto que no se cuenta",
+              "porque": "Todos los partos después del límite de edad gestacional se cuentan."
+            },
+            {
+              "id": "d",
+              "texto": "La gravidez se suma al número de hijos",
+              "porque": "La gravidez cuenta embarazos, no hijos."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "siglas",
@@ -175,7 +667,129 @@
       "fuentes": [
         "res-1995-1999"
       ],
-      "seccion": "como-se-registra"
+      "seccion": "como-se-registra",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "En la historia clínica de una mujer de 31 años, un estudiante anotó: \"G2 P1\", con fecha, hora, nombre y firma. Según la Resolución 1995 de 1999, ¿qué debe cambiar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Escribir \"dos embarazos, un parto\"",
+              "correcta": true,
+              "porque": "La historia se escribe sin siglas. Lo demás ya cumple."
+            },
+            {
+              "id": "b",
+              "texto": "Escribir \"G2 P1-0-0-1\", más completo",
+              "porque": "Siguen siendo siglas, aunque den más datos."
+            },
+            {
+              "id": "c",
+              "texto": "Quitar la firma, para cuidar la reserva",
+              "porque": "La firma es obligatoria en cada anotación."
+            },
+            {
+              "id": "d",
+              "texto": "Quitar la hora, porque basta la fecha",
+              "porque": "La norma pide las dos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 48 años aceptó el examen de mama y rechazó el tacto bimanual. ¿Cómo lo registras?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En palabras: lo que encontraste y lo que ella no quiso",
+              "correcta": true,
+              "porque": "La nota incluye también lo que decidió no hacerse, sin juzgarla."
+            },
+            {
+              "id": "b",
+              "texto": "En siglas: las del examen hecho y las del rechazado",
+              "porque": "La norma no permite siglas en la historia clínica."
+            },
+            {
+              "id": "c",
+              "texto": "En palabras: solo lo que encontraste, sin el rechazo",
+              "porque": "También se anota lo que decidió no hacerse."
+            },
+            {
+              "id": "d",
+              "texto": "Con un espacio en blanco: se llena cuando acepte el tacto",
+              "porque": "No se dejan espacios en blanco, y ella puede no aceptarlo nunca."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué anotación cumple la Resolución 1995 de 1999?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Dos embarazos, un parto\", con fecha, hora, nombre y firma",
+              "correcta": true,
+              "porque": "Usa palabras completas y lleva todos los datos que pide la norma."
+            },
+            {
+              "id": "b",
+              "texto": "\"G2 P1\", con fecha, hora, nombre completo y firma",
+              "porque": "Lleva los datos, pero usa siglas."
+            },
+            {
+              "id": "c",
+              "texto": "\"Dos embarazos, un parto\", con fecha y sin nombre ni firma",
+              "porque": "Faltan la hora, el nombre completo y la firma."
+            },
+            {
+              "id": "d",
+              "texto": "\"Dos embarazos\" y un espacio para completar los partos después",
+              "porque": "No se dejan espacios en blanco."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Si la historia clínica se escribe sin siglas, ¿para qué se aprenden G y P?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para comunicarse, no para escribirlas en la historia",
+              "correcta": true,
+              "porque": "Resumen los antecedentes al hablar. En la historia van las palabras completas."
+            },
+            {
+              "id": "b",
+              "texto": "Para escribirlas en la historia y ahorrar espacio",
+              "porque": "La norma pide no usar siglas, aunque la nota quede más larga."
+            },
+            {
+              "id": "c",
+              "texto": "Para escribirlas en la historia si el equipo las conoce",
+              "porque": "La norma no hace esa excepción."
+            },
+            {
+              "id": "d",
+              "texto": "Para reemplazar las preguntas sobre cada parto",
+              "porque": "Hay que preguntar también por la vía, la fecha y las complicaciones."
+            }
+          ],
+          "fuentes": [
+            "res-1995-1999",
+            "msd-historia"
+          ]
+        }
+      ]
     },
     {
       "id": "dispareunia",
@@ -210,7 +824,137 @@
       "fuentes": [
         "sp-dispareunia"
       ],
-      "seccion": "terminologia-ginecologica"
+      "seccion": "terminologia-ginecologica",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "A una mujer de 27 años le duelen las relaciones sexuales y también los días de la menstruación. ¿Cómo describes los dos síntomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dispareunia y dismenorrea",
+              "correcta": true,
+              "porque": "El primero se relaciona con el sexo. El segundo, con la menstruación."
+            },
+            {
+              "id": "b",
+              "texto": "Dispareunia y amenorrea",
+              "porque": "La amenorrea es la falta de menstruación, y ella sí menstrúa."
+            },
+            {
+              "id": "c",
+              "texto": "Sangrado poscoital y dismenorrea",
+              "porque": "Tiene dolor con las relaciones, no sangrado."
+            },
+            {
+              "id": "d",
+              "texto": "Sangrado poscoital y amenorrea",
+              "porque": "Tiene dolor en los dos momentos, y sí menstrúa."
+            }
+          ],
+          "fuentes": [
+            "sp-dispareunia",
+            "sp-dismenorrea"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 33 años dice que tiene \"dismenorrea\". Al preguntarle, el dolor genital aparece después de las relaciones y nunca con la menstruación. ¿Qué concluyes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es dispareunia, aunque duela después",
+              "correcta": true,
+              "porque": "También incluye el dolor que aparece después de la relación."
+            },
+            {
+              "id": "b",
+              "texto": "Es dismenorrea, porque el dolor es genital",
+              "porque": "La dismenorrea ocurre durante la menstruación."
+            },
+            {
+              "id": "c",
+              "texto": "Es sangrado poscoital, porque ocurre después",
+              "porque": "Tiene dolor, no sangrado."
+            },
+            {
+              "id": "d",
+              "texto": "No es dispareunia, porque no duele durante",
+              "porque": "El dolor puede aparecer antes, durante o después."
+            }
+          ],
+          "fuentes": [
+            "sp-dispareunia",
+            "sp-dismenorrea"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pregunta ayuda más a distinguir dispareunia de dismenorrea?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si aparece con el sexo o con la menstruación",
+              "correcta": true,
+              "porque": "El momento en que aparece separa los dos términos."
+            },
+            {
+              "id": "b",
+              "texto": "Si es un dolor leve o un dolor muy intenso",
+              "porque": "Los dos pueden tener distinta intensidad."
+            },
+            {
+              "id": "c",
+              "texto": "Si empezó hace poco o hace mucho tiempo",
+              "porque": "El tiempo de evolución no separa los dos términos."
+            },
+            {
+              "id": "d",
+              "texto": "Si alguna persona de la familia tiene el mismo dolor",
+              "porque": "Ese antecedente no define ninguno de los dos."
+            }
+          ],
+          "fuentes": [
+            "sp-dispareunia",
+            "sp-dismenorrea"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un texto dice: \"La dispareunia es el dolor que ocurre solo durante la relación sexual\". ¿Qué corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "También puede ocurrir antes o después",
+              "correcta": true,
+              "porque": "Es un dolor genital persistente o repetido en cualquiera de esos momentos."
+            },
+            {
+              "id": "b",
+              "texto": "También es el dolor de la menstruación",
+              "porque": "Ese dolor se llama dismenorrea."
+            },
+            {
+              "id": "c",
+              "texto": "También es el sangrado que viene después",
+              "porque": "Ese es el sangrado poscoital."
+            },
+            {
+              "id": "d",
+              "texto": "Ocurre antes, pero nunca después",
+              "porque": "Puede ocurrir antes, durante o después."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "figo",
@@ -245,7 +989,125 @@
       "fuentes": [
         "jain-2023-figo"
       ],
-      "seccion": "terminologia-ginecologica"
+      "seccion": "terminologia-ginecologica",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 42 años trae un informe que solo dice \"menometrorragia\". ¿Qué le preguntas para describir su sangrado como recomienda FIGO?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cada cuánto viene, cuánto dura, si es regular y cuánto sangra",
+              "correcta": true,
+              "porque": "Son las cuatro características: frecuencia, duración, regularidad y volumen."
+            },
+            {
+              "id": "b",
+              "texto": "Solo cuánto sangra, porque la palabra ya dice todo lo demás",
+              "porque": "La palabra se usaba con sentidos distintos y no aclara el resto."
+            },
+            {
+              "id": "c",
+              "texto": "Solo cada cuánto viene, porque el volumen no se puede valorar",
+              "porque": "El volumen también se pregunta y se describe."
+            },
+            {
+              "id": "d",
+              "texto": "Nada más, porque la palabra ya describe todo el problema",
+              "porque": "FIGO recomienda abandonarla porque no era uniforme."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Dos informes dicen \"menorragia\". Al preguntar, una paciente sangra muchos días y la otra, pocos días pero en gran cantidad. ¿Qué muestra este ejemplo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la misma palabra puede decir cosas distintas",
+              "correcta": true,
+              "porque": "En una cambió la duración y en la otra, el volumen."
+            },
+            {
+              "id": "b",
+              "texto": "Que las dos pacientes tienen la misma enfermedad",
+              "porque": "La palabra describía un síntoma, no una causa."
+            },
+            {
+              "id": "c",
+              "texto": "Que duración y volumen son la misma medida",
+              "porque": "Son dos características distintas."
+            },
+            {
+              "id": "d",
+              "texto": "Que hay que elegir otra palabra parecida, más corta",
+              "porque": "Lo que se recomienda es describir las cuatro características."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué nota sigue la recomendación de FIGO para describir un sangrado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Frecuencia normal, duración larga, regular, volumen abundante\"",
+              "correcta": true,
+              "porque": "Describe las cuatro características, sin términos confusos."
+            },
+            {
+              "id": "b",
+              "texto": "\"Menorragia de varios meses, en una paciente con ciclos normales\"",
+              "porque": "Usa una palabra que FIGO recomienda abandonar."
+            },
+            {
+              "id": "c",
+              "texto": "\"Menometrorragia, con mejoría en el último mes\"",
+              "porque": "Usa una palabra que FIGO recomienda abandonar."
+            },
+            {
+              "id": "d",
+              "texto": "\"Sangrado anormal, sin otros datos de importancia\"",
+              "porque": "No dice qué característica está alterada."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Ya anotaste frecuencia, duración y regularidad de un sangrado. Según FIGO, ¿qué falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El volumen del sangrado",
+              "correcta": true,
+              "porque": "Es la cuarta característica."
+            },
+            {
+              "id": "b",
+              "texto": "El color de la sangre",
+              "porque": "No es una de las cuatro características."
+            },
+            {
+              "id": "c",
+              "texto": "El dolor que lo acompaña",
+              "porque": "Conviene preguntarlo, pero no es una de las cuatro."
+            },
+            {
+              "id": "d",
+              "texto": "La causa del sangrado",
+              "porque": "Se busca después. Primero se describe."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "mama-col",
@@ -280,7 +1142,133 @@
       "fuentes": [
         "res-3280-2018"
       ],
-      "seccion": "cuando"
+      "seccion": "cuando",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 43 años, sin síntomas, pregunta qué tamización de mama le corresponde en Colombia. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Examen clínico cada año; la mamografía empieza a los 50",
+              "correcta": true,
+              "porque": "Es lo que pide la Resolución 3280 de 2018. Si nota un cambio, debe consultar sin esperar."
+            },
+            {
+              "id": "b",
+              "texto": "Mamografía cada 2 años; el examen clínico empieza a los 50",
+              "porque": "Es al revés: el examen clínico empieza a los 40."
+            },
+            {
+              "id": "c",
+              "texto": "Examen clínico y mamografía, los dos cada año",
+              "porque": "A su edad le corresponde el examen clínico. La mamografía es cada 2 años desde los 50."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna por ahora: toda la tamización empieza a los 50",
+              "porque": "El examen clínico anual empieza a los 40."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 34 años nota un bulto en la mama. Le dicen que vuelva a los 40, cuando le toque el examen clínico anual. ¿Cuál es el error?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tratarla como si no tuviera síntomas",
+              "correcta": true,
+              "porque": "Las edades de tamización son para mujeres sin síntomas. Su bulto se estudia ahora."
+            },
+            {
+              "id": "b",
+              "texto": "Citarla a los 40 y no a los 50 años",
+              "porque": "Tampoco a los 50: su bulto se estudia ahora."
+            },
+            {
+              "id": "c",
+              "texto": "Pensar que el examen clínico es cada año",
+              "porque": "Eso es correcto en mujeres sin síntomas. El error es hacerla esperar."
+            },
+            {
+              "id": "d",
+              "texto": "No hay error: a su edad no se estudian",
+              "porque": "Todo bulto palpable se estudia, sin esperar una edad."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-masa-mamaria"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Según la Resolución 3280 de 2018, ¿qué se añade a los 50 años en una mujer sin síntomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La mamografía, cada 2 años",
+              "correcta": true,
+              "porque": "Se hace hasta los 69. El examen clínico anual ya había empezado a los 40."
+            },
+            {
+              "id": "b",
+              "texto": "El examen clínico, cada año",
+              "porque": "Empieza antes, a los 40."
+            },
+            {
+              "id": "c",
+              "texto": "La mamografía, todos los años",
+              "porque": "La norma la pide cada 2 años."
+            },
+            {
+              "id": "d",
+              "texto": "La biopsia, cada 2 años",
+              "porque": "Se hace si hay algo sospechoso, no como tamización."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Las guías no coinciden en el examen clínico de mama para mujeres sin síntomas. ¿Qué se sigue en Colombia desde los 40 años?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La norma colombiana: hacerlo cada año",
+              "correcta": true,
+              "porque": "Es la que se aplica en el país."
+            },
+            {
+              "id": "b",
+              "texto": "La guía de ACOG: hacerlo sin conversarlo",
+              "porque": "ACOG propone ofrecerlo y conversar riesgos y beneficios."
+            },
+            {
+              "id": "c",
+              "texto": "La Sociedad Americana de Cáncer: no hacerlo",
+              "porque": "En Colombia se sigue la norma colombiana."
+            },
+            {
+              "id": "d",
+              "texto": "La norma colombiana: hacerlo cada dos años",
+              "porque": "Cada 2 años es la mamografía, desde los 50."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-examen-mama"
+          ]
+        }
+      ]
     },
     {
       "id": "bulto-doloroso",
@@ -316,7 +1304,130 @@
         "sp-masa-mamaria",
         "nice-ng12"
       ],
-      "seccion": "signos-de-alarma"
+      "seccion": "signos-de-alarma",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 32 años tiene un bulto nuevo en la mama. Le duele más antes de la menstruación y pregunta si puede esperar unos meses. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No conviene esperar: el dolor no indica que sea benigno",
+              "correcta": true,
+              "porque": "Se le propone examinarla y pedir imágenes, con su permiso."
+            },
+            {
+              "id": "b",
+              "texto": "Puede esperar: si cambia con el ciclo menstrual, no es un cáncer",
+              "porque": "No se puede suponer sin estudiarlo."
+            },
+            {
+              "id": "c",
+              "texto": "Puede esperar: a su edad no se estudian los bultos",
+              "porque": "Todo bulto palpable se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "No conviene esperar: el dolor indica que es un cáncer",
+              "porque": "El dolor no confirma ni descarta un cáncer."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Dos mujeres de 45 años tienen un bulto nuevo sin explicación en la mama. A una le duele y a la otra no. ¿A cuál hay que estudiar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A las dos: el dolor no cambia la necesidad de estudiarlo",
+              "correcta": true,
+              "porque": "Todo bulto palpable se estudia."
+            },
+            {
+              "id": "b",
+              "texto": "Solo a la que no tiene dolor: el que duele siempre es benigno",
+              "porque": "El dolor no lo hace benigno."
+            },
+            {
+              "id": "c",
+              "texto": "Solo a la que tiene dolor: el otro es una variación normal",
+              "porque": "Un bulto nuevo sin dolor también se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "A ninguna: las dos deben esperar a la próxima mamografía",
+              "porque": "La tamización es para mujeres sin síntomas."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué papel tiene el dolor al valorar un bulto en la mama?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se anota, pero no decide si se estudia",
+              "correcta": true,
+              "porque": "Describe el bulto. El estudio se hace con dolor o sin él."
+            },
+            {
+              "id": "b",
+              "texto": "Indica que es benigno y evita el estudio",
+              "porque": "Un bulto que duele también puede ser un cáncer."
+            },
+            {
+              "id": "c",
+              "texto": "Indica que es maligno y evita la biopsia",
+              "porque": "No confirma un cáncer. Si algo es sospechoso, hace falta la biopsia."
+            },
+            {
+              "id": "d",
+              "texto": "No se anota, porque no aporta ningún dato",
+              "porque": "Se anota junto al tamaño, la forma y la movilidad."
+            }
+          ],
+          "fuentes": [
+            "sp-masa-mamaria",
+            "nice-ng12",
+            "sp-examen-mama"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Alguien dice: \"Si el bulto duele, no es cáncer\". ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El dolor no lo descarta: hay que estudiarlo",
+              "correcta": true,
+              "porque": "Suele empezarse con imágenes, y con biopsia si algo es sospechoso."
+            },
+            {
+              "id": "b",
+              "texto": "Es cierto: basta con vigilarlo en casa",
+              "porque": "Un bulto palpable se estudia, no solo se vigila."
+            },
+            {
+              "id": "c",
+              "texto": "Es cierto, pero solo antes de los 40 años",
+              "porque": "El dolor no lo descarta a ninguna edad."
+            },
+            {
+              "id": "d",
+              "texto": "El dolor lo confirma: ya no hacen falta imágenes",
+              "porque": "El dolor tampoco confirma un cáncer."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lado-sano",
@@ -351,7 +1462,125 @@
       "fuentes": [
         "sp-examen-mama"
       ],
-      "seccion": "como"
+      "seccion": "como",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 44 años consulta por un bulto en la mama izquierda y acepta el examen. Empiezas a palpar la derecha y pregunta por qué. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que así conoces primero su tejido normal",
+              "correcta": true,
+              "porque": "Después se palpa la izquierda y se compara."
+            },
+            {
+              "id": "b",
+              "texto": "Que así evitas tener que examinar la otra",
+              "porque": "Se examinan las dos, y el bulto con más detalle."
+            },
+            {
+              "id": "c",
+              "texto": "Que así compruebas que el bulto es benigno",
+              "porque": "Palpar el lado sano no dice qué es el bulto. Hay que estudiarlo."
+            },
+            {
+              "id": "d",
+              "texto": "Que en la derecha suele haber otro bulto",
+              "porque": "Se empieza por allí para tener con qué comparar."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 50 años tiene secreción por el pezón derecho y acepta el examen. Ya hiciste la inspección. ¿En qué orden sigues?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mama izquierda, mama derecha, pezón y ganglios",
+              "correcta": true,
+              "porque": "Se palpa primero el lado sano, y al final se revisan pezón y ganglios."
+            },
+            {
+              "id": "b",
+              "texto": "Pezón derecho, mama derecha, mama izquierda y ganglios",
+              "porque": "El lado con el síntoma no va primero."
+            },
+            {
+              "id": "c",
+              "texto": "Ganglios, mama derecha, pezón y mama izquierda",
+              "porque": "Los ganglios se palpan al final, y se empieza por el lado sano."
+            },
+            {
+              "id": "d",
+              "texto": "Mama derecha, pezón y ganglios, sin la izquierda",
+              "porque": "También se examina el lado sano, y va primero."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuándo importa por qué mama se empieza la palpación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando hay un síntoma: se empieza por la sana",
+              "correcta": true,
+              "porque": "Sirve de referencia para comparar."
+            },
+            {
+              "id": "b",
+              "texto": "Cuando hay un síntoma: se empieza por la afectada",
+              "porque": "Se deja para después de conocer el tejido normal."
+            },
+            {
+              "id": "c",
+              "texto": "Siempre: se empieza por la de mayor tamaño",
+              "porque": "El orden depende de si hay un síntoma en un lado."
+            },
+            {
+              "id": "d",
+              "texto": "Nunca: basta con palpar la que tiene el síntoma",
+              "porque": "Se palpan las dos, y la sana va primero."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un estudiante quiere palpar solo la mama que tiene el bulto, para terminar antes. ¿Qué se pierde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La comparación con el tejido normal de la paciente",
+              "correcta": true,
+              "porque": "Por eso se palpa primero la mama sana, si ella acepta."
+            },
+            {
+              "id": "b",
+              "texto": "La posibilidad de pedir imágenes de ese bulto",
+              "porque": "Las imágenes se piden igual: todo bulto palpable se estudia."
+            },
+            {
+              "id": "c",
+              "texto": "La oportunidad de examinar los ganglios de la axila",
+              "porque": "Se pueden examinar igual, y también hacen falta."
+            },
+            {
+              "id": "d",
+              "texto": "El permiso que ya le había dado la paciente",
+              "porque": "El permiso sigue siendo suyo. Lo que falta es la mama sana."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "uretra",
@@ -386,7 +1615,129 @@
       "fuentes": [
         "sp-examen-pelvico"
       ],
-      "seccion": "especulo"
+      "seccion": "especulo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 28 años acepta el espéculo. Al introducirlo siente mucha molestia hacia delante y pide parar. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Parar y, si ella quiere seguir, dirigirlo hacia atrás",
+              "correcta": true,
+              "porque": "Hacia delante presiona la uretra, que es muy sensible."
+            },
+            {
+              "id": "b",
+              "texto": "Seguir, porque la molestia pasa cuando se abre",
+              "porque": "Si pide parar, se para."
+            },
+            {
+              "id": "c",
+              "texto": "Parar y, si ella quiere seguir, dirigirlo más hacia delante",
+              "porque": "Presionaría más la uretra."
+            },
+            {
+              "id": "d",
+              "texto": "Seguir, porque ya había aceptado el espéculo",
+              "porque": "Puede retirar su permiso en cualquier momento."
+            }
+          ],
+          "fuentes": [
+            "sp-examen-pelvico",
+            "msd-examen-pelvico"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Con el permiso de la paciente, un estudiante va a introducir el espéculo cerrado y apunta hacia el pubis. ¿Qué le corriges antes de que siga?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La dirección: debe ir hacia el sacro",
+              "correcta": true,
+              "porque": "Hacia el pubis presionaría la uretra."
+            },
+            {
+              "id": "b",
+              "texto": "La forma: debe entrar ya abierto",
+              "porque": "Entra cerrado y se abre al llegar al fondo."
+            },
+            {
+              "id": "c",
+              "texto": "El momento: primero va el tacto bimanual",
+              "porque": "El orden es inspección, espéculo y tacto bimanual."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: hacia el pubis molesta menos",
+              "porque": "Hacia el pubis está la uretra, que es muy sensible."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué dato de la anatomía explica que el espéculo se dirija hacia el sacro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La uretra está delante de la vagina",
+              "correcta": true,
+              "porque": "Al ir hacia atrás, se evita presionarla."
+            },
+            {
+              "id": "b",
+              "texto": "El recto está por delante de la vagina",
+              "porque": "El recto está detrás."
+            },
+            {
+              "id": "c",
+              "texto": "La uretra está por detrás de la vagina",
+              "porque": "Está delante: por eso el espéculo se aleja de ella."
+            },
+            {
+              "id": "d",
+              "texto": "El cuello uterino siempre mira hacia delante",
+              "porque": "Su dirección depende de la posición del útero."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "En el tacto bimanual, ¿qué cuidado tiene la misma razón que dirigir el espéculo hacia atrás?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No apoyar el pulgar en la uretra",
+              "correcta": true,
+              "porque": "En los dos casos se evita presionar una zona muy sensible."
+            },
+            {
+              "id": "b",
+              "texto": "Palpar los anexos a cada lado",
+              "porque": "Sirve para explorar los ovarios y las trompas."
+            },
+            {
+              "id": "c",
+              "texto": "Poner la otra mano en el abdomen",
+              "porque": "Sirve para sentir el útero entre las dos manos."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que vacíe antes la vejiga",
+              "porque": "Se hace porque la vejiga llena molesta y dificulta el examen."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "cuello-retro",
@@ -421,7 +1772,125 @@
       "fuentes": [
         "sp-examen-pelvico"
       ],
-      "seccion": "especulo"
+      "seccion": "especulo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 38 años acepta el espéculo. Su útero está en anteversión y no logras ver el cuello. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Retirarlo un poco y buscar más hacia atrás",
+              "correcta": true,
+              "porque": "En anteversión, el cuello mira hacia atrás. Se le avisa antes de moverlo."
+            },
+            {
+              "id": "b",
+              "texto": "Retirarlo un poco y buscar más hacia delante",
+              "porque": "Eso sirve si el útero está en retroversión."
+            },
+            {
+              "id": "c",
+              "texto": "Abrirlo más, sin cambiar la dirección",
+              "porque": "Primero se cambia la dirección. Abrirlo más puede molestar sin ayudar."
+            },
+            {
+              "id": "d",
+              "texto": "Empujarlo más adentro, sin avisarle",
+              "porque": "Se le avisa de cada paso, y lo que hay que cambiar es la dirección."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "En un examen que la paciente aceptó, no ves el cuello con el espéculo hacia atrás. Lo retiras un poco, lo diriges hacia delante y aparece. ¿Qué posición del útero lo explica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Retroversión: el cuello mira hacia delante",
+              "correcta": true,
+              "porque": "El cuerpo se inclina hacia atrás, y el cuello queda al contrario."
+            },
+            {
+              "id": "b",
+              "texto": "Anteversión: el cuello mira hacia delante",
+              "porque": "En anteversión, el cuello mira hacia atrás."
+            },
+            {
+              "id": "c",
+              "texto": "Retroversión: el cuello mira hacia atrás",
+              "porque": "El cuello apareció delante, como se espera en la retroversión."
+            },
+            {
+              "id": "d",
+              "texto": "Anteversión: el cuerpo se inclina hacia atrás",
+              "porque": "En anteversión, el cuerpo se inclina hacia delante."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué relación hay entre la inclinación del cuerpo del útero y la dirección del cuello?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Son contrarias: si uno va atrás, el otro mira adelante",
+              "correcta": true,
+              "porque": "Por eso la posición del útero ayuda a encontrar el cuello."
+            },
+            {
+              "id": "b",
+              "texto": "Son iguales: si uno va atrás, el otro mira también atrás",
+              "porque": "En la retroversión, el cuello mira hacia delante."
+            },
+            {
+              "id": "c",
+              "texto": "No hay relación: el cuello mira siempre hacia atrás",
+              "porque": "Mira hacia atrás en la anteversión, no siempre."
+            },
+            {
+              "id": "d",
+              "texto": "No hay relación: el cuello mira siempre al centro",
+              "porque": "Su dirección cambia con la posición del útero."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "No ves el cuello con el espéculo. ¿Para qué te sirve saber la posición del útero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para saber hacia dónde buscar",
+              "correcta": true,
+              "porque": "En anteversión, hacia atrás. En retroversión, hacia delante."
+            },
+            {
+              "id": "b",
+              "texto": "Para saber si puedes empujar más",
+              "porque": "Se retira un poco y se cambia la dirección. No se fuerza."
+            },
+            {
+              "id": "c",
+              "texto": "Para no tener que avisarle",
+              "porque": "Se le avisa siempre antes de volver a mover el espéculo."
+            },
+            {
+              "id": "d",
+              "texto": "Para dar por normal el cuello",
+              "porque": "Sin verlo no se puede valorar."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lesion-citologia",
@@ -457,7 +1926,130 @@
         "msd-examen-pelvico",
         "res-3280-2018"
       ],
-      "seccion": "especulo"
+      "seccion": "especulo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 39 años tiene sangrado poscoital desde hace meses. Su citología reciente es normal. Con su permiso pones el espéculo y ves una úlcera en el cuello. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Estudiar la úlcera ahora, aunque la citología sea normal",
+              "correcta": true,
+              "porque": "Una lesión visible se estudia, y el sangrado que persiste también."
+            },
+            {
+              "id": "b",
+              "texto": "Atribuir el sangrado a la relación y no hacer más estudios",
+              "porque": "El sangrado poscoital que persiste se estudia."
+            },
+            {
+              "id": "c",
+              "texto": "Repetir la citología y esperar su resultado para decidir",
+              "porque": "El estudio de una lesión visible no espera la tamización."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar, porque una citología reciente descarta un cáncer",
+              "porque": "No descarta lo que se está viendo."
+            }
+          ],
+          "fuentes": [
+            "msd-examen-pelvico",
+            "res-3280-2018",
+            "sp-ectropion"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "En Colombia, el cuello de una mujer de 52 años tiene aspecto de cáncer invasor. No se ha hecho la prueba de tamización. ¿Qué va primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Gestionar la biopsia, en máximo una semana",
+              "correcta": true,
+              "porque": "Es lo que pide la Resolución 3280 de 2018, sin esperar la prueba de tamización. Se le explica y se pide su permiso."
+            },
+            {
+              "id": "b",
+              "texto": "Hacer la tamización y decidir según el resultado",
+              "porque": "La biopsia no debe esperar esa prueba."
+            },
+            {
+              "id": "c",
+              "texto": "Gestionar la biopsia en su próximo control anual",
+              "porque": "El plazo máximo es de 1 semana."
+            },
+            {
+              "id": "d",
+              "texto": "Hacer la tamización y repetirla en unos meses",
+              "porque": "Retrasaría el diagnóstico. Corresponde gestionar ya la biopsia."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué una citología normal no basta cuando se ve una lesión en el cuello?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la tamización es para personas sin signos",
+              "correcta": true,
+              "porque": "Con una lesión a la vista hay que estudiarla directamente."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la citología solo sirve después de los 50 años",
+              "porque": "Lo que cambia aquí es que hay una lesión visible, no la edad."
+            },
+            {
+              "id": "c",
+              "texto": "Porque toda lesión visible es un cáncer",
+              "porque": "Puede no serlo. Se estudia para saberlo."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la citología normal provoca la lesión",
+              "porque": "La citología no causa la lesión."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un colega dice: \"Hay una lesión en el cuello, pero la citología es normal: que espere a la próxima\". ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la lesión se estudia ya, sin esperar",
+              "correcta": true,
+              "porque": "Una citología normal no descarta lo que se está viendo."
+            },
+            {
+              "id": "b",
+              "texto": "Que puede esperar si la lesión no duele",
+              "porque": "Que no duela no permite esperar: hay que estudiarla."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede esperar si la citología es de este año",
+              "porque": "Aunque sea reciente, la lesión visible se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Que ya no necesita más tamizaciones",
+              "porque": "Hay que estudiar la lesión, y sus controles siguen después."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fijo",
@@ -493,7 +2085,125 @@
         "msd-examen-pelvico",
         "sp-examen-pelvico"
       ],
-      "seccion": "tacto-bimanual"
+      "seccion": "tacto-bimanual",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 36 años con una cirugía pélvica previa acepta el tacto bimanual. Su útero tiene tamaño normal, pero no se mueve. ¿Qué puede explicarlo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Adherencias que dejó la cirugía",
+              "correcta": true,
+              "porque": "Es una causa posible. Aun así se estudia, porque un cáncer también puede fijarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Miomas que agrandaron el útero",
+              "porque": "Dan un útero grande e irregular, y este tiene tamaño normal."
+            },
+            {
+              "id": "c",
+              "texto": "Un útero que es normal si no se mueve",
+              "porque": "El útero normal es móvil. Este hallazgo se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Una anteversión, que lo deja inmóvil",
+              "porque": "Es una posición común y no le quita movilidad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Dos mujeres con prueba de embarazo negativa aceptan el tacto bimanual. El útero de la primera es grande, irregular y móvil. El de la segunda tiene tamaño normal y está fijo. ¿Qué sugiere cada uno?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Miomas en la primera; adherencias en la segunda",
+              "correcta": true,
+              "porque": "Un contorno irregular orienta a miomas. La falta de movilidad, a adherencias. Los dos se estudian."
+            },
+            {
+              "id": "b",
+              "texto": "Adherencias en la primera; miomas en la segunda",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "Miomas en las dos, de distinto tamaño",
+              "porque": "El segundo tiene tamaño normal: lo que llama la atención es que está fijo."
+            },
+            {
+              "id": "d",
+              "texto": "Variaciones normales en las dos",
+              "porque": "Los dos hallazgos necesitan estudio."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué causas pueden dejar fijo el útero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una infección, una cirugía, la endometriosis o un cáncer",
+              "correcta": true,
+              "porque": "Las tres primeras lo fijan con adherencias. Por eso el hallazgo se estudia."
+            },
+            {
+              "id": "b",
+              "texto": "La anteversión, la menopausia, un parto o la lactancia",
+              "porque": "Ninguna de ellas le quita movilidad."
+            },
+            {
+              "id": "c",
+              "texto": "Los miomas pequeños, un flujo, un ectropión o la menstruación",
+              "porque": "No son las causas que lo fijan."
+            },
+            {
+              "id": "d",
+              "texto": "La vejiga llena, el espéculo, el lubricante o la postura",
+              "porque": "Pueden molestar o dificultar el examen, pero no lo fijan."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "En una nota del tacto bimanual solo se lee \"útero de tamaño normal\". ¿Por qué es incompleta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque un útero de ese tamaño puede estar fijo",
+              "correcta": true,
+              "porque": "También se anotan la forma, la movilidad y el dolor."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el tamaño no se puede valorar con el tacto",
+              "porque": "Sí se valora, junto con la forma, la movilidad y el dolor."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el tamaño normal ya indica endometriosis",
+              "porque": "El tamaño normal no indica una enfermedad."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo importa si se palpan los ovarios",
+              "porque": "A menudo no se palpan. El útero se describe igual."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "dolor-cuello",
@@ -529,7 +2239,125 @@
         "msd-examen-pelvico",
         "sp-epi"
       ],
-      "seccion": "tacto-bimanual"
+      "seccion": "tacto-bimanual",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 23 años que toma anticonceptivos tiene dolor pélvico. Acepta el tacto y le duele un anexo. Cree que no hace falta una prueba de embarazo. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí hace falta: un ectópico puede dar ese dolor",
+              "correcta": true,
+              "porque": "Es un signo de alarma si el embarazo es posible. Los anticonceptivos no lo descartan del todo."
+            },
+            {
+              "id": "b",
+              "texto": "No hace falta: los anticonceptivos descartan un embarazo",
+              "porque": "Reducen el riesgo, pero no lo eliminan. La prueba va primero."
+            },
+            {
+              "id": "c",
+              "texto": "No hace falta: el dolor en un anexo es de una infección",
+              "porque": "También puede ser un ectópico. La prueba ayuda a distinguirlo."
+            },
+            {
+              "id": "d",
+              "texto": "Sí hace falta, pero solo si deja de menstruar",
+              "porque": "Ante un dolor pélvico se descarta un embarazo, aunque no haya retraso."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 30 años tiene flujo y dolor al mover el cuello. Se piensa en una infección pélvica, pero la prueba de embarazo es positiva. ¿Qué cambia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ahora urge descartar un embarazo ectópico",
+              "correcta": true,
+              "porque": "La infección también se valora, pero sin retrasar esa búsqueda."
+            },
+            {
+              "id": "b",
+              "texto": "Nada: el flujo confirma la infección pélvica",
+              "porque": "El dolor al mover el cuello no es exclusivo de una infección."
+            },
+            {
+              "id": "c",
+              "texto": "Nada: ese dolor es normal en todo embarazo",
+              "porque": "Con un embarazo posible, ese dolor es un signo de alarma."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: si hay flujo, no puede ser un ectópico",
+              "porque": "El flujo no descarta un ectópico. Hay que buscarlo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el dolor al mover el cuello no basta para diagnosticar una infección pélvica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque también puede deberse a un ectópico",
+              "correcta": true,
+              "porque": "Por eso se descarta un embarazo al estudiar ese dolor."
+            },
+            {
+              "id": "b",
+              "texto": "Porque en una infección pélvica nunca aparece",
+              "porque": "Sí aparece: sugiere inflamación pélvica."
+            },
+            {
+              "id": "c",
+              "texto": "Porque es un hallazgo normal en todo examen",
+              "porque": "No es normal que duela. Hay que buscar la causa."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo aparece cuando hay un ectropión",
+              "porque": "El ectropión no explica ese dolor."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué dato hace que el dolor al mover el cuello obligue a pensar en un embarazo ectópico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sea posible un embarazo",
+              "correcta": true,
+              "porque": "Por ejemplo, si hay un retraso. Se confirma o descarta con una prueba."
+            },
+            {
+              "id": "b",
+              "texto": "Que el útero esté en retroversión",
+              "porque": "La posición del útero no orienta a un ectópico."
+            },
+            {
+              "id": "c",
+              "texto": "Que los ovarios no se palpen",
+              "porque": "A menudo no se palpan, y eso no orienta a un ectópico."
+            },
+            {
+              "id": "d",
+              "texto": "Que la citología sea reciente",
+              "porque": "La citología busca lesiones del cuello, no un embarazo."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
