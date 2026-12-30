@@ -35,7 +35,121 @@
         "openstax-28-1",
         "sp-embriologia-semana-1"
       ],
-      "seccion": "un-encuentro-con-plazo-corto"
+      "seccion": "un-encuentro-con-plazo-corto",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una pareja tuvo una única relación sexual dos días después de la ovulación. ¿Por qué es poco probable un embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El ovocito ya no se puede fecundar: vive cerca de un día",
+              "correcta": true,
+              "porque": "Cuando llegan los espermatozoides, su plazo ya pasó."
+            },
+            {
+              "id": "b",
+              "texto": "Los espermatozoides ya murieron: solo viven unas horas",
+              "porque": "Sobreviven varios días."
+            },
+            {
+              "id": "c",
+              "texto": "El ovocito ya se implantó: no necesita un espermatozoide",
+              "porque": "Sin fecundación no hay un embrión que se implante."
+            },
+            {
+              "id": "d",
+              "texto": "La ovulación se repite: hay que esperar a la del día siguiente",
+              "porque": "En ese ciclo, el ovocito ya salió."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer ovuló un jueves. Tuvo relaciones el martes anterior y el domingo siguiente. ¿Cuál pudo dar lugar a un embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La del martes: los espermatozoides pudieron esperar",
+              "correcta": true,
+              "porque": "Sobreviven varios días en el aparato genital femenino."
+            },
+            {
+              "id": "b",
+              "texto": "La del domingo: el ovocito pudo esperar en la trompa",
+              "porque": "El ovocito vive cerca de un día."
+            },
+            {
+              "id": "c",
+              "texto": "Las dos por igual: ambos gametos duran lo mismo",
+              "porque": "El ovocito dura mucho menos que los espermatozoides."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna: solo cuenta el día exacto de la ovulación",
+              "porque": "Una relación de días antes también puede terminar en embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué gameto pone el plazo más corto para la fecundación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El ovocito, que vive cerca de un día",
+              "correcta": true,
+              "porque": "Por eso los espermatozoides suelen llegar antes que él."
+            },
+            {
+              "id": "b",
+              "texto": "El espermatozoide, que vive pocas horas",
+              "porque": "Sobrevive varios días."
+            },
+            {
+              "id": "c",
+              "texto": "El ovocito, que vive cerca de una semana",
+              "porque": "Vive mucho menos: cerca de un día."
+            },
+            {
+              "id": "d",
+              "texto": "Los dos por igual, porque viven lo mismo",
+              "porque": "El espermatozoide dura más."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Alguien afirma: \"Solo hay embarazo si la relación ocurre el mismo día de la ovulación\". ¿Qué olvida?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los espermatozoides sobreviven unos días",
+              "correcta": true,
+              "porque": "Pueden haber llegado antes y esperar al ovocito."
+            },
+            {
+              "id": "b",
+              "texto": "Que el ovocito sobrevive un par de semanas",
+              "porque": "Vive cerca de un día."
+            },
+            {
+              "id": "c",
+              "texto": "Que la ovulación se repite varios días seguidos",
+              "porque": "El plazo depende de cuánto viven los gametos, no de repetir la ovulación."
+            },
+            {
+              "id": "d",
+              "texto": "Que el embrión se forma antes de la ovulación",
+              "porque": "Primero el ovocito tiene que salir y unirse a un espermatozoide."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "capacitacion",
@@ -70,7 +184,121 @@
       "fuentes": [
         "openstax-28-1"
       ],
-      "seccion": "los-pasos"
+      "seccion": "los-pasos",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En el estudio de una pareja, los espermatozoides llegan hasta el ovocito, pero no liberan enzimas al tocar la zona pelúcida. ¿Qué consecuencia tiene?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No abren camino y la fusión no llega a ocurrir",
+              "correcta": true,
+              "porque": "Falta la reacción acrosómica, que sigue a la capacitación."
+            },
+            {
+              "id": "b",
+              "texto": "Entran varios a la vez y sobran cromosomas",
+              "porque": "Sin enzimas no entra ninguno."
+            },
+            {
+              "id": "c",
+              "texto": "Entra uno, pero el cigoto no logra dividirse después",
+              "porque": "Sin atravesar la zona pelúcida no se forma el cigoto."
+            },
+            {
+              "id": "d",
+              "texto": "Endurecen la zona pelúcida antes de tiempo",
+              "porque": "La endurece la reacción cortical del ovocito, después de la fusión."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "En un laboratorio se ponen espermatozoides sin capacitar junto a los ovocitos de una mujer de 35 años. ¿Qué esperas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no los fecunden: les falta un paso previo",
+              "correcta": true,
+              "porque": "Sin capacitación, su membrana no está lista para liberar enzimas."
+            },
+            {
+              "id": "b",
+              "texto": "Que los fecunden antes: conservan su energía",
+              "porque": "Sin capacitación no pueden fecundar."
+            },
+            {
+              "id": "c",
+              "texto": "Que los fecunden igual: ese paso es del ovocito",
+              "porque": "La capacitación es un cambio del espermatozoide."
+            },
+            {
+              "id": "d",
+              "texto": "Que no los fecunden: aún tienen 46 cromosomas",
+              "porque": "La meiosis ya terminó en el testículo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Dónde gana el espermatozoide la capacidad de fecundar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En el aparato genital femenino",
+              "correcta": true,
+              "porque": "Allí ocurre la capacitación: gana movilidad y su membrana se adelgaza."
+            },
+            {
+              "id": "b",
+              "texto": "En el testículo, al terminar la meiosis",
+              "porque": "Allí se forma, pero todavía no puede fecundar."
+            },
+            {
+              "id": "c",
+              "texto": "En el ovocito, después de la fusión",
+              "porque": "La capacitación va antes: sin ella no hay fusión."
+            },
+            {
+              "id": "d",
+              "texto": "En el endometrio, durante la implantación",
+              "porque": "Para entonces, la fecundación ya ocurrió."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué orden siguen los pasos del espermatozoide?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Capacitación, reacción acrosómica y fusión",
+              "correcta": true,
+              "porque": "Primero se prepara, luego abre camino y al final se une al ovocito."
+            },
+            {
+              "id": "b",
+              "texto": "Reacción acrosómica, capacitación y fusión",
+              "porque": "Sin capacitación no puede liberar sus enzimas."
+            },
+            {
+              "id": "c",
+              "texto": "Capacitación, fusión y reacción acrosómica",
+              "porque": "Las enzimas abren camino antes de la fusión."
+            },
+            {
+              "id": "d",
+              "texto": "Fusión, reacción acrosómica y capacitación",
+              "porque": "Es el orden contrario."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "volumen",
@@ -105,7 +333,121 @@
       "fuentes": [
         "openstax-28-2"
       ],
-      "seccion": "segmentacion"
+      "seccion": "segmentacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En un tratamiento de fertilidad, una mujer de 36 años ve dos imágenes de su embrión durante la segmentación. En la segunda hay más células, pero el tamaño es igual. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es lo esperado: el citoplasma se reparte en más células",
+              "correcta": true,
+              "porque": "En esta etapa hay divisiones, pero el conjunto no crece."
+            },
+            {
+              "id": "b",
+              "texto": "Es un problema: debería crecer con cada nueva división",
+              "porque": "Durante la segmentación, el tamaño total no aumenta."
+            },
+            {
+              "id": "c",
+              "texto": "Es lo esperado: las células nuevas no tienen citoplasma",
+              "porque": "Sí tienen: cada una recibe una parte del que había."
+            },
+            {
+              "id": "d",
+              "texto": "Es un problema: ya debería nutrirse de la placenta",
+              "porque": "En esta etapa todavía no hay placenta."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Durante la segmentación, el embrión de una mujer de 31 años sigue encerrado en la zona pelúcida. ¿Cómo caben dentro cada vez más células?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cada división las hace más pequeñas",
+              "correcta": true,
+              "porque": "El citoplasma del cigoto se reparte entre ellas."
+            },
+            {
+              "id": "b",
+              "texto": "La zona pelúcida crece con cada división",
+              "porque": "No hace falta: el conjunto conserva su tamaño."
+            },
+            {
+              "id": "c",
+              "texto": "Las células que sobran salen al exterior",
+              "porque": "Las células se quedan dentro de la zona pelúcida."
+            },
+            {
+              "id": "d",
+              "texto": "Las células se funden de dos en dos",
+              "porque": "El número de células aumenta, no baja."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo es una célula de la mórula, comparada con el cigoto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Más pequeña, con menos citoplasma",
+              "correcta": true,
+              "porque": "El citoplasma del cigoto se repartió entre todas."
+            },
+            {
+              "id": "b",
+              "texto": "Más grande, con más citoplasma",
+              "porque": "Las células no crecen entre una división y otra."
+            },
+            {
+              "id": "c",
+              "texto": "Igual de grande, con el mismo citoplasma",
+              "porque": "Entonces el conjunto sería mucho mayor que el cigoto."
+            },
+            {
+              "id": "d",
+              "texto": "Más pequeña, con la mitad de cromosomas",
+              "porque": "Se reparte el citoplasma. El número de cromosomas se mantiene."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué distingue a la segmentación de un crecimiento?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hay más células, pero el tamaño total no cambia",
+              "correcta": true,
+              "porque": "El citoplasma que había se reparte."
+            },
+            {
+              "id": "b",
+              "texto": "Hay más tamaño total, pero las mismas células",
+              "porque": "Lo que aumenta es el número de células."
+            },
+            {
+              "id": "c",
+              "texto": "Hay más células y también un mayor tamaño total",
+              "porque": "Eso sería crecer. Aquí el conjunto no aumenta."
+            },
+            {
+              "id": "d",
+              "texto": "Hay menos células, pero cada una es más grande",
+              "porque": "El número aumenta y cada célula es más pequeña."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "trofoblasto",
@@ -140,7 +482,125 @@
       "fuentes": [
         "openstax-28-2"
       ],
-      "seccion": "segmentacion"
+      "seccion": "segmentacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En un tratamiento de fertilidad se ve un blastocisto con la masa interna normal, pero con muy pocas células en la capa externa. ¿Qué será más difícil de formar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La parte fetal de la placenta",
+              "correcta": true,
+              "porque": "Viene de la capa externa, el trofoblasto."
+            },
+            {
+              "id": "b",
+              "texto": "El sistema nervioso del embrión",
+              "porque": "Viene de la masa celular interna, que aquí es normal."
+            },
+            {
+              "id": "c",
+              "texto": "La decidua del endometrio",
+              "porque": "La forma el endometrio de la madre."
+            },
+            {
+              "id": "d",
+              "texto": "El cuerpo lúteo del ovario",
+              "porque": "Se forma en el ovario de la madre."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Un blastocisto tiene un trofoblasto normal, pero le falta la masa celular interna. ¿Qué esperas si llega a implantarse?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que falte el embrión, aunque se forme algo de placenta",
+              "correcta": true,
+              "porque": "El trofoblasto forma la placenta. La masa interna, el embrión."
+            },
+            {
+              "id": "b",
+              "texto": "Que falte la placenta, aunque se forme el embrión",
+              "porque": "Es al revés: falta la parte que da el embrión."
+            },
+            {
+              "id": "c",
+              "texto": "Que falte la hCG, aunque se forme algo de placenta",
+              "porque": "La hCG la produce el trofoblasto, que aquí es normal."
+            },
+            {
+              "id": "d",
+              "texto": "Que no falte nada, porque el trofoblasto forma las dos cosas",
+              "porque": "El trofoblasto no forma el embrión."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué tareas cumple el trofoblasto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Avisar a la madre, anclarse y formar la placenta",
+              "correcta": true,
+              "porque": "Avisa con la hCG y da la parte fetal de la placenta."
+            },
+            {
+              "id": "b",
+              "texto": "Formar el corazón, los músculos y los huesos del feto",
+              "porque": "Salen del mesodermo, que viene de la masa celular interna."
+            },
+            {
+              "id": "c",
+              "texto": "Formar la decidua, el endometrio y el cuerpo lúteo",
+              "porque": "Son tejidos de la madre."
+            },
+            {
+              "id": "d",
+              "texto": "Formar la piel, el sistema nervioso y el pelo",
+              "porque": "Salen del ectodermo, que viene de la masa celular interna."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿De dónde vienen las dos partes de la placenta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La fetal, del trofoblasto; la materna, de la decidua",
+              "correcta": true,
+              "porque": "El trofoblasto da el corion. La decidua basal es de la madre."
+            },
+            {
+              "id": "b",
+              "texto": "La fetal, de la decidua; la materna, del trofoblasto",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "Las dos, del trofoblasto, que se separa en capas",
+              "porque": "La parte materna es la decidua basal."
+            },
+            {
+              "id": "d",
+              "texto": "Las dos, de la masa celular interna del blastocisto",
+              "porque": "Esa masa forma el embrión."
+            }
+          ],
+          "fuentes": [
+            "openstax-28-2",
+            "sp-placenta-anormal"
+          ]
+        }
+      ]
     },
     {
       "id": "gemelos",
@@ -175,7 +635,125 @@
       "fuentes": [
         "openstax-28-1"
       ],
-      "seccion": "segmentacion"
+      "seccion": "segmentacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una ecografía muestra gemelos con dos placentas. La embarazada concluye que vienen, con seguridad, de dos ovocitos. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No es seguro: un cigoto que se divide pronto también da dos",
+              "correcta": true,
+              "porque": "Si la división es muy temprana, cada gemelo tiene su placenta."
+            },
+            {
+              "id": "b",
+              "texto": "Es seguro: un solo cigoto que se divide siempre da una placenta",
+              "porque": "Depende del momento en que se divide."
+            },
+            {
+              "id": "c",
+              "texto": "Es seguro: dos placentas exigen siempre dos ovulaciones",
+              "porque": "También pueden venir de un solo cigoto que se dividió pronto."
+            },
+            {
+              "id": "d",
+              "texto": "No es seguro: los que vienen de dos ovocitos comparten una",
+              "porque": "Compartir la placenta orienta a un solo cigoto."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una ecografía muestra que dos gemelos comparten una sola placenta. ¿Qué orienta sobre su origen y su riesgo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un solo cigoto, con más riesgo de complicaciones",
+              "correcta": true,
+              "porque": "La división fue más tardía. Compartir la placenta aumenta las complicaciones."
+            },
+            {
+              "id": "b",
+              "texto": "Un solo cigoto, con menos riesgo de complicaciones",
+              "porque": "Compartir la placenta aumenta las complicaciones."
+            },
+            {
+              "id": "c",
+              "texto": "Dos ovocitos, con más riesgo de complicaciones",
+              "porque": "Los gemelos de dos ovocitos no vienen de un cigoto que se divide."
+            },
+            {
+              "id": "d",
+              "texto": "Dos ovocitos, con menos riesgo de complicaciones",
+              "porque": "Compartir la placenta orienta a un solo cigoto y aumenta el riesgo."
+            }
+          ],
+          "fuentes": [
+            "openstax-28-1",
+            "sp-gemelos"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "En gemelos que vienen de un solo cigoto, ¿de qué depende que compartan la placenta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Del momento en que se divide el cigoto",
+              "correcta": true,
+              "porque": "Si es muy temprano, hay dos placentas. En el blastocisto, una."
+            },
+            {
+              "id": "b",
+              "texto": "Del número de ovocitos que ovularon",
+              "porque": "Aquí hubo un solo ovocito fecundado."
+            },
+            {
+              "id": "c",
+              "texto": "Del número de espermatozoides que entraron",
+              "porque": "Entra uno solo. Dos darían tres juegos de cromosomas."
+            },
+            {
+              "id": "d",
+              "texto": "Del lado del útero en que se implantan",
+              "porque": "Lo que decide es cuándo se dividió el cigoto."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué dividirse en la etapa de blastocisto lleva a compartir la placenta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el trofoblasto ya está definido",
+              "correcta": true,
+              "porque": "Esa capa forma la placenta, y ya es una sola."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el trofoblasto todavía no existe",
+              "porque": "En el blastocisto ya se distingue del resto."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la placenta ya terminó de formarse",
+              "porque": "Todavía no hay placenta. Ya está la capa que la formará."
+            },
+            {
+              "id": "d",
+              "texto": "Porque entraron dos espermatozoides",
+              "porque": "Son gemelos de un cigoto normal que se divide."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "sincitio",
@@ -211,7 +789,121 @@
         "openstax-28-2",
         "sp-fisiologia-placenta"
       ],
-      "seccion": "implantacion"
+      "seccion": "implantacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En el embarazo muy temprano de una mujer de 28 años, el sincitiotrofoblasto casi no produce hCG. ¿Qué pasa con el cuerpo lúteo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pierde el aviso, y baja la progesterona",
+              "correcta": true,
+              "porque": "La hCG lo mantiene activo al comienzo del embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Recibe más aviso, y sube la progesterona",
+              "porque": "El aviso es la hCG, y aquí casi no hay."
+            },
+            {
+              "id": "c",
+              "texto": "Sigue igual, porque lo mantiene la decidua",
+              "porque": "Al comienzo lo mantiene la hCG."
+            },
+            {
+              "id": "d",
+              "texto": "Sigue igual, porque ya no produce hormonas",
+              "porque": "Al comienzo, la progesterona viene de él."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 30 años tiene un retraso y una prueba de embarazo positiva. ¿Qué tejido produjo la hormona que detectó la prueba?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La capa externa del trofoblasto, la que invade",
+              "correcta": true,
+              "porque": "Es el sincitiotrofoblasto, que produce la hCG."
+            },
+            {
+              "id": "b",
+              "texto": "La capa interna del trofoblasto, de células separadas",
+              "porque": "Es el citotrofoblasto. La hCG sale de la capa externa."
+            },
+            {
+              "id": "c",
+              "texto": "El endometrio, cuando se transforma en decidua",
+              "porque": "La decidua nutre al embrión y limita la invasión."
+            },
+            {
+              "id": "d",
+              "texto": "El ovario, cuando se forma el cuerpo lúteo",
+              "porque": "El cuerpo lúteo recibe la hCG y produce progesterona."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo se reconoce el sincitiotrofoblasto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es una masa externa con muchos núcleos",
+              "correcta": true,
+              "porque": "Invade el endometrio y produce la hCG."
+            },
+            {
+              "id": "b",
+              "texto": "Es una capa interna de células separadas",
+              "porque": "Esa es la descripción del citotrofoblasto."
+            },
+            {
+              "id": "c",
+              "texto": "Es el grupo de células que dará el embrión",
+              "porque": "Esa es la masa celular interna."
+            },
+            {
+              "id": "d",
+              "texto": "Es el endometrio transformado que lo rodea",
+              "porque": "Esa es la decidua."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué dos tareas hace el sincitiotrofoblasto en la implantación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Invadir el endometrio y avisar con la hCG",
+              "correcta": true,
+              "porque": "Ancla al embrión y mantiene el cuerpo lúteo."
+            },
+            {
+              "id": "b",
+              "texto": "Limitar la invasión y nutrir desde el endometrio",
+              "porque": "Eso lo hace la decidua."
+            },
+            {
+              "id": "c",
+              "texto": "Formar el embrión y romper la zona pelúcida",
+              "porque": "El embrión viene de la masa celular interna."
+            },
+            {
+              "id": "d",
+              "texto": "Endurecer la zona pelúcida y expulsar el cuerpo polar",
+              "porque": "Eso ocurre en el ovocito, al fecundarse."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "prueba-negativa",
@@ -246,7 +938,130 @@
       "fuentes": [
         "sp-hcg"
       ],
-      "seccion": "el-aviso-la-hcg"
+      "seccion": "el-aviso-la-hcg",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer con dolor abdominal bajo se hizo muy pronto una prueba casera, que salió negativa. Cree que así descarta un embarazo ectópico. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No lo descarta: tan pronto, la prueba puede fallar",
+              "correcta": true,
+              "porque": "Las pruebas caseras varían mucho en sensibilidad, y el dolor obliga a estudiarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Lo descarta: un ectópico da siempre una prueba positiva",
+              "porque": "Una prueba muy temprana puede no detectar la hCG."
+            },
+            {
+              "id": "c",
+              "texto": "Lo descarta: la prueba indica el lugar del embarazo",
+              "porque": "Detecta la hCG. No muestra dónde está el embrión."
+            },
+            {
+              "id": "d",
+              "texto": "No lo descarta: un embarazo ectópico no produce hCG",
+              "porque": "Sí la produce. El problema es que la prueba es muy temprana."
+            }
+          ],
+          "fuentes": [
+            "sp-hcg",
+            "sp-ectopico"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer con un retraso de un día usa dos pruebas caseras de marcas distintas. Una sale negativa y la otra, positiva. ¿Qué lo explica mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No detectan la hCG con la misma sensibilidad",
+              "correcta": true,
+              "porque": "Una puede dar positivo con menos hormona que la otra."
+            },
+            {
+              "id": "b",
+              "texto": "Una detecta la hCG y la otra, la progesterona",
+              "porque": "Las pruebas de embarazo detectan la hCG."
+            },
+            {
+              "id": "c",
+              "texto": "La negativa demuestra que no hay embarazo",
+              "porque": "Un negativo muy temprano no lo descarta."
+            },
+            {
+              "id": "d",
+              "texto": "La positiva indica que hay más de un embrión",
+              "porque": "La prueba no cuenta embriones."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué no sirve una prueba de embarazo hecha al tercer día desde la fecundación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el embrión aún no se ha implantado",
+              "correcta": true,
+              "porque": "La implantación empieza hacia el día 6 o 7 desde la fecundación, y la hCG llega con ella."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la decidua ya retiró toda la hCG",
+              "porque": "Al tercer día desde la fecundación aún no hay hCG que detectar."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la ovulación todavía no ha ocurrido",
+              "porque": "La ovulación es anterior a la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el cuerpo lúteo impide detectar la hCG",
+              "porque": "El cuerpo lúteo responde a la hCG. No impide detectarla."
+            }
+          ],
+          "fuentes": [
+            "sp-hcg",
+            "openstax-28-2",
+            "msd-fecundacion"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Una prueba casera es menos sensible que otra. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que necesita más hCG para dar positivo",
+              "correcta": true,
+              "porque": "Por eso puede salir negativa cuando el embarazo es muy temprano."
+            },
+            {
+              "id": "b",
+              "texto": "Que da positivo con menos hCG que la otra",
+              "porque": "Eso describe a la más sensible."
+            },
+            {
+              "id": "c",
+              "texto": "Que detecta otra hormona distinta de la hCG",
+              "porque": "Las dos detectan la hCG."
+            },
+            {
+              "id": "d",
+              "texto": "Que un negativo suyo descarta el embarazo",
+              "porque": "Al contrario: su negativo temprano da menos seguridad."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "neural",
@@ -282,7 +1097,121 @@
         "openstax-28-2",
         "sp-embriologia-semanas-6-8"
       ],
-      "seccion": "desarrollo-embrionario"
+      "seccion": "desarrollo-embrionario",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer estuvo expuesta a una sustancia dañina durante las semanas 3 a 8 desde la fecundación. ¿Qué preocupa más por el momento en que ocurrió?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que altere la formación de los órganos",
+              "correcta": true,
+              "porque": "En esas semanas se forman los esbozos de todos ellos."
+            },
+            {
+              "id": "b",
+              "texto": "Que impida que la mórula llegue al útero",
+              "porque": "Eso ocurre antes, en la primera semana desde la fecundación."
+            },
+            {
+              "id": "c",
+              "texto": "Que impida que empiece la implantación",
+              "porque": "Eso ocurre antes: empieza hacia el final de la semana 1 desde la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo afecte a órganos ya formados",
+              "porque": "El período fetal empieza en la semana 9 desde la fecundación."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer está en la semana 6 desde la fecundación. Empieza hoy a tomar folato y cree que así evitará un defecto del tubo neural. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El tubo ya debió cerrarse: esa prevención va antes",
+              "correcta": true,
+              "porque": "Se cierra hacia la semana 4 desde la fecundación, así que el momento de prevenirlo es antes de concebir. Eso no es motivo para dejar el folato: se sigue recomendando durante los primeros meses del embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Está a tiempo: el tubo se cierra en el período fetal",
+              "porque": "Se cierra antes, hacia la semana 4 desde la fecundación."
+            },
+            {
+              "id": "c",
+              "texto": "Está a tiempo: el tubo se cierra poco antes de nacer",
+              "porque": "Se cierra hacia la semana 4 desde la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "El folato no influye: el tubo neural no lo necesita",
+              "porque": "La falta de folato puede causar defectos como la espina bífida."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué orden siguen estos cambios del embrión?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dos capas, tres capas y cierre del tubo neural",
+              "correcta": true,
+              "porque": "Ocurren en las semanas 2, 3 y 4 desde la fecundación."
+            },
+            {
+              "id": "b",
+              "texto": "Tres capas, dos capas y cierre del tubo neural",
+              "porque": "El disco empieza con dos capas y luego pasa a tres."
+            },
+            {
+              "id": "c",
+              "texto": "Dos capas, cierre del tubo neural y tres capas",
+              "porque": "La tercera capa aparece antes de que se cierre el tubo."
+            },
+            {
+              "id": "d",
+              "texto": "Cierre del tubo neural, dos capas y tres capas",
+              "porque": "El cierre del tubo es el último de los tres."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué cambia en el embrión con la gastrulación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pasa de tener dos capas a tener tres",
+              "correcta": true,
+              "porque": "Ocurre en la semana 3 desde la fecundación."
+            },
+            {
+              "id": "b",
+              "texto": "Pasa de ser mórula a ser blastocisto",
+              "porque": "Eso ocurre antes, en la primera semana desde la fecundación."
+            },
+            {
+              "id": "c",
+              "texto": "Pasa de ser embrión a llamarse feto",
+              "porque": "Eso ocurre en la semana 9 desde la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Pasa de estar en la trompa a estar en el útero",
+              "porque": "Eso ocurre antes, en la primera semana desde la fecundación."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "glucosa",
@@ -318,7 +1247,121 @@
         "openstax-28-2",
         "sp-embriologia-placenta"
       ],
-      "seccion": "por-que-no-se-mezclan-las-sangres"
+      "seccion": "por-que-no-se-mezclan-las-sangres",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una embarazada tiene la glucosa en sangre más alta de lo normal. ¿Qué esperas que ocurra con el paso de glucosa al feto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que aumente: pasa a favor de su gradiente",
+              "correcta": true,
+              "porque": "Con más glucosa en la madre, el gradiente hacia el feto es mayor."
+            },
+            {
+              "id": "b",
+              "texto": "Que se detenga: la placenta filtra el exceso",
+              "porque": "La placenta no es un filtro contra todo."
+            },
+            {
+              "id": "c",
+              "texto": "Que no cambie: la glucosa no cruza la placenta",
+              "porque": "Sí la cruza, con ayuda de transportadores."
+            },
+            {
+              "id": "d",
+              "texto": "Que disminuya: la glucosa pasa contra su gradiente",
+              "porque": "En la difusión facilitada pasa a favor del gradiente."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "En la placenta de una mujer de 33 años funcionan mal los transportadores de glucosa. ¿Por qué el oxígeno puede seguir pasando bien?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El oxígeno difunde sin transportador; la glucosa lo necesita",
+              "correcta": true,
+              "porque": "El oxígeno pasa por difusión simple. La glucosa, por difusión facilitada."
+            },
+            {
+              "id": "b",
+              "texto": "La glucosa difunde sin transportador; el oxígeno lo necesita",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "El oxígeno pasa con gasto de energía; la glucosa, sin gastarla",
+              "porque": "Ninguno de los dos pasa por transporte activo."
+            },
+            {
+              "id": "d",
+              "texto": "Los dos usan el mismo transportador, pero el oxígeno va primero",
+              "porque": "El oxígeno no usa transportador."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿En qué se diferencia el paso de la glucosa del de los aminoácidos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La glucosa pasa sin gasto de energía; ellos, con gasto",
+              "correcta": true,
+              "porque": "La difusión facilitada no gasta energía. El transporte activo, sí."
+            },
+            {
+              "id": "b",
+              "texto": "La glucosa pasa con gasto de energía; ellos, sin gasto",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "La glucosa pasa sin transportador; ellos, por difusión simple",
+              "porque": "La glucosa necesita transportador, y ellos pasan por transporte activo."
+            },
+            {
+              "id": "d",
+              "texto": "No se diferencian: los dos pasan por transporte activo",
+              "porque": "La glucosa pasa por difusión facilitada."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué significa que la difusión de la glucosa sea \"facilitada\"?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que un transportador la ayuda, sin gastar energía",
+              "correcta": true,
+              "porque": "Pasa a favor de su gradiente."
+            },
+            {
+              "id": "b",
+              "texto": "Que un transportador la empuja, gastando mucha energía",
+              "porque": "Eso describe el transporte activo."
+            },
+            {
+              "id": "c",
+              "texto": "Que cruza sola, porque se disuelve en la grasa",
+              "porque": "Así pasan el oxígeno y las sustancias solubles en grasa."
+            },
+            {
+              "id": "d",
+              "texto": "Que cruza dentro de las células de la sangre materna",
+              "porque": "Las sangres no se mezclan."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "vena",
@@ -354,7 +1397,121 @@
         "openstax-28-2",
         "sp-embriologia-placenta"
       ],
-      "seccion": "el-cordon-umbilical"
+      "seccion": "el-cordon-umbilical",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Al nacer un bebé se toman muestras de dos vasos del cordón. Una tiene más oxígeno que la otra. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La más oxigenada es de la vena: viene de la placenta",
+              "correcta": true,
+              "porque": "La vena trae al feto la sangre que se oxigenó allí."
+            },
+            {
+              "id": "b",
+              "texto": "La más oxigenada es de una arteria: viene de la placenta",
+              "porque": "Las arterias llevan la sangre hacia la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "La más oxigenada es de una arteria: viene de la madre",
+              "porque": "En el cordón solo hay sangre fetal."
+            },
+            {
+              "id": "d",
+              "texto": "Hay un error: los vasos del cordón llevan el mismo oxígeno",
+              "porque": "La vena lleva más oxígeno que las arterias."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "En un feto se comprime la vena umbilical, mientras las arterias siguen abiertas. ¿Qué ocurre primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Llega menos sangre oxigenada al feto",
+              "correcta": true,
+              "porque": "La vena es la que la trae desde la placenta."
+            },
+            {
+              "id": "b",
+              "texto": "Sale menos sangre del feto hacia la placenta",
+              "porque": "Esa sangre va por las arterias, que siguen abiertas."
+            },
+            {
+              "id": "c",
+              "texto": "Llega menos sangre de la madre al útero",
+              "porque": "Los vasos del cordón no llevan sangre materna."
+            },
+            {
+              "id": "d",
+              "texto": "Se mezcla la sangre materna con la fetal",
+              "porque": "Comprimir la vena no abre la barrera entre las dos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "Las arterias umbilicales llevan sangre pobre en oxígeno. ¿Por qué se llaman arterias?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque llevan sangre que se aleja del corazón",
+              "correcta": true,
+              "porque": "El nombre depende de la dirección, no del oxígeno."
+            },
+            {
+              "id": "b",
+              "texto": "Porque llevan sangre que regresa hacia el corazón",
+              "porque": "Eso lo hace la vena."
+            },
+            {
+              "id": "c",
+              "texto": "Porque llevan sangre que viene de la madre",
+              "porque": "Llevan sangre del feto."
+            },
+            {
+              "id": "d",
+              "texto": "Porque llevan sangre con mucho oxígeno",
+              "porque": "Llevan sangre pobre en oxígeno."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué le pasa a la sangre fetal entre las arterias umbilicales y la vena umbilical?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Recibe oxígeno en las vellosidades",
+              "correcta": true,
+              "porque": "Por eso la vena la devuelve oxigenada."
+            },
+            {
+              "id": "b",
+              "texto": "Recibe oxígeno en los pulmones del feto",
+              "porque": "Antes de nacer, la oxigenación ocurre en la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "Se cambia por sangre de la madre",
+              "porque": "Las sangres no se mezclan. Solo intercambian sustancias."
+            },
+            {
+              "id": "d",
+              "texto": "Pierde el oxígeno que traía del feto",
+              "porque": "Llega con poco oxígeno y allí lo gana."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "poco-liquido",
@@ -390,7 +1547,137 @@
         "sp-oligohidramnios",
         "sp-liquido-amniotico"
       ],
-      "seccion": "membranas-fetales"
+      "seccion": "membranas-fetales",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Un feto tiene un defecto que le impide tragar. Sus riñones funcionan bien. ¿Qué cambio esperas en el líquido amniótico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aumenta: sigue entrando orina y sale menos líquido",
+              "correcta": true,
+              "porque": "El líquido sale sobre todo porque el feto lo traga."
+            },
+            {
+              "id": "b",
+              "texto": "Disminuye: tragar es la forma de producir más líquido",
+              "porque": "Tragar lo retira. Lo produce sobre todo al orinar."
+            },
+            {
+              "id": "c",
+              "texto": "No cambia: tragar no influye en el líquido",
+              "porque": "Es la principal vía de salida."
+            },
+            {
+              "id": "d",
+              "texto": "Disminuye: la orina deja de llegar al líquido",
+              "porque": "Los riñones funcionan y la orina sigue llegando."
+            }
+          ],
+          "fuentes": [
+            "sp-polihidramnios",
+            "sp-liquido-amniotico"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una embarazada tiene poco líquido amniótico y nota que sale un líquido claro por la vagina. El feto orina con normalidad. ¿Qué lo explica mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una rotura de las membranas",
+              "correcta": true,
+              "porque": "El líquido se pierde, aunque el feto lo siga produciendo."
+            },
+            {
+              "id": "b",
+              "texto": "Una obstrucción de la orina",
+              "porque": "El feto orina con normalidad."
+            },
+            {
+              "id": "c",
+              "texto": "Una dificultad para tragar",
+              "porque": "Haría que el líquido aumentara."
+            },
+            {
+              "id": "d",
+              "texto": "Un exceso de orina fetal",
+              "porque": "Haría que el líquido aumentara."
+            }
+          ],
+          "fuentes": [
+            "sp-oligohidramnios",
+            "sp-ruptura-membranas"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "Cuando el embarazo avanza, ¿cómo mantiene el feto el equilibrio del líquido amniótico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Lo produce al orinar y lo retira al tragar",
+              "correcta": true,
+              "porque": "Si falla lo primero, baja. Si falla lo segundo, sube."
+            },
+            {
+              "id": "b",
+              "texto": "Lo produce al tragar y lo retira al orinar",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "Lo produce y lo retira por el cordón",
+              "porque": "La fuente principal es la orina fetal."
+            },
+            {
+              "id": "d",
+              "texto": "Lo produce con el saco vitelino y lo traga",
+              "porque": "El saco vitelino no mantiene el líquido."
+            }
+          ],
+          "fuentes": [
+            "sp-liquido-amniotico",
+            "openstax-28-2"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Los riñones de un feto no producen orina. ¿Por qué al comienzo del embarazo puede haber líquido amniótico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque entonces viene sobre todo del plasma materno",
+              "correcta": true,
+              "porque": "La orina fetal pasa a ser la fuente principal después."
+            },
+            {
+              "id": "b",
+              "texto": "Porque entonces viene sobre todo del saco vitelino",
+              "porque": "Ese saco aporta nutrientes al principio, no el líquido."
+            },
+            {
+              "id": "c",
+              "texto": "Porque entonces el feto traga menos de lo que orina",
+              "porque": "En este caso, el feto no orina."
+            },
+            {
+              "id": "d",
+              "texto": "Porque entonces los pulmones filtran la sangre materna",
+              "porque": "Las sangres no se mezclan, y el filtrado inicial es del plasma materno."
+            }
+          ],
+          "fuentes": [
+            "sp-liquido-amniotico",
+            "openstax-28-2"
+          ]
+        }
+      ]
     },
     {
       "id": "previa-caso",
@@ -425,7 +1712,136 @@
       "fuentes": [
         "sp-placenta-previa"
       ],
-      "seccion": "alteraciones-de-la-placenta-y-las-membranas"
+      "seccion": "alteraciones-de-la-placenta-y-las-membranas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer en la segunda mitad del embarazo sangra sin dolor. No hay ecografía y alguien propone un tacto vaginal. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No hacerlo: primero hay que ubicar la placenta",
+              "correcta": true,
+              "porque": "Si es una placenta previa, tocarla puede provocar una hemorragia grave."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerlo: sin dolor no puede ser una placenta previa",
+              "porque": "El sangrado sin dolor es justo la pista de una previa."
+            },
+            {
+              "id": "c",
+              "texto": "Hacerlo: así se confirma si la placenta es previa",
+              "porque": "Se ubica por ecografía. El tacto puede causar una hemorragia."
+            },
+            {
+              "id": "d",
+              "texto": "No hacerlo: el tacto solo sirve cuando hay dolor",
+              "porque": "La razón es no saber dónde está la placenta, haya dolor o no."
+            }
+          ],
+          "fuentes": [
+            "sp-placenta-previa",
+            "sp-desprendimiento-placenta"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "A una embarazada le ven una placenta baja en el segundo trimestre. No sangra. Pregunta si al final del embarazo seguirá igual. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Puede que no: muchas dejan de ser bajas al avanzar",
+              "correcta": true,
+              "porque": "Por eso su posición se vuelve a mirar más adelante."
+            },
+            {
+              "id": "b",
+              "texto": "Seguro que sí: la posición no cambia al avanzar",
+              "porque": "Muchas placentas bajas del segundo trimestre dejan de serlo."
+            },
+            {
+              "id": "c",
+              "texto": "Seguro que no: todas dejan de ser bajas al avanzar",
+              "porque": "Son muchas, pero no todas."
+            },
+            {
+              "id": "d",
+              "texto": "Seguro que sí: todas acaban cubriendo el cuello",
+              "porque": "Muchas dejan de ser bajas al avanzar el embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué define a la placenta previa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El lugar: cubre el orificio interno del cuello",
+              "correcta": true,
+              "porque": "Puede cubrirlo en todo o en parte."
+            },
+            {
+              "id": "b",
+              "texto": "El momento: se separa antes de que nazca el bebé",
+              "porque": "Eso define al desprendimiento."
+            },
+            {
+              "id": "c",
+              "texto": "La profundidad: se adhiere al músculo o lo invade",
+              "porque": "Eso define al espectro acreto."
+            },
+            {
+              "id": "d",
+              "texto": "La forma: sus vellosidades se hinchan como racimos",
+              "porque": "Eso se ve en la mola."
+            }
+          ],
+          "fuentes": [
+            "sp-placenta-previa",
+            "sp-desprendimiento-placenta",
+            "sp-placenta-anormal",
+            "sp-mola"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "En la segunda mitad del embarazo, ¿qué sangrado orienta más a una placenta previa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El que aparece sin dolor",
+              "correcta": true,
+              "porque": "Es su pista típica, y se confirma viendo dónde está la placenta."
+            },
+            {
+              "id": "b",
+              "texto": "El que aparece con contracciones",
+              "porque": "El dolor y las contracciones orientan al desprendimiento."
+            },
+            {
+              "id": "c",
+              "texto": "El que queda oculto tras la placenta",
+              "porque": "Eso puede ocurrir en el desprendimiento."
+            },
+            {
+              "id": "d",
+              "texto": "El que empieza después del parto",
+              "porque": "Una placenta que no se separa después del parto orienta al acreto."
+            }
+          ],
+          "fuentes": [
+            "sp-placenta-previa",
+            "sp-desprendimiento-placenta",
+            "sp-fisiologia-placenta"
+          ]
+        }
+      ]
     },
     {
       "id": "oculto",
@@ -461,7 +1877,121 @@
         "sp-desprendimiento-placenta",
         "sp-fisiologia-placenta"
       ],
-      "seccion": "alteraciones-de-la-placenta-y-las-membranas"
+      "seccion": "alteraciones-de-la-placenta-y-las-membranas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer en la segunda mitad del embarazo tiene dolor y contracciones, y mancha muy poco. Su acompañante dice que, por la cantidad, no es grave. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Puede haber más sangre retenida tras la placenta",
+              "correcta": true,
+              "porque": "En un desprendimiento, lo que se ve no mide lo que se perdió."
+            },
+            {
+              "id": "b",
+              "texto": "Tiene razón: lo que se ve es toda la sangre perdida",
+              "porque": "Parte puede quedar oculta detrás de la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "Tiene razón: el dolor descarta un desprendimiento",
+              "porque": "El dolor y las contracciones son pistas de desprendimiento."
+            },
+            {
+              "id": "d",
+              "texto": "Puede haber más sangre, pero dentro del cordón",
+              "porque": "En un desprendimiento, la sangre queda detrás de la placenta."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Dos embarazadas tienen un desprendimiento. Una sangra mucho por la vagina. La otra sangra poco, pero tiene signos de haber perdido mucha sangre. ¿Cuál perdió más?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No se sabe: la segunda puede tener sangre oculta",
+              "correcta": true,
+              "porque": "El sangrado visible no basta para comparar."
+            },
+            {
+              "id": "b",
+              "texto": "La primera, sin duda: su sangrado es más abundante",
+              "porque": "La otra puede tener mucha sangre detrás de la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "La segunda no perdió sangre: casi no se ve",
+              "porque": "Sus signos indican una pérdida importante."
+            },
+            {
+              "id": "d",
+              "texto": "Las dos lo mismo: el desprendimiento sangra igual",
+              "porque": "La cantidad cambia de un caso a otro."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "En un desprendimiento, ¿por qué puede engañar la cantidad de sangre que sale?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque parte puede quedar detrás de la placenta",
+              "correcta": true,
+              "porque": "Es el sangrado oculto."
+            },
+            {
+              "id": "b",
+              "texto": "Porque parte pasa directamente a la circulación del feto",
+              "porque": "Las sangres materna y fetal no se mezclan."
+            },
+            {
+              "id": "c",
+              "texto": "Porque parte vuelve a los vasos de la madre",
+              "porque": "La sangre acumulada detrás de la placenta ya se perdió."
+            },
+            {
+              "id": "d",
+              "texto": "Porque parte se convierte en líquido amniótico",
+              "porque": "El líquido viene sobre todo de la orina fetal."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Alguien escribe: \"Poco sangrado significa un desprendimiento leve\". ¿Qué corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La sangre visible no mide toda la pérdida",
+              "correcta": true,
+              "porque": "Puede haber mucha más detrás de la placenta."
+            },
+            {
+              "id": "b",
+              "texto": "La sangre visible siempre exagera la pérdida",
+              "porque": "El riesgo es el contrario: que muestre menos de lo perdido."
+            },
+            {
+              "id": "c",
+              "texto": "Un desprendimiento nunca causa sangrado visible",
+              "porque": "Puede causarlo, con dolor y contracciones."
+            },
+            {
+              "id": "d",
+              "texto": "Un desprendimiento leve siempre sangra mucho",
+              "porque": "La cantidad que sale no indica la gravedad."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "acreto-riesgo",
@@ -497,7 +2027,130 @@
         "sp-placenta-anormal",
         "sp-placenta-acreta"
       ],
-      "seccion": "alteraciones-de-la-placenta-y-las-membranas"
+      "seccion": "alteraciones-de-la-placenta-y-las-membranas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Después del parto, la placenta de una mujer con dos cesáreas previas no se separa y empieza una hemorragia. ¿Qué lo explica mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Está adherida al músculo: en la cicatriz falta decidua",
+              "correcta": true,
+              "porque": "Es un espectro acreto, asociado a cesáreas previas."
+            },
+            {
+              "id": "b",
+              "texto": "Se soltó antes de tiempo: la sangre quedó oculta detrás",
+              "porque": "En un desprendimiento, la placenta se separa. Aquí no lo hace."
+            },
+            {
+              "id": "c",
+              "texto": "Tapa la salida: siempre cubre el cuello tras una cesárea",
+              "porque": "Eso no explica que siga pegada, y no ocurre siempre."
+            },
+            {
+              "id": "d",
+              "texto": "Sus vellosidades se hincharon: ya no caben en el útero",
+              "porque": "Eso describe una mola."
+            }
+          ],
+          "fuentes": [
+            "sp-placenta-anormal",
+            "sp-placenta-acreta",
+            "sp-fisiologia-placenta"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una embarazada con una cesárea previa tiene una placenta previa, justo sobre la cicatriz. ¿Por qué preocupa más que una previa sin cesárea?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la cicatriz falta el freno a la invasión",
+              "correcta": true,
+              "porque": "Sin decidua, la placenta puede adherirse al músculo o invadirlo."
+            },
+            {
+              "id": "b",
+              "texto": "En la cicatriz hay más decidua de lo normal",
+              "porque": "La cicatriz carece de decidua."
+            },
+            {
+              "id": "c",
+              "texto": "La cicatriz impide que la placenta crezca",
+              "porque": "Lo que preocupa es que invada de más."
+            },
+            {
+              "id": "d",
+              "texto": "La cicatriz separa la placenta antes de tiempo",
+              "porque": "El riesgo es que no se separe después del parto."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué función de la decidua falta en el espectro acreto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Limitar la invasión del trofoblasto",
+              "correcta": true,
+              "porque": "Sin ese límite, la placenta se adhiere al músculo o lo invade."
+            },
+            {
+              "id": "b",
+              "texto": "Producir la hCG que sostiene el embarazo",
+              "porque": "La produce el sincitiotrofoblasto."
+            },
+            {
+              "id": "c",
+              "texto": "Llevar la sangre oxigenada hasta el feto",
+              "porque": "La lleva la vena umbilical."
+            },
+            {
+              "id": "d",
+              "texto": "Mantener la placenta lejos del cuello",
+              "porque": "Su posición depende de dónde se implantó."
+            }
+          ],
+          "fuentes": [
+            "sp-embriologia-placenta",
+            "sp-placenta-anormal"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se suman los riesgos de una cesárea previa y una placenta previa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la placenta puede quedar sobre la cicatriz",
+              "correcta": true,
+              "porque": "Allí falta la decidua que limita la invasión."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la placenta borra la cicatriz de la cesárea",
+              "porque": "La cicatriz sigue allí, sin decidua."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la cesárea hincha las vellosidades de la placenta",
+              "porque": "Las vellosidades hinchadas son propias de la mola."
+            },
+            {
+              "id": "d",
+              "texto": "Porque las dos aumentan la cantidad de decidua",
+              "porque": "El problema es que falta decidua, no que sobre."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "mola-parcial",
@@ -532,7 +2185,125 @@
       "fuentes": [
         "sp-mola"
       ],
-      "seccion": "mola-hidatiforme"
+      "seccion": "mola-hidatiforme",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 24 años tiene una mola. El estudio muestra 69 cromosomas: 23 de la madre y 46 del padre. ¿Qué tipo de mola es y cómo se formó?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Parcial: un óvulo normal y dos espermatozoides",
+              "correcta": true,
+              "porque": "Son tres juegos de cromosomas: uno materno y dos paternos."
+            },
+            {
+              "id": "b",
+              "texto": "Completa: un óvulo normal y dos espermatozoides",
+              "porque": "En la completa, todo el ADN es paterno."
+            },
+            {
+              "id": "c",
+              "texto": "Parcial: un óvulo sin ADN y un espermatozoide",
+              "porque": "Aquí el óvulo sí aportó sus 23 cromosomas."
+            },
+            {
+              "id": "d",
+              "texto": "Completa: un óvulo sin ADN y dos espermatozoides",
+              "porque": "Aquí hay cromosomas maternos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 38 años tiene una mola. El estudio muestra que todo el ADN es del padre. ¿Por qué no es una mola parcial?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque en la parcial también hay ADN materno",
+              "correcta": true,
+              "porque": "La parcial viene de un óvulo normal. Esta es una mola completa."
+            },
+            {
+              "id": "b",
+              "texto": "Porque en la parcial todo el ADN es materno",
+              "porque": "La parcial tiene ADN de los dos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la parcial viene de un solo espermatozoide",
+              "porque": "Viene de dos espermatozoides y un óvulo normal."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la parcial tiene 46 cromosomas en total",
+              "porque": "Tiene tres juegos de cromosomas."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué barrera no funcionó cuando se forma una mola parcial?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La que impide entrar a un segundo espermatozoide",
+              "correcta": true,
+              "porque": "Entraron dos en un óvulo normal."
+            },
+            {
+              "id": "b",
+              "texto": "La que impide mezclar la sangre materna y la fetal",
+              "porque": "Esa barrera aparece después, en la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "La que limita la invasión del trofoblasto en la decidua",
+              "porque": "Su falta explica el espectro acreto."
+            },
+            {
+              "id": "d",
+              "texto": "La que mantiene al embrión lejos del cuello uterino",
+              "porque": "La posición de la placenta no causa una mola."
+            }
+          ],
+          "fuentes": [
+            "sp-mola",
+            "openstax-28-1"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué diferencia hay entre el ADN de una mola parcial y el de una completa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La parcial tiene ADN de ambos; la completa, solo del padre",
+              "correcta": true,
+              "porque": "En la completa, el óvulo no tiene material genético propio."
+            },
+            {
+              "id": "b",
+              "texto": "La parcial tiene solo del padre; la completa, ADN de ambos",
+              "porque": "Es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "La parcial tiene solo de la madre; la completa, solo del padre",
+              "porque": "La parcial tiene un juego materno y dos paternos."
+            },
+            {
+              "id": "d",
+              "texto": "No hay diferencia: las dos tienen tres juegos de cromosomas",
+              "porque": "Los tres juegos son propios de la parcial."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
