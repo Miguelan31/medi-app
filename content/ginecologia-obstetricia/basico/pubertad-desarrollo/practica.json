@@ -52,7 +52,7 @@
             },
             {
               "id": "b",
-              "texto": "El encendido del ovario por la LH y la FSH",
+              "texto": "El encendido del ovario por la LH",
               "porque": "Falso: produciría estradiol, y la mama habría empezado a crecer."
             },
             {
@@ -62,7 +62,7 @@
             },
             {
               "id": "d",
-              "texto": "El aumento del estradiol durante la noche",
+              "texto": "El aumento nocturno del estradiol",
               "porque": "Falso: el estradiol actúa sobre la mama; el vello depende de andrógenos."
             }
           ]
@@ -75,7 +75,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "El ovario puede encenderse sin ella",
+              "texto": "El ovario puede encenderse aunque ella no ocurra",
               "correcta": true,
               "porque": "Son procesos independientes: el eje no necesita a la suprarrenal para activarse."
             },
@@ -115,12 +115,12 @@
             },
             {
               "id": "c",
-              "texto": "Ningún cambio, porque el eje queda frenado",
+              "texto": "Ningún cambio: el eje queda frenado",
               "porque": "Falso: el eje no depende de la suprarrenal."
             },
             {
               "id": "d",
-              "texto": "Menarquia antes de que la mama empiece",
+              "texto": "Menarquia antes que la mama",
               "porque": "Falso: la falta de andrógenos no invierte el orden; la mama va antes."
             }
           ]
@@ -172,7 +172,7 @@
         },
         {
           "id": "b",
-          "texto": "La hipófisis fabrica GnRH por primera vez en la vida",
+          "texto": "La hipófisis fabrica GnRH por primera vez",
           "porque": "Falso: la GnRH la fabrica el hipotálamo, y ya se liberó en la etapa de lactante."
         },
         {
@@ -391,12 +391,12 @@
             },
             {
               "id": "b",
-              "texto": "Que su pubertad empiece mucho después",
+              "texto": "Que su pubertad empiece más tarde",
               "porque": "Falso: el retraso se asocia a la desnutrición grave."
             },
             {
               "id": "c",
-              "texto": "Que el peso no tenga ninguna relación",
+              "texto": "Que el peso no tenga relación",
               "porque": "Falso: las reservas de energía influyen en el momento de la pubertad."
             },
             {
@@ -454,12 +454,12 @@
             },
             {
               "id": "c",
-              "texto": "La pubertad ya terminó, y por eso dejó de avanzar a esa edad",
+              "texto": "La pubertad ya terminó, y por eso dejó de avanzar",
               "porque": "Falso: un desarrollo que se detiene a mitad de camino se estudia."
             },
             {
               "id": "d",
-              "texto": "La pérdida de peso suele acelerar la pubertad, no detenerla",
+              "texto": "Perder peso suele acelerar la pubertad, no detenerla",
               "porque": "Falso: es al revés; lo que la adelanta es el exceso de peso."
             }
           ]
@@ -511,7 +511,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Que suele tardar unos 2 a 3 años",
+              "texto": "Que suele tardar unos 2 a 3 años desde ese botón",
               "correcta": true,
               "porque": "Es el tiempo habitual entre la telarquia y la menarquia."
             },
@@ -631,7 +631,7 @@
       "opciones": [
         {
           "id": "a",
-          "texto": "El comienzo normal de la mama",
+          "texto": "El comienzo normal de la mama izquierda",
           "correcta": true,
           "porque": "Puede empezar en un solo lado y con una molestia leve."
         },
@@ -672,7 +672,7 @@
             },
             {
               "id": "b",
-              "texto": "Que el desarrollo se detenga y retroceda",
+              "texto": "Que el desarrollo se detenga",
               "porque": "Falso: un desarrollo que se detiene se estudia."
             },
             {
@@ -682,7 +682,7 @@
             },
             {
               "id": "d",
-              "texto": "Que todos los cambios ocurran en pocas semanas",
+              "texto": "Que todo ocurra en pocas semanas",
               "porque": "Falso: un avance muy rápido no es normal."
             }
           ]
@@ -695,7 +695,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Explicar que es esperable y vigilar",
+              "texto": "Explicar que es esperable y ver cómo avanza",
               "correcta": true,
               "porque": "Tiene una edad normal para empezar y el inicio en un lado es frecuente."
             },
@@ -754,7 +754,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Es efecto normal de los estrógenos",
+              "texto": "Es un efecto normal de los estrógenos",
               "correcta": true,
               "porque": "Suele aparecer antes de la menarquia."
             },
@@ -770,7 +770,7 @@
             },
             {
               "id": "d",
-              "texto": "Es un signo de que el ovario no funciona",
+              "texto": "Es un signo de falla del ovario",
               "porque": "Falso: indica lo contrario, que ya hay estrógenos."
             }
           ]
@@ -862,7 +862,7 @@
             },
             {
               "id": "c",
-              "texto": "Que está en el 3, porque hay un solo contorno",
+              "texto": "Que está en el 3, por su contorno único",
               "porque": "Falso: en el 3 aún crece; tras la elevación del 4, el contorno único es el 5."
             },
             {
@@ -982,7 +982,7 @@
             },
             {
               "id": "b",
-              "texto": "Porque el botón solo se ve en una ecografía",
+              "texto": "Porque el botón solo se ve en ecografía",
               "porque": "Falso: se puede palpar; la ecografía no es indispensable."
             },
             {
@@ -1005,7 +1005,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Es grasa, sin desarrollo glandular",
+              "texto": "Es grasa, sin desarrollo de la glándula",
               "correcta": true,
               "porque": "Al faltar tejido bajo la areola, no hay telarquia."
             },
@@ -1046,7 +1046,7 @@
             },
             {
               "id": "c",
-              "texto": "Sigues deprisa, porque falta muy poco",
+              "texto": "Sigues deprisa, porque falta poco",
               "porque": "Falso: su petición de parar se respeta, falte lo que falte."
             },
             {
@@ -1113,7 +1113,7 @@
         },
         {
           "id": "d",
-          "texto": "Estudiarla solo si también tiene menstruación",
+          "texto": "Estudiarla solo si ya menstrúa",
           "porque": "Falso: basta con los signos de pubertad; la menarquia llega al final."
         }
       ],
@@ -1161,7 +1161,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Que el límite de 8 años vale para todas",
+              "texto": "Que el límite de 8 años también vale en ella",
               "correcta": true,
               "porque": "La AAFP (2025) ya no considera válido usar un límite según la raza."
             },
@@ -1304,8 +1304,8 @@
             },
             {
               "id": "d",
-              "texto": "Desde los 18 años",
-              "porque": "Falso: sería demasiado tarde para encontrar la causa a tiempo."
+              "texto": "Desde los 12 años",
+              "porque": "Falso: a los 12 todavía puede no haber empezado. El límite son los 13 años."
             }
           ]
         },
@@ -1420,8 +1420,8 @@
         },
         {
           "id": "c",
-          "texto": "Esperar a que cumpla 18 años, si no hay dolor",
-          "porque": "Falso: la ausencia de dolor no descarta un problema."
+          "texto": "Esperar otro año, si no tiene dolor cada mes",
+          "porque": "Falso: a los 15 años ya se estudia, con dolor o sin él."
         },
         {
           "id": "d",
@@ -1461,8 +1461,8 @@
             },
             {
               "id": "d",
-              "texto": "Más de 5 años desde que empezó el acné",
-              "porque": "Falso: el acné depende de andrógenos y no sirve para contar."
+              "texto": "Más de 2 años desde que empezó la mama",
+              "porque": "Falso: entre 2 y 3 años es lo habitual. Se estudia cuando pasan más de 3."
             }
           ]
         },
@@ -1475,7 +1475,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Sí, porque pasaron más de 3 años",
+              "texto": "Sí, porque han pasado más de tres años",
               "correcta": true,
               "porque": "Aunque no ha cumplido 15, el intervalo ya es largo."
             },
@@ -1486,7 +1486,7 @@
             },
             {
               "id": "c",
-              "texto": "No, porque a los 13 solo se mira el vello",
+              "texto": "No, si el vello sigue avanzando",
               "porque": "Falso: a los 13 se mira la mama, y aquí además importa el intervalo."
             },
             {
@@ -1504,13 +1504,13 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Que aún está dentro de lo esperable",
+              "texto": "Que aún es esperable y conviene seguirla",
               "correcta": true,
               "porque": "Lleva 2 años desde la telarquia y no ha cumplido 15. Si llega a los 15 sin regla, se estudia."
             },
             {
               "id": "b",
-              "texto": "Que ya debería estar en estudio por retraso",
+              "texto": "Que ya debería estar en estudio",
               "porque": "Falso: todavía no cumple ninguno de los límites."
             },
             {
@@ -1630,13 +1630,13 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Un cuerpo extraño o una infección",
+              "texto": "Un cuerpo extraño o una infección local",
               "correcta": true,
               "porque": "Son causas locales que explican el mal olor. También se pregunta por traumatismo o abuso."
             },
             {
               "id": "b",
-              "texto": "Un ovario que se encendió antes de tiempo",
+              "texto": "Un ovario encendido antes de tiempo",
               "porque": "Falso: habría desarrollo de la mama, y no explica el mal olor."
             },
             {
@@ -1699,7 +1699,7 @@
             },
             {
               "id": "c",
-              "texto": "Porque la pubertad precoz nunca sangra",
+              "texto": "Porque esa pubertad nunca sangra",
               "porque": "Falso: si avanza lo suficiente, puede llegar la menarquia."
             },
             {
@@ -1721,7 +1721,7 @@
       "opciones": [
         {
           "id": "a",
-          "texto": "Es esperable en los primeros años",
+          "texto": "Es esperable en los primeros años de ciclos",
           "correcta": true,
           "porque": "Está dentro de 21 a 45 días, y el sangrado no pasa de 7."
         },
@@ -1737,8 +1737,8 @@
         },
         {
           "id": "d",
-          "texto": "Es anormal, porque a los 13 no se menstrúa",
-          "porque": "Falso: es una edad habitual para tener la menarquia."
+          "texto": "Es anormal, porque sangra muy pocos días",
+          "porque": "Falso: sangrar 5 días está dentro de lo esperable, que es hasta 7."
         }
       ],
       "fuentes": [
@@ -1814,7 +1814,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Porque muchos ocurren sin ovulación",
+              "texto": "Porque muchos ocurren aún sin ovulación",
               "correcta": true,
               "porque": "El eje todavía no domina la descarga de LH que la dispara."
             },
@@ -1998,13 +1998,13 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Buscar otras causas de la falta de regla",
+              "texto": "Seguir buscando la causa de la falta de regla",
               "correcta": true,
               "porque": "Descartar el embarazo es el primer paso, no el último. La prueba se repite si la duda sigue."
             },
             {
               "id": "b",
-              "texto": "Dar el alta, porque ya se descartó lo importante",
+              "texto": "Dar el alta, porque ya se descartó lo grave",
               "porque": "Falso: más de 90 días sin regla necesita una explicación."
             },
             {
@@ -2042,13 +2042,13 @@
         },
         {
           "id": "c",
-          "texto": "Un cáncer del cuello uterino",
-          "porque": "Falso: es muy raro a esa edad; hay causas mucho más probables."
+          "texto": "Una pubertad que se adelantó",
+          "porque": "Falso: los 12 años son una edad habitual para la primera regla."
         },
         {
           "id": "d",
-          "texto": "Una menopausia muy temprana",
-          "porque": "Falso: daría falta de reglas, no un sangrado abundante desde la primera."
+          "texto": "Una falta de estrógenos",
+          "porque": "Falso: los estrógenos hacen crecer el endometrio. Si faltan, no se espera un sangrado así."
         }
       ],
       "fuentes": [
@@ -2081,7 +2081,7 @@
             },
             {
               "id": "d",
-              "texto": "Cambiarse la toalla cada cuatro horas en el día",
+              "texto": "Cambiarse la toalla cada cuatro horas",
               "porque": "Falso: es un uso habitual, si no está empapada."
             }
           ]
@@ -2260,7 +2260,7 @@
             },
             {
               "id": "c",
-              "texto": "Esperar, porque aún le faltan diez años",
+              "texto": "Esperar, porque aún faltan cinco años",
               "porque": "Falso: suele llegar unos 2 a 3 años después de que la mama empieza."
             },
             {
@@ -2278,7 +2278,7 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "Preguntarle cómo vive esos cambios",
+              "texto": "Preguntarle cómo vive todos esos cambios",
               "correcta": true,
               "porque": "Desarrollarse antes o después que los demás puede causar burlas y angustia."
             },
@@ -2307,24 +2307,24 @@
           "opciones": [
             {
               "id": "a",
-              "texto": "A qué edad maduraron sus padres",
+              "texto": "A qué edad maduraron sus familiares",
               "correcta": true,
               "porque": "En el retraso constitucional suele haber familiares con la misma historia."
             },
             {
               "id": "b",
-              "texto": "A qué edad caminaron sus padres",
-              "porque": "Falso: no informa sobre el momento de la pubertad."
+              "texto": "Cuánto pesaron sus padres al nacer",
+              "porque": "Falso: el peso al nacer de los padres no dice a qué edad maduraron."
             },
             {
               "id": "c",
-              "texto": "Qué estatura tienen sus vecinos",
-              "porque": "Falso: se compara con la familia y con las curvas de crecimiento."
+              "texto": "A qué edad fue la menopausia materna",
+              "porque": "Falso: es el final de los ciclos. Interesa a qué edad empezó la pubertad."
             },
             {
               "id": "d",
-              "texto": "Cuántos hijos tuvo cada abuela",
-              "porque": "Falso: no indica a qué edad maduraron."
+              "texto": "Cuántos hermanos tiene y de qué sexo",
+              "porque": "Falso: no indica a qué edad maduró cada uno."
             }
           ]
         }
