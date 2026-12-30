@@ -168,7 +168,7 @@ Dos cosas lo ponen en marcha: **respira** y **deja de llegar sangre de la placen
 
 Los plazos varían de un bebé a otro y entre las fuentes.
 
-**Utilidad clínica:** en cerca de 1 de cada 4 adultos, el foramen oval no se sella del todo [^msd-cardiopatias]. Casi siempre es un hallazgo sin síntomas y sin tratamiento [^sp-foramen-oval]. En un bebé prematuro, el conducto arterioso tarda más en cerrarse [^sp-conducto-arterioso].
+**Utilidad clínica:** en cerca de 1 de cada 4 adultos, el foramen oval no se sella del todo [^msd-cardiopatias][^sp-foramen-oval]. Casi siempre es un hallazgo sin síntomas y sin tratamiento [^sp-foramen-oval]. En un bebé prematuro, el conducto arterioso tarda más en cerrarse [^sp-conducto-arterioso]. {critico}
 
 **Signo de alarma:** algunas enfermedades del corazón se agravan cuando el conducto arterioso se cierra, en los primeros días de vida [^singh-2018]. Un recién nacido con los **labios o la lengua azulados**, que respira rápido o que se cansa al comer va a urgencias de inmediato [^msd-cardiopatias][^msd-conducto-arterioso]. Que solo las manos o los pies se vean azulados suele ser normal [^msd-cardiopatias].
 
