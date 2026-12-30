@@ -165,9 +165,9 @@ lección ya escrita o si el estado no es el real.
 | Fecha probable de parto | diagnostico-embarazo-edad-gestacional | la-fecha-probable-de-parto | Borrador |
 | Discrepancias de datación | diagnostico-embarazo-edad-gestacional | si-la-ecografia-no-coincide-con-la-regla | Borrador |
 | Terminología obstétrica | semiologia-terminologia-obstetrica | primigesta-nulipara-y-multipara | Borrador |
-| Cordón umbilical | desarrollo-fisiologia-fetal |  | En preparación |
-| Desarrollo por semanas | desarrollo-fisiologia-fetal |  | En preparación |
-| Circulación fetal | desarrollo-fisiologia-fetal |  | En preparación |
+| Cordón umbilical | desarrollo-fisiologia-fetal | el-cordon-umbilical | Borrador |
+| Desarrollo por semanas | desarrollo-fisiologia-fetal | de-embrion-a-feto | Borrador |
+| Circulación fetal | desarrollo-fisiologia-fetal | el-camino-de-la-sangre-antes-de-nacer | Borrador |
 | Cambios cardiovasculares maternos | cambios-maternos-embarazo | el-corazon-bombea-mas | Borrador |
 | Cambios respiratorios maternos | cambios-maternos-embarazo | respira-mas-hondo-no-mas-rapido | Borrador |
 

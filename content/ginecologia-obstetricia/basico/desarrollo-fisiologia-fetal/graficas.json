@@ -1,0 +1,42 @@
+{
+ "liquido": {
+  "tipo": "parametros",
+  "titulo": "Dos medidas dicen si hay poco o mucho líquido",
+  "leer": "Cada fila es una forma de medir. La zona oscura es lo esperado y las claras, cómo se llama lo que queda fuera.",
+  "practica": "Un valor fuera de la zona esperada es una pista: se busca la causa antes de concluir nada.",
+  "practicaRespaldo": [
+   { "fuente": "msd-oligohidramnios", "seccion": "Diagnosis" },
+   { "fuente": "msd-polihidramnios", "seccion": "Diagnosis" }
+  ],
+  "parametros": [
+   {
+    "nombre": "Índice de líquido",
+    "mira": "La suma de cuatro zonas del útero",
+    "escalas": [{ "zonas": [
+     { "nombre": "Poco", "valor": "5 cm o menos" },
+     { "nombre": "Esperado", "valor": "entre 5 y 24 cm", "normal": true },
+     { "nombre": "Mucho", "valor": "24 cm o más" }
+    ] }],
+    "respaldo": [
+     { "fuente": "msd-oligohidramnios", "seccion": "Diagnosis" },
+     { "fuente": "msd-polihidramnios", "seccion": "Diagnosis" },
+     { "fuente": "sp-liquido-amniotico", "seccion": "Testing" }
+    ]
+   },
+   {
+    "nombre": "Bolsillo mayor",
+    "mira": "La zona más profunda",
+    "escalas": [{ "zonas": [
+     { "nombre": "Poco", "valor": "menos de 2 cm" },
+     { "nombre": "Esperado", "valor": "de 2 a menos de 8 cm", "normal": true },
+     { "nombre": "Mucho", "valor": "8 cm o más" }
+    ] }],
+    "respaldo": [
+     { "fuente": "msd-oligohidramnios", "seccion": "Diagnosis" },
+     { "fuente": "sp-polihidramnios", "seccion": "Evaluation" }
+    ]
+   }
+  ],
+  "nota": "El ancho de cada zona no es una medida. Algunas fuentes ponen el límite alto del índice en 25 cm."
+ }
+}

@@ -1,0 +1,2526 @@
+{
+  "estado": "borrador",
+  "preguntas": [
+    {
+      "id": "dos-relojes",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Un libro de embriología dice que algo ocurre en la semana 5 desde la fecundación. ¿A qué semana equivale en la consulta?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A la semana 3 desde la última regla",
+          "porque": "Falso. Restaste 2. Para pasar de la fecundación a la última regla se suman."
+        },
+        {
+          "id": "b",
+          "texto": "A la semana 5 desde la última regla",
+          "porque": "Falso. Las dos cuentas no empiezan el mismo día: la última regla va 2 semanas antes."
+        },
+        {
+          "id": "c",
+          "texto": "A la semana 7 desde la última regla",
+          "correcta": true,
+          "porque": "Correcto. La fecundación ocurre unas 2 semanas después de la última regla: 5 más 2 son 7."
+        },
+        {
+          "id": "d",
+          "texto": "A la semana 9 desde la última regla",
+          "porque": "Falso. Sumaste 4, y la diferencia es de 2 semanas."
+        }
+      ],
+      "fuentes": [
+        "acog-crecimiento",
+        "medline-desarrollo"
+      ],
+      "seccion": "dos-formas-de-contar-las-semanas",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué cuenta se usa en la consulta para decir de cuántas semanas está una embarazada?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La que empieza el primer día de la última regla",
+              "correcta": true,
+              "porque": "Correcto. Es la edad gestacional. Va 2 semanas por delante de la que usan los libros de embriología."
+            },
+            {
+              "id": "b",
+              "texto": "La que empieza el día en que ocurrió la fecundación",
+              "porque": "Falso. Esa es la de los libros de embriología, y casi nunca se conoce ese día."
+            },
+            {
+              "id": "c",
+              "texto": "La que empieza el día en que la prueba sale positiva",
+              "porque": "Falso. La prueba confirma el embarazo, pero no marca el inicio de la cuenta."
+            },
+            {
+              "id": "d",
+              "texto": "La que empieza cuando el embrión llega al útero",
+              "porque": "Falso. Ese día no se conoce y ninguna de las dos cuentas parte de ahí."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Emilia está de 9 semanas desde su última regla y quiere leer en un libro de embriología qué ocurre ahora. El libro cuenta desde la fecundación. ¿Qué semana debe buscar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La semana 11 del libro",
+              "porque": "Falso. Sumaste. De la última regla a la fecundación se resta."
+            },
+            {
+              "id": "b",
+              "texto": "La semana 9 del libro",
+              "porque": "Falso. En el libro, la 9 corresponde a la 11 desde la última regla."
+            },
+            {
+              "id": "c",
+              "texto": "La semana 5 del libro",
+              "porque": "Falso. Restaste 4 semanas, y la diferencia es de 2."
+            },
+            {
+              "id": "d",
+              "texto": "La semana 7 del libro",
+              "correcta": true,
+              "porque": "Correcto. 9 menos 2 son 7."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Un estudiante escribe: \"Embarazo de 8 semanas según la ecografía. Según mi libro, a las 8 semanas ya termina la etapa de embrión\". ¿Qué error cometió?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Creyó que la ecografía cuenta desde la fecundación, y así es",
+              "porque": "Falso. La ecografía informa la edad gestacional, que se cuenta desde la última regla."
+            },
+            {
+              "id": "b",
+              "texto": "Mezcló dos cuentas: la 8 del libro es la 10 de la consulta",
+              "correcta": true,
+              "porque": "Correcto. Ese embrión lleva unas 6 semanas desde la fecundación y sigue en la etapa de embrión."
+            },
+            {
+              "id": "c",
+              "texto": "Confundió los términos: la etapa de embrión dura todo el embarazo",
+              "porque": "Falso. Termina al final de la semana 8 desde la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Restó mal: la 8 del libro es la 6 de la consulta",
+              "porque": "Falso. Del libro a la consulta se suman 2, no se restan."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Dos textos hablan del mismo hecho. Uno dice \"semana 4\" y el otro, \"semana 6\". ¿Cuál es la explicación más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Uno de los dos tiene un error de imprenta en la semana",
+              "porque": "Falso. Podría pasar, pero una diferencia de 2 semanas justas tiene una explicación más común."
+            },
+            {
+              "id": "b",
+              "texto": "El segundo se refiere a un embarazo de dos bebés",
+              "porque": "Falso. Los gemelos no cambian la cuenta de las semanas."
+            },
+            {
+              "id": "c",
+              "texto": "El primero cuenta desde la fecundación y el segundo, no",
+              "correcta": true,
+              "porque": "Correcto. El segundo cuenta desde la última regla, 2 semanas más."
+            },
+            {
+              "id": "d",
+              "texto": "El segundo describe a un embrión que crece mucho más lento",
+              "porque": "Falso. La semana en que ocurre un hecho no se cambia por el tamaño de un caso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embrion-o-feto",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Hasta cuándo se habla de embrión, contando desde la última regla?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hasta el final de la semana 6",
+          "porque": "Falso. En ese momento el corazón ya late, pero faltan órganos por empezar a formarse."
+        },
+        {
+          "id": "b",
+          "texto": "Hasta el final de la semana 10",
+          "correcta": true,
+          "porque": "Correcto. Equivale a la semana 8 desde la fecundación."
+        },
+        {
+          "id": "c",
+          "texto": "Hasta el final de la semana 14",
+          "porque": "Falso. Para entonces ya se le llama feto desde hace unas semanas."
+        },
+        {
+          "id": "d",
+          "texto": "Hasta el final de la semana 20",
+          "porque": "Falso. Es la mitad del embarazo, y se le llama feto desde mucho antes."
+        }
+      ],
+      "fuentes": [
+        "acog-crecimiento",
+        "msd-etapas-feto"
+      ],
+      "seccion": "de-embrion-a-feto",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué distingue mejor la etapa de embrión de la de feto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El embrión no tiene corazón; el feto sí lo tiene",
+              "porque": "Falso. El corazón del embrión ya late hacia la semana 6 desde la última regla."
+            },
+            {
+              "id": "b",
+              "texto": "El embrión vive en la trompa y el feto, en el útero",
+              "porque": "Falso. El embrión se implanta en el útero. En la trompa sería un embarazo ectópico."
+            },
+            {
+              "id": "c",
+              "texto": "El embrión se alimenta solo; el feto recibe todo por la placenta",
+              "porque": "Falso. La placenta empieza a formarse en la etapa de embrión."
+            },
+            {
+              "id": "d",
+              "texto": "El embrión forma los órganos y el feto los hace madurar",
+              "correcta": true,
+              "porque": "Correcto. Por eso las primeras semanas son las más sensibles."
+            }
+          ],
+          "fuentes": [
+            "sp-embriologia-semanas-6-8",
+            "msd-etapas-feto"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Rocío está de 8 semanas desde su última regla. Pregunta si su bebé \"ya tiene todo\". ¿Qué respuesta es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Sus órganos apenas se están formando; después falta que maduren\"",
+              "correcta": true,
+              "porque": "Correcto. Hacia la semana 10 desde la última regla todos los principales han empezado a formarse."
+            },
+            {
+              "id": "b",
+              "texto": "\"Ya tiene todos sus órganos listos y terminados; ahora solo le falta crecer\"",
+              "porque": "Falso. A las 8 semanas todavía se están formando, y después faltan meses de maduración."
+            },
+            {
+              "id": "c",
+              "texto": "\"Todavía no tiene ningún órgano; empiezan hacia el cuarto mes\"",
+              "porque": "Falso. El corazón y el tubo neural empiezan hacia la semana 5."
+            },
+            {
+              "id": "d",
+              "texto": "\"Tiene cerebro y corazón; las manos salen al tercer trimestre\"",
+              "porque": "Falso. Las manos y los pies empiezan a formarse hacia la semana 8."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "En una ecografía por vagina, Greta está de 6 semanas y 5 días desde la última regla y se ve latir el corazón. Pregunta si es \"demasiado pronto\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es temprano: lo normal es verlo desde la semana 10",
+              "porque": "Falso. En la 10 termina la etapa de embrión, y el corazón lleva semanas latiendo."
+            },
+            {
+              "id": "b",
+              "texto": "Que las semanas están mal contadas y debe tener más de 12",
+              "porque": "Falso. Ver el latido a las 6 semanas no indica un error en la cuenta."
+            },
+            {
+              "id": "c",
+              "texto": "Que es lo esperado: el corazón ya late desde la semana 6",
+              "correcta": true,
+              "porque": "Correcto. Son unas 4 semanas desde la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Que el latido es de ella, porque el embrión aún no tiene corazón",
+              "porque": "Falso. El corazón es de lo primero que se forma y late en estas semanas."
+            }
+          ],
+          "fuentes": [
+            "msd-etapas-feto",
+            "medline-desarrollo"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué ocurre en el feto entre las semanas 25 y 28 desde la última regla?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Empieza a latir el corazón y se cierra el tubo neural",
+              "porque": "Falso. Las dos cosas ocurren hacia la semana 6."
+            },
+            {
+              "id": "b",
+              "texto": "Abre los ojos y el pulmón empieza a hacer surfactante",
+              "correcta": true,
+              "porque": "Correcto. Todavía falta para que haya surfactante suficiente."
+            },
+            {
+              "id": "c",
+              "texto": "Se forman los dedos y aparecen los brazos y las piernas",
+              "porque": "Falso. Eso ocurre entre las semanas 6 y 9."
+            },
+            {
+              "id": "d",
+              "texto": "Terminan de madurar el cerebro y los dos pulmones",
+              "porque": "Falso. Los dos siguen madurando hasta el final del embarazo."
+            }
+          ],
+          "fuentes": [
+            "acog-crecimiento",
+            "medline-desarrollo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etapa-mas-sensible",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál es la etapa más sensible para la formación de los órganos, contada desde la última regla?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De la semana 1 a la 4",
+          "porque": "Falso. En las 2 primeras todavía no hay embarazo, y los órganos no se han empezado a formar."
+        },
+        {
+          "id": "b",
+          "texto": "De la semana 12 a la 20",
+          "porque": "Falso. Los órganos principales ya están formados. El cerebro sí sigue siendo sensible."
+        },
+        {
+          "id": "c",
+          "texto": "De la semana 28 a la 36",
+          "porque": "Falso. En esas semanas los órganos crecen y maduran."
+        },
+        {
+          "id": "d",
+          "texto": "De la semana 5 a la 10",
+          "correcta": true,
+          "porque": "Correcto. Equivale de la 3 a la 8 desde la fecundación."
+        }
+      ],
+      "fuentes": [
+        "sadler-2000",
+        "medline-desarrollo"
+      ],
+      "seccion": "cuando-es-mas-sensible-cada-organo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué órgano sigue formándose y desarrollándose durante todo el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El paladar",
+              "porque": "Falso. Se completa hacia la semana 10 desde la última regla."
+            },
+            {
+              "id": "b",
+              "texto": "El cerebro",
+              "correcta": true,
+              "porque": "Correcto. Por eso no hay un momento en que deje de ser sensible."
+            },
+            {
+              "id": "c",
+              "texto": "El corazón",
+              "porque": "Falso. Su estructura se forma en las primeras semanas; después crece."
+            },
+            {
+              "id": "d",
+              "texto": "La mano",
+              "porque": "Falso. Los dedos se forman hacia la semana 9 desde la última regla."
+            }
+          ],
+          "fuentes": [
+            "msd-etapas-feto",
+            "sp-embriologia-semanas-6-8"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Valeria, de 6 semanas desde la última regla, tomó un antibiótico hace una semana, sin saber del embarazo. No recuerda cuál y llora de miedo. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le dices que a las 5 semanas un medicamento nunca causa daño",
+              "porque": "Falso. Ya empezó la etapa más sensible. No se puede prometer sin saber qué tomó."
+            },
+            {
+              "id": "b",
+              "texto": "Le explicas que el bebé tendrá una malformación y qué opciones hay",
+              "porque": "Falso. Una exposición no significa que haya daño, y no sabes qué tomó."
+            },
+            {
+              "id": "c",
+              "texto": "Averiguas con ella qué tomó, cuánto y en qué días, y lo revisas",
+              "correcta": true,
+              "porque": "Correcto. Con esos datos se le puede decir algo cierto, y sin culparla."
+            },
+            {
+              "id": "d",
+              "texto": "Le pides que espere a la ecografía de detalle para hablar del tema",
+              "porque": "Falso. Esa ecografía puede ayudar, pero hoy ya se puede revisar qué fue y acompañarla."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Isabel tiene epilepsia y acaba de saber que está de 7 semanas desde la última regla. Leyó que \"es la etapa más sensible\" y quiere dejar hoy su medicamento. ¿Qué le aconsejas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Suspenderlo hoy y retomarlo después de la semana 10",
+              "porque": "Falso. Dejarlo de golpe la pone en peligro a ella, y también al embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Reducir la dosis a la mitad hasta que tenga la primera cita",
+              "porque": "Falso. Un cambio de dosis sin valoración puede dejarla sin protección."
+            },
+            {
+              "id": "c",
+              "texto": "Continuarlo hasta el parto sin revisarlo, porque ya lo tomaba",
+              "porque": "Falso. Sí hay que revisarlo pronto: algunos se cambian en el embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "No dejarlo sola y revisarlo pronto con quien la trata",
+              "correcta": true,
+              "porque": "Correcto. Su salud también cuenta, y la decisión se toma con los dos riesgos a la vista."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cuándo se cierra el tubo neural, que formará el cerebro y la médula?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hacia la semana 6 desde la última regla",
+              "correcta": true,
+              "porque": "Correcto. Son 4 semanas desde la fecundación. Muchas personas aún no saben del embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Hacia la semana 10 desde la última regla",
+              "porque": "Falso. En la 10 termina la etapa de embrión; el tubo ya se cerró."
+            },
+            {
+              "id": "c",
+              "texto": "Hacia la semana 14 desde la última regla",
+              "porque": "Falso. Para entonces lleva unas 8 semanas cerrado."
+            },
+            {
+              "id": "d",
+              "texto": "Hacia la semana 2 desde la última regla",
+              "porque": "Falso. En esa semana ocurre la fecundación, y todavía no hay embrión."
+            }
+          ],
+          "fuentes": [
+            "sp-embriologia-semanas-6-8",
+            "openstax-28-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vasos-del-cordon",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué vasos tiene normalmente el cordón umbilical?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dos arterias y una vena",
+          "correcta": true,
+          "porque": "Correcto. La vena trae la sangre con más oxígeno, y las arterias devuelven la que tiene menos."
+        },
+        {
+          "id": "b",
+          "texto": "Dos venas y una arteria",
+          "porque": "Falso. Es al revés: la vena es una sola."
+        },
+        {
+          "id": "c",
+          "texto": "Una arteria y una vena",
+          "porque": "Falso. Falta una arteria. Eso es una arteria umbilical única, y se estudia."
+        },
+        {
+          "id": "d",
+          "texto": "Dos arterias y dos venas",
+          "porque": "Falso. En total son tres vasos, no cuatro."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-3",
+        "sp-circulacion-fetal"
+      ],
+      "seccion": "el-cordon-umbilical",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué lleva la sangre de las arterias umbilicales?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Oxígeno y nutrientes, del feto hacia la placenta",
+              "porque": "Falso. La dirección es correcta, pero esa sangre ya entregó gran parte del oxígeno."
+            },
+            {
+              "id": "b",
+              "texto": "Oxígeno y nutrientes, de la placenta hacia el feto",
+              "porque": "Falso. Eso lo hace la vena umbilical."
+            },
+            {
+              "id": "c",
+              "texto": "Poco oxígeno y desechos, del feto a la placenta",
+              "correcta": true,
+              "porque": "Correcto. Allí los desechos pasan a la madre y la sangre vuelve a cargarse de oxígeno."
+            },
+            {
+              "id": "d",
+              "texto": "Poco oxígeno y desechos, de la placenta al feto",
+              "porque": "Falso. El contenido es correcto y la dirección no: salen del feto."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Una compañera afirma: \"La vena umbilical lleva sangre con poco oxígeno, porque es una vena\". ¿Cómo la corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Sí lleva poco oxígeno, pero por el tamaño de la vena\"",
+              "porque": "Falso. Lleva la sangre con más oxígeno, y el tamaño no lo decide."
+            },
+            {
+              "id": "b",
+              "texto": "\"Es vena porque va hacia el corazón; trae más oxígeno\"",
+              "correcta": true,
+              "porque": "Correcto. El nombre depende de la dirección. Viene de la placenta, donde se carga de oxígeno."
+            },
+            {
+              "id": "c",
+              "texto": "\"En el feto las venas y las arterias llevan la misma sangre\"",
+              "porque": "Falso. La vena umbilical lleva más oxígeno que las arterias."
+            },
+            {
+              "id": "d",
+              "texto": "\"Es una arteria a la que por costumbre se le dice vena\"",
+              "porque": "Falso. Es una vena de verdad: lleva sangre hacia el corazón."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Después de un parto en Colombia, revisas la placenta y el cordón. ¿Qué anotas sobre los vasos, según la Resolución 3280?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si la vena tiene más sangre que las arterias al cortarlo",
+              "porque": "Falso. Lo que pide es contar los vasos."
+            },
+            {
+              "id": "b",
+              "texto": "Cuántos hay, pero solo si el bebé nació antes de la semana 37",
+              "porque": "Falso. La revisión no se limita a los partos pretérmino."
+            },
+            {
+              "id": "c",
+              "texto": "Si las arterias siguen latiendo pasados unos minutos",
+              "porque": "Falso. El latido del cordón es otro dato. Lo que se anota aquí es el número de vasos."
+            },
+            {
+              "id": "d",
+              "texto": "Cuántos hay en total: lo normal, dos arterias y una vena",
+              "correcta": true,
+              "porque": "Correcto. También se mira el aspecto del cordón y dónde se inserta."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-circulacion-fetal"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Para qué sirve la gelatina de Wharton?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para producir una parte de los glóbulos rojos del feto",
+              "porque": "Falso. La gelatina es un tejido de protección, no fabrica sangre."
+            },
+            {
+              "id": "b",
+              "texto": "Para filtrar los desechos antes de llegar a la placenta",
+              "porque": "Falso. Los desechos pasan a la madre en la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "Para proteger los vasos y evitar que algo los aplaste",
+              "correcta": true,
+              "porque": "Correcto. Es un tejido blando que los envuelve a lo largo del cordón."
+            },
+            {
+              "id": "d",
+              "texto": "Para mantener separada la sangre de la madre y la del feto",
+              "porque": "Falso. De eso se encarga la barrera de la placenta."
+            }
+          ],
+          "fuentes": [
+            "sp-cordon",
+            "sp-cordon-embriologia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "una-sola-arteria",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "En una ecografía se ve una sola arteria umbilical. ¿Qué es lo primero que hay que saber?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Si la madre tuvo una infección al comienzo del embarazo",
+          "porque": "Falso. Puede preguntarse, pero no es lo que define qué sigue."
+        },
+        {
+          "id": "b",
+          "texto": "Si el bebé se mueve más de diez veces cada dos horas",
+          "porque": "Falso. Los movimientos importan siempre, pero no dicen qué significa este hallazgo."
+        },
+        {
+          "id": "c",
+          "texto": "Si es un hallazgo aislado o si el feto tiene algo más",
+          "correcta": true,
+          "porque": "Correcto. Por eso se hace una ecografía detallada. A menudo no aparece nada más."
+        },
+        {
+          "id": "d",
+          "texto": "Si el parto puede adelantarse antes de la semana 37",
+          "porque": "Falso. Una arteria única, por sí sola, no lleva a adelantar el parto."
+        }
+      ],
+      "fuentes": [
+        "sp-cordon-embriologia",
+        "smfm-57"
+      ],
+      "seccion": "el-cordon-umbilical",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "A Marcela, de 21 semanas, le informan \"arteria umbilical única\". La ecografía detallada no muestra nada más. Según la sociedad de Estados Unidos (SMFM, 2021), ¿qué sigue?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una amniocentesis para estudiar los cromosomas",
+              "porque": "Falso. Si el hallazgo es aislado, no se piden más pruebas de cromosomas por ese motivo."
+            },
+            {
+              "id": "b",
+              "texto": "Una ecografía en el tercer trimestre para ver cómo crece",
+              "correcta": true,
+              "porque": "Correcto. También se valora una vigilancia semanal desde la semana 36+0."
+            },
+            {
+              "id": "c",
+              "texto": "Reposo en cama hasta el parto para proteger el cordón",
+              "porque": "Falso. El reposo no cambia el número de vasos ni forma parte de lo recomendado."
+            },
+            {
+              "id": "d",
+              "texto": "Ningún control distinto, porque ya se sabe que es aislado",
+              "porque": "Falso. Aunque sea aislado, se revisa el crecimiento más adelante."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Al oír \"su cordón tiene dos vasos en vez de tres\", Noemí pregunta si hizo algo mal. ¿Cuál es la mejor respuesta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"No se preocupe: esto no tiene importancia ni se controla\"",
+              "porque": "Falso. Se vuelve a mirar el crecimiento. Decir que no importa puede hacer que falte al control."
+            },
+            {
+              "id": "b",
+              "texto": "\"Quizá fue algo del comienzo; trate de recordar qué tomó\"",
+              "porque": "Falso. La hace sentirse culpable y no cambia lo que sigue."
+            },
+            {
+              "id": "c",
+              "texto": "\"Es grave, pero lo importante es que lo encontramos a tiempo\"",
+              "porque": "Falso. A menudo es un hallazgo aislado, sin otro problema."
+            },
+            {
+              "id": "d",
+              "texto": "\"No es culpa suya. Vamos a mirar el resto y cómo crece\"",
+              "correcta": true,
+              "porque": "Correcto. Le quita la culpa y le dice con claridad qué se hará."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Por qué se busca con cuidado en el resto del cuerpo cuando hay una sola arteria umbilical?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque una sola arteria no alcanza para llevar oxígeno",
+              "porque": "Falso. El oxígeno lo trae la vena; las arterias llevan la sangre que regresa."
+            },
+            {
+              "id": "b",
+              "texto": "Porque casi todos los casos tienen una enfermedad grave",
+              "porque": "Falso. Más de la mitad son aislados."
+            },
+            {
+              "id": "c",
+              "texto": "Porque a veces se acompaña de alguna malformación",
+              "correcta": true,
+              "porque": "Correcto. Por ejemplo, del corazón o del riñón. También se asocia a que crezca menos."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la otra arteria suele estar en otro sitio",
+              "porque": "Falso. Esa arteria no se formó o se cerró; no está en otro lugar."
+            }
+          ],
+          "fuentes": [
+            "sp-cordon",
+            "sp-cordon-embriologia"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Pilar le encuentran una arteria umbilical única, y la ecografía detallada muestra además un problema en el corazón del feto. ¿Qué cambia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ya no es aislada: la valora un equipo de medicina fetal",
+              "correcta": true,
+              "porque": "Correcto. Ese equipo le explica qué más se puede estudiar y qué opciones tiene."
+            },
+            {
+              "id": "b",
+              "texto": "Nada: el plan es el mismo que cuando no hay más hallazgos",
+              "porque": "Falso. El plan más sencillo es solo para cuando es lo único que se encuentra."
+            },
+            {
+              "id": "c",
+              "texto": "Se espera al nacimiento para decirle lo que se vio",
+              "porque": "Falso. Tiene derecho a saberlo ahora y a decidir con esa información."
+            },
+            {
+              "id": "d",
+              "texto": "Se repite la ecografía al final, por si el corazón mejora",
+              "porque": "Falso. Esperar retrasa la valoración que necesita ahora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origen-del-liquido",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "En la segunda mitad del embarazo, ¿de dónde viene la mayor parte del líquido amniótico?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Del sudor y la piel del feto",
+          "porque": "Falso. Al comienzo pasa agua por la piel, pero en esta etapa no es la fuente principal."
+        },
+        {
+          "id": "b",
+          "texto": "De la vejiga de la madre",
+          "porque": "Falso. La orina de la madre no llega al útero."
+        },
+        {
+          "id": "c",
+          "texto": "De la orina que hace el feto",
+          "correcta": true,
+          "porque": "Correcto. El pulmón también aporta una parte."
+        },
+        {
+          "id": "d",
+          "texto": "De la sangre que pasa por el cordón",
+          "porque": "Falso. La sangre circula dentro de los vasos y no llena la bolsa."
+        }
+      ],
+      "fuentes": [
+        "sp-liquido-amniotico",
+        "sp-oligohidramnios"
+      ],
+      "seccion": "el-liquido-amniotico",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es la principal vía por la que sale el líquido de la bolsa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El feto lo traga y lo absorbe",
+              "correcta": true,
+              "porque": "Correcto. Lo traga, lo absorbe y vuelve a orinar, así que el líquido se renueva."
+            },
+            {
+              "id": "b",
+              "texto": "Se filtra poco a poco por la vagina",
+              "porque": "Falso. Si sale líquido por la vagina, pudo romperse la bolsa, y hay que consultar."
+            },
+            {
+              "id": "c",
+              "texto": "El cordón lo devuelve",
+              "porque": "Falso. El cordón lleva sangre entre el feto y la placenta."
+            },
+            {
+              "id": "d",
+              "texto": "El pulmón lo absorbe",
+              "porque": "Falso. El pulmón produce líquido y aporta a la bolsa."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Además de amortiguar golpes, ¿qué hace el líquido amniótico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Lleva el oxígeno desde la placenta hasta el feto",
+              "porque": "Falso. El oxígeno llega por la vena umbilical."
+            },
+            {
+              "id": "b",
+              "texto": "Alimenta al feto cuando la placenta es pequeña",
+              "porque": "Falso. Los nutrientes llegan por la placenta y el cordón."
+            },
+            {
+              "id": "c",
+              "texto": "Impide que la madre sienta los movimientos más fuertes",
+              "porque": "Falso. Los movimientos se sienten, y así debe ser."
+            },
+            {
+              "id": "d",
+              "texto": "Da espacio para que crezcan los músculos y el pulmón",
+              "correcta": true,
+              "porque": "Correcto. También evita que el cordón se aplaste."
+            }
+          ],
+          "fuentes": [
+            "sp-liquido-amniotico",
+            "sp-ila"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "En una ecografía de 20 semanas casi no hay líquido, y el feto no tiene riñones que produzcan orina. ¿Qué otro órgano preocupa más por la falta de líquido?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El hígado, porque deja de recibir sangre",
+              "porque": "Falso. El hígado recibe sangre de la vena umbilical, con o sin líquido."
+            },
+            {
+              "id": "b",
+              "texto": "El pulmón, porque puede no desarrollarse bien",
+              "correcta": true,
+              "porque": "Correcto. Necesita espacio y líquido para crecer."
+            },
+            {
+              "id": "c",
+              "texto": "El ojo, porque queda sin protección contra la luz",
+              "porque": "Falso. El líquido no cumple esa función."
+            },
+            {
+              "id": "d",
+              "texto": "El corazón, porque late más lento sin líquido",
+              "porque": "Falso. La falta de líquido no fija el ritmo del corazón."
+            }
+          ],
+          "fuentes": [
+            "sp-ila",
+            "msd-oligohidramnios"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Teresa, de 12 semanas, pregunta de dónde sale el líquido \"si el bebé casi no orina todavía\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que lo produce la vejiga de ella y pasa al útero",
+              "porque": "Falso. No hay comunicación entre la vejiga y la bolsa."
+            },
+            {
+              "id": "b",
+              "texto": "Que aparece de golpe cuando se forma la placenta",
+              "porque": "Falso. Está desde el comienzo y va aumentando."
+            },
+            {
+              "id": "c",
+              "texto": "Que al principio viene del agua de su sangre",
+              "correcta": true,
+              "porque": "Correcto. Más adelante la orina del bebé será la fuente principal."
+            },
+            {
+              "id": "d",
+              "texto": "Que a esa edad la bolsa todavía está vacía",
+              "porque": "Falso. Ya hay líquido desde las primeras semanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poco-o-mucho-liquido",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál de estos problemas puede causar polihidramnios?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que se rompa la bolsa antes de tiempo",
+          "porque": "Falso. Entonces el líquido sale y queda poco: oligohidramnios."
+        },
+        {
+          "id": "b",
+          "texto": "Que la placenta no envíe sangre suficiente",
+          "porque": "Falso. El feto orina menos y el líquido disminuye."
+        },
+        {
+          "id": "c",
+          "texto": "Que el feto no pueda tragar el líquido",
+          "correcta": true,
+          "porque": "Correcto. Si no lo traga, se acumula."
+        },
+        {
+          "id": "d",
+          "texto": "Que al feto le falten los dos riñones",
+          "porque": "Falso. Sin orina hay poco líquido, no mucho."
+        }
+      ],
+      "fuentes": [
+        "sp-polihidramnios",
+        "msd-polihidramnios"
+      ],
+      "seccion": "el-liquido-amniotico",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "En la semana 32, el bolsillo mayor de líquido de Renata mide 1,5 cm. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es normal: en el tercer trimestre siempre hay tan poco líquido",
+              "porque": "Falso. Lo esperado es de 2 a menos de 8 cm."
+            },
+            {
+              "id": "b",
+              "texto": "Hay poco líquido: toca buscar la causa y vigilar a los dos",
+              "correcta": true,
+              "porque": "Correcto. Está por debajo de 2 cm. Se pregunta si le sale líquido y se valora la placenta y el riñón fetal."
+            },
+            {
+              "id": "c",
+              "texto": "Hay mucho líquido: conviene descartar una diabetes en la madre",
+              "porque": "Falso. El polihidramnios empieza en 8 cm de bolsillo mayor."
+            },
+            {
+              "id": "d",
+              "texto": "Hay poco líquido, y basta con que ella beba más agua",
+              "porque": "Falso. Falta lo principal: buscar la causa y vigilar a los dos."
+            }
+          ],
+          "fuentes": [
+            "msd-oligohidramnios",
+            "sp-oligohidramnios"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Sandra, de 34 semanas, dice que la ropa interior se le moja desde ayer, sin dolor. La ecografía muestra poco líquido. ¿Qué causa explica mejor las dos cosas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una diabetes, que aumenta la orina del bebé",
+              "porque": "Falso. Más orina daría mucho líquido, no poco."
+            },
+            {
+              "id": "b",
+              "texto": "Una dificultad del bebé para tragar",
+              "porque": "Falso. Eso acumula líquido, y no moja la ropa."
+            },
+            {
+              "id": "c",
+              "texto": "El peso del útero, que aprieta la vejiga",
+              "porque": "Falso. Explicaría un escape de orina, pero no el poco líquido."
+            },
+            {
+              "id": "d",
+              "texto": "Una rotura de la bolsa, aunque no le duela",
+              "correcta": true,
+              "porque": "Correcto. Necesita valoración en urgencias ese mismo día."
+            }
+          ],
+          "fuentes": [
+            "sp-oligohidramnios",
+            "msd-oligohidramnios"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué significa la palabra oligohidramnios?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Poco líquido amniótico para esas semanas",
+              "correcta": true,
+              "porque": "Correcto. Es un hallazgo, no una causa: hay que buscar por qué."
+            },
+            {
+              "id": "b",
+              "texto": "Líquido amniótico de color verde o café",
+              "porque": "Falso. Ese color se debe al meconio."
+            },
+            {
+              "id": "c",
+              "texto": "Mucho líquido amniótico para esas semanas",
+              "porque": "Falso. Eso es polihidramnios."
+            },
+            {
+              "id": "d",
+              "texto": "Infección del líquido y de las membranas",
+              "porque": "Falso. Es otro problema, que se llama corioamnionitis."
+            }
+          ],
+          "fuentes": [
+            "msd-oligohidramnios",
+            "sp-oligohidramnios"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A Lina, de 31 semanas, le informan \"polihidramnios leve\". Pregunta si eso confirma que su bebé está enfermo. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Sí, casi siempre hay un problema para tragar\"",
+              "porque": "Falso. Es una de las causas, pero muchas veces no se encuentra ninguna."
+            },
+            {
+              "id": "b",
+              "texto": "\"No, el exceso de líquido no se estudia ni se vigila\"",
+              "porque": "Falso. Se busca la causa, por ejemplo una diabetes, y se vigila."
+            },
+            {
+              "id": "c",
+              "texto": "\"No. Es solo una pista, y vamos a buscar la causa\"",
+              "correcta": true,
+              "porque": "Correcto. A menudo no aparece ninguna. Se revisan la glucosa de ella y al bebé."
+            },
+            {
+              "id": "d",
+              "texto": "\"Sí, y por eso hay que adelantar el parto\"",
+              "porque": "Falso. El hallazgo por sí solo no lleva a adelantar el parto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recorrido-de-la-sangre",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "La sangre con oxígeno sale de la placenta hacia el feto. ¿En qué orden encuentra los dos primeros atajos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Primero el foramen oval y luego el conducto venoso",
+          "porque": "Falso. El foramen está en el corazón. Antes hay que pasar por la zona del hígado."
+        },
+        {
+          "id": "b",
+          "texto": "Primero el conducto venoso y luego el foramen oval",
+          "correcta": true,
+          "porque": "Correcto. Evita el hígado, sube por la vena cava inferior y cruza dentro del corazón."
+        },
+        {
+          "id": "c",
+          "texto": "Primero el conducto arterioso y luego el foramen oval",
+          "porque": "Falso. El conducto arterioso está a la salida del corazón."
+        },
+        {
+          "id": "d",
+          "texto": "Primero el conducto venoso y luego el conducto arterioso",
+          "porque": "Falso. La sangre con más oxígeno pasa antes por el foramen oval."
+        }
+      ],
+      "fuentes": [
+        "sp-circulacion-fetal",
+        "sp-embriologia-circulacion"
+      ],
+      "seccion": "el-camino-de-la-sangre-antes-de-nacer",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué dos partes comunica el foramen oval?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La vena umbilical y la vena cava inferior",
+              "porque": "Falso. Las une el conducto venoso."
+            },
+            {
+              "id": "b",
+              "texto": "La arteria pulmonar y la aorta",
+              "porque": "Falso. Las une el conducto arterioso."
+            },
+            {
+              "id": "c",
+              "texto": "El ventrículo derecho y el izquierdo",
+              "porque": "Falso. Una abertura ahí sería otra cosa: una comunicación entre los ventrículos."
+            },
+            {
+              "id": "d",
+              "texto": "La aurícula derecha y la izquierda",
+              "correcta": true,
+              "porque": "Correcto. La sangre pasa de la derecha a la izquierda sin ir al pulmón."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué evita la sangre al pasar por el conducto arterioso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El pulmón, porque pasa a la aorta",
+              "correcta": true,
+              "porque": "Correcto. Une la arteria pulmonar con la aorta."
+            },
+            {
+              "id": "b",
+              "texto": "El hígado, porque pasa a la vena cava",
+              "porque": "Falso. Eso lo hace el conducto venoso."
+            },
+            {
+              "id": "c",
+              "texto": "El cerebro, porque pasa a la placenta",
+              "porque": "Falso. El cerebro recibe sangre de la aorta, y es de los primeros."
+            },
+            {
+              "id": "d",
+              "texto": "El riñón, porque pasa a la vejiga",
+              "porque": "Falso. Ningún atajo de la circulación fetal evita el riñón."
+            }
+          ],
+          "fuentes": [
+            "sp-circulacion-fetal",
+            "sp-conducto-arterioso"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "En una ecografía se ve que el foramen oval de un feto de 28 semanas está casi cerrado. ¿A dónde le costará más llegar a la sangre con oxígeno?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Al hígado, que está antes del corazón",
+              "porque": "Falso. El hígado recibe su parte antes de que la sangre llegue al corazón."
+            },
+            {
+              "id": "b",
+              "texto": "A la placenta, que está al final del recorrido",
+              "porque": "Falso. La placenta da el oxígeno, no lo recibe del foramen."
+            },
+            {
+              "id": "c",
+              "texto": "Al lado izquierdo del corazón, que la envía al cerebro",
+              "correcta": true,
+              "porque": "Correcto. Por el foramen oval llega la sangre con más oxígeno, que va al corazón y al cerebro."
+            },
+            {
+              "id": "d",
+              "texto": "Al ventrículo derecho, que la envía a la arteria pulmonar",
+              "porque": "Falso. Si no cruza, más sangre se queda en el lado derecho."
+            }
+          ],
+          "fuentes": [
+            "sp-circulacion-fetal",
+            "openstax-28-3"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Un compañero dibuja el camino de la sangre fetal: \"placenta, arteria umbilical, hígado, corazón\". ¿Qué corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El hígado: la sangre no pasa por ahí en ningún caso",
+              "porque": "Falso. Una parte sí riega el hígado; el resto lo evita por el conducto venoso."
+            },
+            {
+              "id": "b",
+              "texto": "La arteria: de la placenta sale por la vena umbilical",
+              "correcta": true,
+              "porque": "Correcto. Las arterias umbilicales hacen el camino de vuelta."
+            },
+            {
+              "id": "c",
+              "texto": "El corazón: la sangre va antes al cerebro que al corazón",
+              "porque": "Falso. Primero llega al corazón, que la envía al cerebro por la aorta."
+            },
+            {
+              "id": "d",
+              "texto": "La placenta: el recorrido con oxígeno empieza en el pulmón",
+              "porque": "Falso. Antes de nacer, el oxígeno se toma en la placenta."
+            }
+          ],
+          "fuentes": [
+            "sp-circulacion-fetal",
+            "openstax-28-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "por-que-hay-atajos",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué llega tan poca sangre al pulmón del feto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque todavía no se ha formado la arteria pulmonar",
+          "porque": "Falso. Existe, y de ella sale el conducto arterioso."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el corazón del feto late demasiado rápido",
+          "porque": "Falso. Late rápido, pero eso no desvía la sangre."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la sangre del feto es más espesa que la del adulto",
+          "porque": "Falso. El desvío se debe a la resistencia del pulmón, no a la sangre."
+        },
+        {
+          "id": "d",
+          "texto": "Porque los vasos del pulmón están cerrados casi del todo",
+          "correcta": true,
+          "porque": "Correcto. El pulmón tiene líquido en lugar de aire, y su resistencia es alta."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-3",
+        "neonatal-essentials"
+      ],
+      "seccion": "el-camino-de-la-sangre-antes-de-nacer",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué ayuda a mantener abierto el conducto arterioso antes de nacer?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mucho oxígeno y pocas prostaglandinas",
+              "porque": "Falso. Esa es la combinación que lo cierra después de nacer."
+            },
+            {
+              "id": "b",
+              "texto": "Poco oxígeno y muchas prostaglandinas",
+              "correcta": true,
+              "porque": "Correcto. Al nacer cambian las dos cosas, y el conducto se contrae."
+            },
+            {
+              "id": "c",
+              "texto": "Mucha adrenalina y mucha glucosa",
+              "porque": "Falso. No son lo que lo mantiene abierto; lo hacen las prostaglandinas y el poco oxígeno."
+            },
+            {
+              "id": "d",
+              "texto": "La presión del líquido sobre el pecho",
+              "porque": "Falso. Depende de sustancias en la sangre y del oxígeno, no de esa presión."
+            }
+          ],
+          "fuentes": [
+            "sp-conducto-arterioso",
+            "singh-2018"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Ángela, de 33 semanas, tomó ibuprofeno ayer por un dolor de espalda. Hoy pregunta si puede seguir. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que puede seguir, si no pasa de tres días",
+              "porque": "Falso. A estas semanas no se toma por cuenta propia, aunque sea por poco tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "Que siga, pero con la mitad de la dosis",
+              "porque": "Falso. Con menos dosis también frena las prostaglandinas."
+            },
+            {
+              "id": "c",
+              "texto": "Que no tome más y consulte otra opción para el dolor",
+              "correcta": true,
+              "porque": "Correcto. Puede cerrar el conducto arterioso antes de tiempo y disminuir el líquido."
+            },
+            {
+              "id": "d",
+              "texto": "Que por una dosis su bebé ya tiene un daño en el corazón",
+              "porque": "Falso. Una dosis no significa que haya daño. Se revisa con calma y no se repite."
+            }
+          ],
+          "fuentes": [
+            "sp-anatomia-conducto",
+            "msd-oligohidramnios"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué pasaría si los vasos del pulmón fetal ofrecieran poca resistencia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Entraría más sangre al pulmón y menos a la aorta",
+              "correcta": true,
+              "porque": "Correcto. La sangre va por donde encuentra menos resistencia. Eso mismo ocurre al nacer."
+            },
+            {
+              "id": "b",
+              "texto": "Entraría menos sangre al pulmón y más a la aorta",
+              "porque": "Falso. Con poca resistencia, la sangre entra con más facilidad."
+            },
+            {
+              "id": "c",
+              "texto": "Pasaría lo mismo, porque el conducto arterioso manda",
+              "porque": "Falso. El conducto es un camino abierto: por dónde va la sangre lo decide la resistencia."
+            },
+            {
+              "id": "d",
+              "texto": "La placenta dejaría de recibir desechos del feto",
+              "porque": "Falso. Los desechos seguirían yendo por las arterias umbilicales."
+            }
+          ],
+          "fuentes": [
+            "openstax-28-3",
+            "neonatal-essentials"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Lucero, de 32 semanas, tiene artritis y toma un antiinflamatorio que le indicaron antes del embarazo. En el control nadie le ha preguntado por él. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Lo dejas igual, porque lo indicó un especialista",
+              "porque": "Falso. Se indicó antes del embarazo, y en estas semanas puede afectar el conducto arterioso y el líquido."
+            },
+            {
+              "id": "b",
+              "texto": "Le dices que aguante el dolor hasta el parto",
+              "porque": "Falso. Su dolor y su enfermedad también se tratan durante el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Le dices que lo suspenda y vuelva a control en un mes",
+              "porque": "Falso. Quitarlo sin otra opción la deja sin tratamiento."
+            },
+            {
+              "id": "d",
+              "texto": "Coordinas pronto con quien la trata para cambiarlo",
+              "correcta": true,
+              "porque": "Correcto. Se protege al bebé sin dejarla a ella sin tratamiento."
+            }
+          ],
+          "fuentes": [
+            "sp-anatomia-conducto",
+            "msd-oligohidramnios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "al-nacer",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué dos hechos ponen en marcha el cambio de la circulación al nacer?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El primer llanto y el contacto con la luz",
+          "porque": "Falso. Llorar ayuda a que entre aire, pero la luz no cambia la circulación."
+        },
+        {
+          "id": "b",
+          "texto": "La respiración y el fin de la sangre de la placenta",
+          "correcta": true,
+          "porque": "Correcto. Baja la resistencia del pulmón y sube la del resto del cuerpo."
+        },
+        {
+          "id": "c",
+          "texto": "El primer baño y el descenso de la temperatura del cuerpo",
+          "porque": "Falso. El frío no se busca: al recién nacido se le mantiene abrigado."
+        },
+        {
+          "id": "d",
+          "texto": "La primera toma de leche y la salida del meconio",
+          "porque": "Falso. Llegan más tarde, cuando el cambio ya empezó."
+        }
+      ],
+      "fuentes": [
+        "sp-embriologia-circulacion",
+        "openstax-28-5"
+      ],
+      "seccion": "que-cambia-al-nacer",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se cierra el foramen oval con las primeras respiraciones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque baja la presión en las dos aurículas",
+              "porque": "Falso. En la izquierda sube, y esa diferencia es la que lo cierra."
+            },
+            {
+              "id": "b",
+              "texto": "Porque deja de llegar sangre a la aurícula derecha",
+              "porque": "Falso. Sigue llegando la sangre de todo el cuerpo."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el oxígeno disuelve el tejido que lo rodea",
+              "porque": "Falso. El tejido no se disuelve: una tapa se apoya contra la abertura."
+            },
+            {
+              "id": "d",
+              "texto": "Porque sube la presión en la aurícula izquierda",
+              "correcta": true,
+              "porque": "Correcto. Llega más sangre del pulmón y empuja la tapa contra la pared."
+            }
+          ],
+          "fuentes": [
+            "msd-cardiopatias",
+            "openstax-28-5"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "En un bebé sano nacido a término, ¿cuándo deja de pasar sangre por el conducto arterioso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En los primeros 1 a 3 días",
+              "correcta": true,
+              "porque": "Correcto. Es el cierre funcional. Sellarse del todo toma semanas o meses."
+            },
+            {
+              "id": "b",
+              "texto": "En el primer minuto de vida",
+              "porque": "Falso. En los primeros minutos se cierra el foramen oval, no este conducto."
+            },
+            {
+              "id": "c",
+              "texto": "Al cumplir el primer mes",
+              "porque": "Falso. Deja de funcionar mucho antes."
+            },
+            {
+              "id": "d",
+              "texto": "Al cumplir el primer año",
+              "porque": "Falso. En el primer año se suele sellar el foramen oval."
+            }
+          ],
+          "fuentes": [
+            "sp-conducto-arterioso",
+            "msd-cardiopatias"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "A Hernán, de 40 años y sin síntomas, le encuentran por casualidad un foramen oval que no se selló. Pregunta si es grave. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que nació con una enfermedad del corazón que se debe operar pronto",
+              "porque": "Falso. Sin síntomas, casi nunca necesita tratamiento."
+            },
+            {
+              "id": "b",
+              "texto": "Que se le abrió con la edad y que irá creciendo",
+              "porque": "Falso. Está abierto desde antes de nacer: no se selló."
+            },
+            {
+              "id": "c",
+              "texto": "Que le pasa a 1 de cada 4 adultos, casi siempre sin problema",
+              "correcta": true,
+              "porque": "Correcto. La tapa cierra, aunque no quedó pegada del todo."
+            },
+            {
+              "id": "d",
+              "texto": "Que es muy raro y que sus hijos deben estudiarse",
+              "porque": "Falso. Es muy frecuente, y por sí solo no obliga a estudiar a la familia."
+            }
+          ],
+          "fuentes": [
+            "msd-cardiopatias",
+            "sp-foramen-oval"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A los 2 días de nacido, en casa, el bebé de Inés tiene la lengua y los labios azulados y se cansa al comer. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le explicas que es normal en los primeros días",
+              "porque": "Falso. En las manos y los pies suele serlo; en los labios y la lengua, no."
+            },
+            {
+              "id": "b",
+              "texto": "Lo envías a urgencias ahora, sin esperar la cita",
+              "correcta": true,
+              "porque": "Correcto. Una enfermedad del corazón puede aparecer cuando el conducto arterioso se cierra."
+            },
+            {
+              "id": "c",
+              "texto": "Le pides abrigarlo y revisar el color por la noche",
+              "porque": "Falso. El frío puede dar color azul en manos y pies, no en la lengua. No debe esperar."
+            },
+            {
+              "id": "d",
+              "texto": "Le das una cita con pediatría para esta semana",
+              "porque": "Falso. Necesita al especialista, pero hoy y en urgencias."
+            }
+          ],
+          "fuentes": [
+            "singh-2018",
+            "msd-cardiopatias"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surfactante-y-pulmon",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Para qué sirve el surfactante?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para llevar oxígeno desde el pulmón hasta los tejidos",
+          "porque": "Falso. Eso lo hace la hemoglobina de la sangre."
+        },
+        {
+          "id": "b",
+          "texto": "Para empujar el líquido del pulmón hacia la bolsa",
+          "porque": "Falso. El líquido se mueve con los movimientos de respiración."
+        },
+        {
+          "id": "c",
+          "texto": "Para abrir los vasos del pulmón durante el embarazo",
+          "porque": "Falso. Los vasos se abren al nacer, cuando entra el aire."
+        },
+        {
+          "id": "d",
+          "texto": "Para que los alvéolos no se peguen al soltar el aire",
+          "correcta": true,
+          "porque": "Correcto. Sin él, respirar cuesta mucho más."
+        }
+      ],
+      "fuentes": [
+        "sp-surfactante",
+        "msd-dificultad-respiratoria"
+      ],
+      "seccion": "el-pulmon",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cuándo suele haber surfactante suficiente, contando desde la última regla?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hacia las semanas 16 a 18",
+              "porque": "Falso. En esas semanas todavía se forman los conductos del aire."
+            },
+            {
+              "id": "b",
+              "texto": "Hacia las semanas 24 a 26",
+              "porque": "Falso. Empieza a aparecer por entonces, pero en poca cantidad."
+            },
+            {
+              "id": "c",
+              "texto": "Hacia las semanas 34 a 36",
+              "correcta": true,
+              "porque": "Correcto. Por eso, cuanto antes nace, más riesgo de dificultad para respirar."
+            },
+            {
+              "id": "d",
+              "texto": "Hacia las semanas 41 a 42",
+              "porque": "Falso. Llega varias semanas antes del término."
+            }
+          ],
+          "fuentes": [
+            "msd-dificultad-respiratoria",
+            "sp-surfactante"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Un bebé nace en la semana 29 desde la última regla y le cuesta mucho respirar desde el primer momento. ¿Qué explica mejor el problema?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el conducto arterioso se cerró demasiado pronto",
+              "porque": "Falso. En los prematuros suele tardar más en cerrarse."
+            },
+            {
+              "id": "b",
+              "texto": "Que le falta surfactante y los alvéolos se cierran",
+              "correcta": true,
+              "porque": "Correcto. Es el síndrome de dificultad respiratoria."
+            },
+            {
+              "id": "c",
+              "texto": "Que todavía no se le han formado los bronquios",
+              "porque": "Falso. Los bronquios grandes se forman en las primeras semanas."
+            },
+            {
+              "id": "d",
+              "texto": "Que su hemoglobina fetal no puede tomar el oxígeno",
+              "porque": "Falso. Lo toma con más facilidad que la del adulto."
+            }
+          ],
+          "fuentes": [
+            "msd-dificultad-respiratoria",
+            "sp-surfactante"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Paula, sana y de 37 semanas, pide programar ya el nacimiento \"porque el pulmón está listo desde la 36\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que a las 37 el riesgo respiratorio es mayor que a las 39",
+              "correcta": true,
+              "porque": "Correcto. Sin un motivo médico conviene esperar. Si lo hubiera, se comparan los dos riesgos con ella."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene razón: desde la 36 el riesgo es igual todos los días",
+              "porque": "Falso. El riesgo sigue bajando hasta la 39."
+            },
+            {
+              "id": "c",
+              "texto": "Que el pulmón solo madura cuando empiezan las contracciones",
+              "porque": "Falso. El surfactante aumenta durante las semanas anteriores."
+            },
+            {
+              "id": "d",
+              "texto": "Que antes de la 40 ningún bebé puede respirar sin ayuda",
+              "porque": "Falso. La mayoría de los nacidos a término respira sin ayuda."
+            }
+          ],
+          "fuentes": [
+            "msd-dificultad-respiratoria",
+            "acog-579"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "El feto hace movimientos de respiración antes de nacer. ¿Para qué le sirven?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para tomar oxígeno del líquido amniótico",
+              "porque": "Falso. El oxígeno llega por la placenta y el cordón."
+            },
+            {
+              "id": "b",
+              "texto": "Para eliminar los desechos de su sangre",
+              "porque": "Falso. De eso se encarga la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "Para que el pulmón crezca y se desarrolle",
+              "correcta": true,
+              "porque": "Correcto. Mueven líquido y estiran el tejido."
+            },
+            {
+              "id": "d",
+              "texto": "Para cerrar el conducto arterioso poco a poco",
+              "porque": "Falso. Ese conducto se cierra después de nacer."
+            }
+          ],
+          "fuentes": [
+            "schittny-2017",
+            "msd-oligohidramnios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rinon-meconio-sangre",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Antes de nacer, ¿quién elimina los desechos de la sangre del feto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El riñón del feto, por medio de la orina",
+          "porque": "Falso. El riñón produce orina, que sirve para mantener el líquido amniótico."
+        },
+        {
+          "id": "b",
+          "texto": "La placenta, que los pasa a la sangre materna",
+          "correcta": true,
+          "porque": "Correcto. Por eso un feto sin riñones puede crecer, aunque le falte líquido."
+        },
+        {
+          "id": "c",
+          "texto": "El intestino del feto, cuando se forma el meconio",
+          "porque": "Falso. El meconio se guarda hasta el nacimiento."
+        },
+        {
+          "id": "d",
+          "texto": "El pulmón del feto, al mover el líquido",
+          "porque": "Falso. Esos movimientos ayudan a crecer al pulmón y no limpian la sangre."
+        }
+      ],
+      "fuentes": [
+        "openstax-28-3",
+        "sp-liquido-amniotico"
+      ],
+      "seccion": "rinon-intestino-y-sangre",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué la sangre del feto puede tomar oxígeno de la sangre de su madre?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque las dos sangres se mezclan en la placenta",
+              "porque": "Falso. Están separadas: el oxígeno pasa de una a otra."
+            },
+            {
+              "id": "b",
+              "texto": "Porque su hemoglobina suelta el oxígeno con más facilidad",
+              "porque": "Falso. Es al revés: lo retiene con más fuerza."
+            },
+            {
+              "id": "c",
+              "texto": "Porque en la placenta la madre tiene menos oxígeno que él",
+              "porque": "Falso. La sangre materna tiene más; por eso el oxígeno pasa hacia el feto."
+            },
+            {
+              "id": "d",
+              "texto": "Porque su hemoglobina atrapa el oxígeno con más fuerza",
+              "correcta": true,
+              "porque": "Correcto. Es la hemoglobina fetal, que se cambia por la del adulto durante el primer año."
+            }
+          ],
+          "fuentes": [
+            "sp-hemoglobina-fetal",
+            "sp-circulacion-fetal"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "A Dora, de 39 semanas, se le rompe la bolsa en casa. El líquido es verde y no tiene contracciones. Llama para saber qué hacer. ¿Qué le indicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que espere las contracciones y salga cuando sean seguidas",
+              "porque": "Falso. Con líquido verde no se esperan las contracciones."
+            },
+            {
+              "id": "b",
+              "texto": "Que guarde una muestra y la lleve al próximo control",
+              "porque": "Falso. Hay que valorarla hoy, no en el próximo control."
+            },
+            {
+              "id": "c",
+              "texto": "Que vaya ahora al hospital para que los valoren a los dos",
+              "correcta": true,
+              "porque": "Correcto. El color se debe al meconio. Puede ser maduración o una señal de falta de oxígeno."
+            },
+            {
+              "id": "d",
+              "texto": "Que se prepare, porque el líquido verde significa cesárea",
+              "porque": "Falso. No siempre. Primero se valoran ella y el bebé, y después se decide."
+            }
+          ],
+          "fuentes": [
+            "sp-meconio",
+            "openstax-28-3"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿De qué está hecho el meconio?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De líquido tragado, células, moco y también bilis",
+              "correcta": true,
+              "porque": "Correcto. Es espeso y verde oscuro. Lo normal es que salga después de nacer."
+            },
+            {
+              "id": "b",
+              "texto": "De leche digerida durante los primeros días",
+              "porque": "Falso. Se forma antes de nacer, cuando aún no toma leche."
+            },
+            {
+              "id": "c",
+              "texto": "De sangre de la madre tragada en el parto",
+              "porque": "Falso. A veces la traga y mancha la deposición, pero eso no es el meconio."
+            },
+            {
+              "id": "d",
+              "texto": "De orina del feto que se va quedando en el intestino",
+              "porque": "Falso. La orina va a la bolsa. Al tragar líquido llega algo, pero no es de lo que está hecho."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "En la ecografía de las 24 semanas, el feto no tiene riñones y casi no hay líquido, pero ha crecido. La madre pregunta cómo ha podido crecer así. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los riñones de un feto no hacen nada hasta que nace",
+              "porque": "Falso. Producen la orina que mantiene el líquido, y por eso falta."
+            },
+            {
+              "id": "b",
+              "texto": "Que la placenta ha limpiado su sangre en el embarazo",
+              "correcta": true,
+              "porque": "Correcto. Lo que el riñón debía aportar es el líquido, y su falta afecta el pulmón."
+            },
+            {
+              "id": "c",
+              "texto": "Que el hígado ocupa el lugar del riñón hasta el parto",
+              "porque": "Falso. El hígado no limpia esos desechos: pasan a la madre por la placenta."
+            },
+            {
+              "id": "d",
+              "texto": "Que la bolsa absorbe los desechos y los guarda",
+              "porque": "Falso. Los desechos van por las arterias umbilicales a la placenta."
+            }
+          ],
+          "fuentes": [
+            "openstax-28-3",
+            "sp-oligohidramnios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pequeno-no-es-enfermo",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "El peso estimado de un feto está en el percentil 7. ¿Qué puedes afirmar solo con ese dato?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la placenta no le envía suficiente alimento",
+          "porque": "Falso. Es una causa posible, pero un solo peso no la demuestra."
+        },
+        {
+          "id": "b",
+          "texto": "Que pesa un 7 % menos de lo que debería",
+          "porque": "Falso. El percentil dice su lugar entre otros, no cuánto le falta."
+        },
+        {
+          "id": "c",
+          "texto": "Que es pequeño para las semanas que tiene",
+          "correcta": true,
+          "porque": "Correcto. Está por debajo del percentil 10. Falta ver si está sano."
+        },
+        {
+          "id": "d",
+          "texto": "Que está sano, porque así es su constitución",
+          "porque": "Falso. Muchos lo están, pero antes hay que descartar un problema."
+        }
+      ],
+      "fuentes": [
+        "figo-crecimiento-2021",
+        "sp-restriccion-crecimiento"
+      ],
+      "seccion": "como-crece",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué significa que un feto esté en el percentil 30 de peso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que unos 30 de cada 100 pesan menos que él",
+              "correcta": true,
+              "porque": "Correcto. Y unos 70 pesan más. No es una nota."
+            },
+            {
+              "id": "b",
+              "texto": "Que ha alcanzado el 30 % de su peso final",
+              "porque": "Falso. El percentil lo compara con otros de la misma semana."
+            },
+            {
+              "id": "c",
+              "texto": "Que tiene un 30 % de riesgo de nacer pequeño",
+              "porque": "Falso. Describe un lugar entre otros, no un riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Que unos 30 de cada 100 pesan más que él",
+              "porque": "Falso. Es al revés: los que pesan más son unos 70."
+            }
+          ],
+          "fuentes": [
+            "acog-crecimiento",
+            "figo-crecimiento-2021"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Karen, de 32 semanas, oye que su bebé está en el percentil 8 y pregunta: \"¿Está desnutrido por mi culpa?\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Es posible. Coma el doble y lo pesamos en un mes\"",
+              "porque": "Falso. La culpa, y comer el doble no es lo que se hace. Se mira cómo crece."
+            },
+            {
+              "id": "b",
+              "texto": "\"No, tranquila: los bebés pequeños siempre están sanos\"",
+              "porque": "Falso. Muchos sí, pero no todos. Falta comprobarlo."
+            },
+            {
+              "id": "c",
+              "texto": "\"Está enfermo, pero no es algo que usted haya causado\"",
+              "porque": "Falso. No la culpa, pero afirma una enfermedad que no se ha demostrado."
+            },
+            {
+              "id": "d",
+              "texto": "\"No es su culpa. Puede ser su tamaño; vamos a mirarlo\"",
+              "correcta": true,
+              "porque": "Correcto. Se mira cómo crece, el líquido y el Doppler, y también se le toma la presión a ella."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "El peso estimado del bebé de Mónica estaba en el percentil 55 a las 26 semanas y en el 14 a las 33. Las semanas están bien calculadas. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es normal: sigue por encima del percentil 10",
+              "porque": "Falso. El corte no detecta a todos los que tienen un problema."
+            },
+            {
+              "id": "b",
+              "texto": "Su crecimiento se frenó, y hay que estudiarlo",
+              "correcta": true,
+              "porque": "Correcto. Puede haber una restricción, aunque no sea \"pequeño\". Se miran el líquido y el Doppler."
+            },
+            {
+              "id": "c",
+              "texto": "Es pequeño para la edad gestacional y está sano",
+              "porque": "Falso. No es pequeño: ese nombre empieza por debajo del 10. Y no se sabe si está sano."
+            },
+            {
+              "id": "d",
+              "texto": "Perdió peso entre las dos ecografías, y eso es urgente",
+              "porque": "Falso. Bajar de percentil no es perder peso: creció menos que otros."
+            }
+          ],
+          "fuentes": [
+            "figo-crecimiento-2021",
+            "sp-restriccion-crecimiento"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué ayuda más a distinguir a un feto pequeño y sano de uno con restricción del crecimiento?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Medir el peso una sola vez, pero con mucha precisión",
+              "porque": "Falso. Una medida dice el tamaño, no cómo va creciendo."
+            },
+            {
+              "id": "b",
+              "texto": "Preguntar cuánto pesaron sus padres al nacer",
+              "porque": "Falso. Puede orientar, pero no descarta un problema."
+            },
+            {
+              "id": "c",
+              "texto": "Ver cómo crece y cómo pasa la sangre por el cordón",
+              "correcta": true,
+              "porque": "Correcto. Se hacen varias ecografías y un estudio Doppler."
+            },
+            {
+              "id": "d",
+              "texto": "Contar cuántas veces se mueve en una hora",
+              "porque": "Falso. No hay un número normal. Un cambio en los movimientos sí se consulta."
+            }
+          ],
+          "fuentes": [
+            "figo-crecimiento-2021",
+            "sp-restriccion-crecimiento"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "movimientos-normales",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuántos movimientos al día son los normales?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Al menos 10, desde la semana 24",
+          "porque": "Falso. No hay un número que sirva para todas."
+        },
+        {
+          "id": "b",
+          "texto": "Al menos 10, solo en el tercer trimestre",
+          "porque": "Falso. En ningún trimestre hay un mínimo que asegure que todo va bien."
+        },
+        {
+          "id": "c",
+          "texto": "No hay un número: importa su patrón",
+          "correcta": true,
+          "porque": "Correcto. Lo que se consulta es un cambio en lo que ese bebé suele hacer."
+        },
+        {
+          "id": "d",
+          "texto": "Los mismos que en el embarazo anterior",
+          "porque": "Falso. Cada bebé tiene su propio patrón."
+        }
+      ],
+      "fuentes": [
+        "rcog-movimientos",
+        "nice-ng201"
+      ],
+      "seccion": "los-movimientos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pasa con los movimientos en las últimas semanas del embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Disminuyen, porque el bebé ya no tiene espacio",
+              "porque": "Falso. Es un mito peligroso: puede hacer que ella no consulte."
+            },
+            {
+              "id": "b",
+              "texto": "Desaparecen unos días antes del parto",
+              "porque": "Falso. Se sienten hasta el parto y también durante él."
+            },
+            {
+              "id": "c",
+              "texto": "Aumentan cada día hasta el momento mismo del parto",
+              "porque": "Falso. Aumentan hasta la semana 32 y luego se mantienen."
+            },
+            {
+              "id": "d",
+              "texto": "Cambia el tipo, pero no se mueve menos",
+              "correcta": true,
+              "porque": "Correcto. Hay menos patadas y más giros y estirones."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos",
+            "nhs-movimientos"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Alicia está de 18 semanas en su primer embarazo y no ha sentido al bebé. Su hermana lo sintió a las 16 en su segundo embarazo. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que aún es normal, y que avise si llega a la 24 sin sentirlo",
+              "correcta": true,
+              "porque": "Correcto. En un primer embarazo puede notarse después de la 20."
+            },
+            {
+              "id": "b",
+              "texto": "Que vaya hoy a urgencias, porque lleva dos semanas de retraso",
+              "porque": "Falso. Todavía es normal. A urgencias iría si ya lo sentía y cambia, o con dolor o sangrado."
+            },
+            {
+              "id": "c",
+              "texto": "Que el bebé se mueve poco, y que a la 20 le harán un monitoreo",
+              "porque": "Falso. No sentirlo a las 18 no significa que se mueva poco."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se preocupe: muchas solo lo sienten hacia la semana 30",
+              "porque": "Falso. Si llega a la 24 sin sentirlo, debe consultar."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos",
+            "nhs-movimientos"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Beatriz, de 24 semanas, nunca ha sentido al bebé. No tiene dolor ni sangrado. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar a la 28, cuando ya hay un patrón claro",
+              "porque": "Falso. Haber llegado a la 24 sin sentirlo es motivo para consultar."
+            },
+            {
+              "id": "b",
+              "texto": "Oír hoy el corazón del bebé y valorar una ecografía",
+              "correcta": true,
+              "porque": "Correcto. Puede haber una explicación sencilla, pero se comprueba."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que la placenta está delante y darle otra cita",
+              "porque": "Falso. Puede ser la razón, pero no se supone: se revisa."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que anote los movimientos durante dos semanas",
+              "porque": "Falso. No ha sentido ninguno. Anotar solo retrasa la revisión."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos",
+            "nhs-movimientos"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "Una embarazada tiene la placenta en la cara anterior del útero. ¿Cómo influye en los movimientos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hace que el bebé se mueva menos que otros",
+              "porque": "Falso. Cambia lo que ella siente, no lo que el bebé se mueve."
+            },
+            {
+              "id": "b",
+              "texto": "Explica que un día los sienta menos que ayer",
+              "porque": "Falso. La placenta ya estaba ahí. Un cambio se consulta."
+            },
+            {
+              "id": "c",
+              "texto": "Puede notarlos menos, pero no explica un cambio",
+              "correcta": true,
+              "porque": "Correcto. Si siente menos que antes, consulta de inmediato."
+            },
+            {
+              "id": "d",
+              "texto": "Obliga a contarlos con una tabla todos los días",
+              "porque": "Falso. No se recomienda contarlos de rutina; basta con conocer su patrón."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos",
+            "nhs-movimientos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-mueve-menos",
+      "tema": "desarrollo-fisiologia-fetal",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Son las 11 de la noche. Silvia, de 35 semanas, llama porque desde la tarde el bebé se mueve menos. No tiene dolor ni sangrado. ¿Qué le indicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tomar algo dulce, acostarse de lado y llamar si no mejora",
+          "porque": "Falso. El bebé debe moverse solo, y eso retrasa la revisión."
+        },
+        {
+          "id": "b",
+          "texto": "Ir ahora a urgencias de un hospital que atienda partos",
+          "correcta": true,
+          "porque": "Correcto. Un cambio se valora de inmediato, también de noche."
+        },
+        {
+          "id": "c",
+          "texto": "Descansar y pedir una cita para mañana a primera hora",
+          "porque": "Falso. No se deja para el día siguiente."
+        },
+        {
+          "id": "d",
+          "texto": "Estar tranquila: al final del embarazo se mueven menos",
+          "porque": "Falso. Es un mito. No disminuyen al final."
+        }
+      ],
+      "fuentes": [
+        "nhs-movimientos",
+        "rcog-movimientos"
+      ],
+      "seccion": "si-se-mueve-menos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Julia, de 34 semanas, consulta porque el bebé se mueve menos. Con su permiso, le oyes el corazón: 140 latidos por minuto. ¿Qué sigue?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Darle salida: la frecuencia del corazón está dentro de lo normal",
+              "porque": "Falso. Un latido normal no basta para saber que el bebé está bien."
+            },
+            {
+              "id": "b",
+              "texto": "Pedirle que cuente los movimientos en casa esta noche",
+              "porque": "Falso. Contar no reemplaza la revisión, que se hace ahora."
+            },
+            {
+              "id": "c",
+              "texto": "Programar el parto, porque la frecuencia es peligrosa",
+              "porque": "Falso. 140 es una frecuencia normal. Falta completar el estudio."
+            },
+            {
+              "id": "d",
+              "texto": "Un monitoreo, su presión, la orina y la altura uterina",
+              "correcta": true,
+              "porque": "Correcto. Oír el corazón es el primer paso. La ecografía se añade si sigue notando menos o hay factores de riesgo."
+            }
+          ],
+          "fuentes": [
+            "rcog-57-resumen",
+            "nhs-movimientos"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A Eugenia la revisaron hace cuatro días por menos movimientos, y todo salió bien. Hoy vuelve a notarlo y le da pena \"molestar otra vez\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Hizo bien. Venga de nuevo, las veces que haga falta\"",
+              "correcta": true,
+              "porque": "Correcto. Una revisión normal no cubre un episodio nuevo. Con el segundo se valora una ecografía."
+            },
+            {
+              "id": "b",
+              "texto": "\"Si hace cuatro días estaba bien, hoy también\"",
+              "porque": "Falso. Aquella revisión dice cómo estaba ese día, no hoy."
+            },
+            {
+              "id": "c",
+              "texto": "\"Espere a completar una semana desde la última revisión\"",
+              "porque": "Falso. No hay un plazo mínimo entre consultas."
+            },
+            {
+              "id": "d",
+              "texto": "\"Venga, pero trate de no preocuparse tanto\"",
+              "porque": "Falso. La hace sentirse culpable de consultar, y puede que la próxima vez no venga."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos",
+            "rcog-57-resumen"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "La guía colombiana de 2013 propone acostarse de lado y atender 2 horas cuando se nota menos movimiento. ¿Qué toma como lo más seguro esta lección?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hacer ese conteo dos veces antes de salir de casa",
+              "porque": "Falso. Suma 4 horas de espera ante un signo de alarma."
+            },
+            {
+              "id": "b",
+              "texto": "Contarlos así todos los días, aunque no note cambios",
+              "porque": "Falso. Ninguna de las dos guías recomienda el conteo de rutina."
+            },
+            {
+              "id": "c",
+              "texto": "No esperar esas 2 horas si ella ya notó un cambio",
+              "correcta": true,
+              "porque": "Correcto. Es lo que piden las guías británicas: consultar de inmediato."
+            },
+            {
+              "id": "d",
+              "texto": "Hacer el conteo solo si nota menos antes de la 28",
+              "porque": "Falso. La guía colombiana lo propone después de la 28, y lo más seguro es no esperar."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "rcog-movimientos"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Ximena, de 30 semanas, nota menos movimientos. En casa tiene un aparato para oír el corazón, y lo oye. Pregunta si puede quedarse. ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sí, si oye el corazón durante un minuto completo",
+              "porque": "Falso. Por más que lo oiga, el latido no dice si el bebé está bien."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí, si el número del aparato está entre 110 y 160",
+              "porque": "Falso. Ese rango es normal, pero no descarta un problema cuando se mueve menos."
+            },
+            {
+              "id": "c",
+              "texto": "Que lo repita cada hora y salga si deja de oírlo",
+              "porque": "Falso. Esperar a que falte el latido es esperar demasiado."
+            },
+            {
+              "id": "d",
+              "texto": "Que no: oírlo no basta, y debe ir a urgencias ahora",
+              "correcta": true,
+              "porque": "Correcto. Además, ese aparato puede confundir su pulso con el del bebé."
+            }
+          ],
+          "fuentes": [
+            "nhs-movimientos",
+            "rcog-movimientos"
+          ]
+        }
+      ]
+    }
+  ]
+}

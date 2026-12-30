@@ -11,7 +11,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | 1. `semiologia-terminologia-obstetrica` | Escrito, en borrador |
 | 2. `diagnostico-embarazo-edad-gestacional` | Escrito, en borrador |
 | 3. `cambios-maternos-embarazo` | Escrito, en borrador |
-| 4. `desarrollo-fisiologia-fetal` | Pendiente |
+| 4. `desarrollo-fisiologia-fetal` | Escrito, en borrador |
 | 5. `nutricion-medicamentos-embarazo` | Pendiente |
 | 6. `etapas-mecanismos-parto` | Pendiente |
 | 7. `signos-alarma-ginecologicos-obstetricos` | Pendiente |
@@ -37,6 +37,14 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 - `presion-embarazo` ("La presión baja un poco y luego vuelve"). Idea: la bajada es pequeña y la línea nunca se acerca a 140/90. Evita llamar normal a una presión alta. Nombres: sistólica, diastólica, semanas, límite de 140/90. Datos (valores centrales): 114/70 en la semana 12, 113/69 cerca de la 19, 121/78 en la 40. Fuente: `green-2020`; el límite, `nice-ng133` y `res-3280-2018`. Conviene tocarla: elegir la semana y ver los dos números.
 - `respirar-hondo` ("Respira más hondo, no más rápido"). Idea: cada respiración trae más aire, y el número por minuto casi no cambia. Evita atribuir al embarazo una respiración rápida. Nombres: aire por respiración, respiraciones por minuto, pCO₂. Datos: 15 por minuto como valor central; alarma desde más de 20; pCO₂ de 27 a 32 mmHg. Fuentes: `green-2020`, `soma-pillay-2016`, `socn-disnea-2026`. Conviene moverla: dos ondas en paralelo.
 - `esperable-o-alarma` ("Esperable o alarma"). Idea: la misma molestia puede ser normal o grave según cómo es. Evita decidir solo por el nombre del síntoma. Nombres: falta de aire, hinchazón, mareo, palpitaciones, dolor de cabeza, picazón, y para cada una sus dos columnas. Fuentes: las de la tabla. Conviene tocarla: abrir una molestia y comparar.
+
+**Tema 4, `desarrollo-fisiologia-fetal`.** Esquemas de vasos, órganos sueltos y líneas de tiempo; ninguno necesita mostrar un cuerpo.
+- `dos-cuentas-desarrollo` ("Dos formas de contar las semanas"). Idea: el mismo hecho tiene dos números, y la última regla va 2 semanas por delante. Evita mezclar la semana del libro con la de la consulta. Nombres: última regla, fecundación, embrión, feto. Datos: tubo neural, 6 y 4; fin de la etapa de embrión, 10 y 8; etapa más sensible, de 5 a 10 y de 3 a 8. Fuentes: `acog-crecimiento`, `msd-etapas-feto`, `sadler-2000`. Conviene moverla: deslizar una regla sobre la otra.
+- `cordon-tres-vasos` ("El cordón umbilical"). Idea: una vena trae el oxígeno y dos arterias devuelven la sangre usada. Evita creer que la vena lleva poco oxígeno. Nombres: vena umbilical, dos arterias umbilicales, gelatina de Wharton, y una flecha de dirección en cada vaso. Fuentes: `openstax-28-3`, `sp-cordon`. Basta fija: un corte del cordón.
+- `ciclo-liquido-amniotico` ("El líquido amniótico"). Idea: el feto orina, traga y vuelve a orinar. Evita memorizar causas sueltas de mucho o poco líquido. Nombres: orina, pulmón, deglución, bolsa. Fuentes: `sp-liquido-amniotico`, `sp-oligohidramnios`, `sp-polihidramnios`. Conviene tocarla: frenar un paso y ver si el líquido sube o baja.
+- `recorrido-sangre-fetal` ("El camino de la sangre antes de nacer"). Idea: tres atajos evitan el hígado y el pulmón, y la sangre con más oxígeno va al corazón y al cerebro. Evita confundir los atajos o su orden. Nombres: placenta, vena umbilical, conducto venoso, vena cava inferior, aurícula derecha, foramen oval, aurícula izquierda, ventrículo izquierdo, aorta, vena cava superior, ventrículo derecho, arteria pulmonar, conducto arterioso, arterias umbilicales. Fuentes: `sp-circulacion-fetal`, `sp-embriologia-circulacion`, `openstax-28-3`. Conviene tocarla: seguir la gota en ocho pasos, con los números del texto.
+- `antes-y-despues-de-nacer` ("Qué cambia al nacer"). Idea: baja la resistencia del pulmón, sube la del cuerpo y los atajos dejan de funcionar. Evita creer que se sellan de inmediato. Nombres: los tres atajos, cierre funcional, cierre anatómico y lo que queda de cada uno. Datos: los plazos de la tabla. Fuentes: `sp-conducto-arterioso`, `neonatal-essentials`, `chakkarapani-2023`. Conviene moverla: pasar de antes a después.
+- `menos-movimientos-que-hacer` ("Si se mueve menos"). Idea: ante un cambio, se va ese mismo día, y otra vez si se repite. Evita esperar, tomar algo dulce o confiar en el latido. Nombres: noto un cambio, voy a urgencias, me revisan, vuelve a pasar. Fuentes: `rcog-movimientos`, `nhs-movimientos`, `nice-ng201`, `res-3280-2018`. Basta fija.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
