@@ -10,7 +10,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | --- | --- |
 | 1. `pubertad-desarrollo` | Escrito, en borrador |
 | 2. `sindrome-premenstrual` | Escrito, en borrador |
-| 3. `metodos-anticonceptivos` | Pendiente |
+| 3. `metodos-anticonceptivos` | Escrito, en borrador |
 | 4. `flora-vaginal-conceptos-its` | Pendiente |
 | 5. `vph-carcinogenesis-prevencion` | Pendiente |
 
@@ -28,6 +28,14 @@ Cada una lleva hoy un esquema limpio.
   normales"), Respuesta habitual (cerebro que se adapta), Más sensibilidad (cerebro que reacciona, "GABA y serotonina"), Nada o poco y Síntomas (resultado de cada uno).
   Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
 - `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
+
+**Métodos anticonceptivos.** Los cuatro dibujos actuales (`donde-actuan`, `eficacia`, `ventana-fertil` y `si-falla`) se quedan como esquema. Faltan dos ilustraciones,
+que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
+- `condon-partes`, en "El condón externo": un condón sin desenrollar, visto de lado. Nombres: Punta ("se aprieta para sacar el aire"), Aro enrollado ("se desenrolla
+  hasta la base") y Empaque ("fecha y sin roturas"). Fuentes: `cdc-condon-externo` y `cdc-its-prevencion`.
+- `barreras-internas`, en "Otros métodos de barrera": tres objetos en fila, a la misma escala. Nombres: Condón interno (bolsa con dos aros), Aro interno (el del extremo
+  cerrado, "va dentro"), Aro externo (el del extremo abierto, "queda fuera"), Diafragma (copa ancha de borde flexible) y Capuchón cervical (copa más pequeña).
+  Fuentes: `cdc-condon-interno` y `msd-barrera`.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.

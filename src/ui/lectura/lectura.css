@@ -25,6 +25,8 @@
 /* Fondo sólido, sin tarjeta: el texto va directo sobre la página. */
 .hoja { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e8); overflow-wrap: anywhere; font-size: var(--t-lectura); line-height: 1.55; }
 .hoja > * { width: 100%; max-width: var(--ancho-texto); margin-inline: auto; min-width: 0; }
+/* Con el texto al 200 %, una palabra muy larga del título se parte con guion en vez de salirse. */
+.hoja-encabezado h1 { overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 14 5 5; }
 .hoja-encabezado { display: grid; gap: var(--e2); }
 .hoja-encabezado p, .portada-avance { font-size: var(--t-etiqueta); }
 .portada-avance { display: grid; gap: var(--e2); }

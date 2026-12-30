@@ -108,11 +108,11 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Métodos de barrera | metodos-anticonceptivos |  | En preparación |
-| Métodos naturales | metodos-anticonceptivos |  | En preparación |
-| Eficacia | metodos-anticonceptivos |  | En preparación |
-| Salud sexual | metodos-anticonceptivos |  | En preparación |
-| Consejería | metodos-anticonceptivos |  | En preparación |
+| Métodos de barrera | metodos-anticonceptivos | otros-metodos-de-barrera | Borrador |
+| Métodos naturales | metodos-anticonceptivos | reconocer-los-dias-fertiles | Borrador |
+| Eficacia | metodos-anticonceptivos | que-significa-la-eficacia | Borrador |
+| Salud sexual | metodos-anticonceptivos | que-protege-de-las-infecciones | Borrador |
+| Consejería | metodos-anticonceptivos | acompanar-la-decision | Borrador |
 | Métodos hormonales, DIU y de emergencia | anticoncepcion-hormonal-diu-emergencia |  | En preparación |
 | Complicaciones | anticoncepcion-hormonal-diu-emergencia |  | En preparación |
 | Criterios de elegibilidad | anticoncepcion-condiciones-medicas-especiales |  | En preparación |

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "uso-tipico",
+    "tipo": "comprension",
+    "seccion": "que-significa-la-eficacia",
+    "pregunta": "¿Qué diferencia hay entre uso perfecto y uso típico de un método?",
+    "respuesta": "El perfecto es usarlo bien y siempre; el típico incluye los olvidos y errores de la vida real.",
+    "explicacion": "Cuanto más se separan las dos cifras, más depende el método de quien lo usa.",
+    "fuentes": [
+      "res-3280-2018",
+      "msd-anticoncepcion"
+    ]
+  },
+  {
+    "id": "como-actuan",
+    "tipo": "comprension",
+    "seccion": "como-evitan-el-embarazo",
+    "pregunta": "¿En qué se diferencian la píldora combinada, el condón y los métodos naturales por la forma en que actúan?",
+    "respuesta": "La píldora frena la ovulación, el condón no deja pasar a los espermatozoides y los naturales evitan los días fértiles.",
+    "explicacion": "Cada grupo corta un paso distinto de los que hacen falta para un embarazo.",
+    "fuentes": [
+      "res-3280-2018",
+      "msd-barrera",
+      "sp-planificacion-natural"
+    ]
+  },
+  {
+    "id": "aceite-latex",
+    "tipo": "comprension",
+    "seccion": "el-condon-externo",
+    "pregunta": "¿Qué lubricante se usa con un condón de látex, y cuál no?",
+    "respuesta": "A base de agua o de silicona. Nunca de aceite, como vaselina o crema corporal.",
+    "explicacion": "El aceite debilita el látex y el condón puede romperse.",
+    "fuentes": [
+      "cdc-its-prevencion",
+      "cdc-condon-externo"
+    ]
+  },
+  {
+    "id": "dias-fertiles",
+    "tipo": "comprension",
+    "seccion": "reconocer-los-dias-fertiles",
+    "pregunta": "¿Por qué hay riesgo de embarazo antes de ovular?",
+    "respuesta": "Porque los espermatozoides viven hasta unos 5 días y pueden esperar al óvulo.",
+    "explicacion": "El óvulo dura como mucho un día. Por eso casi toda la ventana fértil queda antes de la ovulación.",
+    "fuentes": [
+      "msd-fertilidad",
+      "sp-planificacion-natural"
+    ]
+  },
+  {
+    "id": "protege-its",
+    "tipo": "comprension",
+    "seccion": "que-protege-de-las-infecciones",
+    "pregunta": "¿Qué métodos previenen a la vez el embarazo y las ITS?",
+    "respuesta": "Solo los condones.",
+    "explicacion": "La píldora, el DIU, la ligadura o los naturales no protegen de infecciones. Por eso se habla de doble protección.",
+    "fuentes": [
+      "oms-planificacion",
+      "cdc-spr-2024"
+    ]
+  },
+  {
+    "id": "lactancia-caso",
+    "tipo": "aplicacion",
+    "seccion": "lactancia-y-retiro",
+    "pregunta": "Una mujer da solo pecho a su bebé de 4 meses y ayer le volvió la regla. ¿Sigue protegida por la lactancia?",
+    "respuesta": "No. Volvió la regla, así que falla una de las tres condiciones y necesita otro método.",
+    "explicacion": "Hacen falta las tres a la vez: sin regla, lactancia exclusiva o casi exclusiva y menos de 6 meses.",
+    "fuentes": [
+      "cdc-mela-2024",
+      "cdc-metodos-2024"
+    ]
+  },
+  {
+    "id": "condon-roto",
+    "tipo": "aplicacion",
+    "seccion": "si-un-metodo-falla",
+    "pregunta": "A una pareja se le rompió el condón anoche y no desean un embarazo. ¿Qué tres cosas hay que resolver hoy?",
+    "respuesta": "Ofrecer anticoncepción de emergencia, valorar el riesgo de VIH y otras ITS, y preguntar a solas si la relación fue consentida.",
+    "explicacion": "La anticoncepción de emergencia sirve hasta 5 días y la profilaxis del VIH hasta 72 horas. Las dos funcionan mejor cuanto antes.",
+    "fuentes": [
+      "cdc-emergencia-2024",
+      "cdc-vih-pep-2025"
+    ]
+  },
+  {
+    "id": "sin-presion",
+    "tipo": "aplicacion",
+    "seccion": "acompanar-la-decision",
+    "pregunta": "Una mujer conoce sus opciones y decide no usar ningún método por ahora. ¿Qué haces?",
+    "respuesta": "Respetar su decisión, resolver sus dudas y dejar la puerta abierta para volver.",
+    "explicacion": "Informar no es convencer. Tiene derecho a decidir si quiere tener hijos, cuántos y cuándo.",
+    "fuentes": [
+      "res-3280-2018",
+      "cdc-spr-2024"
+    ]
+  }
+]
