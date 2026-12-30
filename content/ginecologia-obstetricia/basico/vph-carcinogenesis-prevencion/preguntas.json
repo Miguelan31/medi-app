@@ -1,0 +1,98 @@
+[
+  {
+    "id": "aclaramiento",
+    "tipo": "comprension",
+    "seccion": "la-mayoria-desaparece-sola",
+    "pregunta": "¿Qué pasa con la mayoría de las infecciones por VPH?",
+    "respuesta": "Desaparecen solas en 1 a 2 años, sin tratamiento y casi siempre sin síntomas.",
+    "explicacion": "Las controla el sistema inmune. El riesgo está en las de alto riesgo que persisten.",
+    "fuentes": [
+      "oms-vph-2022",
+      "oms-vph"
+    ]
+  },
+  {
+    "id": "e6-e7",
+    "tipo": "comprension",
+    "seccion": "que-hacen-e6-y-e7",
+    "pregunta": "¿Qué freno de la célula quita E6 y cuál quita E7?",
+    "respuesta": "E6 quita p53, y E7 quita pRb.",
+    "explicacion": "Sin p53, la célula dañada sobrevive. Sin pRb, se divide cuando no debe.",
+    "fuentes": [
+      "sp-vph",
+      "sp-cancer-cuello"
+    ]
+  },
+  {
+    "id": "precursora-invasor",
+    "tipo": "comprension",
+    "seccion": "de-la-infeccion-al-cancer",
+    "pregunta": "¿Qué separa una lesión precursora de un cáncer invasor?",
+    "respuesta": "La membrana basal: en la lesión precursora, las células anormales no la han pasado.",
+    "explicacion": "Por eso encontrar y tratar la lesión a tiempo puede evitar el cáncer.",
+    "fuentes": [
+      "sp-nic",
+      "seer-terminos"
+    ]
+  },
+  {
+    "id": "benigno-maligno",
+    "tipo": "comprension",
+    "seccion": "tumor-benigno-y-tumor-maligno",
+    "pregunta": "¿Qué dos cosas puede hacer un tumor maligno que uno benigno no hace?",
+    "respuesta": "Invadir los tejidos vecinos y dar metástasis.",
+    "explicacion": "El tamaño no los separa: un tumor benigno puede ser muy grande.",
+    "fuentes": [
+      "nci-cancer",
+      "seer-terminos"
+    ]
+  },
+  {
+    "id": "vacuna-no-hace",
+    "tipo": "comprension",
+    "seccion": "lo-que-la-vacuna-no-hace",
+    "pregunta": "¿Por qué una mujer vacunada sigue necesitando la tamización?",
+    "respuesta": "Porque la vacuna no cubre todos los tipos de alto riesgo ni trata una infección que ya estaba.",
+    "explicacion": "Sigue el mismo esquema que las mujeres no vacunadas.",
+    "fuentes": [
+      "nci-vacuna-vph",
+      "nci-cancer-cuello"
+    ]
+  },
+  {
+    "id": "sangrado-prueba-normal",
+    "tipo": "aplicacion",
+    "seccion": "un-sintoma-no-espera-la-tamizacion",
+    "pregunta": "Una mujer sangra después de las relaciones desde hace dos meses. Su prueba de VPH fue negativa. ¿Qué haces?",
+    "respuesta": "Estudiar el sangrado: preguntar, y examinar el cuello uterino si ella acepta. La prueba negativa no cierra el caso.",
+    "explicacion": "La tamización es para quien no tiene síntomas. Hay causas más frecuentes que el cáncer, pero hay que buscarlas.",
+    "fuentes": [
+      "msd-cancer-cuello",
+      "oms-cancer-cuello"
+    ]
+  },
+  {
+    "id": "resultado-positivo",
+    "tipo": "aplicacion",
+    "seccion": "como-explicar-una-prueba-positiva",
+    "pregunta": "Una paciente con prueba de VPH positiva pregunta si su pareja le fue infiel. ¿Qué le explicas?",
+    "respuesta": "Que la prueba no dice cuándo ni con quién fue el contagio. El virus puede pasar años sin notarse.",
+    "explicacion": "Tampoco es un diagnóstico de cáncer. Se le explica en privado qué paso sigue.",
+    "fuentes": [
+      "cdc-vph-its",
+      "nci-resultados"
+    ]
+  },
+  {
+    "id": "vacuna-embarazo",
+    "tipo": "aplicacion",
+    "seccion": "en-el-embarazo",
+    "pregunta": "Una mujer recibió la vacuna y después supo que estaba embarazada. ¿Qué le dices?",
+    "respuesta": "Que los datos son tranquilizadores, que siga su control prenatal y que las dosis que falten se dejan para después.",
+    "explicacion": "No hay que interrumpir el embarazo ni hacer un tratamiento por la vacuna. Se aplaza solo por precaución.",
+    "fuentes": [
+      "oms-vph-2022",
+      "cdc-vph-vacuna"
+    ]
+  }
+]

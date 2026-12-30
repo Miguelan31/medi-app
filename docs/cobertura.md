@@ -143,8 +143,8 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| VPH, carcinogénesis y prevención | vph-carcinogenesis-prevencion |  | En preparación |
-| Tumores benignos y malignos: diferencias | vph-carcinogenesis-prevencion |  | En preparación |
+| VPH, carcinogénesis y prevención | vph-carcinogenesis-prevencion | de-la-infeccion-al-cancer | Borrador |
+| Tumores benignos y malignos: diferencias | vph-carcinogenesis-prevencion | tumor-benigno-y-tumor-maligno | Borrador |
 | Citología y prueba de VPH | tamizacion-cancer-cuello-uterino-mama |  | En preparación |
 | Lesiones precancerosas del cuello uterino | lesiones-precancerosas-cuello-uterino |  | En preparación |
 | Biopsias | lesiones-precancerosas-cuello-uterino |  | En preparación |

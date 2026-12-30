@@ -12,7 +12,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | 2. `sindrome-premenstrual` | Escrito, en borrador |
 | 3. `metodos-anticonceptivos` | Escrito, en borrador |
 | 4. `flora-vaginal-conceptos-its` | Escrito, en borrador |
-| 5. `vph-carcinogenesis-prevencion` | Pendiente |
+| 5. `vph-carcinogenesis-prevencion` | Escrito, en borrador |
 
 ### Ilustraciones pendientes de la tanda 1
 Cada una lleva hoy un esquema limpio.
@@ -42,6 +42,14 @@ que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitale
   células de la pared), Lactobacilos (bastones sobre la superficie), Ácido láctico (capa que los rodea) y Otras bacterias (pocas, frenadas). Fuentes: `microbiota-2018` y
   `sp-vaginitis`.
 - `ph-etapas`, `incubacion-ventana` y `reinfeccion` se quedan como esquema.
+
+**VPH, carcinogénesis y prevención.** Solo tejidos ampliados: ninguna muestra genitales ni el cuerpo.
+- `camino-cancer`, en "De la infección al cáncer": un corte ampliado del epitelio del cuello uterino, en cuatro tramos. Nombres: Virus (entra por una pequeña rotura),
+  Células basales (la capa más profunda), Persistencia (células infectadas en la capa baja), Lesión precursora (células anormales, sin pasar la línea de abajo), Membrana
+  basal (línea que separa el epitelio del tejido de abajo) y Cáncer invasor (células que la atraviesan). Fuentes: `sp-vph`, `sp-nic` y `seer-terminos`.
+- `benigno-maligno`, en "Tumor benigno y tumor maligno": dos cortes de la pared muscular del útero. Nombres: Mioma (masa redonda, "empuja"), Borde definido, Leiomiosarcoma
+  (masa irregular, "invade") y Borde irregular. Fuentes: `sp-mioma` y `sp-leiomiosarcoma`.
+- `aclaramiento` y `e6-e7` se quedan como esquema.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
