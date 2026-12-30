@@ -2,6 +2,13 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## La pantalla anterior salía gigante o diminuta al abrir un tema (30 dic 2026)
+- **Qué se vio:** en computador, al abrir un tema el Temario se veía ampliado un instante; al cerrarlo, el tema se veía diminuto y una franja tapaba el título.
+- **Causa:** el navegador da a la captura que sale el ancho de la que entra. La página del Temario y la de un tema no miden lo mismo, y tampoco el menú y el índice.
+- **Arreglo:** cada captura conserva su ancho y se queda donde estaba (`--desfase-x`). El menú y el índice tienen nombres distintos, y en computador las barras del tema se funden con su página.
+- **Por qué no se detectó:** la prueba cuadro a cuadro medía opacidad y posición, no el tamaño.
+- **Qué lo evita:** `scripts/navegador/tamano.js` compara el ancho de cada captura con el de su página al abrir y cerrar un tema.
+
 ## La barra de partes parpadeaba al avanzar (29 dic 2026)
 - **Qué se vio:** al pasar de parte, la barra de arriba se estiraba desde la izquierda y dejaba un hueco debajo.
 - **Causa:** la gráfica de Memoria, en Progreso, usaba la misma clase, `tramos`. Todo el CSS viaja junto, y la barra heredó su animación y sus márgenes.

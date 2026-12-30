@@ -1,0 +1,2430 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "orden-del-razonamiento",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Llega alguien con dolor pélvico. ¿Qué se mira antes que todo lo demás?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuántas toallas ha usado hoy",
+          "porque": "Falso. Es la cuarta pregunta; antes está saber si ella se ve grave."
+        },
+        {
+          "id": "b",
+          "texto": "Cómo se ve y sus signos vitales",
+          "correcta": true,
+          "porque": "Correcto. Dicen si hay que actuar ya, antes de conocer la causa."
+        },
+        {
+          "id": "c",
+          "texto": "En qué lado exacto le duele más",
+          "porque": "Falso. Orienta hacia la causa, pero es lo último de las cinco preguntas."
+        },
+        {
+          "id": "d",
+          "texto": "Cuándo fue su última ecografía",
+          "porque": "Falso. Puede ayudar después; no dice cómo está ella ahora."
+        }
+      ],
+      "fuentes": [
+        "msd-dolor-pelvico",
+        "msd-sangrado-vaginal"
+      ],
+      "seccion": "cinco-preguntas-siempre-en-el-mismo-orden",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Diana, de 22 años, tiene dolor en el lado derecho del vientre. Está tranquila y sus signos vitales son normales. Dice que planifica y que la regla le llegó hace poco. ¿Qué dato falta primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una prueba de embarazo",
+              "correcta": true,
+              "porque": "Correcto. Se hace a toda persona en edad fértil con dolor pélvico, diga lo que diga sobre su regla."
+            },
+            {
+              "id": "b",
+              "texto": "Una ecografía del riñón",
+              "porque": "Falso. Puede hacer falta después; antes hay que saber si hay un embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Qué método usa",
+              "porque": "Falso. Es útil, pero ningún método deja en cero la posibilidad de un embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Su última citología",
+              "porque": "Falso. La citología busca cambios del cuello, no la causa de un dolor de hoy."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Rosa habla de su sangrado con calma, aunque está pálida y sudorosa, y no termina las frases. ¿Qué es lo que más pesa en este momento?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que cuente su historia con calma",
+              "porque": "Falso. La calma no descarta gravedad; su aspecto la muestra."
+            },
+            {
+              "id": "b",
+              "texto": "Que todavía no se sepa la causa",
+              "porque": "Falso. La causa se busca mientras se actúa, no antes."
+            },
+            {
+              "id": "c",
+              "texto": "Que se ve mal, aunque esté serena",
+              "correcta": true,
+              "porque": "Correcto. La palidez, el sudor y el ahogo dicen que es grave antes de saber por qué."
+            },
+            {
+              "id": "d",
+              "texto": "Que falte contar bien las toallas",
+              "porque": "Falso. Se cuentan enseguida, pero su aspecto ya obliga a pedir ayuda."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué se pregunta también por un embarazo en el último año?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la prueba sigue positiva todo ese año",
+              "porque": "Falso. La hCG desaparece mucho antes; lo que sigue es el riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "Porque cambia la forma de tomar la presión",
+              "porque": "Falso. La presión se toma igual; cambia lo que se sospecha con ella."
+            },
+            {
+              "id": "c",
+              "texto": "Porque después de un parto no puede haber otro",
+              "porque": "Falso. Sí puede haber otro embarazo pronto, y también se busca."
+            },
+            {
+              "id": "d",
+              "texto": "Porque algunas complicaciones llegan después",
+              "correcta": true,
+              "porque": "Correcto. El riesgo no se acaba con el parto, y muchas no lo cuentan."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Camila, de 30 años, sangra más que en su regla. Un compañero quiere empezar por preguntarle cómo es el dolor, \"que es lo que más la molesta\". Aún no la han tocado. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene razón: lo que más molesta es lo más grave",
+              "porque": "Falso. El síntoma más llamativo puede no ser el más peligroso."
+            },
+            {
+              "id": "b",
+              "texto": "Que antes van su aspecto y los signos vitales",
+              "correcta": true,
+              "porque": "Correcto. El orden evita pasar por alto lo más grave. El dolor se pregunta después."
+            },
+            {
+              "id": "c",
+              "texto": "Que primero se cuentan las toallas",
+              "porque": "Falso. Se cuentan después de saber cómo está y si hay embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Que mejor esperen a la ecografía",
+              "porque": "Falso. El examen no reemplaza mirar y medir cómo está ella ahora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signos-vitales-alerta",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Cuando alguien pierde sangre, ¿qué suele cambiar primero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La presión sistólica",
+          "porque": "Falso. El cuerpo la sostiene, y cae más tarde."
+        },
+        {
+          "id": "b",
+          "texto": "El pulso, que se acelera",
+          "correcta": true,
+          "porque": "Correcto. El corazón se apura para compensar la sangre perdida."
+        },
+        {
+          "id": "c",
+          "texto": "La temperatura, que sube",
+          "porque": "Falso. La fiebre apunta a una infección, no a una hemorragia."
+        },
+        {
+          "id": "d",
+          "texto": "La presión, que se eleva mucho",
+          "porque": "Falso. Una presión muy alta apunta a preeclampsia si hay embarazo."
+        }
+      ],
+      "fuentes": [
+        "sp-choque-hemorragico",
+        "sp-hemorragia-posparto"
+      ],
+      "seccion": "los-numeros-que-alertan",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una hora después de su parto, Julia tiene pulso de 116 y presión de 104/66. Dice que se siente \"un poco rara\". ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es el cansancio normal de un parto",
+              "porque": "Falso. El cansancio no explica un pulso más alto que la sistólica."
+            },
+            {
+              "id": "b",
+              "texto": "Está bien, porque su presión sigue normal",
+              "porque": "Falso. La presión cae tarde: que esté normal no descarta una hemorragia."
+            },
+            {
+              "id": "c",
+              "texto": "Es un número dudoso; se repite mañana",
+              "porque": "Falso. Sí se repite, pero a los pocos minutos y con ayuda."
+            },
+            {
+              "id": "d",
+              "texto": "Una alerta: el pulso supera la sistólica",
+              "correcta": true,
+              "porque": "Correcto. El índice pasa de 1. Se busca un sangrado y se avisa ya."
+            }
+          ],
+          "fuentes": [
+            "oms-hemorragia-2025"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Cuatro mujeres con fiebre después del parto esperan a ser vistas. ¿Cuál de estos hallazgos es el más grave?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pulso de 104 por minuto, regular",
+              "porque": "Falso. Es una alerta y se vigila, pero no llega al nivel más grave."
+            },
+            {
+              "id": "b",
+              "texto": "Temperatura de 38,4 grados",
+              "porque": "Falso. Es fiebre y se estudia pronto; sola no es lo más grave."
+            },
+            {
+              "id": "c",
+              "texto": "Respira 28 por minuto",
+              "correcta": true,
+              "porque": "Correcto. Con 25 o más, y una posible infección, el riesgo es muy alto."
+            },
+            {
+              "id": "d",
+              "texto": "Presión sistólica de 98",
+              "porque": "Falso. Entre 91 y 100 es una alerta; el nivel más grave es 90 o menos."
+            }
+          ],
+          "fuentes": [
+            "nice-ng255",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué es el índice de choque?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El pulso dividido por la presión sistólica",
+              "correcta": true,
+              "porque": "Correcto. Si el pulso es el mayor de los dos, el índice pasa de 1."
+            },
+            {
+              "id": "b",
+              "texto": "La presión dividida por el pulso",
+              "porque": "Falso. Es al revés: el pulso va arriba."
+            },
+            {
+              "id": "c",
+              "texto": "La presión sistólica menos la presión diastólica",
+              "porque": "Falso. Esa resta es otra medida, no el índice de choque."
+            },
+            {
+              "id": "d",
+              "texto": "El pulso más las respiraciones",
+              "porque": "Falso. Las respiraciones importan, pero no entran en este índice."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Marcela sangra después de su parto. A las 3:00 tenía pulso de 88 y presión de 116/72. A las 3:10, pulso de 108 y presión de 114/70. ¿Qué te dice la comparación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que está estable: la presión casi no cambió",
+              "porque": "Falso. La presión se sostiene hasta tarde; el pulso ya subió mucho."
+            },
+            {
+              "id": "b",
+              "texto": "Que empeora, aunque el índice siga por debajo de 1",
+              "correcta": true,
+              "porque": "Correcto. Importa hacia dónde van los números: el pulso subió 20 en diez minutos."
+            },
+            {
+              "id": "c",
+              "texto": "Que mejora, porque la presión bajó un poco",
+              "porque": "Falso. Una presión que baja mientras el pulso sube no es mejoría."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se sabe nada hasta que el pulso pase de 130",
+              "porque": "Falso. Esperar ese número es perder tiempo; el cambio ya avisa."
+            }
+          ],
+          "fuentes": [
+            "sp-choque-hemorragico",
+            "oms-hemorragia-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primeros-minutos",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Un estudiante encuentra a alguien muy grave. ¿Qué le toca hacer?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Buscar la causa antes de avisar",
+          "porque": "Falso. Se avisa primero, y la causa se busca mientras tanto."
+        },
+        {
+          "id": "b",
+          "texto": "Salir a buscar al médico y dejarla un rato",
+          "porque": "Falso. No se la deja sola: se pide ayuda en voz alta desde ahí."
+        },
+        {
+          "id": "c",
+          "texto": "Notar, pedir ayuda y quedarse con ella",
+          "correcta": true,
+          "porque": "Correcto. No tiene que resolverlo solo, pero sí avisar y no irse."
+        },
+        {
+          "id": "d",
+          "texto": "Ponerle líquidos por la vena",
+          "porque": "Falso. Eso lo decide y lo hace el equipo de salud."
+        }
+      ],
+      "fuentes": [
+        "crc-emergencias-2020",
+        "sp-hipotension-supina"
+      ],
+      "seccion": "los-primeros-minutos",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Laura, con ocho meses de embarazo, se siente a punto de desmayarse mientras está acostada boca arriba. Habla bien y respira bien. ¿Cuál es la mejor posición para ella?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Boca arriba, con las piernas en alto",
+              "porque": "Falso. Boca arriba, el útero sigue apretando la vena que lleva la sangre al corazón."
+            },
+            {
+              "id": "b",
+              "texto": "Acostada de lado, y acompañada",
+              "correcta": true,
+              "porque": "Correcto. Así el útero deja de apretar esa vena. Además se pide ayuda y se toman los signos vitales."
+            },
+            {
+              "id": "c",
+              "texto": "Boca arriba, sin almohada",
+              "porque": "Falso. Quitar la almohada no libera la vena que el útero aprieta."
+            },
+            {
+              "id": "d",
+              "texto": "Sentada al borde de la camilla",
+              "porque": "Falso. Si se desmaya puede caerse, y sentada le llega menos sangre al cerebro."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Vas a avisar por una paciente. ¿Cuál mensaje le sirve más a quien lo recibe?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Hay una señora que está muy mal, vengan rápido, por favor, no sé qué tiene\"",
+              "porque": "Falso. Pide ayuda, pero no dice qué pasa ni qué se encontró."
+            },
+            {
+              "id": "b",
+              "texto": "\"Una embarazada sangra; cuando tengan un momento, ¿pueden pasar a verla?\"",
+              "porque": "Falso. Quita la prisa y no da los signos vitales."
+            },
+            {
+              "id": "c",
+              "texto": "\"Creo que es una placenta previa y necesita una cirugía de inmediato, ya\"",
+              "porque": "Falso. Da un diagnóstico sin comprobar y calla lo que se midió."
+            },
+            {
+              "id": "d",
+              "texto": "\"Sangra, con ocho meses de embarazo. Pulso 120, presión 98/60. Vengan ya\"",
+              "correcta": true,
+              "porque": "Correcto. Dice quién es, qué pasa, qué se encontró y qué se necesita."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Sandra sangra mucho y está despierta. Hay que revisarla rápido, y dice: \"Espere, no me toque todavía\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Paro, le explico y busco otra forma con ella",
+              "correcta": true,
+              "porque": "Correcto. La prisa no quita su derecho a parar. Sigo a su lado y mantengo el aviso."
+            },
+            {
+              "id": "b",
+              "texto": "Sigo, porque en una urgencia no se pide permiso",
+              "porque": "Falso. Está despierta y puede decidir; el permiso también vale en una urgencia."
+            },
+            {
+              "id": "c",
+              "texto": "Salgo hasta que acepte el examen",
+              "porque": "Falso. No se la deja sola: se puede vigilar y explicar sin tocarla."
+            },
+            {
+              "id": "d",
+              "texto": "Le pido a su acompañante que la convenza",
+              "porque": "Falso. La decisión es de ella. El acompañante se queda solo si ella quiere."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Según la norma colombiana, ¿qué define el grado de choque en una hemorragia posparto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El promedio de todos los signos medidos",
+              "porque": "Falso. Un promedio taparía justo el signo que avisa."
+            },
+            {
+              "id": "b",
+              "texto": "La cantidad de sangre que se alcanza a ver",
+              "porque": "Falso. Lo que se ve puede ser menos de lo que perdió."
+            },
+            {
+              "id": "c",
+              "texto": "El signo que esté más alterado",
+              "correcta": true,
+              "porque": "Correcto. Basta uno muy alterado para tratarla según ese grado."
+            },
+            {
+              "id": "d",
+              "texto": "El tiempo que ha pasado desde el parto",
+              "porque": "Falso. El tiempo ayuda a buscar la causa, no mide la gravedad."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuanto-puede-esperar",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Para qué sirve el teléfono ante una señal de \"ya\"?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para que la resuelvan a distancia",
+          "porque": "Falso. Ninguna señal de \"ya\" se resuelve sin verla."
+        },
+        {
+          "id": "b",
+          "texto": "Para pedir ayuda mientras se mueve",
+          "correcta": true,
+          "porque": "Correcto. Se llama y se actúa a la vez; la llamada no reemplaza la atención."
+        },
+        {
+          "id": "c",
+          "texto": "Para pedir la primera cita del día siguiente",
+          "porque": "Falso. Lo que es \"ya\" no se cita: se atiende en este momento."
+        },
+        {
+          "id": "d",
+          "texto": "Para decidir si puede esperar",
+          "porque": "Falso. Que baje no descarta el peligro. Tiene que ser valorada."
+        }
+      ],
+      "fuentes": [
+        "cdc-alarma-materna",
+        "gpc-embarazo-2013"
+      ],
+      "seccion": "ya-hoy-o-en-dias",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Paola tiene siete meses de embarazo. Al final del día se le hinchan los dos pies, sin dolor, y amanecen bien. No tiene más molestias y en el control de hoy su presión es normal. ¿Qué le corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Urgencias hoy, para una ecografía de las venas",
+              "porque": "Falso. Eso es para una sola pierna hinchada o con dolor."
+            },
+            {
+              "id": "b",
+              "texto": "Urgencias ya, porque es una preeclampsia",
+              "porque": "Falso. Esa hinchazón llega de golpe, en cara y manos, y su presión es normal."
+            },
+            {
+              "id": "c",
+              "texto": "Cita en unos días, para que le den un diurético",
+              "porque": "Falso. No necesita una cita extra ni diuréticos por esto."
+            },
+            {
+              "id": "d",
+              "texto": "Explicarle que es esperable y qué vigilar",
+              "correcta": true,
+              "porque": "Correcto. Cede con el reposo y es en ambos pies. Cara, manos o una sola pierna serían otra cosa."
+            }
+          ],
+          "fuentes": [
+            "nhs-hinchazon-embarazo",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Gloria, de 61 años, no tenía reglas hace nueve. Ayer manchó una sola vez. Se siente bien, no sangra ahora y sus signos vitales son normales. ¿Cuánto puede esperar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hasta que vuelva a manchar: fue una vez",
+              "porque": "Falso. Una sola mancha ya se estudia: puede ser la primera señal de un cáncer."
+            },
+            {
+              "id": "b",
+              "texto": "Nada: debe salir ahora mismo para urgencias en ambulancia",
+              "porque": "Falso. Está estable y no sangra. La ambulancia sería si sangrara mucho o se mareara."
+            },
+            {
+              "id": "c",
+              "texto": "Unos días: cita prioritaria, que se pide hoy",
+              "correcta": true,
+              "porque": "Correcto. No es una emergencia, pero siempre se estudia el endometrio."
+            },
+            {
+              "id": "d",
+              "texto": "Hasta su control anual, si no le duele",
+              "porque": "Falso. Que no duela no descarta nada, y un año es demasiado."
+            }
+          ],
+          "fuentes": [
+            "sp-sangrado-posmenopausico",
+            "nice-ng12"
+          ],
+          "seccion": "sangrado-fuera-del-embarazo"
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Son las once de la noche. Yuliana tiene ocho meses de embarazo y le sale un líquido claro que no puede contener. No le duele nada y no sangra. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que duerma y vaya mañana, porque el líquido es claro",
+              "porque": "Falso. Que sea claro no permite esperar a mañana."
+            },
+            {
+              "id": "b",
+              "texto": "Que espere en casa hasta que lleguen los dolores",
+              "porque": "Falso. La bolsa rota se valora aunque no haya contracciones."
+            },
+            {
+              "id": "c",
+              "texto": "Que se ponga una toalla y llame si se mancha de verde",
+              "porque": "Falso. Si fuera verde sería aún más urgente; claro también la lleva al hospital."
+            },
+            {
+              "id": "d",
+              "texto": "Que salga ahora para urgencias, aunque sea de noche",
+              "correcta": true,
+              "porque": "Correcto. Está estable, pero no amanece en casa: hay que comprobar si se rompió la bolsa."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos",
+            "sp-ruptura-membranas"
+          ],
+          "seccion": "las-senales-del-embarazo-juntas"
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Cuándo una señal de \"hoy\" pasa a ser de \"ya\"?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando la persona vive muy cerca del hospital",
+              "porque": "Falso. Es al revés: vivir lejos obliga a moverse antes."
+            },
+            {
+              "id": "b",
+              "texto": "Cuando ya consultó antes por eso",
+              "porque": "Falso. Volver a consultar merece atención, pero no cambia por sí solo el plazo."
+            },
+            {
+              "id": "c",
+              "texto": "Cuando se le suma otra señal o se ve mal",
+              "correcta": true,
+              "porque": "Correcto. Dos señales juntas, o mal aspecto, quitan el margen de espera."
+            },
+            {
+              "id": "d",
+              "texto": "Cuando el síntoma lleva días igual",
+              "porque": "Falso. Llevar días igual se estudia, pero lo que apura es que empeore."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sangrado-ginecologico",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué cantidad de sangrado ya no puede esperar en casa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una regla que dura cinco días",
+          "porque": "Falso. Está dentro de lo habitual; lo largo es pasar de siete."
+        },
+        {
+          "id": "b",
+          "texto": "Cambiar cuatro toallas en todo un día",
+          "porque": "Falso. Eso no se acerca a una cada hora."
+        },
+        {
+          "id": "c",
+          "texto": "Una toalla empapada cada hora, varias horas",
+          "correcta": true,
+          "porque": "Correcto. A ese ritmo se valora ya, y antes si hay mareo."
+        },
+        {
+          "id": "d",
+          "texto": "Ver un coágulo pequeño el primer día de la regla",
+          "porque": "Falso. Uno pequeño puede verse en una regla normal; importan los grandes y la cantidad."
+        }
+      ],
+      "fuentes": [
+        "cdc-regla-abundante",
+        "acog-regla-abundante"
+      ],
+      "seccion": "sangrado-fuera-del-embarazo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Verónica, de 38 años, empapa una toalla cada hora desde hace cuatro horas y se marea al pararse. La prueba de embarazo es negativa. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Atención ya, acompañada y sin esperar más",
+              "correcta": true,
+              "porque": "Correcto. Sangra demasiado y ya se marea: puede estar perdiendo mucha sangre."
+            },
+            {
+              "id": "b",
+              "texto": "Cita prioritaria: no está embarazada",
+              "porque": "Falso. Sin embarazo, una hemorragia también es una urgencia."
+            },
+            {
+              "id": "c",
+              "texto": "Reposo en casa y contar las toallas hasta mañana",
+              "porque": "Falso. Ya contó suficiente; esperar es peligroso."
+            },
+            {
+              "id": "d",
+              "texto": "Hierro en casa hasta que termine",
+              "porque": "Falso. El hierro trata la anemia después; no detiene esta hemorragia."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Natalia, de 27 años, tiene reglas de nueve días hace meses y se cansa más. Hoy es el octavo día, cambia una toalla cada cuatro horas, no se marea y sus signos vitales son normales. La prueba de embarazo es negativa. ¿Qué le corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Urgencias en ambulancia, porque lleva ocho días",
+              "porque": "Falso. Está estable y sangra poco ahora. Lo largo se estudia pronto, no en ambulancia."
+            },
+            {
+              "id": "b",
+              "texto": "Nada por ahora: cada mujer tiene su propia regla",
+              "porque": "Falso. Más de siete días no es lo esperado, y el cansancio puede ser anemia."
+            },
+            {
+              "id": "c",
+              "texto": "Volver solo si algún mes la regla le dura quince días",
+              "porque": "Falso. No hay que esperar a que empeore: ya hay motivo para estudiarla."
+            },
+            {
+              "id": "d",
+              "texto": "Una cita en unos días, con examen de hemoglobina",
+              "correcta": true,
+              "porque": "Correcto. No es una emergencia, pero hay que buscar la causa y la anemia."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Teresa, de 58 años y sin reglas hace seis, consulta por un manchado leve. Está muy asustada: \"¿Es cáncer?\". Se ve bien. ¿Qué respuesta es más correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"No se preocupe: es la regla, que vuelve\"",
+              "porque": "Falso. Después de la menopausia no vuelve la regla: todo sangrado se estudia."
+            },
+            {
+              "id": "b",
+              "texto": "\"Muchas veces no, pero hay que estudiarlo pronto\"",
+              "correcta": true,
+              "porque": "Correcto. Es honesta: no lo afirma ni lo niega, y no deja pasar el estudio."
+            },
+            {
+              "id": "c",
+              "texto": "\"Seguramente sí, por eso hay que operarla esta semana\"",
+              "porque": "Falso. Muchas veces es otra causa, y nada se decide sin estudiar el endometrio."
+            },
+            {
+              "id": "d",
+              "texto": "\"No se sabe; espere a ver si se repite\"",
+              "porque": "Falso. Sí se puede estudiar, y esperar puede retrasar un diagnóstico."
+            }
+          ],
+          "fuentes": [
+            "sp-sangrado-posmenopausico",
+            "nice-ng12"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Ante un sangrado vaginal, ¿por qué la prueba de embarazo va antes que buscar miomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque los miomas solo sangran si hay un embarazo",
+              "porque": "Falso. Los miomas pueden sangrar sin embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Porque una prueba positiva descarta los miomas",
+              "porque": "Falso. Pueden existir las dos cosas a la vez."
+            },
+            {
+              "id": "c",
+              "texto": "Porque un embarazo cambia las causas y la prisa",
+              "correcta": true,
+              "porque": "Correcto. Con una prueba positiva, lo primero es descartar un ectópico."
+            },
+            {
+              "id": "d",
+              "texto": "Porque sin la prueba no se puede hacer ecografía",
+              "porque": "Falso. Sí se puede hacer; la prueba ayuda a entender lo que muestra."
+            }
+          ],
+          "fuentes": [
+            "msd-sangrado-vaginal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolor-pelvico-causas",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es la torsión del ovario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El ovario se gira y se queda sin sangre",
+          "correcta": true,
+          "porque": "Correcto. Por eso es urgente: el ovario puede dañarse."
+        },
+        {
+          "id": "b",
+          "texto": "El ovario se infecta y se llena de pus",
+          "porque": "Falso. Eso es un absceso, una complicación de la infección pélvica."
+        },
+        {
+          "id": "c",
+          "texto": "Un quiste del ovario que crece sin dolor",
+          "porque": "Falso. La torsión duele, y suele empezar de golpe."
+        },
+        {
+          "id": "d",
+          "texto": "El ovario libera un óvulo y duele un día",
+          "porque": "Falso. Eso es la ovulación, que puede molestar pero no deja sin sangre al ovario."
+        }
+      ],
+      "fuentes": [
+        "sp-torsion-ovarica",
+        "msd-dolor-pelvico"
+      ],
+      "seccion": "dolor-pelvico-que-empieza-de-golpe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Karen, de 19 años, tiene desde hace dos horas un dolor muy fuerte, solo en el lado izquierdo, que empezó de golpe, y ha vomitado tres veces. La prueba de embarazo es negativa y no tiene fiebre. ¿Qué piensas primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Enfermedad pélvica inflamatoria",
+              "porque": "Falso. Suele empezar poco a poco, en la parte baja, con flujo o fiebre."
+            },
+            {
+              "id": "b",
+              "texto": "Embarazo ectópico roto",
+              "porque": "Falso. Da un dolor parecido, pero la prueba es negativa."
+            },
+            {
+              "id": "c",
+              "texto": "Torsión del ovario",
+              "correcta": true,
+              "porque": "Correcto. Dolor súbito, de un lado y con vómito. Necesita valoración ya."
+            },
+            {
+              "id": "d",
+              "texto": "Cólico de la regla",
+              "porque": "Falso. El cólico es bajo y en el centro, y no suele empezar de golpe en un lado."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Karina tuvo un dolor súbito y muy fuerte en el lado izquierdo, con vómito. El dolor le bajó, pero volvió igual de fuerte. En la ecografía, el ovario está grande y se ve sangre que le llega. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se descarta la torsión, porque le llega sangre",
+              "porque": "Falso. Que se vea sangre no la descarta."
+            },
+            {
+              "id": "b",
+              "texto": "El dolor bajó, así que se está curando",
+              "porque": "Falso. En la torsión el dolor puede ir y venir."
+            },
+            {
+              "id": "c",
+              "texto": "Es un quiste roto y puede ir a casa",
+              "porque": "Falso. No está demostrado, y con ese dolor no se va a casa."
+            },
+            {
+              "id": "d",
+              "texto": "Todavía puede ser torsión y hay que insistir",
+              "correcta": true,
+              "porque": "Correcto. La historia es clara: la valora ginecología sin demora."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Andrea, sin embarazo, tiene un dolor que empezó cerca del ombligo y horas después pasó a la parte baja derecha. No quiere comer y tiene náuseas. ¿Qué orienta más hacia una apendicitis?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tenga náuseas además del dolor",
+              "porque": "Falso. También hay náuseas en la torsión y en otras causas."
+            },
+            {
+              "id": "b",
+              "texto": "Que el dolor cambió de lugar con las horas",
+              "correcta": true,
+              "porque": "Correcto. Empezar en el ombligo y bajar a la derecha es lo típico."
+            },
+            {
+              "id": "c",
+              "texto": "Que no haya un embarazo de por medio",
+              "porque": "Falso. También ocurre en el embarazo, y a veces duele más arriba."
+            },
+            {
+              "id": "d",
+              "texto": "Que duela a la derecha, donde nunca duele el ovario",
+              "porque": "Falso. El ovario derecho está cerca y puede doler ahí."
+            }
+          ],
+          "fuentes": [
+            "sp-apendicitis-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Sofía, de 20 años, tiene el cólico de todos sus meses: empezó con la regla, es igual a siempre y cede con lo que suele tomar. La prueba de embarazo es negativa y se ve bien. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Llevarla a urgencias por si es una torsión",
+              "porque": "Falso. La torsión empieza de golpe, a un lado, y no se parece a sus cólicos."
+            },
+            {
+              "id": "b",
+              "texto": "Explicarle qué cambio la haría consultar",
+              "correcta": true,
+              "porque": "Correcto. Es una molestia conocida y que cede. Un dolor distinto al de siempre sí se valora."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que el dolor de la regla nunca se trata",
+              "porque": "Falso. Sí se trata, y si le impide hacer su vida, se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle una cita con cirugía para esta semana",
+              "porque": "Falso. No hay datos de apendicitis ni de otra causa quirúrgica."
+            }
+          ],
+          "fuentes": [
+            "msd-dolor-pelvico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiebre-con-dolor",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué causa el síndrome de choque tóxico?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El material de los tampones",
+          "porque": "Falso. El tampón puede favorecerlo, pero el daño lo hacen las toxinas."
+        },
+        {
+          "id": "b",
+          "texto": "Las toxinas de una bacteria",
+          "correcta": true,
+          "porque": "Correcto. Es raro y avanza en horas, con tampón, copa, herida o tras un parto."
+        },
+        {
+          "id": "c",
+          "texto": "Una alergia a la copa menstrual",
+          "porque": "Falso. No es una alergia: es una infección que libera toxinas."
+        },
+        {
+          "id": "d",
+          "texto": "La sangre de la regla que se queda dentro",
+          "porque": "Falso. La sangre sola no lo causa; hace falta la bacteria."
+        }
+      ],
+      "fuentes": [
+        "nhs-choque-toxico",
+        "sp-choque-toxico"
+      ],
+      "seccion": "fiebre-con-dolor-o-con-mal-estado",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Daniela, de 17 años, está en su regla y usa tampón. Desde esta mañana tiene fiebre alta, mareo, vómito y la piel roja como si se hubiera quemado al sol. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una gripa fuerte que coincidió con la regla",
+              "porque": "Falso. Se parece al comienzo, pero la piel roja y el mareo no encajan."
+            },
+            {
+              "id": "b",
+              "texto": "Una quemadura de sol con algo de insolación",
+              "porque": "Falso. No cuenta que se haya expuesto, y usa un tampón."
+            },
+            {
+              "id": "c",
+              "texto": "Un cólico intenso de los primeros días",
+              "porque": "Falso. El cólico no da fiebre alta ni enrojece la piel."
+            },
+            {
+              "id": "d",
+              "texto": "Un choque tóxico, y va a urgencias ya",
+              "correcta": true,
+              "porque": "Correcto. Se retira el tampón y se cuenta que lo usaba."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Mónica tiene dolor en la parte baja del vientre desde hace tres días, flujo distinto y 38,2 grados. La prueba de embarazo es negativa, come bien y se ve tranquila. ¿Cuánto puede esperar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se valora hoy mismo en urgencias",
+              "correcta": true,
+              "porque": "Correcto. Parece una infección pélvica, y conviene tratarla pronto. Si vomita o se ve mal, sería ya."
+            },
+            {
+              "id": "b",
+              "texto": "Una semana, si toma algo para la fiebre",
+              "porque": "Falso. Bajar la fiebre no trata la infección, que puede avanzar."
+            },
+            {
+              "id": "c",
+              "texto": "Hasta después de su regla",
+              "porque": "Falso. Esperar semanas aumenta el riesgo de daño en las trompas."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: va en ambulancia ahora mismo",
+              "porque": "Falso. Está estable. Tiene que ir hoy, pero puede llegar por sus medios."
+            }
+          ],
+          "fuentes": [
+            "cdc-epi",
+            "msd-dolor-pelvico"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Cuatro personas tienen fiebre y dolor en la parte baja del vientre. ¿Cuál no puede esperar ni unas horas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La que tiene 38,1 y come con buen apetito",
+              "porque": "Falso. Se valora hoy, pero no tiene datos de mayor gravedad."
+            },
+            {
+              "id": "b",
+              "texto": "La que tuvo lo mismo hace un año",
+              "porque": "Falso. El antecedente importa y se valora hoy, sin que por sí solo sea \"ya\"."
+            },
+            {
+              "id": "c",
+              "texto": "La de vientre duro y que vomita todo",
+              "correcta": true,
+              "porque": "Correcto. Un vientre duro o no retener nada obliga a atenderla ya."
+            },
+            {
+              "id": "d",
+              "texto": "La que tiene flujo amarillo desde ayer",
+              "porque": "Falso. Hace pensar en infección y se valora hoy."
+            }
+          ],
+          "fuentes": [
+            "cdc-epi",
+            "msd-dolor-pelvico"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué consejo sobre los tampones y las copas es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No usarlos nunca, porque el riesgo es alto",
+              "porque": "Falso. El choque tóxico es raro; no hay que prohibirlos."
+            },
+            {
+              "id": "b",
+              "texto": "Dejarlos puestos hasta que se llenen del todo",
+              "porque": "Falso. Manda el tiempo de las instrucciones, aunque no estén llenos."
+            },
+            {
+              "id": "c",
+              "texto": "Usarlos solo si la regla es muy abundante",
+              "porque": "Falso. Se pueden usar en cualquier regla, respetando el tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "No pasar del tiempo de sus instrucciones",
+              "correcta": true,
+              "porque": "Correcto. Y si aparecen fiebre y mareo, se retiran y se consulta ya."
+            }
+          ],
+          "fuentes": [
+            "nhs-choque-toxico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "violencia-sexual-atencion",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "En Colombia, ¿qué necesita una víctima de violencia sexual para recibir atención de urgencias?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Haber puesto antes la denuncia",
+          "porque": "Falso. La ley dice que la atención no depende de la denuncia."
+        },
+        {
+          "id": "b",
+          "texto": "Tener heridas que se puedan ver",
+          "porque": "Falso. Es una urgencia aunque no haya heridas."
+        },
+        {
+          "id": "c",
+          "texto": "Llegar antes de que pasen tres días",
+          "porque": "Falso. Es una urgencia sin importar cuánto tiempo pasó."
+        },
+        {
+          "id": "d",
+          "texto": "Nada más que pedirla",
+          "correcta": true,
+          "porque": "Correcto. Es una urgencia, es gratuita y no exige denuncia."
+        }
+      ],
+      "fuentes": [
+        "ley-1719-2014"
+      ],
+      "seccion": "violencia-sexual",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Lucía cuenta que sufrió violencia sexual hace cuatro días. No tiene heridas y pregunta si \"ya para qué\". ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Decirle que pasó el plazo y citarla",
+              "porque": "Falso. Sigue siendo una urgencia y quedan cosas por hacer hoy."
+            },
+            {
+              "id": "b",
+              "texto": "Atenderla hoy, porque aún hay cosas que hacer",
+              "correcta": true,
+              "porque": "Correcto. Sigue a tiempo la anticoncepción de emergencia. Para el VIH ya pasó el plazo de prevención: se hacen pruebas y control."
+            },
+            {
+              "id": "c",
+              "texto": "Pedirle que denuncie y luego vuelva",
+              "porque": "Falso. Denunciar es decisión suya y no condiciona la atención."
+            },
+            {
+              "id": "d",
+              "texto": "Darle solo apoyo emocional, porque no hay heridas",
+              "porque": "Falso. El apoyo es parte, pero también se previenen infecciones y embarazo."
+            }
+          ],
+          "fuentes": [
+            "ley-1719-2014",
+            "cdc-emergencia-2024"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Valeria llega 20 horas después de una violación. ¿Cuál de estas ayudas pierde antes su utilidad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La anticoncepción de emergencia",
+              "porque": "Falso. Sirve hasta 5 días, aunque es mejor cuanto antes."
+            },
+            {
+              "id": "b",
+              "texto": "Las pruebas de otras infecciones",
+              "porque": "Falso. Se pueden hacer en cualquier momento, y algunas se repiten."
+            },
+            {
+              "id": "c",
+              "texto": "La prevención del VIH",
+              "correcta": true,
+              "porque": "Correcto. Solo sirve en las primeras 72 horas, y mejor si empieza pronto."
+            },
+            {
+              "id": "d",
+              "texto": "El apoyo emocional",
+              "porque": "Falso. Sirve siempre, hoy y en los meses que siguen."
+            }
+          ],
+          "fuentes": [
+            "cdc-vih-pep-2025",
+            "cdc-its-agresion"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Noelia consulta por violencia sexual y ya contó lo que pasó a dos personas del hospital. Una colega le dice: \"Cuéntemelo todo otra vez, desde el principio, con cada detalle\". ¿Qué propones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Leer lo escrito y preguntar solo lo que falta",
+              "correcta": true,
+              "porque": "Correcto. Repetir la historia sin necesidad le hace daño."
+            },
+            {
+              "id": "b",
+              "texto": "Dejarla hablar, porque repetirlo siempre alivia",
+              "porque": "Falso. Obligarla a repetirlo puede hacerle revivir lo que pasó."
+            },
+            {
+              "id": "c",
+              "texto": "No preguntarle nada más, para no volver a incomodarla",
+              "porque": "Falso. Hay datos que sí hacen falta, como el tiempo y si está a salvo."
+            },
+            {
+              "id": "d",
+              "texto": "Preguntarle a su acompañante, que lo vio llegar",
+              "porque": "Falso. Se le pregunta a ella y a solas; el acompañante puede ser un riesgo."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Irene consulta por violencia sexual. Acepta que le miren los brazos, pero no quiere examen genital. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Suspender todo hasta que lo acepte",
+              "porque": "Falso. Nada de lo demás depende de ese examen."
+            },
+            {
+              "id": "b",
+              "texto": "Insistir, porque sin ese examen no hay tratamiento",
+              "porque": "Falso. Los medicamentos y las pruebas se pueden dar sin él."
+            },
+            {
+              "id": "c",
+              "texto": "Hacerlo rápido, porque después las pruebas se pierden",
+              "porque": "Falso. Sin su permiso no se hace, aunque se pierdan pruebas."
+            },
+            {
+              "id": "d",
+              "texto": "Respetarlo y seguir con lo que sí acepta",
+              "correcta": true,
+              "porque": "Correcto. Ella decide qué se examina. Se le explica para qué sirve, por si cambia de idea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primer-trimestre-sangrado",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "En un sangrado del primer trimestre, ¿cuál es la causa que siempre se descarta primero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La pérdida del embarazo",
+          "porque": "Falso. Es la más común, pero no la más peligrosa."
+        },
+        {
+          "id": "b",
+          "texto": "Un pólipo del cuello",
+          "porque": "Falso. Puede sangrar un poco, pero no suele poner en riesgo la vida."
+        },
+        {
+          "id": "c",
+          "texto": "El embarazo ectópico",
+          "correcta": true,
+          "porque": "Correcto. Puede causar una hemorragia por dentro, aunque sangre poco."
+        },
+        {
+          "id": "d",
+          "texto": "La mola hidatiforme",
+          "porque": "Falso. Se busca en la misma ecografía, pero lo primero es ubicar el embarazo."
+        }
+      ],
+      "fuentes": [
+        "msd-sangrado-temprano",
+        "sp-sangrado-vaginal"
+      ],
+      "seccion": "sangrado-en-el-primer-trimestre",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Adriana tiene siete semanas de embarazo y mancha poco, sin dolor. Se ve bien. Aún no le han hecho ecografía. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar en casa, porque le pasa a 1 de cada 4",
+              "porque": "Falso. Que sea frecuente no dice de dónde viene el sangrado."
+            },
+            {
+              "id": "b",
+              "texto": "Urgencias hoy, para saber dónde está el embarazo",
+              "correcta": true,
+              "porque": "Correcto. El ectópico puede sangrar poco y doler poco."
+            },
+            {
+              "id": "c",
+              "texto": "Guardar reposo una semana y pedir después la ecografía",
+              "porque": "Falso. Esperar una semana deja sin descartar un ectópico."
+            },
+            {
+              "id": "d",
+              "texto": "Repetir en casa la prueba de orina cada dos días",
+              "porque": "Falso. La prueba de orina no dice dónde está el embarazo."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "msd-sangrado-temprano"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Eliana tuvo una pérdida hace cinco días. Hoy tiene fiebre, escalofríos, dolor bajo y flujo con pus. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un aborto séptico: se atiende ya",
+              "correcta": true,
+              "porque": "Correcto. Una infección del útero tras una pérdida puede avanzar muy rápido."
+            },
+            {
+              "id": "b",
+              "texto": "El final habitual de una pérdida temprana",
+              "porque": "Falso. Una pérdida puede dar cólico y sangrado, pero no fiebre ni pus."
+            },
+            {
+              "id": "c",
+              "texto": "Una mola que no se había visto",
+              "porque": "Falso. La mola da un útero grande y vómito, no fiebre con pus."
+            },
+            {
+              "id": "d",
+              "texto": "Una candidiasis por los cambios",
+              "porque": "Falso. La candidiasis da picazón y flujo blanco, sin fiebre ni escalofríos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Manuela perdió su embarazo de ocho semanas y dice: \"Fue porque cargué el mercado\". ¿Cuál respuesta es la más adecuada?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Tranquila, es algo normal y ya vendrá otro\"",
+              "porque": "Falso. Le quita importancia a lo que siente, y nadie puede prometérselo."
+            },
+            {
+              "id": "b",
+              "texto": "\"Tal vez, pero lo importante es cuidarse la próxima\"",
+              "porque": "Falso. Le confirma una culpa que no tiene."
+            },
+            {
+              "id": "c",
+              "texto": "\"Eso solo lo puede decir un examen que le haremos\"",
+              "porque": "Falso. La deja con la culpa, y en la mayoría no se logra ni se necesita saber la causa exacta."
+            },
+            {
+              "id": "d",
+              "texto": "\"No fue por eso, y siento mucho su pérdida\"",
+              "correcta": true,
+              "porque": "Correcto. Muchas vienen de cambios en los cromosomas del embrión."
+            }
+          ],
+          "fuentes": [
+            "msd-aborto",
+            "sp-perdida-temprana"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una mujer Rh negativa sangra poco a las ocho semanas. El embarazo está dentro del útero. ¿Qué dicen las guías recientes de ACOG y NICE sobre la anti-D?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es obligatoria con cualquier sangrado",
+              "porque": "Falso. Así se hacía, y algún manual aún lo aconseja; estas guías ya no."
+            },
+            {
+              "id": "b",
+              "texto": "Que se da solo si el bebé es Rh negativo",
+              "porque": "Falso. Es al revés: el riesgo aparece si el bebé es Rh positivo."
+            },
+            {
+              "id": "c",
+              "texto": "Que antes de la semana 12 no se da de rutina",
+              "correcta": true,
+              "porque": "Correcto. Desde la 12 sí se valora, según el caso."
+            },
+            {
+              "id": "d",
+              "texto": "Que ya no se usa en ningún momento del embarazo",
+              "porque": "Falso. Sí se usa más adelante, y desde la semana 12 se valora ante un sangrado."
+            }
+          ],
+          "fuentes": [
+            "asrm-rh-2026",
+            "nice-ng126"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "segunda-mitad-sangrado",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "En un sangrado de la segunda mitad del embarazo, ¿hacia qué orienta que no haya dolor?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hacia un desprendimiento de la placenta",
+          "porque": "Falso. Suele doler, con el útero duro."
+        },
+        {
+          "id": "b",
+          "texto": "Hacia una placenta sobre el cuello",
+          "correcta": true,
+          "porque": "Correcto. La placenta previa sangra rojo y sin dolor. También hay que pensar en la vasa previa."
+        },
+        {
+          "id": "c",
+          "texto": "Hacia una ruptura del útero",
+          "porque": "Falso. Causa un dolor intenso."
+        },
+        {
+          "id": "d",
+          "texto": "Hacia un embarazo ectópico",
+          "porque": "Falso. Es una causa del comienzo del embarazo, no de la segunda mitad."
+        }
+      ],
+      "fuentes": [
+        "msd-sangrado-tardio",
+        "sp-sangrado-vaginal"
+      ],
+      "seccion": "sangrado-en-la-segunda-mitad",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Milena, con ocho meses de embarazo, sangra rojo y sin dolor. Alguien propone un tacto vaginal \"para ver si ya está dilatando\". ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sí, con suavidad y con un solo dedo",
+              "porque": "Falso. Tocar una placenta previa, aun con cuidado, puede causar una hemorragia."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí, si ella acepta",
+              "porque": "Falso. El permiso siempre hace falta, pero no quita el peligro."
+            },
+            {
+              "id": "c",
+              "texto": "Que mejor cuando deje de sangrar",
+              "porque": "Falso. Aunque pare, la placenta puede seguir ahí."
+            },
+            {
+              "id": "d",
+              "texto": "Que primero la ecografía",
+              "correcta": true,
+              "porque": "Correcto. Hay que saber dónde están la placenta y sus vasos antes de tocar."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Tatiana, con siete meses de embarazo, tiene un dolor continuo y el útero duro. Solo ve unas gotas de sangre oscura. Su pulso es de 112. ¿Cómo entiendes esas gotas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Como señal de que la pérdida es pequeña",
+              "porque": "Falso. Lo que sale no mide lo que se pierde."
+            },
+            {
+              "id": "b",
+              "texto": "Como el moco con sangre del comienzo del parto",
+              "porque": "Falso. Ese moco no explica un dolor continuo ni un útero duro."
+            },
+            {
+              "id": "c",
+              "texto": "Como parte de una hemorragia que puede ir por dentro",
+              "correcta": true,
+              "porque": "Correcto. En el desprendimiento, la sangre puede quedar detrás de la placenta."
+            },
+            {
+              "id": "d",
+              "texto": "Como una placenta previa que recién empieza a sangrar",
+              "porque": "Falso. La previa sangra rojo y sin dolor."
+            }
+          ],
+          "fuentes": [
+            "msd-sangrado-tardio",
+            "sp-desprendimiento-placenta"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Jimena tuvo una cesárea y ahora está en trabajo de parto. De pronto siente un dolor intenso y las contracciones se detienen. ¿Cuál dato de su historia pesa más?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tuvo una cesárea antes",
+              "correcta": true,
+              "porque": "Correcto. Con cicatriz en el útero, ese cambio hace pensar en una ruptura. Es una emergencia."
+            },
+            {
+              "id": "b",
+              "texto": "Que lleve muchas horas de parto",
+              "porque": "Falso. Importa, pero no explica un dolor así con contracciones que cesan."
+            },
+            {
+              "id": "c",
+              "texto": "Que el sangrado no se vea",
+              "porque": "Falso. No tranquiliza: la sangre puede quedar por dentro."
+            },
+            {
+              "id": "d",
+              "texto": "Que no haya contracciones",
+              "porque": "Falso. Es un hallazgo de ahora, y apunta a ruptura sobre todo por su cicatriz."
+            }
+          ],
+          "fuentes": [
+            "msd-sangrado-tardio",
+            "sp-ruptura-uterina"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué tiene de especial la vasa previa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sangra la madre, y el bebé no corre peligro",
+              "porque": "Falso. La sangre es del bebé, y por eso él se afecta pronto."
+            },
+            {
+              "id": "b",
+              "texto": "Duele tanto que ella no puede hablar",
+              "porque": "Falso. El sangrado es sin dolor."
+            },
+            {
+              "id": "c",
+              "texto": "Sangra un vaso del bebé, no de ella",
+              "correcta": true,
+              "porque": "Correcto. Por eso su aspecto no basta: también se mira el corazón del bebé."
+            },
+            {
+              "id": "d",
+              "texto": "Solo ocurre si hubo antes una cesárea",
+              "porque": "Falso. Eso se asocia más a la ruptura del útero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presion-y-convulsion",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué presión, medida una sola vez en el embarazo, ya necesita hospital de inmediato?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "138/88",
+          "porque": "Falso. No llega a 140/90. Está cerca y se vigila, pero no es la que obliga a ir de inmediato."
+        },
+        {
+          "id": "b",
+          "texto": "160/110",
+          "correcta": true,
+          "porque": "Correcto. Con ese valor no se espera a repetirla otro día, tenga o no síntomas."
+        },
+        {
+          "id": "c",
+          "texto": "122/104",
+          "porque": "Falso. El 104 está alto y también se valora, pero se confirma con otra toma; el límite que no espera es 110."
+        },
+        {
+          "id": "d",
+          "texto": "144/92",
+          "porque": "Falso. Es alta y también se valora, pero se confirma con otra toma. Con síntomas, sí va ya."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018"
+      ],
+      "seccion": "presion-alta-y-convulsion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Fernanda, con ocho meses de embarazo, cae y convulsiona. Alguien quiere ponerle una cuchara entre los dientes. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le ayudo, para que no se trague la lengua",
+              "porque": "Falso. La lengua no se traga, y la cuchara puede herirla o ahogarla."
+            },
+            {
+              "id": "b",
+              "texto": "Le sujeto los brazos y las piernas con firmeza",
+              "porque": "Falso. Sujetarla puede lesionarla. Se aparta lo que pueda golpearla."
+            },
+            {
+              "id": "c",
+              "texto": "La siento y le doy agua",
+              "porque": "Falso. Puede ahogarse: nada de agua hasta que esté bien despierta."
+            },
+            {
+              "id": "d",
+              "texto": "No lo permito y la pongo de lado",
+              "correcta": true,
+              "porque": "Correcto. De lado respira mejor. Se llama al 123 y se mira la hora."
+            }
+          ],
+          "fuentes": [
+            "cdc-convulsiones",
+            "sp-eclampsia"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Leonor, con siete meses de embarazo, tuvo una convulsión en su casa que paró sola a los dos minutos. Su hermano dice que ella tiene epilepsia y que \"siempre se le pasa\". ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Llamar al 123 de todos modos",
+              "correcta": true,
+              "porque": "Correcto. En el embarazo, toda convulsión es una emergencia, aunque tenga epilepsia."
+            },
+            {
+              "id": "b",
+              "texto": "Dejarla dormir y avisar en el control",
+              "porque": "Falso. No se puede saber en casa si fue epilepsia o eclampsia."
+            },
+            {
+              "id": "c",
+              "texto": "Llamar solo si le repite",
+              "porque": "Falso. La segunda puede ser peor; ya hay motivo para llamar."
+            },
+            {
+              "id": "d",
+              "texto": "Darle otra dosis de su medicina y esperar",
+              "porque": "Falso. No se dan medicamentos por boca a quien no está bien despierta."
+            }
+          ],
+          "fuentes": [
+            "cdc-convulsiones"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Hace seis días, Claudia tuvo a su bebé. Tiene un dolor de cabeza muy fuerte y ve luces. ¿Qué dato falta con más urgencia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuántas horas ha dormido hoy",
+              "porque": "Falso. Dormir poco puede dar dolor de cabeza, pero hay que descartar lo grave."
+            },
+            {
+              "id": "b",
+              "texto": "Si usa gafas o ha tenido migraña",
+              "porque": "Falso. Se pregunta después; no reemplaza medir."
+            },
+            {
+              "id": "c",
+              "texto": "Cuánto tiene de presión",
+              "correcta": true,
+              "porque": "Correcto. La preeclampsia y la eclampsia también aparecen después del parto."
+            },
+            {
+              "id": "d",
+              "texto": "Si está dando pecho",
+              "porque": "Falso. No cambia lo que hay que descartar ahora."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-eclampsia"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Ximena, con ocho meses de embarazo, tiene dolor en la boca del estómago y visión borrosa. Su presión es de 128/82. Un compañero dice: \"Con esa presión, es gastritis\". ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tiene razón: sin presión alta no hay riesgo",
+              "porque": "Falso. Una sola presión normal no cierra el caso."
+            },
+            {
+              "id": "b",
+              "texto": "Puede ser: que pruebe un antiácido y vuelva mañana",
+              "porque": "Falso. Con dos síntomas de alarma no se cita para mañana."
+            },
+            {
+              "id": "c",
+              "texto": "Es ansiedad, y conviene que descanse y se calme",
+              "porque": "Falso. Llamarlo ansiedad sin estudiarla puede ser peligroso."
+            },
+            {
+              "id": "d",
+              "texto": "Hay que valorarla ya y repetir la presión",
+              "correcta": true,
+              "porque": "Correcto. Son síntomas de preeclampsia: va a urgencias, y no se cierra el caso con una toma."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "gpc-embarazo-2013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sepsis-reconocer",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es la sepsis?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cualquier infección que da fiebre",
+          "porque": "Falso. La mayoría de las infecciones con fiebre no llegan a sepsis."
+        },
+        {
+          "id": "b",
+          "texto": "Una bacteria resistente a los antibióticos",
+          "porque": "Falso. La resistencia es otro problema; puede haber sepsis sin ella."
+        },
+        {
+          "id": "c",
+          "texto": "Una infección que lleva al cuerpo a dañarse",
+          "correcta": true,
+          "porque": "Correcto. Por eso cambian la respiración, la conciencia y la presión."
+        },
+        {
+          "id": "d",
+          "texto": "Una infección que solo ocurre después de una cesárea",
+          "porque": "Falso. Puede venir de cualquier infección, en el embarazo o después."
+        }
+      ],
+      "fuentes": [
+        "nice-ng255"
+      ],
+      "seccion": "infeccion-que-se-vuelve-sepsis",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Nueve días después de su parto, Lorena tiene 36,1 grados. Respira 27 veces por minuto, está confundida y le duele el vientre. ¿Qué interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Puede ser una sepsis, aunque no tenga fiebre",
+              "correcta": true,
+              "porque": "Correcto. La respiración y la confusión pesan más que la temperatura. Es ya."
+            },
+            {
+              "id": "b",
+              "texto": "Sin fiebre, parece más bien ansiedad",
+              "porque": "Falso. La fiebre puede faltar, y la ansiedad no explica la confusión."
+            },
+            {
+              "id": "c",
+              "texto": "Es cansancio y necesita dormir",
+              "porque": "Falso. El cansancio no la hace respirar 27 veces por minuto."
+            },
+            {
+              "id": "d",
+              "texto": "Es una infección leve, porque la temperatura es normal",
+              "porque": "Falso. La temperatura no mide la gravedad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Magda tuvo a su bebé hace una semana y tiene una infección en la herida. Su esposo insiste: \"Ella no es así, no me reconoce bien\". Un compañero anota: \"Familiar ansioso\". ¿Qué valor tiene lo que él dice?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Poco, porque solo cuentan los signos medidos",
+              "porque": "Falso. Los signos importan, y lo que nota la familia también."
+            },
+            {
+              "id": "b",
+              "texto": "Mucho: un cambio que nota la familia es un dato",
+              "correcta": true,
+              "porque": "Correcto. La confusión nueva es de los signos más graves, y él la conoce."
+            },
+            {
+              "id": "c",
+              "texto": "Ninguno, hasta que un examen de sangre lo confirme",
+              "porque": "Falso. No se espera un examen para actuar ante una confusión nueva."
+            },
+            {
+              "id": "d",
+              "texto": "Algo, pero solo si ella misma dice que se siente rara",
+              "porque": "Falso. Quien está confundida puede no darse cuenta."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Cuando se reconoce una sepsis en el embarazo, ¿cuándo se pone el antibiótico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando llegue el resultado del cultivo",
+              "porque": "Falso. El cultivo se toma, pero esperar su resultado cuesta días."
+            },
+            {
+              "id": "b",
+              "texto": "Apenas nazca el bebé",
+              "porque": "Falso. Tratarla a tiempo la protege a ella, y no se deja para después del parto."
+            },
+            {
+              "id": "c",
+              "texto": "Al día siguiente, si la fiebre continúa",
+              "porque": "Falso. Un día es demasiado tarde, y la fiebre puede faltar."
+            },
+            {
+              "id": "d",
+              "texto": "Dentro de la primera hora",
+              "correcta": true,
+              "porque": "Correcto. Coinciden la norma colombiana y la guía inglesa."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "nice-ng255"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Pilar tiene cinco meses de embarazo, 38,3 grados y ardor al orinar. Habla bien, respira 16 veces por minuto y no tiene dolor de vientre. ¿Qué le corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ambulancia ya: toda fiebre es sepsis",
+              "porque": "Falso. No tiene signos de gravedad; si se confunde o respira rápido, sí."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar tres días a que ceda sola",
+              "porque": "Falso. Una infección de orina sin tratar puede subir al riñón."
+            },
+            {
+              "id": "c",
+              "texto": "Que la valoren hoy, en urgencias",
+              "correcta": true,
+              "porque": "Correcto. Está estable, pero la fiebre en el embarazo se estudia el mismo día."
+            },
+            {
+              "id": "d",
+              "texto": "Una cita la otra semana",
+              "porque": "Falso. Es demasiado tarde para una fiebre con ardor."
+            }
+          ],
+          "fuentes": [
+            "cdc-alarma-materna",
+            "nice-ng255"
+          ],
+          "seccion": "las-senales-del-embarazo-juntas"
+        }
+      ]
+    },
+    {
+      "id": "embarazo-y-posparto-senales",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Hasta cuándo se buscan señales de alarma después de un parto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hasta que salga del hospital",
+          "porque": "Falso. Muchas complicaciones aparecen ya en casa."
+        },
+        {
+          "id": "b",
+          "texto": "Hasta los 42 días",
+          "porque": "Falso. Ahí termina el puerperio, no el riesgo."
+        },
+        {
+          "id": "c",
+          "texto": "Hasta que vuelva la regla",
+          "porque": "Falso. La regla puede volver en cualquier momento y no marca el fin del riesgo."
+        },
+        {
+          "id": "d",
+          "texto": "Hasta un año después",
+          "correcta": true,
+          "porque": "Correcto. El CDC mantiene las señales durante ese tiempo. Por eso se pregunta en urgencias."
+        }
+      ],
+      "fuentes": [
+        "cdc-alarma-materna"
+      ],
+      "seccion": "despues-del-parto-hasta-un-ano",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Hace once días, Beatriz tuvo a su bebé. El sangrado era cada vez menor, pero hoy volvió a ser rojo y empapó dos toallas en una hora. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es la primera regla, que ya volvió",
+              "porque": "Falso. Esa cantidad es una hemorragia, sea cual sea la causa."
+            },
+            {
+              "id": "b",
+              "texto": "Es una hemorragia y va a urgencias ya",
+              "correcta": true,
+              "porque": "Correcto. Empapar una toalla o más en una hora no espera. No va sola."
+            },
+            {
+              "id": "c",
+              "texto": "Es normal por haber caminado más de la cuenta",
+              "porque": "Falso. Más movimiento no explica dos toallas en una hora."
+            },
+            {
+              "id": "d",
+              "texto": "Es esperable, porque el sangrado dura semanas",
+              "porque": "Falso. Dura semanas, pero cada vez menos; aquí aumentó."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Ocho días después de su parto, Inés tiene un flujo rosado, cada día más escaso y sin mal olor. No tiene dolor ni fiebre. Pregunta si debe ir a urgencias. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es lo esperado, y qué la haría consultar",
+              "correcta": true,
+              "porque": "Correcto. Disminuye y se aclara. Si aumenta, huele mal o hay fiebre, va a urgencias."
+            },
+            {
+              "id": "b",
+              "texto": "Que vaya hoy, porque ya no debería sangrar nada",
+              "porque": "Falso. A los ocho días todavía es normal, si va a menos."
+            },
+            {
+              "id": "c",
+              "texto": "Que pida cita para un legrado",
+              "porque": "Falso. No hay señales de restos ni de infección."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se fije más en el flujo, porque ya pasó",
+              "porque": "Falso. Está bien ahora, pero debe saber qué cambios vigilar."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Cuatro meses después de su cesárea, Olga llega con falta de aire y dolor en el pecho. En la entrada no dijo nada de su cesárea \"porque fue hace mucho\". ¿Qué cambia al saberlo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nada: después de 42 días ya no se relaciona",
+              "porque": "Falso. El riesgo sigue más allá de ese tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "Que hay que revisar primero la cicatriz",
+              "porque": "Falso. Se puede mirar, pero lo urgente es su respiración."
+            },
+            {
+              "id": "c",
+              "texto": "Pesan más un coágulo o el corazón, y se atiende ya",
+              "correcta": true,
+              "porque": "Correcto. El riesgo se mantiene hasta un año, y este síntoma no espera."
+            },
+            {
+              "id": "d",
+              "texto": "Que puede esperar, porque se explica por cuidar al bebé",
+              "porque": "Falso. El cansancio no explica falta de aire con dolor en el pecho."
+            }
+          ],
+          "fuentes": [
+            "cdc-alarma-materna",
+            "socn-disnea-2026"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Esta noche, Viviana nota que su bebé se mueve menos que siempre. Tiene ocho meses de embarazo y se siente bien. En casa le dicen que tome algo dulce y cuente las patadas. ¿Qué le aconsejas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que cuente las patadas dos horas",
+              "porque": "Falso. Contar solo retrasa: el cambio que ella nota ya es motivo."
+            },
+            {
+              "id": "b",
+              "texto": "Que escuche el latido con un aparato en casa",
+              "porque": "Falso. Un latido no descarta el problema, y puede dar falsa calma."
+            },
+            {
+              "id": "c",
+              "texto": "Que descanse y vaya mañana",
+              "porque": "Falso. No se deja para mañana, aunque ella se sienta bien."
+            },
+            {
+              "id": "d",
+              "texto": "Que vaya al hospital esta noche",
+              "correcta": true,
+              "porque": "Correcto. Ella conoce cómo se mueve su bebé, y ese cambio se valora hoy."
+            }
+          ],
+          "fuentes": [
+            "rcog-movimientos"
+          ],
+          "seccion": "las-senales-del-embarazo-juntas"
+        }
+      ]
+    },
+    {
+      "id": "animo-y-seguridad",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué pasa si se pregunta de forma directa por ideas de hacerse daño?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se le puede meter la idea",
+          "porque": "Falso. Es un temor común, pero preguntar no la causa."
+        },
+        {
+          "id": "b",
+          "texto": "Se abre la puerta para pedir ayuda",
+          "correcta": true,
+          "porque": "Correcto. Preguntar a solas y con palabras claras no le mete la idea."
+        },
+        {
+          "id": "c",
+          "texto": "Se pierde la confianza en la consulta",
+          "porque": "Falso. Con respeto, suele sentirse escuchada."
+        },
+        {
+          "id": "d",
+          "texto": "Se la obliga a quedarse hospitalizada",
+          "porque": "Falso. Preguntar no decide eso; permite saber qué ayuda necesita."
+        }
+      ],
+      "fuentes": [
+        "oms-suicidio"
+      ],
+      "seccion": "cuando-la-alarma-es-el-animo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Seis días después de su parto, Marta llora con facilidad, pero disfruta a su bebé, duerme cuando puede y no piensa en hacerse daño. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Urgencias ya, porque es una psicosis",
+              "porque": "Falso. No está confundida ni ve u oye cosas que no existen."
+            },
+            {
+              "id": "b",
+              "texto": "Empezar hoy un antidepresivo",
+              "porque": "Falso. No se decide por unos días de llanto que suelen pasar solos."
+            },
+            {
+              "id": "c",
+              "texto": "Acompañarla y decirle cuándo consultar",
+              "correcta": true,
+              "porque": "Correcto. Es esperable en los primeros días. Si dura más de dos semanas o empeora, consulta."
+            },
+            {
+              "id": "d",
+              "texto": "Decirle que no llore, por el bien del bebé",
+              "porque": "Falso. La culpa y la aísla. Lo que siente es frecuente y merece apoyo."
+            }
+          ],
+          "fuentes": [
+            "msd-depresion-posparto",
+            "sp-depresion-perinatal"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Diez días después de su parto, Ángela casi no duerme, habla sin parar y asegura que los vecinos le cambiaron al bebé. Ella dice que se siente \"mejor que nunca\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Creerle que está bien y citarla en un mes",
+              "porque": "Falso. En la psicosis puede no darse cuenta de que está enferma."
+            },
+            {
+              "id": "b",
+              "texto": "Explicarle con paciencia que está equivocada",
+              "porque": "Falso. Discutir la idea no la quita, y retrasa la ayuda."
+            },
+            {
+              "id": "c",
+              "texto": "Pedir una cita prioritaria de psicología",
+              "porque": "Falso. No espera una cita: puede cambiar en horas."
+            },
+            {
+              "id": "d",
+              "texto": "Buscar atención urgente ya",
+              "correcta": true,
+              "porque": "Correcto. Es una psicosis posparto hasta demostrar lo contrario. No se la deja sola ni sola con el bebé."
+            }
+          ],
+          "fuentes": [
+            "nhs-psicosis-posparto",
+            "sp-psicosis-posparto"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Cinco semanas después de su parto, Gabriela sigue triste casi todo el día. Cuida de sí y del bebé, y al preguntarle, no tiene ideas de hacerse daño. ¿Cuánto puede esperar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hasta que el bebé cumpla un año, si no empeora",
+              "porque": "Falso. Una depresión tiene tratamiento, y un año es demasiado."
+            },
+            {
+              "id": "b",
+              "texto": "Unos días, sin esperar el control",
+              "correcta": true,
+              "porque": "Correcto. Más de dos semanas ya no es la tristeza de los primeros días. Si aparecen ideas de daño, es ya."
+            },
+            {
+              "id": "c",
+              "texto": "Nada: llama al 123 y va en ambulancia",
+              "porque": "Falso. No hay peligro inmediato. Sí necesita una consulta pronto."
+            },
+            {
+              "id": "d",
+              "texto": "No hace falta consulta: es parte de ser madre",
+              "porque": "Falso. No lo es. Decirlo así hace que muchas no pidan ayuda."
+            }
+          ],
+          "fuentes": [
+            "msd-depresion-posparto",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Por la noche, Ruth te llama: ha pensado en quitarse la vida y siente que lo puede hacer hoy. Está sola en su casa. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sigo en la línea y pido ayuda urgente",
+              "correcta": true,
+              "porque": "Correcto. El peligro es inmediato: urgencias o 123, y alguien que la acompañe ya."
+            },
+            {
+              "id": "b",
+              "texto": "Le doy el número de la 106 y cuelgo",
+              "porque": "Falso. La 106 orienta, pero no reemplaza a urgencias, y colgar la deja sola."
+            },
+            {
+              "id": "c",
+              "texto": "Le digo que descanse y la llamo en la mañana",
+              "porque": "Falso. El peligro es de esta noche: no puede esperar."
+            },
+            {
+              "id": "d",
+              "texto": "Le prometo no contarle a nadie para que confíe",
+              "porque": "Falso. No se promete ese secreto: hace falta pedir ayuda, y se le explica."
+            }
+          ],
+          "fuentes": [
+            "oms-suicidio",
+            "minsalud-lineas-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demoras-y-derechos",
+      "tema": "signos-alarma-ginecologicos-obstetricos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuáles son las tres demoras?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pedir la cita, esperar el turno y pagar",
+          "porque": "Falso. Son trabas reales, pero el modelo mira toda la ruta."
+        },
+        {
+          "id": "b",
+          "texto": "Diagnosticar, tratar y dar de alta",
+          "porque": "Falso. Son pasos dentro del hospital; dejan fuera decidir y llegar."
+        },
+        {
+          "id": "c",
+          "texto": "Decidir, llegar y recibir la atención",
+          "correcta": true,
+          "porque": "Correcto. En cualquiera de esos tres momentos se puede perder tiempo."
+        },
+        {
+          "id": "d",
+          "texto": "Tener síntomas, contarlos y que le crean",
+          "porque": "Falso. Que le crean importa, pero es solo una parte de la tercera."
+        }
+      ],
+      "fuentes": [
+        "tres-demoras-2012"
+      ],
+      "seccion": "las-tres-demoras-y-el-derecho-a-que-la-atiendan",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Liliana sangra mucho y llega a una clínica privada. En la entrada le piden un pago y le dicen que su afiliación está suspendida. ¿Qué dice la ley?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la clínica puede enviarla a un hospital público",
+              "porque": "Falso. Primero debe darle la atención inicial, y después se organiza la remisión."
+            },
+            {
+              "id": "b",
+              "texto": "Que debe firmar un compromiso de pago para entrar",
+              "porque": "Falso. No se puede exigir pago previo en una urgencia."
+            },
+            {
+              "id": "c",
+              "texto": "Que su EPS debe autorizar antes",
+              "porque": "Falso. La urgencia no necesita autorización administrativa."
+            },
+            {
+              "id": "d",
+              "texto": "Que deben atender la urgencia de una vez",
+              "correcta": true,
+              "porque": "Correcto. Es obligatorio en toda entidad, pública o privada, pueda pagar o no."
+            }
+          ],
+          "fuentes": [
+            "ley-100-1993",
+            "ley-1751-2015"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Martha notó el sangrado a las 8 y pidió ayuda enseguida. La ambulancia tardó tres horas por el estado de la vía. En el hospital la atendieron al entrar. ¿Dónde estuvo la demora?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En decidir ir",
+              "porque": "Falso. Pidió ayuda apenas notó el sangrado."
+            },
+            {
+              "id": "b",
+              "texto": "En llegar allá",
+              "correcta": true,
+              "porque": "Correcto. La demora fue la vía y el transporte. Un plan previo puede acortarla."
+            },
+            {
+              "id": "c",
+              "texto": "En recibir atención",
+              "porque": "Falso. La atendieron en cuanto entró."
+            },
+            {
+              "id": "d",
+              "texto": "En las tres igual",
+              "porque": "Falso. Decidió pronto y la atendieron pronto; falló el camino."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Nubia llega tarde con una infección. Dice que no tenía con quién dejar a sus tres hijos. ¿Qué pregunta ayuda más?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"¿Por qué no vino cuando empezó la fiebre?\"",
+              "porque": "Falso. Suena a regaño, y puede hacer que la próxima vez no venga."
+            },
+            {
+              "id": "b",
+              "texto": "\"¿No le parecía grave tener tanta fiebre?\"",
+              "porque": "Falso. La hace sentir culpable y no cambia lo que la detuvo."
+            },
+            {
+              "id": "c",
+              "texto": "\"¿Se da cuenta del riesgo que corrió?\"",
+              "porque": "Falso. Asusta y no resuelve con quién dejar a los niños."
+            },
+            {
+              "id": "d",
+              "texto": "\"¿Quién podría cuidarlos la próxima vez?\"",
+              "correcta": true,
+              "porque": "Correcto. Busca una solución para lo que la detuvo, sin culparla."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Según la Ley 100, ¿qué entidades deben dar la atención inicial de urgencias?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Todas, públicas y privadas",
+              "correcta": true,
+              "porque": "Correcto. Y a todas las personas, sin importar si pueden pagar."
+            },
+            {
+              "id": "b",
+              "texto": "Solo hospitales públicos",
+              "porque": "Falso. La obligación también es de las entidades privadas."
+            },
+            {
+              "id": "c",
+              "texto": "Solo las que tienen contrato con su EPS",
+              "porque": "Falso. La ley dice que no hace falta contrato ni orden previa."
+            },
+            {
+              "id": "d",
+              "texto": "Las privadas, si la persona puede pagar",
+              "porque": "Falso. La capacidad de pago no cuenta para la atención inicial."
+            }
+          ],
+          "fuentes": [
+            "ley-100-1993"
+          ]
+        }
+      ]
+    }
+  ]
+}

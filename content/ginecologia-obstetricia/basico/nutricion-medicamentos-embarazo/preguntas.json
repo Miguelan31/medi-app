@@ -1,0 +1,98 @@
+[
+  {
+    "id": "por-que-no-suspender",
+    "tipo": "comprension",
+    "seccion": "idea-central",
+    "pregunta": "¿Por qué \"suspenda todo lo que toma\" es un mal consejo para una embarazada?",
+    "respuesta": "Porque hay dos riesgos: el de tomar un medicamento y el de dejar una enfermedad sin tratar. A veces el segundo es mayor.",
+    "explicacion": "Cada medicamento se revisa pronto con quien lo formula. Ella no lo deja por su cuenta.",
+    "fuentes": [
+      "cdc-medicamentos-embarazo",
+      "nhs-medicamentos-embarazo"
+    ]
+  },
+  {
+    "id": "folico-antes",
+    "tipo": "comprension",
+    "seccion": "acido-folico-desde-antes-del-embarazo",
+    "pregunta": "¿Por qué el ácido fólico se empieza antes de concebir y no al primer control?",
+    "respuesta": "Porque previene defectos del tubo neural, que se cierra muy pronto, muchas veces antes de saber del embarazo.",
+    "explicacion": "En Colombia son 0,4 mg al día hasta la semana 12. Si ya está embarazada y no lo tomaba, empieza cuanto antes.",
+    "fuentes": [
+      "res-3280-2018",
+      "cdc-acido-folico"
+    ]
+  },
+  {
+    "id": "hierro-calcio-separados",
+    "tipo": "comprension",
+    "seccion": "hierro-y-calcio-a-horas-distintas",
+    "pregunta": "¿Por qué el hierro y el calcio no se toman juntos?",
+    "respuesta": "Porque el calcio estorba la absorción del hierro.",
+    "explicacion": "La guía colombiana de 2013 pide separarlos al menos una hora, y tomar el hierro sin leche.",
+    "fuentes": [
+      "gpc-embarazo-2013",
+      "sp-hierro"
+    ]
+  },
+  {
+    "id": "letras-fda",
+    "tipo": "comprension",
+    "seccion": "como-se-valora-un-medicamento",
+    "pregunta": "¿Por qué se retiraron las letras A, B, C, D y X de los medicamentos?",
+    "respuesta": "Porque parecían una escala de notas, pero mezclaban el riesgo con la falta de estudios.",
+    "explicacion": "Un medicamento podía ser C solo porque nadie lo había estudiado en embarazadas. Desde 2015 la etiqueta trae un texto con el riesgo y los datos.",
+    "fuentes": [
+      "fda-etiquetas",
+      "sp-medicamentos-embarazo"
+    ]
+  },
+  {
+    "id": "queso-pasteurizado",
+    "tipo": "comprension",
+    "seccion": "alimentos-que-conviene-evitar",
+    "pregunta": "¿Por qué el queso campesino se calienta aunque sea de leche pasteurizada?",
+    "respuesta": "Porque se puede contaminar con listeria después, y esa bacteria crece incluso en la nevera.",
+    "explicacion": "Se calienta hasta que humee. La listeriosis puede empezar como una gripa leve y causar la pérdida del embarazo.",
+    "fuentes": [
+      "cdc-alimentos-embarazo",
+      "sp-listeriosis"
+    ]
+  },
+  {
+    "id": "valproato-caso",
+    "tipo": "aplicacion",
+    "seccion": "medicamentos-que-obligan-a-consultar-hoy",
+    "pregunta": "Noelia toma ácido valproico por epilepsia y acaba de saber que está embarazada. Su control es en tres semanas. ¿Qué le dices?",
+    "respuesta": "Que no lo suspenda sola y que hable hoy mismo con un especialista.",
+    "explicacion": "El valproato causa malformaciones y problemas del desarrollo, así que el cambio no espera. Pero dejarlo de golpe puede provocar convulsiones.",
+    "fuentes": [
+      "mhra-valproato",
+      "sp-valproico"
+    ]
+  },
+  {
+    "id": "lo-tome-sin-saber",
+    "tipo": "aplicacion",
+    "seccion": "lo-tome-sin-saber-que-estaba-embarazada",
+    "pregunta": "Alguien tomó dos pastillas de ibuprofeno antes de saber que estaba embarazada y llega muy asustada. ¿Qué haces?",
+    "respuesta": "Anotar qué tomó, cuánto y cuándo; decirle que no lo repita sin preguntar, y explicarle que una exposición no significa daño.",
+    "explicacion": "Era algo ocasional, por eso no se repite. Si fuera un tratamiento diario, no lo suspendería sola.",
+    "fuentes": [
+      "cdc-medicamentos-embarazo",
+      "bumps-isrs"
+    ]
+  },
+  {
+    "id": "alcohol-de-golpe",
+    "tipo": "aplicacion",
+    "seccion": "alcohol-tabaco-y-otras-sustancias",
+    "pregunta": "Una embarazada bebe aguardiente todos los días y quiere dejarlo hoy, sola y de golpe. ¿Qué le propones?",
+    "respuesta": "Consultar ese mismo día para dejarlo con apoyo médico.",
+    "explicacion": "No hay una cantidad segura conocida, y su decisión es valiosa. Pero parar de golpe un consumo alto puede causar convulsiones.",
+    "fuentes": [
+      "nhs-abstinencia-alcohol",
+      "cdc-alcohol-embarazo"
+    ]
+  }
+]

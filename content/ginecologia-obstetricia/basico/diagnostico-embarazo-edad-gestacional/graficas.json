@@ -1,0 +1,230 @@
+{
+ "mismo-numero": {
+  "tipo": "alternar",
+  "titulo": "El mismo número puede venir de dos lugares",
+  "leer": "Imagina una hCG de 1100 mUI/mL y cambia el lugar del embarazo.",
+  "practica": "Con dolor, sangrado o desmayo, la ecografía se hace sin importar el número.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-ectopico"
+   },
+   {
+    "fuente": "nice-ng126"
+   }
+  ],
+  "nota": "Dibujo simplificado. Una hCG que sube bien tampoco dice dónde está.",
+  "elige": "Elige el lugar",
+  "imagen": "donde",
+  "cuadros": 2,
+  "situaciones": [
+   {
+    "boton": "En el útero",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Embarazo en el útero",
+      "texto": "La hormona sale del embrión que se implantó aquí"
+     }
+    ],
+    "final": {
+     "titulo": "La hCG dice 1100",
+     "texto": "Dice que hay hormona. No dice dónde está ni de cuántas semanas."
+    },
+    "respaldo": [
+     {
+      "fuente": "nice-ng126"
+     },
+     {
+      "fuente": "sp-hcg"
+     }
+    ]
+   },
+   {
+    "boton": "En la trompa",
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "Embarazo ectópico",
+      "texto": "El embrión también produce la hormona"
+     }
+    ],
+    "final": {
+     "titulo": "La hCG dice 1100",
+     "texto": "El mismo número. Por eso una hCG baja no descarta un ectópico."
+    },
+    "llego": true,
+    "respaldo": [
+     {
+      "fuente": "nice-ng126"
+     },
+     {
+      "fuente": "msd-ectopico"
+     }
+    ]
+   }
+  ]
+ },
+ "margen": {
+  "tipo": "escala",
+  "titulo": "Mientras más tarde la ecografía, más diferencia se acepta",
+  "leer": "Busca la semana que da la última regla. Dentro de la barra se conserva la fecha; más allá, se cambia por la de la ecografía.",
+  "practica": "Dile a ella: \"Corregimos la cuenta. No significa que el bebé vaya atrasado\".",
+  "practicaRespaldo": [
+   {
+    "fuente": "acog-700"
+   }
+  ],
+  "nota": "Márgenes de ACOG para la primera ecografía. Una vez fijada la fecha, las siguientes ecografías no la mueven.",
+  "elige": "Elige las semanas",
+  "eje": {
+   "desde": 0,
+   "hasta": 24,
+   "nombre": "Días de diferencia entre la regla y la ecografía",
+   "marcas": [
+    0,
+    5,
+    10,
+    14,
+    21
+   ]
+  },
+  "inicio": "De 9+0 a 15+6",
+  "tramos": [
+   {
+    "nombre": "Hasta 8+6",
+    "desde": 0,
+    "hasta": 5,
+    "valor": "Se cambia si pasa de 5 días",
+    "texto": "Es cuando la ecografía calcula mejor.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "acog-700"
+     }
+    ]
+   },
+   {
+    "nombre": "De 9+0 a 15+6",
+    "desde": 0,
+    "hasta": 7,
+    "valor": "Se cambia si pasa de 7 días",
+    "texto": "Con 6 días de diferencia, se queda la fecha de la regla.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "acog-700"
+     }
+    ]
+   },
+   {
+    "nombre": "De 16+0 a 21+6",
+    "desde": 0,
+    "hasta": 10,
+    "valor": "Se cambia si pasa de 10 días",
+    "texto": "La ecografía ya es menos exacta.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "acog-700"
+     }
+    ]
+   },
+   {
+    "nombre": "De 22+0 a 27+6",
+    "desde": 0,
+    "hasta": 14,
+    "valor": "Se cambia si pasa de 14 días",
+    "texto": "El embarazo sin ecografía antes de 22+0 se llama mal datado.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "acog-700"
+     }
+    ]
+   },
+   {
+    "nombre": "Desde 28+0",
+    "desde": 0,
+    "hasta": 21,
+    "valor": "Se cambia si pasa de 21 días",
+    "texto": "Con cuidado: puede ser un bebé que crece poco.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "acog-700"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "6 semanas, dolor de un lado y hCG de 800. ¿Qué haces?",
+  "leer": "Está consciente y todavía no tiene ecografía. Marca todo lo que corresponde.",
+  "practica": "Mandan los síntomas, no el número.",
+  "practicaRespaldo": [
+   {
+    "fuente": "nice-ng126"
+   }
+  ],
+  "reto": {
+   "forma": "marcar",
+   "opciones": [
+    {
+     "nombre": "Pedir una ecografía por vagina, con su permiso",
+     "correcta": true,
+     "porque": "Se hace aunque la hCG esté baja: también así puede haber un ectópico.",
+     "respaldo": [
+      {
+       "fuente": "msd-ectopico"
+      },
+      {
+       "fuente": "nice-ng126"
+      }
+     ]
+    },
+    {
+     "nombre": "Esperar a que la hCG llegue a 3500",
+     "porque": "Ese valor no es un permiso para esperar si hay síntomas.",
+     "respaldo": [
+      {
+       "fuente": "msd-ectopico"
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntar si le duele la punta del hombro",
+     "correcta": true,
+     "porque": "Lo causa la sangre que se escapa al abdomen.",
+     "respaldo": [
+      {
+       "fuente": "rcog-ectopico"
+      }
+     ]
+    },
+    {
+     "nombre": "Descartar un ectópico, porque la hCG es baja",
+     "porque": "Ni una hCG baja ni una que sube bien lo descartan.",
+     "respaldo": [
+      {
+       "fuente": "nice-ng126"
+      },
+      {
+       "fuente": "msd-ectopico"
+      }
+     ]
+    },
+    {
+     "nombre": "Decirle que aún no se sabe dónde está el embarazo",
+     "correcta": true,
+     "porque": "Es la verdad, y explica por qué no puede irse a esperar.",
+     "respaldo": [
+      {
+       "fuente": "nice-ng126"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

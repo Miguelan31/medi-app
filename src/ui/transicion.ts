@@ -13,8 +13,8 @@ const sinMovimiento = (): boolean => matchMedia('(prefers-reduced-motion: reduce
 const FLOTANTES = ['arriba', 'abajo'] as const;
 const flotan = (): boolean[] => FLOTANTES.map((f) => document.querySelector(`[data-flota='${f}']`) !== null);
 
-/** Alto al que empieza la página en la ventana, según su desplazamiento. */
-const arribaDePagina = (): number => document.querySelector('.pagina')?.getBoundingClientRect().top ?? 0;
+/** Dónde empieza la página en la ventana, según su desplazamiento y su ancho. */
+const esquina = (): { x: number; y: number } => document.querySelector('.pagina')?.getBoundingClientRect() ?? { x: 0, y: 0 };
 
 let activa: ViewTransition | undefined;
 
@@ -38,10 +38,12 @@ export function transicionar(sentido: Sentido, cambiar: () => void | Promise<voi
   delete dataset.fundido;
   const transicion = document.startViewTransition(async () => {
     const antes = flotan();
-    const previa = arribaDePagina();
+    const previa = esquina();
     await cambiar();
-    // La pantalla que sale se queda donde se veía, aunque la nueva tenga otro desplazamiento.
-    document.documentElement.style.setProperty('--desfase', `${previa - arribaDePagina()}px`);
+    // La pantalla que sale se queda donde se veía, aunque la nueva tenga otro desplazamiento u otro ancho.
+    const nueva = esquina();
+    document.documentElement.style.setProperty('--desfase', `${previa.y - nueva.y}px`);
+    document.documentElement.style.setProperty('--desfase-x', `${previa.x - nueva.x}px`);
     // Una barra flotante que solo está antes o después entra o sale; si está en ambas, no se mueve.
     flotan().forEach((hay, i) => {
       const clave = i ? 'abajo' : 'arriba';
@@ -56,7 +58,7 @@ export function transicionar(sentido: Sentido, cambiar: () => void | Promise<voi
   void transicion.finished.catch(() => undefined).then(() => {
     if (activa !== transicion) return;
     activa = undefined;
-    document.documentElement.style.removeProperty('--desfase');
+    for (const eje of ['--desfase', '--desfase-x']) document.documentElement.style.removeProperty(eje);
     for (const clave of ['sentido', ...FLOTANTES]) delete dataset[clave];
   });
 }

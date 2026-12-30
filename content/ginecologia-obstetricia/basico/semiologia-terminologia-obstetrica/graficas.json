@@ -1,0 +1,299 @@
+{
+ "termino": {
+  "tipo": "escala",
+  "titulo": "La OMS dice \"a término\"; ACOG lo parte en tres",
+  "leer": "Toca una palabra. La barra dice qué semanas abarca, contadas desde la última regla.",
+  "practica": "Escribe la semana y los días: 37+2 se entiende igual en todas partes.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cie11-guia"
+   },
+   {
+    "fuente": "acog-579"
+   }
+  ],
+  "nota": "En rosa, antes de tiempo o pasado. En verde, lo que la OMS llama a término. En azul, cómo lo divide ACOG. El pretérmino empieza antes de lo que muestra el eje.",
+  "elige": "Elige una palabra",
+  "eje": {
+   "desde": 34,
+   "hasta": 43,
+   "nombre": "Semanas cumplidas",
+   "marcas": [
+    34,
+    37,
+    39,
+    41,
+    43
+   ]
+  },
+  "inicio": "A término, OMS",
+  "tramos": [
+   {
+    "nombre": "Pretérmino, OMS",
+    "desde": 34,
+    "hasta": 37,
+    "valor": "Menos de 37",
+    "texto": "Hasta 36 semanas y 6 días.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "cie11-guia"
+     }
+    ]
+   },
+   {
+    "nombre": "A término, OMS",
+    "desde": 37,
+    "hasta": 42,
+    "valor": "De 37+0 a 41+6",
+    "texto": "Cinco semanas completas.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "cie11-guia"
+     }
+    ]
+   },
+   {
+    "nombre": "Postérmino, OMS",
+    "desde": 42,
+    "hasta": 43,
+    "valor": "42 o más",
+    "texto": "Desde las 42 semanas cumplidas.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "cie11-guia"
+     },
+     {
+      "fuente": "msd-postermino"
+     }
+    ]
+   },
+   {
+    "nombre": "Término temprano, ACOG",
+    "desde": 37,
+    "hasta": 39,
+    "valor": "De 37+0 a 38+6",
+    "texto": "Al bebé le va distinto que en la 39, sobre todo al respirar.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "acog-579"
+     }
+    ]
+   },
+   {
+    "nombre": "Término completo, ACOG",
+    "desde": 39,
+    "hasta": 41,
+    "valor": "De 39+0 a 40+6",
+    "texto": "El tramo que ACOG llama completo.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "acog-579"
+     },
+     {
+      "fuente": "acog-datos"
+     }
+    ]
+   },
+   {
+    "nombre": "Término tardío, ACOG",
+    "desde": 41,
+    "hasta": 42,
+    "valor": "De 41+0 a 41+6",
+    "texto": "Todavía es a término para la OMS.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "acog-579"
+     },
+     {
+      "fuente": "acog-datos"
+     }
+    ]
+   }
+  ]
+ },
+ "colocacion": {
+  "tipo": "alternar",
+  "titulo": "La presentación es la parte que está abajo",
+  "leer": "Cambia la forma en que está el bebé y mira qué queda cerca de la pelvis.",
+  "practica": "Si no estás seguro de lo que palpas, dilo y pide una ecografía.",
+  "practicaRespaldo": [
+   {
+    "fuente": "nice-ng201"
+   },
+   {
+    "fuente": "sp-leopold"
+   }
+  ],
+  "nota": "Dibujo simplificado, sin escala: al final del embarazo el bebé ocupa casi todo el espacio.",
+  "elige": "Elige cómo está",
+  "imagen": "colocacion",
+  "cuadros": 3,
+  "situaciones": [
+   {
+    "boton": "De cabeza",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Cefálica",
+      "texto": "Situación longitudinal: su columna va a lo largo de la de la madre"
+     }
+    ],
+    "final": {
+     "titulo": "Es lo más frecuente",
+     "texto": "Con el mentón al pecho y la nuca hacia delante."
+    },
+    "respaldo": [
+     {
+      "fuente": "msd-presentacion"
+     },
+     {
+      "fuente": "medline-presentacion"
+     }
+    ]
+   },
+   {
+    "boton": "De nalgas",
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "Podálica",
+      "texto": "También es longitudinal, pero abajo están las nalgas"
+     }
+    ],
+    "final": {
+     "titulo": "Antes del final puede girar",
+     "texto": "Al llegar a término, de 3 a 4 de cada 100 siguen así."
+    },
+    "respaldo": [
+     {
+      "fuente": "msd-presentacion"
+     },
+     {
+      "fuente": "sp-nalgas"
+     }
+    ]
+   },
+   {
+    "boton": "Atravesado",
+    "cuadros": [
+     {
+      "en": 2,
+      "nombre": "Situación transversa",
+      "texto": "La cabeza queda a un lado y suele presentarse un hombro"
+     }
+    ],
+    "final": {
+     "titulo": "Necesita cesárea",
+     "texto": "Con contracciones o salida de líquido, va de inmediato a un hospital donde puedan operarla."
+    },
+    "llego": true,
+    "respaldo": [
+     {
+      "fuente": "msd-presentacion"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Se valora ahora o sigue en sus controles?",
+  "leer": "Lee cada caso y decide.",
+  "practica": "Ante la duda, se valora ahora. Explícale a ella por qué, sin asustarla.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-placenta-previa"
+   },
+   {
+    "fuente": "nice-ng229"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Sigue en controles",
+    "Se valora ahora"
+   ],
+   "cartas": [
+    {
+     "nombre": "33 semanas, sangrado sin dolor",
+     "grupo": 1,
+     "porque": "Puede ser una placenta previa: ecografía antes de cualquier tacto.",
+     "respaldo": [
+      {
+       "fuente": "msd-placenta-previa"
+      },
+      {
+       "fuente": "sp-placenta-previa"
+      }
+     ]
+    },
+    {
+     "nombre": "De nalgas a las 30 semanas",
+     "grupo": 0,
+     "porque": "Todavía puede girar. Se vuelve a mirar hacia la 36.",
+     "respaldo": [
+      {
+       "fuente": "sp-nalgas"
+      },
+      {
+       "fuente": "res-3280-2018"
+      }
+     ]
+    },
+    {
+     "nombre": "Corazón del bebé en 175, también al repetirlo",
+     "grupo": 1,
+     "porque": "Pasa de 160. Necesita registro continuo en ese momento.",
+     "respaldo": [
+      {
+       "fuente": "nice-ng229"
+      },
+      {
+       "fuente": "figo-auscultacion"
+      }
+     ]
+    },
+    {
+     "nombre": "Se mueve menos, aunque el latido esté bien",
+     "grupo": 1,
+     "porque": "Es un signo de alarma. Un latido normal no lo descarta.",
+     "respaldo": [
+      {
+       "fuente": "res-3280-2018"
+      }
+     ]
+    },
+    {
+     "nombre": "Corazón del bebé en 140 y ella sin molestias",
+     "grupo": 0,
+     "porque": "Está entre 110 y 160, lo habitual.",
+     "respaldo": [
+      {
+       "fuente": "nice-ng229"
+      },
+      {
+       "fuente": "figo-auscultacion"
+      }
+     ]
+    },
+    {
+     "nombre": "Bebé atravesado y empiezan las contracciones",
+     "grupo": 1,
+     "porque": "Suele presentarse un hombro y necesita cesárea.",
+     "respaldo": [
+      {
+       "fuente": "msd-presentacion"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

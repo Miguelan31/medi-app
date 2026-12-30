@@ -16,7 +16,7 @@ function Curva({ patron, grafica: { hasta, franjas } }: { patron: Patron; grafic
   return (
     <svg class="patron" viewBox={`0 0 ${ANCHO} ${ALTO}`} aria-hidden="true">
       <clipPath id={id}><path d={`${linea}L${ANCHO} ${ALTO}L0 ${ALTO}Z`} /></clipPath>
-      {franjas.tramos.map(([a, b]) => <rect key={a} class="patron-franja" x={x(a)} width={x(b) - x(a)} height={ALTO} rx="4" />)}
+      {franjas?.tramos.map(([a, b]) => <rect key={a} class="patron-franja" x={x(a)} width={x(b) - x(a)} height={ALTO} rx="4" />)}
       <image href={CINTAS[patron.cinta]} width={ANCHO} height={ALTO} preserveAspectRatio="none" clip-path={`url(#${id})`} />
       <path class="patron-linea" d={linea} />
     </svg>
@@ -26,9 +26,14 @@ function Curva({ patron, grafica: { hasta, franjas } }: { patron: Patron; grafic
 /** Todas las curvas a la vista. Al tocar una, dice cómo reconocerla. */
 export function Patrones(props: PropsExplorar<GraficaPatrones>) {
   const { grafica } = props;
-  const { patrones, franjas, elige } = grafica;
+  const { patrones, franjas, extremos, elige } = grafica;
   const [en, setEn] = useState(0);
-  const leyenda = <p class="patron-leyenda"><i />{franjas.nombre}</p>;
+  const leyenda = (
+    <>
+      {extremos && <p class="patron-extremos">{extremos.map((x) => <span key={x}>{x}</span>)}</p>}
+      {franjas && <p class="patron-leyenda"><i />{franjas.nombre}</p>}
+    </>
+  );
   return (
     <MarcoExplorar {...props}
       lamina={<div class="lamina-escala"><ul>{patrones.map((x) => <li key={x.nombre}><p><strong>{x.nombre}</strong></p><Curva patron={x} grafica={grafica} /><p><strong>{x.estado}.</strong> {x.texto}</p></li>)}</ul>{leyenda}</div>}

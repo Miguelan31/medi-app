@@ -1,7 +1,52 @@
 # Avance
 
-**Fase actual:** estándar de gráficas y tablas en los 12 temas publicados, en un pull request sin fusionar. La tanda 1 ya está fusionada.
-**Después:** la tanda 2 de temas básicos. No empezar sin aviso.
+**Fase actual:** contenido, tanda 2: los siete temas que cierran el Básico, revisados y con el estándar de gráficas, tablas y retos.
+**Después:** los dibujos pendientes de la tanda 2 y, con aviso, el nivel intermedio.
+
+## Tanda 2, tema por tema
+Cada tema: lección `verificado`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
+
+| Tema | Estado |
+| --- | --- |
+| 1. `semiologia-terminologia-obstetrica` | Aprobado, `verificado` |
+| 2. `diagnostico-embarazo-edad-gestacional` | Aprobado, `verificado` |
+| 3. `cambios-maternos-embarazo` | Aprobado, `verificado` |
+| 4. `desarrollo-fisiologia-fetal` | Aprobado, `verificado` |
+| 5. `nutricion-medicamentos-embarazo` | Aprobado, `verificado` |
+| 6. `etapas-mecanismos-parto` | Aprobado, `verificado` |
+| 7. `signos-alarma-ginecologicos-obstetricos` | Aprobado, `verificado` |
+
+### Gráficos pendientes de la tanda 2
+Las gráficas principales ya están. Estas son para una segunda vuelta: la lección se entiende sin ellas. Los dibujos nuevos se pintan con `docs/ilustraciones/lote6.py`.
+
+**Tema 1, `semiologia-terminologia-obstetrica`.** Todos en esquema: contorno del abdomen y feto simplificado, con ropa o manta, sin cuerpos desnudos.
+- `altura-uterina-referencias` ("Altura uterina"). Idea: dónde está el fondo a las 12, 16 y 20 semanas, y entre qué puntos va la cinta. Evita medir desde el ombligo. Nombres: borde de arriba del pubis, ombligo, fondo uterino, cinta por la curva. Datos: 12, apenas sobre el pubis; 16, a mitad de camino; 20, en el ombligo. Fuentes: `msd-obstetrica`, `sp-leopold`, `glowm-crecimiento`. Conviene moverla: deslizar las semanas.
+- `leopold-cuatro` ("Las maniobras de Leopold"). Idea: dónde van las manos y qué busca cada maniobra. Evita aprenderlas de memoria sin saber para qué sirven. Nombres: primera (fondo), segunda (lados: espalda, y brazos y piernas), tercera (sobre el pubis), cuarta (hacia la pelvis, mirando a los pies). Fuentes: `sp-leopold`, `msd-presentacion`. Conviene tocarla: pasar de una a otra.
+- `decubito-lateral` ("Antes de tocar: permiso y postura"). Idea: de lado, el útero deja de apretar la vena cava. Evita dejarla boca arriba cuando se marea. Nombres: útero, vena cava, columna, lado izquierdo. Fuente: `sp-hipotension-supina`. Basta fija, con dos posturas lado a lado.
+
+**Tema 2, `diagnostico-embarazo-edad-gestacional`.** Líneas, calendarios y esquemas simples; ninguno necesita mostrar un cuerpo.
+- `dos-relojes-semanas` ("Cómo se cuentan las semanas"). Idea: la edad gestacional empieza a contar unas 2 semanas antes de la fecundación. Evita restar o sumar 2 semanas al revés. Nombres: primer día de la última regla (semana 0), fecundación (día 14 de un ciclo de 28), fecha probable de parto (280 días desde la regla, 266 desde la fecundación). Fuentes: `acog-700`, `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: deslizar el día y leer las dos cuentas.
+- `rueda-fecha-parto` ("La fecha probable de parto"). Idea: la fecha sale de la última regla y se corre si los ciclos regulares no son de 28 días. Evita sumar 280 días a todas por igual. Nombres: última regla, duración del ciclo, fecha probable. Datos: 280 días más la diferencia con 28; ejemplo del 1 de junio de 2026 con ciclos de 21, 28 y 35 (1, 8 y 15 de marzo de 2027). Fuentes: `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: cambiar la fecha y el ciclo.
+
+**Tema 3, `cambios-maternos-embarazo`.** Curvas y esquemas de órganos sueltos; ninguno necesita mostrar un cuerpo.
+- `presion-embarazo` ("La presión baja un poco y luego vuelve"). Idea: la bajada es pequeña y la línea nunca se acerca a 140/90. Evita llamar normal a una presión alta. Nombres: sistólica, diastólica, semanas, límite de 140/90. Datos (valores centrales): 114/70 en la semana 12, 113/69 cerca de la 19, 121/78 en la 40. Fuente: `green-2020`; el límite, `nice-ng133` y `res-3280-2018`. Conviene tocarla: elegir la semana y ver los dos números.
+
+**Tema 4, `desarrollo-fisiologia-fetal`.** Esquemas de vasos, órganos sueltos y líneas de tiempo; ninguno necesita mostrar un cuerpo.
+- `ciclo-liquido-amniotico` ("El líquido amniótico"). Idea: el feto orina, traga y vuelve a orinar. Evita memorizar causas sueltas de mucho o poco líquido. Nombres: orina, pulmón, deglución, bolsa. Fuentes: `sp-liquido-amniotico`, `sp-oligohidramnios`, `sp-polihidramnios`. Conviene tocarla: frenar un paso y ver si el líquido sube o baja.
+- `antes-y-despues-de-nacer` ("Qué cambia al nacer"). Idea: baja la resistencia del pulmón, sube la del cuerpo y los atajos dejan de funcionar. Evita creer que se sellan de inmediato. Nombres: los tres atajos, cierre funcional, cierre anatómico y lo que queda de cada uno. Datos: los plazos de la tabla. Fuentes: `sp-conducto-arterioso`, `neonatal-essentials`, `chakkarapani-2023`. Conviene moverla: pasar de antes a después.
+- `menos-movimientos-que-hacer` ("Si se mueve menos"). Idea: ante un cambio, se va ese mismo día, y otra vez si se repite. Evita esperar, tomar algo dulce o confiar en el latido. Nombres: noto un cambio, voy a urgencias, me revisan, vuelve a pasar. Fuentes: `rcog-movimientos`, `nhs-movimientos`, `nice-ng201`, `res-3280-2018`. Basta fija.
+
+**Tema 5, `nutricion-medicamentos-embarazo`.** Líneas de tiempo, balanzas y objetos sueltos; ninguno necesita mostrar un cuerpo.
+- `alimentos-cambiar` ("Alimentos que conviene evitar"). Idea: casi todo se resuelve cocinando, lavando o eligiendo pasteurizado. Evita prohibir de más. Nombres: queso campesino (calentar), leche (pasteurizada), carne y huevo (bien cocidos), verduras (lavar), pez espada (cambiar por sardina). Fuentes: `cdc-alimentos-embarazo`, `cdc-toxoplasmosis`, `nhs-alimentos-evitar`, `fda-pescado`. Conviene tocarla: cada alimento muestra su cambio.
+- `balanza-medicamento` ("Cómo se valora un medicamento"). Idea: hay dos riesgos, tomarlo y no tratar la enfermedad. Evita el "suspéndalo todo". Nombres: riesgo del medicamento, riesgo de no tratar, semana, dosis y datos. Fuente: `cdc-medicamentos-embarazo`. Conviene moverla: cambiar un peso y ver la balanza.
+
+**Tema 6, `etapas-mecanismos-parto`.** Pelvis ósea, útero y feto simplificados; ninguno necesita mostrar un cuerpo desnudo.
+- `signos-desprendimiento-placenta` ("El alumbramiento"). Idea: tres señales avisan que la placenta se soltó. Evita tirar del cordón antes de tiempo. Nombres: chorro de sangre, cordón más largo, útero redondo y firme, placenta. Fuentes: `sp-parto-normal`, `nice-ng235`. Basta fija: antes y después.
+- `cordon-visible-postura` ("Si se ve el cordón"). Idea: con la cadera en alto, el bebé pesa menos sobre el cordón. Evita sentarla, dejarla de pie o tocar el cordón. Nombres: codos y pecho en el suelo, cadera en alto; de lado, almohadas bajo la cadera. Silueta con ropa. Fuentes: `rcog-prolapso-cordon`, `sp-prolapso-cordon`. Basta fija, con las dos posturas.
+
+**Tema 7, `signos-alarma-ginecologicos-obstetricos`.** Figuras sencillas y vestidas; ninguno necesita mostrar un cuerpo desnudo.
+- `cinco-preguntas-urgencia` ("Cinco preguntas, siempre en el mismo orden"). Idea: primero se mira cómo está ella y después se busca la causa. Evita empezar por el síntoma más llamativo. Nombres: cómo se ve; signos vitales; ¿embarazo?; cuánto sangra; cómo es el dolor. Datos: los de la lección. Fuentes: `msd-dolor-pelvico`, `msd-sangrado-vaginal`. Conviene tocarla: cada paso abre qué se pregunta.
+- `convulsion-de-lado` ("Presión alta y convulsión"). Idea: de lado, algo blando bajo la cabeza y nada en la boca. Evita sujetarla o meterle algo entre los dientes. Nombres: de lado; boca hacia el suelo; algo blando bajo la cabeza; objetos apartados; reloj; 123. Datos: ninguno numérico. Fuentes: `cdc-convulsiones`, `sp-eclampsia`. Basta fija.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
@@ -103,10 +148,7 @@ Solo dos, en Métodos anticonceptivos, que la lección todavía no usa. Objetos 
 - Tres reglas nuevas en [contenido](contenido.md): cita suficiente por sí sola, paso de seguridad y opciones creíbles.
 
 ## Grupos siguientes, en orden
-Los grupos 2 y 3 van juntos en la tanda 1. Los demás, uno por pull request, sin empezar hasta tener aprobado el anterior.
-4. Módulo 10, primera mitad: Semiología y terminología obstétrica; Diagnóstico de embarazo y edad gestacional.
-5. Módulo 10, segunda mitad: Cambios maternos en el embarazo; Desarrollo y fisiología fetal.
-6. Módulos 11, 13 y 15: Nutrición y medicamentos en el embarazo; Etapas y mecanismos del parto; Signos de alarma.
+Los grupos 2 y 3 fueron la tanda 1, y los grupos 4 a 6 son la tanda 2.
 
 Con eso termina el nivel básico. Después sigue el intermedio, módulo por módulo.
 

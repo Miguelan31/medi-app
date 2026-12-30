@@ -1,0 +1,98 @@
+[
+  {
+    "id": "por-que-dos-cuentas",
+    "tipo": "comprension",
+    "seccion": "dos-formas-de-contar-las-semanas",
+    "pregunta": "¿Por qué un libro de embriología y la historia clínica dan semanas distintas para el mismo embrión?",
+    "respuesta": "Porque el libro cuenta desde la fecundación y la clínica, desde la última regla. La diferencia es de 2 semanas.",
+    "explicacion": "Para pasar del libro a la consulta se suman 2. Por eso conviene mirar siempre desde cuándo cuenta un texto.",
+    "fuentes": [
+      "acog-crecimiento",
+      "medline-desarrollo"
+    ]
+  },
+  {
+    "id": "nombres-de-los-vasos",
+    "tipo": "comprension",
+    "seccion": "el-cordon-umbilical",
+    "pregunta": "¿Por qué la vena umbilical lleva la sangre con más oxígeno, si en el adulto casi todas las venas llevan la que tiene menos?",
+    "respuesta": "Porque el nombre depende de la dirección. La vena va hacia el corazón, y aquí viene de la placenta, donde se toma el oxígeno.",
+    "explicacion": "Las dos arterias umbilicales salen del feto hacia la placenta con sangre pobre en oxígeno y con desechos.",
+    "fuentes": [
+      "openstax-28-3",
+      "sp-circulacion-fetal"
+    ]
+  },
+  {
+    "id": "por-que-rodea-el-pulmon",
+    "tipo": "comprension",
+    "seccion": "el-camino-de-la-sangre-antes-de-nacer",
+    "pregunta": "¿Por qué la sangre del feto rodea el pulmón en lugar de atravesarlo?",
+    "respuesta": "Porque el pulmón está lleno de líquido y ofrece mucha resistencia, y porque el oxígeno llega de la placenta.",
+    "explicacion": "El foramen oval lo rodea por dentro del corazón y el conducto arterioso, por fuera. Solo una parte pequeña de la sangre entra al pulmón.",
+    "fuentes": [
+      "openstax-28-3",
+      "neonatal-essentials"
+    ]
+  },
+  {
+    "id": "funcional-o-anatomico",
+    "tipo": "comprension",
+    "seccion": "que-cambia-al-nacer",
+    "pregunta": "¿Qué diferencia hay entre el cierre funcional y el cierre anatómico de los atajos?",
+    "respuesta": "En el funcional deja de pasar sangre, pero podría reabrirse. En el anatómico el tejido se une y queda sellado.",
+    "explicacion": "El funcional ocurre en minutos o en pocos días. El anatómico toma semanas o meses.",
+    "fuentes": [
+      "sp-conducto-arterioso",
+      "neonatal-essentials"
+    ]
+  },
+  {
+    "id": "pequeno-o-enfermo",
+    "tipo": "comprension",
+    "seccion": "como-crece",
+    "pregunta": "¿En qué se diferencia ser pequeño para la edad gestacional de tener una restricción del crecimiento?",
+    "respuesta": "Lo primero describe un tamaño: menos del percentil 10. Lo segundo, una enfermedad: no alcanza el tamaño que podía tener.",
+    "explicacion": "Muchos fetos pequeños están sanos. Para distinguirlos se mira cómo crecen, el líquido y el Doppler.",
+    "fuentes": [
+      "figo-crecimiento-2021",
+      "sp-restriccion-crecimiento"
+    ]
+  },
+  {
+    "id": "liquido-que-explica",
+    "tipo": "aplicacion",
+    "seccion": "el-liquido-amniotico",
+    "pregunta": "En una ecografía de 30 semanas hay mucho líquido amniótico. Usa lo que sabes de cómo entra y sale para pensar en dos causas.",
+    "respuesta": "O el feto orina de más, como en la diabetes de la madre, o no logra tragarlo, por ejemplo por una obstrucción digestiva.",
+    "explicacion": "El líquido viene sobre todo de la orina y sale sobre todo porque lo traga. Muchas veces no se encuentra la causa.",
+    "fuentes": [
+      "sp-oligohidramnios",
+      "sp-polihidramnios"
+    ]
+  },
+  {
+    "id": "tomar-algo-dulce",
+    "tipo": "aplicacion",
+    "seccion": "si-se-mueve-menos",
+    "pregunta": "Son las diez de la noche. Una mujer de 33 semanas nota que su bebé se mueve menos, y le aconsejan tomar algo dulce y esperar a mañana. ¿Qué le dices?",
+    "respuesta": "Que vaya ahora a un hospital que atienda partos. No hace falta despertarlo ni esperar a que amanezca.",
+    "explicacion": "Un cambio en los movimientos se valora de inmediato, a cualquier hora. Si después de la revisión vuelve a pasar, vuelve a consultar.",
+    "fuentes": [
+      "nhs-movimientos",
+      "north-tees-movimientos"
+    ]
+  },
+  {
+    "id": "tomo-algo-sin-saber",
+    "tipo": "aplicacion",
+    "seccion": "cuando-es-mas-sensible-cada-organo",
+    "pregunta": "Una mujer de 7 semanas desde la última regla tomó un medicamento antes de saber del embarazo y está asustada. ¿Qué haces?",
+    "respuesta": "Anotas qué tomó, cuánto y en qué semana, y lo revisas con ella, sin regañarla y sin que suspenda sola otros tratamientos.",
+    "explicacion": "Está dentro de la etapa más sensible, de la semana 5 a la 10 desde la última regla. Pero una exposición no significa que haya daño.",
+    "fuentes": [
+      "sadler-2000",
+      "medline-desarrollo"
+    ]
+  }
+]

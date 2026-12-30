@@ -1,0 +1,101 @@
+[
+  {
+    "id": "que-da-certeza",
+    "tipo": "comprension",
+    "seccion": "lo-que-hace-sospechar-y-lo-que-confirma",
+    "pregunta": "¿Qué hallazgos dan certeza de un embarazo, y por qué la falta de la regla no?",
+    "respuesta": "Ver el embrión o el feto en la ecografía, oír su corazón o que quien examina palpe sus movimientos. La falta de la regla tiene otras causas, como el estrés o la tiroides.",
+    "explicacion": "Los de certeza vienen del embrión o del feto. La prueba positiva es un hallazgo probable: muy bueno, pero tiene otras causas poco frecuentes.",
+    "fuentes": [
+      "openstax-embarazo"
+    ]
+  },
+  {
+    "id": "por-que-falso-negativo",
+    "tipo": "comprension",
+    "seccion": "un-negativo-no-siempre-es-un-no",
+    "pregunta": "¿Cuáles son las tres causas de una prueba de orina negativa en una mujer embarazada?",
+    "respuesta": "Hacerla muy pronto, tener la orina diluida y, rara vez, el efecto gancho.",
+    "explicacion": "La más común es hacerla muy pronto. Por eso, si la regla no llega, se repite a los pocos días o a la semana. En el efecto gancho hay tanta hormona que la prueba se satura.",
+    "fuentes": [
+      "sp-hcg",
+      "sp-diagnostico-embarazo",
+      "fda-prueba-embarazo"
+    ]
+  },
+  {
+    "id": "que-no-dice-hcg",
+    "tipo": "comprension",
+    "seccion": "que-no-dice-un-numero-de-hcg",
+    "pregunta": "¿Qué dos cosas no se pueden saber con un solo valor de hCG?",
+    "respuesta": "De cuántas semanas está y dónde está el embarazo.",
+    "explicacion": "Los valores normales varían mucho. Una hCG baja, o una que sube bien, no descarta un ectópico: con síntomas, mandan los síntomas.",
+    "fuentes": [
+      "nice-ng126",
+      "sp-hcg"
+    ]
+  },
+  {
+    "id": "por-que-14-dias",
+    "tipo": "comprension",
+    "seccion": "como-se-cuentan-las-semanas",
+    "pregunta": "¿Por qué un embarazo dura 280 días contado de una forma y 266 contado de otra?",
+    "respuesta": "Porque los 280 se cuentan desde la última regla, y los 266, desde la fecundación, que ocurre unas 2 semanas después.",
+    "explicacion": "La edad gestacional usa la última regla porque ese día se suele recordar, y el de la fecundación casi nunca se conoce.",
+    "fuentes": [
+      "acog-700",
+      "msd-obstetrica",
+      "sp-fecha-parto"
+    ]
+  },
+  {
+    "id": "por-que-temprana",
+    "tipo": "comprension",
+    "seccion": "para-que-sirve-la-primera-ecografia",
+    "pregunta": "¿Por qué la ecografía del primer trimestre calcula mejor las semanas que una tardía?",
+    "respuesta": "Porque al comienzo los embriones crecen a un ritmo muy parecido, y después el tamaño depende de cómo crece cada bebé.",
+    "explicacion": "El error es de 5 a 7 días hasta 13+6, y de 21 a 30 días desde la semana 28. Por eso la primera fija la fecha y las siguientes no la mueven.",
+    "fuentes": [
+      "acog-700",
+      "sp-eco-edad-gestacional"
+    ]
+  },
+  {
+    "id": "calcular-fecha",
+    "tipo": "aplicacion",
+    "seccion": "si-sus-ciclos-son-mas-cortos-o-mas-largos",
+    "pregunta": "Su última regla empezó el 3 de marzo de 2026 y sus ciclos son regulares, de 42 días. ¿Cuál es su fecha probable de parto?",
+    "respuesta": "El 22 de diciembre de 2026.",
+    "explicacion": "Con ciclos de 28 días serían 280 días: el 8 de diciembre. Como sus ciclos duran 14 días más, se suman 14. Aun así, conviene confirmarla con una ecografía temprana.",
+    "fuentes": [
+      "msd-obstetrica",
+      "sp-fecha-parto",
+      "acog-700"
+    ]
+  },
+  {
+    "id": "no-puede-esperar",
+    "tipo": "aplicacion",
+    "seccion": "dolor-o-sangrado-a-quien-no-se-le-dice-espere",
+    "pregunta": "Con prueba positiva hace dos días, llama porque se desmayó y le duele el hombro. ¿Qué sospechas y qué le dices?",
+    "respuesta": "Un embarazo ectópico roto. Tiene que ir ya a urgencias de un hospital con cirugía, acompañada y en ambulancia.",
+    "explicacion": "La sangre que se escapa al abdomen causa el dolor en la punta del hombro. No se cita para otro día ni se espera otra hCG.",
+    "fuentes": [
+      "nice-ng126",
+      "sp-ectopico",
+      "rcog-ectopico"
+    ]
+  },
+  {
+    "id": "noticia-acompanada",
+    "tipo": "aplicacion",
+    "seccion": "dar-la-noticia",
+    "pregunta": "La prueba salió positiva y ella entró con su pareja, que pregunta el resultado. ¿Qué haces?",
+    "respuesta": "Pides un momento a solas con ella, se lo dices primero a ella con palabras neutras, esperas y le preguntas cómo se siente.",
+    "explicacion": "El resultado es suyo y decide quién lo sabe. A solas también puede contar si alguien la presiona o le hace daño.",
+    "fuentes": [
+      "sp-diagnostico-embarazo",
+      "res-3280-2018"
+    ]
+  }
+]

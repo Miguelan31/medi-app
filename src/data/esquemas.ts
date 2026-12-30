@@ -64,7 +64,9 @@ export interface GraficaPatrones extends Esquema {
   /** Ancho del eje, en días. */
   hasta: number;
   /** Franja que se repite, como la regla. */
-  franjas: { nombre: string; tramos: [number, number][] };
+  franjas?: { nombre: string; tramos: [number, number][] };
+  /** Qué hay a cada lado: "Pierde poco" y "Pierde mucho". */
+  extremos?: [string, string];
   patrones: { nombre: string; estado: string; texto: string; cinta: Cinta; curva: [number, number][]; respaldo: Respaldo[] }[];
 }
 

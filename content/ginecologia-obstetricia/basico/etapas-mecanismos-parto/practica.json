@@ -1,0 +1,2433 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "medir-contracciones",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo se mide la frecuencia de las contracciones?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se cuenta cuántas hay durante 10 minutos",
+          "correcta": true,
+          "porque": "Correcto. En un parto en marcha suelen ser de 3 a 5."
+        },
+        {
+          "id": "b",
+          "texto": "Se cuentan los segundos que dura cada una",
+          "porque": "Falso. Eso es la duración, otro dato que también se anota."
+        },
+        {
+          "id": "c",
+          "texto": "Se palpa qué tan duro se pone el útero",
+          "porque": "Falso. Eso es la intensidad, y se valora con la mano."
+        },
+        {
+          "id": "d",
+          "texto": "Se cuentan los latidos del bebé en un minuto",
+          "porque": "Falso. Eso es la frecuencia cardiaca fetal, no la de las contracciones."
+        }
+      ],
+      "fuentes": [
+        "gpc-embarazo-2013",
+        "oms-guia-parto-2020"
+      ],
+      "seccion": "las-contracciones",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Durante 10 minutos, con permiso de Lina, dejas la mano sobre su abdomen. Se pone duro 4 veces, unos 45 segundos cada vez, y se ablanda entre una y otra. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Son demasiadas: el útero no alcanza a descansar",
+              "porque": "Falso. Demasiadas son más de 5 en 10 minutos, y aquí el útero sí se ablanda."
+            },
+            {
+              "id": "b",
+              "texto": "Es un patrón habitual en un parto en marcha",
+              "correcta": true,
+              "porque": "Correcto. Van de 3 a 5 en 10 minutos, duran de 30 a 60 segundos y hay descanso."
+            },
+            {
+              "id": "c",
+              "texto": "Son muy pocas para que el cuello pueda cambiar",
+              "porque": "Falso. De 3 a 5 en 10 minutos es lo que se espera en un parto."
+            },
+            {
+              "id": "d",
+              "texto": "Son muy cortas, porque deberían pasar de 2 minutos",
+              "porque": "Falso. Lo habitual es de 30 a 60 segundos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Sara lleva 10 minutos con 7 contracciones, y el útero casi no se ablanda entre ellas. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el parto va muy bien y pronto va a nacer",
+              "porque": "Falso. Más contracciones no es mejor si falta el descanso."
+            },
+            {
+              "id": "b",
+              "texto": "Que son contracciones falsas, por ser tan seguidas",
+              "porque": "Falso. El número no dice si son falsas; eso lo dice el cuello."
+            },
+            {
+              "id": "c",
+              "texto": "Que falta descanso y hay que valorarla enseguida",
+              "correcta": true,
+              "porque": "Correcto. Más de 5 en 10 minutos, o un útero que no se ablanda, no es lo esperado."
+            },
+            {
+              "id": "d",
+              "texto": "Que se debe esperar una hora y volver a contarlas",
+              "porque": "Falso. Esperar es arriesgado: este patrón se valora de una vez."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el bebé no vuelve a subir cuando termina una contracción?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el cordón lo sostiene desde abajo",
+              "porque": "Falso. El cordón une al bebé con la placenta; no lo sostiene."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el cuello se cierra detrás de él",
+              "porque": "Falso. El cuello se abre, no se cierra, durante el parto."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la madre puja también en los descansos",
+              "porque": "Falso. No hace falta: esto ocurre mucho antes de que ella puje."
+            },
+            {
+              "id": "d",
+              "texto": "Porque las fibras del útero quedan cortas",
+              "correcta": true,
+              "porque": "Correcto. Eso es la retracción: el útero no recupera todo su largo."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué pasa cuando la cabeza del bebé presiona el cuello del útero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El cerebro deja de liberar oxitocina y hay descanso",
+              "porque": "Falso. Es al revés: la presión hace que se libere más."
+            },
+            {
+              "id": "b",
+              "texto": "El cerebro libera más oxitocina y hay más contracciones",
+              "correcta": true,
+              "porque": "Correcto. El proceso se alimenta a sí mismo hasta el nacimiento."
+            },
+            {
+              "id": "c",
+              "texto": "El cuello se endurece para sostener el peso del bebé",
+              "porque": "Falso. El cuello cede: se adelgaza y se abre."
+            },
+            {
+              "id": "d",
+              "texto": "La placenta se despega y empieza pronto el alumbramiento",
+              "porque": "Falso. La placenta se despega después de que nace el bebé."
+            }
+          ],
+          "fuentes": [
+            "sp-cuello-dilatacion",
+            "openstax-parto-factores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borrar-dilatar",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué quiere decir que un cuello está \"borrado al 100 %\"?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que está abierto del todo, con 10 centímetros",
+          "porque": "Falso. Eso es dilatación completa, que se mide en centímetros."
+        },
+        {
+          "id": "b",
+          "texto": "Que se cerró otra vez después de haberse abierto",
+          "porque": "Falso. Borrarse no es cerrarse; es perder grosor y largo."
+        },
+        {
+          "id": "c",
+          "texto": "Que se adelgazó y se acortó por completo",
+          "correcta": true,
+          "porque": "Correcto. El borramiento va de 0 a 100 %."
+        },
+        {
+          "id": "d",
+          "texto": "Que ya perdió todo el moco que tenía",
+          "porque": "Falso. El tapón puede salir con el borramiento, pero no lo define."
+        }
+      ],
+      "fuentes": [
+        "msd-parto-normal",
+        "openstax-parto-factores"
+      ],
+      "seccion": "borramiento-y-dilatacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "El primer tacto de Mabel dice \"2 cm, borramiento del 30 %\". Horas después: \"2 cm, borramiento del 90 %\". Es su primer parto. ¿Qué cambió?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nada, porque la dilatación sigue en 2 centímetros",
+              "porque": "Falso. El cuello sí cambió: se adelgazó mucho."
+            },
+            {
+              "id": "b",
+              "texto": "El cuello se adelgazó bastante, y eso es avanzar",
+              "correcta": true,
+              "porque": "Correcto. En un primer parto suele adelgazarse antes de abrirse."
+            },
+            {
+              "id": "c",
+              "texto": "El cuello se abrió más, aunque el número no lo diga",
+              "porque": "Falso. Abrirse es dilatarse, y la dilatación es la misma."
+            },
+            {
+              "id": "d",
+              "texto": "El cuello se cerró, porque el porcentaje subió bastante",
+              "porque": "Falso. Un porcentaje mayor indica un cuello más fino, no más cerrado."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Una compañera anota tras un tacto: \"Cuello en 3 cm\". ¿Qué dato le falta para describir los dos cambios del cuello?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El borramiento",
+              "correcta": true,
+              "porque": "Correcto. 3 cm no dice lo mismo con el cuello largo que con el cuello fino."
+            },
+            {
+              "id": "b",
+              "texto": "La intensidad",
+              "porque": "Falso. Describe la contracción, y se valora con la mano en el abdomen."
+            },
+            {
+              "id": "c",
+              "texto": "La posición fetal",
+              "porque": "Falso. Es útil, pero describe al bebé, no un cambio del cuello."
+            },
+            {
+              "id": "d",
+              "texto": "La retracción",
+              "porque": "Falso. Es lo que hacen las fibras del útero, y no se anota en un tacto."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "Al comparar el cuello del útero con el cuello alto de un buzo, ¿qué representa la dilatación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La tela que se recoge y pierde altura",
+              "porque": "Falso. Eso representa el borramiento."
+            },
+            {
+              "id": "b",
+              "texto": "La tela que se estira a lo largo y crece",
+              "porque": "Falso. El cuello no se alarga durante el parto; se acorta."
+            },
+            {
+              "id": "c",
+              "texto": "La cabeza que sube otra vez y sale del buzo",
+              "porque": "Falso. El bebé no vuelve a subir: la retracción lo impide."
+            },
+            {
+              "id": "d",
+              "texto": "El hueco que se ensancha para dejar pasar",
+              "correcta": true,
+              "porque": "Correcto. Dilatarse es abrirse, hasta 10 cm."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué es lo más habitual en el cuello durante un primer parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que se abra del todo y después se adelgace",
+              "porque": "Falso. En un primer parto suele adelgazarse antes de abrirse."
+            },
+            {
+              "id": "b",
+              "texto": "Que se abra semanas antes, sin adelgazarse",
+              "porque": "Falso. Muchas veces no se abre hasta que el parto está activo."
+            },
+            {
+              "id": "c",
+              "texto": "Que se adelgace antes de empezar a abrirse",
+              "correcta": true,
+              "porque": "Correcto. Tras partos vaginales, los cambios pueden empezar antes."
+            },
+            {
+              "id": "d",
+              "texto": "Que se abra sin adelgazarse en ningún momento",
+              "porque": "Falso. Los dos cambios ocurren, y hacen falta para que el bebé pase."
+            }
+          ],
+          "fuentes": [
+            "healthlink-borramiento",
+            "openstax-parto-factores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verdadero-falso",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué patrón hace pensar en un trabajo de parto verdadero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dolor adelante que se quita al cambiar de postura",
+          "porque": "Falso. Que ceda al moverse orienta a contracciones falsas."
+        },
+        {
+          "id": "b",
+          "texto": "Contracciones sin ritmo que se debilitan con las horas",
+          "porque": "Falso. Sin patrón y cada vez más débiles orientan a falsas."
+        },
+        {
+          "id": "c",
+          "texto": "Contracciones cada vez más seguidas y más fuertes",
+          "correcta": true,
+          "porque": "Correcto. También siguen al descansar. El cuello lo confirma."
+        },
+        {
+          "id": "d",
+          "texto": "Un endurecimiento suelto que aparece al caminar",
+          "porque": "Falso. Una contracción aislada no forma el patrón de un parto."
+        }
+      ],
+      "fuentes": [
+        "acog-inicio-parto",
+        "sp-braxton-hicks"
+      ],
+      "seccion": "verdadero-o-falso-trabajo-de-parto",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Nora está de 39 semanas. Tuvo contracciones sin ritmo toda la tarde; se acostó, tomó agua y desaparecieron. El bebé se mueve como siempre y no hay sangrado ni líquido. ¿Qué es lo más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el parto empezó y se detuvo por acostarse",
+              "porque": "Falso. Descansar no detiene un trabajo de parto verdadero."
+            },
+            {
+              "id": "b",
+              "texto": "Que fueron contracciones de Braxton Hicks",
+              "correcta": true,
+              "porque": "Correcto. Sin patrón y ceden al descansar. Si vuelven regulares, o tiene dudas, consulta."
+            },
+            {
+              "id": "c",
+              "texto": "Que se rompió la bolsa sin que lo notara",
+              "porque": "Falso. No hay salida de líquido que lo sugiera."
+            },
+            {
+              "id": "d",
+              "texto": "Que el cuello ya llegó a la dilatación completa",
+              "porque": "Falso. Para eso se necesitan contracciones regulares que cambien el cuello."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Irma está de 34 semanas y tiene contracciones regulares cada 8 minutos desde hace una hora, a las 2 de la madrugada. No hay sangrado. ¿Qué le recomiendas por teléfono?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tomar agua, acostarse y volver a llamar al amanecer",
+              "porque": "Falso. Antes de la semana 37 esto no se espera en casa, tampoco de noche."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar a que lleguen cada 5 minutos para salir",
+              "porque": "Falso. Ese criterio es para embarazos de 37 semanas o más."
+            },
+            {
+              "id": "c",
+              "texto": "Pedir una cita prioritaria para la mañana siguiente, temprano",
+              "porque": "Falso. Puede ser un parto pretérmino, y las horas cuentan."
+            },
+            {
+              "id": "d",
+              "texto": "Salir ya a urgencias, aunque sea de noche, y que la vean",
+              "correcta": true,
+              "porque": "Correcto. Antes de las 37 semanas pueden ser un parto pretérmino."
+            }
+          ],
+          "fuentes": [
+            "nhs-inicio-parto",
+            "msd-parto-normal"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Teresa, de 40 semanas, tiene contracciones regulares y dolorosas. En dos tactos, con 4 horas de diferencia, el cuello está igual. Se siente avergonzada. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Duelen de verdad, pero aún no cambian el cuello\"",
+              "correcta": true,
+              "porque": "Correcto. Las falsas también pueden ser regulares y dolorosas. Se le explica cuándo volver."
+            },
+            {
+              "id": "b",
+              "texto": "\"Está en trabajo de parto, porque son muy regulares\"",
+              "porque": "Falso. Para llamarlo así, el cuello tiene que cambiar."
+            },
+            {
+              "id": "c",
+              "texto": "\"No son contracciones; es solo ansiedad por el parto\"",
+              "porque": "Falso. Sí lo son, y negarle lo que siente la hace dudar de volver."
+            },
+            {
+              "id": "d",
+              "texto": "\"La próxima vez venga solo si ya no aguanta el dolor\"",
+              "porque": "Falso. Esperar tanto es peligroso. Ante la duda, se consulta."
+            }
+          ],
+          "fuentes": [
+            "openstax-parto-factores",
+            "sp-parto-normal"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Sale un moco rosado, con un hilo de sangre, a las 39 semanas. ¿Qué indica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé va a nacer en menos de una hora",
+              "porque": "Falso. Puede salir horas o días antes del parto."
+            },
+            {
+              "id": "b",
+              "texto": "Que se rompió la bolsa y falta líquido",
+              "porque": "Falso. La bolsa rota deja salir líquido, no un moco espeso."
+            },
+            {
+              "id": "c",
+              "texto": "Que el cuello del útero empieza a cambiar",
+              "correcta": true,
+              "porque": "Correcto. Es el tapón mucoso. Si saliera más sangre, se consulta de inmediato."
+            },
+            {
+              "id": "d",
+              "texto": "Que la placenta se está despegando",
+              "porque": "Falso. Eso suele dar sangrado o dolor continuo. Por eso, si hay más sangre, se consulta ya."
+            }
+          ],
+          "fuentes": [
+            "nhs-inicio-parto",
+            "msd-parto-normal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "las-etapas",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué marca el paso de la primera a la segunda etapa del parto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La rotura de la bolsa, con salida de líquido",
+          "porque": "Falso. Puede romperse antes de empezar o al final; no separa etapas."
+        },
+        {
+          "id": "b",
+          "texto": "El comienzo de las ganas de pujar de la madre",
+          "porque": "Falso. A veces llegan antes, y a veces hay una pausa sin ganas."
+        },
+        {
+          "id": "c",
+          "texto": "La dilatación completa, es decir, 10 centímetros",
+          "correcta": true,
+          "porque": "Correcto. Desde ahí hasta que nace el bebé es el expulsivo."
+        },
+        {
+          "id": "d",
+          "texto": "La salida del tapón mucoso con algo de sangre roja",
+          "porque": "Falso. El tapón sale horas o días antes del parto."
+        }
+      ],
+      "fuentes": [
+        "sp-parto-normal",
+        "msd-parto-normal"
+      ],
+      "seccion": "las-etapas-del-parto",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Camila tiene 10 cm desde hace un rato, sin ganas de pujar. Ella y el bebé están bien. ¿En qué momento está?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la segunda etapa, en su fase pasiva",
+              "correcta": true,
+              "porque": "Correcto. La Resolución 3280 estimula el pujo solo en la fase activa."
+            },
+            {
+              "id": "b",
+              "texto": "En la fase latente de la primera etapa",
+              "porque": "Falso. La primera etapa terminó al completar la dilatación."
+            },
+            {
+              "id": "c",
+              "texto": "En la fase activa de la primera etapa",
+              "porque": "Falso. Con 10 cm ya pasó a la segunda etapa."
+            },
+            {
+              "id": "d",
+              "texto": "En la tercera etapa, a la espera de la placenta",
+              "porque": "Falso. La tercera empieza cuando nace el bebé."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "El bebé de Gloria nació hace 5 minutos y descansa sobre su pecho. La placenta no ha salido. ¿En qué etapa del parto está Gloria?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la segunda, hasta que se corte el cordón",
+              "porque": "Falso. La segunda terminó cuando nació el bebé."
+            },
+            {
+              "id": "b",
+              "texto": "En la tercera, hasta que salga la placenta",
+              "correcta": true,
+              "porque": "Correcto. Termina cuando salen la placenta y las membranas."
+            },
+            {
+              "id": "c",
+              "texto": "En ninguna: el parto terminó al nacer el bebé",
+              "porque": "Falso. Falta la placenta, y es un momento de riesgo de sangrado."
+            },
+            {
+              "id": "d",
+              "texto": "En la cuarta, las primeras horas tras el parto",
+              "porque": "Falso. Quienes la usan la cuentan desde que sale la placenta."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "nice-ng235"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿A qué llaman algunos textos la \"cuarta etapa\" del parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A la salida de la placenta y las membranas",
+              "porque": "Falso. Esa es la tercera etapa, el alumbramiento."
+            },
+            {
+              "id": "b",
+              "texto": "A las seis semanas que tarda el útero en volver",
+              "porque": "Falso. Eso es el puerperio, mucho más largo."
+            },
+            {
+              "id": "c",
+              "texto": "A la pausa sin pujos con el cuello completo",
+              "porque": "Falso. Esa es la fase pasiva de la segunda etapa."
+            },
+            {
+              "id": "d",
+              "texto": "A las primeras horas después de la placenta",
+              "correcta": true,
+              "porque": "Correcto. No todos la cuentan, pero en ella se vigila de cerca el sangrado."
+            }
+          ],
+          "fuentes": [
+            "openstax-parto-etapas",
+            "sp-parto-normal"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué describe mejor la fase latente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Contracciones seguidas, con el bebé a punto de salir",
+              "porque": "Falso. Eso ocurre en la segunda etapa, el expulsivo."
+            },
+            {
+              "id": "b",
+              "texto": "Contracciones que molestan y un cuello que cambia despacio",
+              "correcta": true,
+              "porque": "Correcto. Puede durar horas o días."
+            },
+            {
+              "id": "c",
+              "texto": "Contracciones que aprietan el útero sin cambiar el cuello nunca",
+              "porque": "Falso. Esas son las de Braxton Hicks."
+            },
+            {
+              "id": "d",
+              "texto": "Contracciones suaves que ayudan a soltar la placenta",
+              "porque": "Falso. Eso ocurre en la tercera etapa."
+            }
+          ],
+          "fuentes": [
+            "oms-guia-parto-2020",
+            "nhs-inicio-parto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corte-activa",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según la OMS (2018), ¿desde qué dilatación empieza la fase activa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Desde 3 cm",
+          "porque": "Falso. Ninguna de las guías de la lección usa ese corte."
+        },
+        {
+          "id": "b",
+          "texto": "Desde 4 cm",
+          "porque": "Falso. Es el de NICE. La guía colombiana de 2013 dice más de 4."
+        },
+        {
+          "id": "c",
+          "texto": "Desde 5 cm",
+          "correcta": true,
+          "porque": "Correcto. ACOG usa 6 cm, y la Resolución 3280, más de 6."
+        },
+        {
+          "id": "d",
+          "texto": "Desde 6 cm",
+          "porque": "Falso. Es el corte de ACOG, de 2024."
+        }
+      ],
+      "fuentes": [
+        "oms-guia-parto-2020",
+        "acog-parto-2024"
+      ],
+      "seccion": "desde-cuando-es-activo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Olga tiene 4 cm y avanza despacio. Ella y el bebé están bien. Un estudiante propone acelerar el parto \"porque la fase activa se detuvo\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tiene razón: con 4 cm ya es fase activa para la OMS",
+              "porque": "Falso. Para la OMS empieza en 5 cm."
+            },
+            {
+              "id": "b",
+              "texto": "Tiene razón: todo avance lento debe acelerarse pronto",
+              "porque": "Falso. Ir despacio, por sí solo, no es motivo para intervenir."
+            },
+            {
+              "id": "c",
+              "texto": "Se equivoca: con 4 cm todavía no hay trabajo de parto",
+              "porque": "Falso. Puede haberlo: la fase latente también es trabajo de parto."
+            },
+            {
+              "id": "d",
+              "texto": "Se equivoca: para la OMS y ACOG aún es fase latente",
+              "correcta": true,
+              "porque": "Correcto. Si los dos están bien, la OMS no recomienda acelerarlo antes de los 5 cm."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Julia tiene 5 cm y contracciones regulares. Dos colegas discuten si está en fase activa. ¿Quién tiene razón?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Quien dice que no, porque todas las guías piden 6 cm",
+              "porque": "Falso. La OMS pone el corte en 5 cm, y NICE, en 4."
+            },
+            {
+              "id": "b",
+              "texto": "Depende de la guía: sí para la OMS y no para la Resolución 3280",
+              "correcta": true,
+              "porque": "Correcto. La Resolución la cuenta con más de 6 cm. Por eso se dice qué guía se usa."
+            },
+            {
+              "id": "c",
+              "texto": "Quien dice que sí, porque la Resolución 3280 usa 5 cm",
+              "porque": "Falso. La Resolución 3280 habla de más de 6 cm."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno, porque la fase activa se define por las ganas de pujar y no por la dilatación",
+              "porque": "Falso. Las guías la definen por la dilatación y las contracciones."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "oms-guia-parto-2020"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "En la Resolución 3280, ¿qué papel tienen los 4 cm de dilatación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es un criterio para pensar en el ingreso",
+              "correcta": true,
+              "porque": "Correcto. Va con contracciones regulares y borramiento de más del 50 %."
+            },
+            {
+              "id": "b",
+              "texto": "Es el punto donde comienza la fase activa",
+              "porque": "Falso. Para esa norma, la fase activa empieza con más de 6 cm."
+            },
+            {
+              "id": "c",
+              "texto": "Es el momento en que se empieza a pujar",
+              "porque": "Falso. Se puja con la dilatación completa, en la fase activa del expulsivo."
+            },
+            {
+              "id": "d",
+              "texto": "Es el límite para devolverla a su casa",
+              "porque": "Falso. También pesan la distancia, el transporte y su riesgo."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Rosa tiene 3 cm, contracciones regulares y vive a 4 horas del hospital, por trocha. ¿Qué pide considerar la Resolución 3280?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Enviarla a su casa, porque no ha llegado a 4 cm",
+              "porque": "Falso. La dilatación no es lo único: la distancia también cuenta."
+            },
+            {
+              "id": "b",
+              "texto": "Acelerar el parto para que alcance pronto los 4 cm",
+              "porque": "Falso. La norma no propone eso para resolver la distancia."
+            },
+            {
+              "id": "c",
+              "texto": "Dejarla en observación o en un albergue cercano",
+              "correcta": true,
+              "porque": "Correcto. Se valoran la distancia, el transporte y su riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar a que complete 6 cm antes de decidir algo",
+              "porque": "Falso. Ese es el corte de fase activa, no el de ingreso."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duracion",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué dice hoy la OMS sobre dilatar 1 cm por hora?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que es el mínimo, y menos que eso exige cesárea",
+          "porque": "Falso. Ir más despacio, por sí solo, no es motivo para intervenir."
+        },
+        {
+          "id": "b",
+          "texto": "Que es un ritmo demasiado rápido para algunas",
+          "correcta": true,
+          "porque": "Correcto. Por eso ya no lo recomienda como mínimo normal."
+        },
+        {
+          "id": "c",
+          "texto": "Que solo vale en el primer parto, no en los otros",
+          "porque": "Falso. No lo recomienda como mínimo en ninguno."
+        },
+        {
+          "id": "d",
+          "texto": "Que se aplica desde la primera contracción sentida",
+          "porque": "Falso. En la fase latente el cambio es lento y sin duración fija."
+        }
+      ],
+      "fuentes": [
+        "oms-guia-parto-2020"
+      ],
+      "seccion": "cuanto-dura",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Pilar, en su primer parto, pasó de 5 a 8 cm en 5 horas. Ella y el bebé están bien. Pregunta si \"algo anda mal\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Sí: a esta hora el bebé ya debería haber nacido\"",
+              "porque": "Falso. En un primer parto, la fase activa puede llegar a 12 horas."
+            },
+            {
+              "id": "b",
+              "texto": "\"Sí: debió dilatar un centímetro cada hora\"",
+              "porque": "Falso. La OMS ya no usa esa regla como mínimo normal."
+            },
+            {
+              "id": "c",
+              "texto": "\"No: va bien, y seguimos pendientes de los dos\"",
+              "correcta": true,
+              "porque": "Correcto. Está avanzando y dentro de lo habitual. La vigilancia sigue."
+            },
+            {
+              "id": "d",
+              "texto": "\"No: y ya no hace falta que la revisemos más\"",
+              "porque": "Falso. Que vaya bien no quita la vigilancia de ella y del bebé."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Berta, en su primer parto, lleva 2 horas en el expulsivo. Los dos están bien y el bebé baja. Un familiar dice que \"ya se demoró demasiado\". ¿Qué es correcto según la OMS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El primer expulsivo suele terminar en media hora",
+              "porque": "Falso. En un primer parto suele completarse en 3 horas."
+            },
+            {
+              "id": "b",
+              "texto": "El límite es de 1 hora, haya o no otros partos",
+              "porque": "Falso. Son 3 horas en el primero y 2 en los siguientes."
+            },
+            {
+              "id": "c",
+              "texto": "El tiempo no importa mientras ella no se queje de nada",
+              "porque": "Falso. Se vigilan el avance, a ella y al bebé todo el tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "En el primer parto puede tomar cerca de 3 horas",
+              "correcta": true,
+              "porque": "Correcto. En los siguientes, unas 2. Se sigue vigilando el avance."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cuánto dura la fase latente, según la OMS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No tiene una duración fija",
+              "correcta": true,
+              "porque": "Correcto. Varía mucho de una mujer a otra."
+            },
+            {
+              "id": "b",
+              "texto": "No suele pasar de 2 horas",
+              "porque": "Falso. Es el tiempo habitual del expulsivo en partos siguientes."
+            },
+            {
+              "id": "c",
+              "texto": "No suele pasar de 10 horas",
+              "porque": "Falso. Es lo habitual de la fase activa en partos siguientes."
+            },
+            {
+              "id": "d",
+              "texto": "No suele pasar de 12 horas",
+              "porque": "Falso. Es lo habitual de la fase activa en un primer parto."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Según la OMS, ¿en qué se diferencian los partos siguientes del primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La fase activa suele durar más horas que en el primero",
+              "porque": "Falso. Es al revés: hasta 10 horas, frente a 12 en el primero."
+            },
+            {
+              "id": "b",
+              "texto": "El expulsivo suele tomar menos tiempo que en el primero",
+              "correcta": true,
+              "porque": "Correcto. Unas 2 horas, frente a 3."
+            },
+            {
+              "id": "c",
+              "texto": "La fase latente desaparece y se empieza en la fase activa",
+              "porque": "Falso. También hay fase latente, sin duración fija."
+            },
+            {
+              "id": "d",
+              "texto": "La dilatación completa es de 8 cm y no de 10 centímetros",
+              "porque": "Falso. Son 10 cm en todos los partos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orden-movimientos",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué movimiento hace que el bebé presente la medida más pequeña de su cabeza?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La extensión, al levantar el mentón",
+          "porque": "Falso. Con ella sale la cabeza, ya bajo el pubis."
+        },
+        {
+          "id": "b",
+          "texto": "La flexión, al bajar el mentón al pecho",
+          "correcta": true,
+          "porque": "Correcto. Con el mentón en el pecho entra primero la coronilla."
+        },
+        {
+          "id": "c",
+          "texto": "El encajamiento, al cruzar la entrada",
+          "porque": "Falso. Es el paso de lo más ancho por la entrada; no achica la medida."
+        },
+        {
+          "id": "d",
+          "texto": "La rotación externa, al girar hacia un lado",
+          "porque": "Falso. Ocurre con la cabeza ya afuera."
+        }
+      ],
+      "fuentes": [
+        "glowm-mecanismo-parto",
+        "medline-presentacion"
+      ],
+      "seccion": "los-movimientos-del-bebe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es el orden correcto de estos movimientos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Extensión, flexión, rotación interna y expulsión",
+              "porque": "Falso. La extensión ocurre después de la rotación interna."
+            },
+            {
+              "id": "b",
+              "texto": "Rotación externa, flexión, extensión y expulsión",
+              "porque": "Falso. La externa ocurre con la cabeza afuera, casi al final."
+            },
+            {
+              "id": "c",
+              "texto": "Flexión, rotación interna, extensión y expulsión",
+              "correcta": true,
+              "porque": "Correcto. Entre la extensión y la expulsión va la rotación externa."
+            },
+            {
+              "id": "d",
+              "texto": "Flexión, extensión, rotación interna y expulsión",
+              "porque": "Falso. Primero gira adentro y después se extiende."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "En el parto de Zoe, la cabeza acaba de salir mirando hacia la espalda de su madre. Nadie la toca, y gira sola hacia un muslo. ¿Qué está pasando?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La rotación interna, porque la cabeza busca la salida",
+              "porque": "Falso. Esa ocurre adentro, antes de que salga la cabeza."
+            },
+            {
+              "id": "b",
+              "texto": "La extensión, porque levanta el mentón",
+              "porque": "Falso. La extensión ya ocurrió: con ella salió la cabeza."
+            },
+            {
+              "id": "c",
+              "texto": "Un problema del cuello que se debe corregir",
+              "porque": "Falso. Es un giro normal. No hay que torcer la cabeza ni devolverla."
+            },
+            {
+              "id": "d",
+              "texto": "La rotación externa, que la alinea con los hombros",
+              "correcta": true,
+              "porque": "Correcto. La cabeza deshace la torsión y acompaña a los hombros."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Un estudiante dice: \"La cabeza de este bebé se encajó hace dos semanas, así que el parto ya empezó\". Es el primer embarazo de Alma y no tiene contracciones. ¿Qué le aclaras?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En un primer embarazo puede encajarse semanas antes",
+              "correcta": true,
+              "porque": "Correcto. Encajarse no es estar de parto: faltan contracciones que cambien el cuello."
+            },
+            {
+              "id": "b",
+              "texto": "Si la cabeza se encajó, el bebé nacerá ese mismo día",
+              "porque": "Falso. En el primer embarazo puede ocurrir semanas antes."
+            },
+            {
+              "id": "c",
+              "texto": "La cabeza solo se encaja cuando el cuello mide 10 cm",
+              "porque": "Falso. Puede encajarse antes de que el cuello se abra."
+            },
+            {
+              "id": "d",
+              "texto": "Encajarse sin contracciones es una señal de peligro",
+              "porque": "Falso. Es habitual en un primer embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Por qué se dice que los movimientos del parto no son una escalera?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el bebé puede saltarse los giros sin problema",
+              "porque": "Falso. En esta posición necesita girar para acomodarse a la pelvis."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el orden depende de la fuerza con que ella puja",
+              "porque": "Falso. El orden sigue la forma de la pelvis."
+            },
+            {
+              "id": "c",
+              "texto": "Porque varios ocurren a la vez, como descender y flexionarse",
+              "correcta": true,
+              "porque": "Correcto. El descenso sigue durante todo el parto."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el bebé sube y baja varias veces hasta que sale del todo",
+              "porque": "Falso. La retracción del útero evita que vuelva a subir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "giros-y-cara",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Un bebé viene con la nuca hacia delante. ¿Por qué entra a la pelvis mirando hacia un costado de su madre?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque así puede respirar mejor durante el parto",
+          "porque": "Falso. Antes de nacer no respira aire: el oxígeno llega por el cordón."
+        },
+        {
+          "id": "b",
+          "texto": "Porque los hombros le impiden mirar hacia otro lado",
+          "porque": "Falso. Lo decide la forma de la entrada de la pelvis."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la entrada es más ancha de lado a lado",
+          "correcta": true,
+          "porque": "Correcto. Pone lo largo de su cabeza donde hay más espacio."
+        },
+        {
+          "id": "d",
+          "texto": "Porque el cordón lo jala hacia ese lado",
+          "porque": "Falso. El cordón no dirige la posición de la cabeza."
+        }
+      ],
+      "fuentes": [
+        "sp-parto-normal",
+        "glowm-mecanismo-parto"
+      ],
+      "seccion": "los-movimientos-del-bebe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Marta está acostada boca arriba, y su bebé viene con la nuca hacia delante. Pregunta hacia dónde mirará cuando asome la cabeza. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hacia el techo, de frente a quien la atiende",
+              "porque": "Falso. Así saldría con la nuca hacia atrás."
+            },
+            {
+              "id": "b",
+              "texto": "Hacia la cama, con la nuca debajo del pubis",
+              "correcta": true,
+              "porque": "Correcto. Mira a la espalda de ella. Después girará hacia un muslo."
+            },
+            {
+              "id": "c",
+              "texto": "Hacia un muslo, y así seguirá hasta nacer",
+              "porque": "Falso. Primero asoma mirando hacia la cama; el giro al muslo viene después."
+            },
+            {
+              "id": "d",
+              "texto": "Hacia la cabeza de Marta, con los ojos abiertos",
+              "porque": "Falso. No sale en esa dirección: sale mirando a la espalda."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué se logra con la rotación interna?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los hombros salgan antes que la cabeza",
+              "porque": "Falso. Con el bebé de cabeza, los hombros salen después."
+            },
+            {
+              "id": "b",
+              "texto": "Que la frente quede debajo del pubis de la madre",
+              "porque": "Falso. Lo que queda bajo el pubis es la nuca."
+            },
+            {
+              "id": "c",
+              "texto": "Que el mentón se separe del pecho para poder bajar mejor",
+              "porque": "Falso. El mentón sigue abajo; se separa en la extensión."
+            },
+            {
+              "id": "d",
+              "texto": "Que lo largo de la cabeza quede en lo largo de la salida",
+              "correcta": true,
+              "porque": "Correcto. La salida es más ancha de adelante hacia atrás."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Un estudiante practica el recorrido con su cuerpo. Con el mentón abajo gira la cabeza, pero también gira los hombros. ¿Qué debe corregir en la rotación interna?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Levantar el mentón antes de comenzar el giro",
+              "porque": "Falso. El mentón sigue abajo; se levanta después, en la extensión."
+            },
+            {
+              "id": "b",
+              "texto": "Dejar quietos los hombros y girar solo la cabeza",
+              "correcta": true,
+              "porque": "Correcto. Así el cuello queda torcido, como el del bebé, y luego se deshace."
+            },
+            {
+              "id": "c",
+              "texto": "Girar solo los hombros y dejar quieta la cabeza",
+              "porque": "Falso. Los hombros guían la rotación externa, no la interna."
+            },
+            {
+              "id": "d",
+              "texto": "Dar la vuelta completa, hasta mirar del todo hacia atrás",
+              "porque": "Falso. Es un giro parcial, y no hace falta forzar el cuello."
+            }
+          ],
+          "seccion": "el-recorrido-con-tu-propio-cuerpo"
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "La cabeza ya salió y termina de girar hacia un muslo. ¿Qué parte del bebé guía ese final del giro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los hombros",
+              "correcta": true,
+              "porque": "Correcto. Adentro se ponen uno adelante y otro atrás, y la cabeza los acompaña."
+            },
+            {
+              "id": "b",
+              "texto": "Las rodillas",
+              "porque": "Falso. Salen al final, sin guiar el giro de la cabeza."
+            },
+            {
+              "id": "c",
+              "texto": "La frente",
+              "porque": "Falso. Ya salió con la extensión, y no empuja contra nada."
+            },
+            {
+              "id": "d",
+              "texto": "Las manos",
+              "porque": "Falso. No participan en los movimientos del parto."
+            }
+          ],
+          "fuentes": [
+            "glowm-mecanismo-parto",
+            "medline-presentacion"
+          ],
+          "seccion": "el-recorrido-con-tu-propio-cuerpo"
+        }
+      ]
+    },
+    {
+      "id": "se-despego",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál es una señal de que la placenta ya se despegó?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El cordón se acorta y vuelve a subir",
+          "porque": "Falso. Al despegarse, el cordón se alarga por fuera."
+        },
+        {
+          "id": "b",
+          "texto": "El útero se siente ancho y blando",
+          "porque": "Falso. Se vuelve redondo y firme. Blando hace pensar en riesgo de sangrado."
+        },
+        {
+          "id": "c",
+          "texto": "El cordón late con más fuerza",
+          "porque": "Falso. El latido se va apagando, y no indica que se haya despegado."
+        },
+        {
+          "id": "d",
+          "texto": "El cordón se ve más largo por fuera",
+          "correcta": true,
+          "porque": "Correcto. También sale un chorro de sangre y el útero queda firme."
+        }
+      ],
+      "fuentes": [
+        "sp-parto-normal",
+        "msd-parto-normal"
+      ],
+      "seccion": "el-alumbramiento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Diez minutos después de nacer su bebé, a Elsa le sale un chorro de sangre, el cordón se alarga y el útero se siente redondo y firme. Tiene buen pulso y buena presión. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el útero salió al revés y hay que devolverlo",
+              "porque": "Falso. En la inversión no se palpa un útero redondo y firme, y suele haber choque."
+            },
+            {
+              "id": "b",
+              "texto": "Que la placenta ya se despegó y está por salir pronto",
+              "correcta": true,
+              "porque": "Correcto. Son las tres señales. Se sigue midiendo cuánto sangra."
+            },
+            {
+              "id": "c",
+              "texto": "Que hay otro bebé, porque el útero sigue redondo",
+              "porque": "Falso. Eso se descartó palpando el abdomen después del nacimiento."
+            },
+            {
+              "id": "d",
+              "texto": "Que la placenta sigue pegada y tardará horas en salir",
+              "porque": "Falso. Las señales indican lo contrario."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "La placenta de Dora no ha salido y no hay señales de que se despegara. Alguien sin entrenamiento toma el cordón para tirar. ¿Qué riesgo quieres evitar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé pierda calor por separarse de su madre",
+              "porque": "Falso. Es un cuidado real, pero no es el riesgo de tirar del cordón."
+            },
+            {
+              "id": "b",
+              "texto": "Que el útero se contraiga demasiado y deje de sangrar",
+              "porque": "Falso. Que se contraiga es lo que se busca."
+            },
+            {
+              "id": "c",
+              "texto": "Que el útero salga al revés y ella entre en choque",
+              "correcta": true,
+              "porque": "Correcto. Es una inversión uterina. Se suelta el cordón y se pide ayuda entrenada."
+            },
+            {
+              "id": "d",
+              "texto": "Que la placenta salga completa antes de los 30 minutos",
+              "porque": "Falso. Eso no es un riesgo; es lo esperado."
+            }
+          ],
+          "fuentes": [
+            "sp-hemorragia-posparto",
+            "nice-ng235"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué se despega la placenta después de nacer el bebé?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el útero se encoge cuando queda vacío",
+              "correcta": true,
+              "porque": "Correcto. Al encogerse, la placenta se suelta de su pared."
+            },
+            {
+              "id": "b",
+              "texto": "Porque se corta el cordón y pierde su apoyo",
+              "porque": "Falso. Se suelta aunque nadie corte el cordón."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el bebé tira de ella al salir del canal",
+              "porque": "Falso. El cordón no la arranca; se despega al encogerse el útero."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la madre la empuja desde la primera etapa",
+              "porque": "Falso. Durante la primera etapa debe seguir pegada, dando oxígeno."
+            }
+          ],
+          "fuentes": [
+            "msd-parto-normal",
+            "sp-parto-normal"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Fanny le pusieron oxitocina al nacer su bebé. Pasaron 35 minutos y la placenta no sale. Sangra poco y se siente bien. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es lo habitual, porque suele tardar unas 2 horas",
+              "porque": "Falso. Suele salir antes de 30 minutos."
+            },
+            {
+              "id": "b",
+              "texto": "Es tranquilizador, porque sangra poco y está bien",
+              "porque": "Falso. Puede empezar a sangrar mucho de un momento a otro."
+            },
+            {
+              "id": "c",
+              "texto": "Está tardando: ya se necesita ayuda especializada",
+              "correcta": true,
+              "porque": "Correcto. Después de 30 minutos sube el riesgo de hemorragia."
+            },
+            {
+              "id": "d",
+              "texto": "Está tardando: conviene que un familiar tire del cordón",
+              "porque": "Falso. Podría voltear el útero. La maniobra es de personal entrenado."
+            }
+          ],
+          "fuentes": [
+            "sp-parto-normal",
+            "nice-ng235"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manejo-activo",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Para qué se pone oxitocina justo después de nacer el bebé?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para quitarle a ella el dolor del parto",
+          "porque": "Falso. No es un analgésico: contrae el útero."
+        },
+        {
+          "id": "b",
+          "texto": "Para que salga más leche en la primera toma",
+          "porque": "Falso. Participa en la salida de la leche, pero no se pone para eso."
+        },
+        {
+          "id": "c",
+          "texto": "Para prevenir que ella sangre demasiado",
+          "correcta": true,
+          "porque": "Correcto. Ayuda a que el útero se contraiga. Se recomienda en todos los partos."
+        },
+        {
+          "id": "d",
+          "texto": "Para que el bebé respire con más fuerza",
+          "porque": "Falso. Se le pone a ella, y actúa sobre el útero."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "oms-guia-parto-2020"
+      ],
+      "seccion": "el-alumbramiento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "El bebé de Karina acaba de nacer y está bien. Antes de ponerle la oxitocina, ¿qué comprueba el equipo según la Resolución 3280?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la placenta ya haya salido completa",
+              "porque": "Falso. La oxitocina se pone antes, dentro del primer minuto."
+            },
+            {
+              "id": "b",
+              "texto": "Que el cordón ya esté cortado y ligado",
+              "porque": "Falso. No se espera a eso: el cordón se corta entre 2 y 3 minutos."
+            },
+            {
+              "id": "c",
+              "texto": "Que el bebé ya haya tomado el pecho una vez",
+              "porque": "Falso. El pecho se ofrece cuando estén listos; la oxitocina no espera."
+            },
+            {
+              "id": "d",
+              "texto": "Que no haya otro bebé dentro del útero",
+              "correcta": true,
+              "porque": "Correcto. Se palpa el abdomen antes de ponerla."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "En un parto sin complicaciones, ¿cuándo se corta el cordón según la Resolución 3280?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Apenas sale el bebé, antes de que llore",
+              "porque": "Falso. Cortarlo tan pronto se reserva para algunas urgencias."
+            },
+            {
+              "id": "b",
+              "texto": "Entre 2 y 3 minutos, cuando deja de latir",
+              "correcta": true,
+              "porque": "Correcto. La OMS pide esperar al menos 1 minuto."
+            },
+            {
+              "id": "c",
+              "texto": "Después de 30 minutos, con la placenta afuera",
+              "porque": "Falso. La norma no espera tanto ni pide que salga la placenta."
+            },
+            {
+              "id": "d",
+              "texto": "Cuando se cumple la primera hora piel a piel",
+              "porque": "Falso. El piel a piel se puede hacer con el cordón ya cortado."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Al revisar la placenta de Nidia, falta un pedazo. Ella dice que se siente bien. ¿Por qué importa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Puede haber quedado adentro y causar sangrado",
+              "correcta": true,
+              "porque": "Correcto. Se avisa y se revisa a Nidia, aunque ahora esté bien."
+            },
+            {
+              "id": "b",
+              "texto": "Indica que el bebé recibió poco oxígeno",
+              "porque": "Falso. Un pedazo que falta no dice eso; el riesgo es para ella."
+            },
+            {
+              "id": "c",
+              "texto": "No importa, porque sale solo con el paso de los días",
+              "porque": "Falso. Puede causar una hemorragia; no se espera."
+            },
+            {
+              "id": "d",
+              "texto": "Indica que había un segundo bebé sin diagnosticar",
+              "porque": "Falso. Eso se descarta palpando el abdomen, no por un pedazo que falta."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-hemorragia-posparto"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Un médico entrenado va a hacer la tracción controlada del cordón. ¿En qué situación es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Antes de la oxitocina, con el útero todavía blando",
+              "porque": "Falso. Tirar con el útero blando puede voltearlo."
+            },
+            {
+              "id": "b",
+              "texto": "Sin ninguna señal, para ganar tiempo en la sala",
+              "porque": "Falso. Se esperan las señales de que la placenta se despegó."
+            },
+            {
+              "id": "c",
+              "texto": "Después de la oxitocina y con señales de despegue",
+              "correcta": true,
+              "porque": "Correcto. Y solo la hace una persona entrenada."
+            },
+            {
+              "id": "d",
+              "texto": "Cuando pase una hora y ella no haya pujado todavía",
+              "porque": "Falso. A los 30 minutos ya hace falta ayuda especializada."
+            }
+          ],
+          "fuentes": [
+            "nice-ng235",
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primeras-horas",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "En las 2 primeras horas después del parto, ¿cómo debe sentirse el útero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Blando y ancho",
+          "porque": "Falso. Así no aprieta los vasos, y sangra."
+        },
+        {
+          "id": "b",
+          "texto": "Firme y redondo",
+          "correcta": true,
+          "porque": "Correcto. Contraído, aprieta los vasos y frena el sangrado."
+        },
+        {
+          "id": "c",
+          "texto": "Duro y con dolor que crece",
+          "porque": "Falso. Que esté firme es normal, pero un dolor que crece se valora."
+        },
+        {
+          "id": "d",
+          "texto": "Imposible de encontrar",
+          "porque": "Falso. Se palpa como una bola. Si no se encuentra, hay que valorarla ya."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "sp-hemorragia-posparto"
+      ],
+      "seccion": "las-primeras-horas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una hora después del parto, Hilda ha perdido 350 mL medidos en la bolsa. Tiene pulso de 112 y presión de 96/58. ¿Qué indica el criterio de la OMS (2025)?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar: todavía no ha llegado a los 500 mL",
+              "porque": "Falso. Con un signo vital anormal, basta con 300 mL."
+            },
+            {
+              "id": "b",
+              "texto": "Repetir los signos en una hora para confirmarlos",
+              "porque": "Falso. Esperar una hora la pone en peligro."
+            },
+            {
+              "id": "c",
+              "texto": "Ofrecerle agua y vigilar solo el color de la piel",
+              "porque": "Falso. No alcanza: ya cumple el criterio para tratarla."
+            },
+            {
+              "id": "d",
+              "texto": "Actuar ya: pasó de 300 mL con signos anormales",
+              "correcta": true,
+              "porque": "Correcto. Pulso, sistólica y diastólica están alterados. Se pide ayuda y se trata."
+            }
+          ],
+          "fuentes": [
+            "oms-hemorragia-2025"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Tras el parto de Iris todos miran al bebé, que está muy bien. Ella dice que tiene frío y está mareada. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La abrigas y le explicas que es cansancio",
+              "porque": "Falso. Abrigarla está bien, pero atribuirlo al cansancio puede ocultar una hemorragia."
+            },
+            {
+              "id": "b",
+              "texto": "Le revisas el sangrado, el útero, el pulso y la presión",
+              "correcta": true,
+              "porque": "Correcto. Frío y mareo pueden ser pérdida de sangre. Se le explica mientras se la revisa."
+            },
+            {
+              "id": "c",
+              "texto": "Le acercas el bebé para que se distraiga y descanse",
+              "porque": "Falso. El contacto le hace bien, pero antes hay que ver si sangra."
+            },
+            {
+              "id": "d",
+              "texto": "Le ofreces algo de comida y vuelves a verla en la próxima ronda",
+              "porque": "Falso. En las 2 primeras horas se la mira cada 15 minutos, y tiene síntomas."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-hemorragia-posparto"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué recomienda la OMS medir la sangre con una bolsa graduada?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la bolsa ayuda a que el útero se contraiga",
+              "porque": "Falso. Solo mide; lo que contrae el útero es la oxitocina o el masaje."
+            },
+            {
+              "id": "b",
+              "texto": "Porque así ya no hace falta mirar los signos vitales",
+              "porque": "Falso. Los dos datos se usan juntos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque a ojo se calcula mal y por eso se actúa tarde",
+              "correcta": true,
+              "porque": "Correcto. Medir permite ver a tiempo que pasó el límite."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la sangre recogida se le devuelve a ella luego",
+              "porque": "Falso. La bolsa sirve para medir, no para transfundir."
+            }
+          ],
+          "fuentes": [
+            "oms-hemorragia-2025"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "Según la Resolución 3280, ¿cada cuánto se revisan los signos vitales y el sangrado en las 2 primeras horas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cada 15 minutos",
+              "correcta": true,
+              "porque": "Correcto. Es cuando ocurre la mayoría de las hemorragias."
+            },
+            {
+              "id": "b",
+              "texto": "Cada 60 minutos",
+              "porque": "Falso. Es poco: en una hora puede perder mucha sangre."
+            },
+            {
+              "id": "c",
+              "texto": "Cada 4 horas",
+              "porque": "Falso. Ese plazo es el del tacto vaginal en la fase activa."
+            },
+            {
+              "id": "d",
+              "texto": "Solo si ella avisa",
+              "porque": "Falso. Puede sangrar sin notarlo; se la revisa siempre."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuando-salir",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Yuli, de 39 semanas, espera su primer bebé y vive a 15 minutos del hospital. Tiene contracciones cada 5 minutos desde hace una hora. No tiene otras señales. ¿Qué le dices?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que espere en casa hasta sentir ganas de pujar",
+          "porque": "Falso. Con ganas de pujar puede ser tarde para llegar."
+        },
+        {
+          "id": "b",
+          "texto": "Que es momento de salir para el hospital",
+          "correcta": true,
+          "porque": "Correcto. Son regulares, cada 5 minutos y por una hora."
+        },
+        {
+          "id": "c",
+          "texto": "Que salga solo si además se rompe la bolsa",
+          "porque": "Falso. No hace falta que se rompa; el patrón ya es suficiente."
+        },
+        {
+          "id": "d",
+          "texto": "Que espere a tenerlas cada 2 minutos",
+          "porque": "Falso. Esperar tanto aumenta el riesgo de tenerlo en el camino."
+        }
+      ],
+      "fuentes": [
+        "sp-braxton-hicks",
+        "nhs-inicio-parto"
+      ],
+      "seccion": "cuando-ir-al-hospital",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "El segundo hijo de Aura nació en 2 horas. Está de 38 semanas y acaban de empezar las contracciones, cada 10 minutos. ¿Qué es lo más prudente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar a tenerlas cada 5 minutos durante una hora",
+              "porque": "Falso. Ese criterio es para un primer parto con el hospital cerca."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar 2 horas, que fue lo que duró el parto anterior",
+              "porque": "Falso. Podría nacer en casa o en el camino."
+            },
+            {
+              "id": "c",
+              "texto": "Acostarse a dormir y llamar en la mañana siguiente",
+              "porque": "Falso. Tras un parto rápido se sale apenas empieza."
+            },
+            {
+              "id": "d",
+              "texto": "Salir ya, porque este parto también puede ser rápido",
+              "correcta": true,
+              "porque": "Correcto. Con un parto rápido antes, se avisa apenas crea que empezó."
+            }
+          ],
+          "fuentes": [
+            "oms-guia-parto-2020",
+            "msd-parto-publico"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Flor, de 38 semanas, tiene un dolor fuerte en el abdomen que no para desde hace 20 minutos. El abdomen no se ablanda. No hay sangrado. ¿Qué debe hacer?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ir de inmediato: puede ser un desprendimiento de placenta",
+              "correcta": true,
+              "porque": "Correcto. El dolor sin pausa no se cuenta en minutos, y puede no verse sangre."
+            },
+            {
+              "id": "b",
+              "texto": "Contar una hora: las contracciones tardan en definirse",
+              "porque": "Falso. Las contracciones tienen descanso; este dolor no."
+            },
+            {
+              "id": "c",
+              "texto": "Descansar de lado un rato: si es falso trabajo de parto, cederá",
+              "porque": "Falso. Probar en casa hace perder tiempo ante un dolor continuo."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar a que sangre: sin sangre no hay nada grave",
+              "porque": "Falso. Un desprendimiento puede doler antes de que se vea la sangre."
+            }
+          ],
+          "fuentes": [
+            "acog-inicio-parto",
+            "msd-parto-normal"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Celina, de 39 semanas, le salió un chorro de líquido claro por la vagina. No tiene contracciones y el bebé se mueve. Son las 11 de la noche. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que duerma y vaya cuando comiencen las contracciones",
+              "porque": "Falso. Se consulta de una vez, aunque no haya contracciones."
+            },
+            {
+              "id": "b",
+              "texto": "Que pida una cita de control para esta misma semana",
+              "porque": "Falso. La salida de líquido se valora de inmediato."
+            },
+            {
+              "id": "c",
+              "texto": "Que vaya ya, aunque todavía no tenga contracciones",
+              "correcta": true,
+              "porque": "Correcto. La valoran a ella y al bebé."
+            },
+            {
+              "id": "d",
+              "texto": "Que se quede tranquila: si es claro, no importa",
+              "porque": "Falso. Que sea claro no evita la consulta."
+            }
+          ],
+          "fuentes": [
+            "nhs-inicio-parto",
+            "acog-inicio-parto"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Una persona vive en una vereda lejana. ¿Cuándo se planea cómo llegará al hospital?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El día en que empiecen las contracciones regulares",
+              "porque": "Falso. Ese día puede faltar el transporte."
+            },
+            {
+              "id": "b",
+              "texto": "Desde antes del parto, con el equipo que la atiende",
+              "correcta": true,
+              "porque": "Correcto. Puede quedarse cerca, por ejemplo en un albergue."
+            },
+            {
+              "id": "c",
+              "texto": "Cuando las contracciones ya lleguen a cada 5 minutos",
+              "porque": "Falso. Con tanta distancia sería tarde: se sale al comenzar o antes."
+            },
+            {
+              "id": "d",
+              "texto": "Después de la primera falsa alarma, si hay alguna",
+              "porque": "Falso. No hace falta esperar a tener una."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urgencias-casa",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "A Miriam se le rompió la bolsa en casa y ve el cordón en la vagina. Su pareja ya llamó al 123. ¿Qué postura le quita peso al cordón?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sentada, con las piernas abiertas y el tronco recto",
+          "porque": "Falso. Así el bebé baja y aplasta más el cordón."
+        },
+        {
+          "id": "b",
+          "texto": "Boca arriba, con las piernas estiradas y juntas",
+          "porque": "Falso. No aleja al bebé del cordón."
+        },
+        {
+          "id": "c",
+          "texto": "De rodillas, con el pecho abajo y la cadera arriba",
+          "correcta": true,
+          "porque": "Correcto. Si no puede, de lado con almohadas bajo la cadera."
+        },
+        {
+          "id": "d",
+          "texto": "De pie, apoyada en la pared hasta que lleguen",
+          "porque": "Falso. De pie, el peso del bebé cae sobre el cordón."
+        }
+      ],
+      "fuentes": [
+        "rcog-prolapso-cordon",
+        "sp-prolapso-cordon"
+      ],
+      "seccion": "si-se-ve-el-cordon",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Un vecino propone empujar el cordón hacia adentro \"para que no se enfríe\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no lo toque, porque puede empeorar la situación",
+              "correcta": true,
+              "porque": "Correcto. Se deja como está, se mantiene la postura y se espera la ambulancia."
+            },
+            {
+              "id": "b",
+              "texto": "Que lo haga con cuidado y con las manos lavadas",
+              "porque": "Falso. No se mete ni con las manos limpias."
+            },
+            {
+              "id": "c",
+              "texto": "Que mejor lo jale despacio, para que salga del todo",
+              "porque": "Falso. Jalarlo puede cortar el paso de oxígeno y causar sangrado."
+            },
+            {
+              "id": "d",
+              "texto": "Que lo amarre con un hilo limpio hasta que lleguen",
+              "porque": "Falso. Amarrarlo deja al bebé sin oxígeno."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A Paola, de 40 semanas, le sale líquido verdoso. No tiene contracciones y se siente bien. ¿Qué debe hacer?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar las contracciones, porque la bolsa ya se rompió",
+              "porque": "Falso. No se espera, y menos con el líquido de ese color."
+            },
+            {
+              "id": "b",
+              "texto": "Llamar mañana para que le adelanten el control",
+              "porque": "Falso. Mañana es tarde: se valora de inmediato."
+            },
+            {
+              "id": "c",
+              "texto": "Tomar agua para que el líquido se aclare solo",
+              "porque": "Falso. Beber no quita el meconio ni resuelve su causa."
+            },
+            {
+              "id": "d",
+              "texto": "Ir ya al hospital, porque puede haber meconio",
+              "correcta": true,
+              "porque": "Correcto. Puede ser una señal de problemas. Se la valora a ella y al bebé."
+            }
+          ],
+          "fuentes": [
+            "msd-parto-normal",
+            "nhs-inicio-parto"
+          ],
+          "seccion": "cuatro-urgencias-en-casa"
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué es una urgencia que el cordón salga antes que el bebé?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el cordón se infecta apenas toca el aire",
+              "porque": "Falso. El peligro inmediato no es una infección."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el bebé lo aplasta y recibe menos oxígeno",
+              "correcta": true,
+              "porque": "Correcto. Por eso la postura busca quitarle peso, y el bebé debe nacer pronto."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la madre pierde toda su sangre por el cordón",
+              "porque": "Falso. El riesgo inmediato es la falta de oxígeno del bebé."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la placenta queda pegada y ya no puede salir",
+              "porque": "Falso. Un prolapso no pega la placenta."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Luisa, de 39 semanas, siente ganas incontenibles de pujar en casa y ya se ve la cabeza. Su hermana quiere llevarla en carro. ¿Qué es lo más seguro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Salir en carro y pedirle que aguante sin pujar",
+              "porque": "Falso. El bebé puede nacer en el camino, sin espacio ni ayuda."
+            },
+            {
+              "id": "b",
+              "texto": "Sentarla en el inodoro para que esté más cómoda",
+              "porque": "Falso. El bebé podría caer."
+            },
+            {
+              "id": "c",
+              "texto": "Quedarse, llamar al 123 y seguir sus indicaciones",
+              "correcta": true,
+              "porque": "Correcto. Si ya está naciendo, es más seguro en casa y con guía por teléfono."
+            },
+            {
+              "id": "d",
+              "texto": "Quedarse y empujarle el abdomen para que salga pronto",
+              "porque": "Falso. Empujar el abdomen no se recomienda. Se llama al 123."
+            }
+          ],
+          "fuentes": [
+            "nhs-inicio-parto",
+            "osu-parto-imprevisto"
+          ],
+          "seccion": "cuatro-urgencias-en-casa"
+        }
+      ]
+    },
+    {
+      "id": "nace-antes",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "El bebé de Ángela acaba de nacer en casa y llora. La ambulancia viene en camino. ¿Dónde lo pones?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En una cama aparte, envuelto y lejos de ella",
+          "porque": "Falso. Pierde el calor del cuerpo de su madre."
+        },
+        {
+          "id": "b",
+          "texto": "En agua tibia, para limpiarlo muy bien antes de cubrirlo",
+          "porque": "Falso. Mojado se enfría. Se seca y se cubre."
+        },
+        {
+          "id": "c",
+          "texto": "En el pecho de ella, piel con piel, seco y cubierto",
+          "correcta": true,
+          "porque": "Correcto. Piel con piel conserva el calor. También se le tapa la cabeza."
+        },
+        {
+          "id": "d",
+          "texto": "En los brazos de otro, para que ella descanse",
+          "porque": "Falso. El pecho de ella es lo que mejor lo calienta, y puede descansar así."
+        }
+      ],
+      "fuentes": [
+        "dahlen-parto-imprevisto",
+        "osu-parto-imprevisto"
+      ],
+      "seccion": "si-nace-antes-de-llegar",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "La placenta aún no sale y un familiar trae unas tijeras y un hilo para el cordón. El bebé está bien y la ambulancia llega en 10 minutos. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Amarrarlo con el hilo y cortarlo con las tijeras",
+              "porque": "Falso. Puede infectarse, y no hay prisa por cortarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Dejar el cordón unido y seguir abrigándolos",
+              "correcta": true,
+              "porque": "Correcto. Lo cortará el equipo de salud con material limpio."
+            },
+            {
+              "id": "c",
+              "texto": "Jalarlo con suavidad para que salga la placenta",
+              "porque": "Falso. Puede causarle a ella una hemorragia o voltearle el útero."
+            },
+            {
+              "id": "d",
+              "texto": "Cortarlo sin amarrar, porque ya dejó de latir",
+              "porque": "Falso. No se corta en casa por cuenta propia, lata o no."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una hora después de un parto en casa, el bebé está rosado y tranquilo. Ella empapó dos toallas higiénicas y está mareada. ¿Qué es lo más urgente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Darle algo dulce y dejarla dormir un rato",
+              "porque": "Falso. El mareo con tanto sangrado puede ser una hemorragia."
+            },
+            {
+              "id": "b",
+              "texto": "Seguir pendientes del bebé, que es el más frágil",
+              "porque": "Falso. El bebé está bien. En este momento quien está en peligro es ella."
+            },
+            {
+              "id": "c",
+              "texto": "Esperar una hora más para ver si el sangrado baja",
+              "porque": "Falso. Empapar una o más en una hora ya es una alarma."
+            },
+            {
+              "id": "d",
+              "texto": "Avisar de nuevo al 123 que ella sangra mucho",
+              "correcta": true,
+              "porque": "Correcto. Dos toallas en una hora y mareo son una urgencia."
+            }
+          ],
+          "fuentes": [
+            "cdc-alarma-materna",
+            "osu-parto-imprevisto"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Un recién nacido no llora al nacer en casa. ¿Qué se hace primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Secarlo, frotarle la espalda y avisar al 123",
+              "correcta": true,
+              "porque": "Correcto. El secado y el roce lo estimulan. Se siguen las indicaciones sin colgar."
+            },
+            {
+              "id": "b",
+              "texto": "Colgarlo de los pies y darle una palmada fuerte",
+              "porque": "Falso. Puede caerse o lastimarse. Se le frota la espalda."
+            },
+            {
+              "id": "c",
+              "texto": "Cortar pronto el cordón para que tenga que respirar",
+              "porque": "Falso. El cordón se deja como está."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar unos minutos, porque suelen tardar en llorar",
+              "porque": "Falso. Si no respira, se actúa y se avisa de una vez."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Después de un parto en casa, los dos parecen estar muy bien. ¿Qué corresponde hacer ese día?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Quedarse en casa y pedir cita para la otra semana",
+              "porque": "Falso. La hemorragia puede empezar después, y hay que revisarlos hoy."
+            },
+            {
+              "id": "b",
+              "texto": "Llevar solo al bebé, para que lo pesen, lo midan y lo vacunen",
+              "porque": "Falso. A ella también hay que revisarla."
+            },
+            {
+              "id": "c",
+              "texto": "Ir los dos al hospital hoy mismo para que los revisen",
+              "correcta": true,
+              "porque": "Correcto. Si salió la placenta, se lleva para revisarla."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar en casa, salvo que ella tenga fiebre alta",
+              "porque": "Falso. Se va hoy, aunque no haya síntomas."
+            }
+          ],
+          "fuentes": [
+            "osu-parto-imprevisto",
+            "cdc-alarma-materna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trato",
+      "tema": "etapas-mecanismos-parto",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según la Resolución 3280, ¿cuándo hay razón suficiente para aliviar el dolor con analgesia?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuando el cuello pasa de 6 centímetros",
+          "porque": "Falso. No depende de una dilatación mínima."
+        },
+        {
+          "id": "b",
+          "texto": "Cuando ella pide que se lo alivien",
+          "correcta": true,
+          "porque": "Correcto. Su solicitud basta. Se le explican los riesgos y las opciones."
+        },
+        {
+          "id": "c",
+          "texto": "Cuando su acompañante lo autoriza",
+          "porque": "Falso. La decisión es de ella."
+        },
+        {
+          "id": "d",
+          "texto": "Cuando el dolor le impide hablar",
+          "porque": "Falso. No tiene que llegar a ese punto para recibir alivio."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "ley-2244-2022"
+      ],
+      "seccion": "como-se-trata-a-quien-esta-de-parto",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Vas a hacerle un tacto a Mónica, de 40 semanas y sin sangrado. Aceptó, pero al empezar dice \"pare\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Terminas rápido, porque ya había aceptado antes",
+              "porque": "Falso. El permiso se puede retirar en cualquier momento."
+            },
+            {
+              "id": "b",
+              "texto": "Le pides que respire y sigues con más suavidad",
+              "porque": "Falso. Seguir después de \"pare\" no respeta su decisión."
+            },
+            {
+              "id": "c",
+              "texto": "Paras de inmediato y después le preguntas cómo está",
+              "correcta": true,
+              "porque": "Correcto. Luego se conversa si hace falta, cuándo y cómo, y ella decide."
+            },
+            {
+              "id": "d",
+              "texto": "Llamas a su pareja para que la convenza de seguir adelante",
+              "porque": "Falso. Decide ella, sin presiones."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Wendy está en fase activa, con 7 cm. El último tacto fue hace una hora y todo va bien. Un tercer estudiante quiere hacer otro \"para practicar\". ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hacerlo: cuantos más tactos, mejor se vigila el parto",
+              "porque": "Falso. Repetirlos molesta y aumenta el riesgo de infección."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerlo cada hora, que es lo que recomienda la OMS",
+              "porque": "Falso. Recomienda cada 4 horas si todo va bien."
+            },
+            {
+              "id": "c",
+              "texto": "No hacerlo: en la fase activa están prohibidos todos",
+              "porque": "Falso. Sí se hacen, cuando hay una razón y ella acepta."
+            },
+            {
+              "id": "d",
+              "texto": "No hacerlo: no hay una razón clínica para repetirlo",
+              "correcta": true,
+              "porque": "Correcto. Si todo va bien, basta uno cada 4 horas, con su permiso."
+            }
+          ],
+          "fuentes": [
+            "oms-guia-parto-2020",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A Tatiana le dicen que su hermana puede acompañarla en el parto \"si paga el ingreso\". ¿Qué dice la Ley 2244 de 2022?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que puede acompañarla sin que le cobren nada",
+              "correcta": true,
+              "porque": "Correcto. Ella elige a una persona de confianza, y no se cobra por ese derecho."
+            },
+            {
+              "id": "b",
+              "texto": "Que solo puede acompañarla el padre del bebé",
+              "porque": "Falso. La persona la elige ella."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede acompañarla si paga una tarifa única",
+              "porque": "Falso. La ley no permite cobrar por la compañía."
+            },
+            {
+              "id": "d",
+              "texto": "Que la compañía empieza después de nacer el bebé",
+              "porque": "Falso. Cubre también el trabajo de parto y el parto."
+            }
+          ],
+          "fuentes": [
+            "ley-2244-2022",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cuál de estas prácticas **no** se recomienda de rutina en el parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dejar que ella beba y se mueva",
+              "porque": "Falso. Sí se recomienda: es parte del buen trato y de la norma."
+            },
+            {
+              "id": "b",
+              "texto": "Dejar al bebé piel a piel con ella",
+              "porque": "Falso. Sí se recomienda durante la primera hora si los dos están bien."
+            },
+            {
+              "id": "c",
+              "texto": "Hacer un corte en el periné",
+              "correcta": true,
+              "porque": "Correcto. La episiotomía se hace solo si hay una razón clínica."
+            },
+            {
+              "id": "d",
+              "texto": "Poner oxitocina al nacer el bebé",
+              "porque": "Falso. Sí se recomienda, para prevenir la hemorragia."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "oms-guia-parto-2020"
+          ]
+        }
+      ]
+    }
+  ]
+}

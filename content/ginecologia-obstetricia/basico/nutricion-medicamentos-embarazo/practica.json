@@ -1,0 +1,2554 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "comer-por-dos",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué hay de cierto en \"comer por dos\"?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es cierto desde el primer trimestre: se necesita casi el doble",
+          "porque": "Falso. En el primer trimestre, en general, no hace falta comer más."
+        },
+        {
+          "id": "b",
+          "texto": "Es un mito: cambia la calidad, no el doble de cantidad",
+          "correcta": true,
+          "porque": "Correcto. Después del primer trimestre se necesita un poco más, no el doble."
+        },
+        {
+          "id": "c",
+          "texto": "Es cierto solo si el embarazo es de un único feto",
+          "porque": "Falso. Con un feto tampoco se duplica la comida."
+        },
+        {
+          "id": "d",
+          "texto": "Es un mito, porque lo indicado es comer un poco menos que antes",
+          "porque": "Falso. No se recomienda comer menos: en el embarazo no se busca bajar de peso."
+        }
+      ],
+      "fuentes": [
+        "acog-alimentacion",
+        "icbf-gestantes-2018"
+      ],
+      "seccion": "comer-mejor-no-por-dos",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo cambia la cantidad de comida que se necesita a lo largo del embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aumenta mucho al comienzo y baja al final",
+              "porque": "Falso. Es al contrario: al comienzo casi no cambia."
+            },
+            {
+              "id": "b",
+              "texto": "Se duplica desde la primera semana y se mantiene así",
+              "porque": "Falso. En ningún momento hace falta el doble."
+            },
+            {
+              "id": "c",
+              "texto": "No cambia nunca, y comer más es un error",
+              "porque": "Falso. Después del primer trimestre sí se necesita un poco más."
+            },
+            {
+              "id": "d",
+              "texto": "Casi no cambia al comienzo y luego sube un poco",
+              "correcta": true,
+              "porque": "Correcto. Lo que más importa todo el tiempo es la calidad."
+            }
+          ],
+          "fuentes": [
+            "cdc-peso-embarazo",
+            "acog-alimentacion"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Zaira tiene 15 semanas. Cuenta en voz baja que en su casa hay días sin almuerzo. Ya le dieron una lista de alimentos ricos en hierro. ¿Qué falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Repetirle la lista con más detalle y citarla en un mes",
+              "porque": "Falso. El problema no es que no sepa: no puede comprarlos."
+            },
+            {
+              "id": "b",
+              "texto": "Cambiar la lista por un batido para reemplazar el almuerzo",
+              "porque": "Falso. No resuelve la falta de comida ni asegura el seguimiento."
+            },
+            {
+              "id": "c",
+              "texto": "Canalizarla a un programa social y hacerle seguimiento",
+              "correcta": true,
+              "porque": "Correcto. Lo pide la Resolución 3280 cuando es difícil conseguir alimentos."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que ahorre en otras cosas para poder comprar carne",
+              "porque": "Falso. La culpa sin ayudar. Lo que corresponde es canalizarla a un programa social."
+            }
+          ],
+          "fuentes": [
+            "icbf-facilitador-2018",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Irene no come carne y quiere aprovechar mejor el hierro del fríjol y la lenteja. ¿Qué cambio le ayuda más en el almuerzo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Acompañarlos con un vaso de leche",
+              "porque": "Falso. La leche estorba la absorción del hierro. Se toma en otro momento del día."
+            },
+            {
+              "id": "b",
+              "texto": "Acompañarlos con una guayaba",
+              "correcta": true,
+              "porque": "Correcto. La vitamina C ayuda a absorber el hierro de los granos."
+            },
+            {
+              "id": "c",
+              "texto": "Acompañarlos con un café negro",
+              "porque": "Falso. El café estorba la absorción del hierro y suma cafeína."
+            },
+            {
+              "id": "d",
+              "texto": "Acompañarlos con una bebida energizante",
+              "porque": "Falso. Trae azúcar y cafeína, y no ayuda a absorber el hierro."
+            }
+          ],
+          "fuentes": [
+            "icbf-facilitador-2018",
+            "sp-hierro"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "baja",
+          "enunciado": "Mireya está de 7 semanas. Su familia le sirve el doble \"para que el bebé crezca\" y ella queda con náuseas. ¿Qué le explicas a la familia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que insistan: ahora necesita más comida",
+              "porque": "Falso. En el primer trimestre, en general, no se necesita comer más."
+            },
+            {
+              "id": "b",
+              "texto": "Que le den doble ración solo al desayuno",
+              "porque": "Falso. No hace falta el doble en ninguna comida."
+            },
+            {
+              "id": "c",
+              "texto": "Que ahora no necesita más cantidad, sino variedad",
+              "correcta": true,
+              "porque": "Correcto. Y porciones que ella tolere. Más adelante necesitará un poco más."
+            },
+            {
+              "id": "d",
+              "texto": "Que conviene que coma menos ahora para compensar los últimos meses",
+              "porque": "Falso. No se trata de comer menos ni de ahorrar para después."
+            }
+          ],
+          "fuentes": [
+            "acog-alimentacion",
+            "cdc-peso-embarazo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acido-folico",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "En Colombia, ¿qué ácido fólico se indica a la mayoría de quienes buscan un embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0,4 mg al día, desde el primer control y hasta el parto",
+          "porque": "Falso. La dosis es esa, pero se empieza antes de concebir y va hasta la semana 12."
+        },
+        {
+          "id": "b",
+          "texto": "4 mg al día, desde antes de concebir y hasta la semana 12",
+          "porque": "Falso. Esa dosis es para quien tiene más riesgo, como un hijo anterior con un defecto del tubo neural."
+        },
+        {
+          "id": "c",
+          "texto": "0,4 mg al día, desde antes de concebir y hasta la semana 12",
+          "correcta": true,
+          "porque": "Correcto. Son 400 microgramos. El tubo neural se cierra muy pronto."
+        },
+        {
+          "id": "d",
+          "texto": "40 mg al día, desde que falta la regla y hasta la semana 12",
+          "porque": "Falso. Es cien veces más que la dosis habitual, y además empieza tarde."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "gpc-embarazo-2013"
+      ],
+      "seccion": "acido-folico-desde-antes-del-embarazo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué se busca prevenir con el ácido fólico al comienzo del embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los defectos del tubo neural",
+              "correcta": true,
+              "porque": "Correcto. Ese tubo será el cerebro y la médula."
+            },
+            {
+              "id": "b",
+              "texto": "Las náuseas y el vómito de los primeros meses",
+              "porque": "Falso. El ácido fólico no se da para eso. Las náuseas tienen otros tratamientos."
+            },
+            {
+              "id": "c",
+              "texto": "La toxoplasmosis del feto",
+              "porque": "Falso. Es una infección: se previene con carne bien cocida, verduras lavadas y manos limpias."
+            },
+            {
+              "id": "d",
+              "texto": "La diabetes que aparece en la segunda mitad",
+              "porque": "Falso. No se da para eso. La diabetes se busca con exámenes en el control prenatal."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "cdc-acido-folico"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "El primer hijo de Dalia nació con espina bífida y ahora busca otro embarazo. Piensa tomar diez multivitamínicos al día para llegar a la dosis alta. ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tomar los diez, porque la dosis alta es diez veces la habitual",
+              "porque": "Falso. La cuenta es cierta, pero así tomaría demasiada vitamina A."
+            },
+            {
+              "id": "b",
+              "texto": "Tomar uno: la dosis habitual le alcanza",
+              "porque": "Falso. Con ese antecedente, la norma colombiana indica 4 mg al día."
+            },
+            {
+              "id": "c",
+              "texto": "Tomar cinco, y desde la prueba positiva",
+              "porque": "Falso. Mantiene el exceso de vitamina A y empieza tarde: son al menos 3 meses antes de concebir."
+            },
+            {
+              "id": "d",
+              "texto": "Pedir que le formulen los 4 mg en un solo producto",
+              "correcta": true,
+              "porque": "Correcto. Y empezar al menos 3 meses antes de concebir."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "acog-alimentacion"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Yurani acaba de saber que está de 6 semanas. No tomaba ácido fólico y se siente culpable. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Empieza hoy mismo, y no es culpa tuya\"",
+              "correcta": true,
+              "porque": "Correcto. Cuanto antes, mejor, y sigue hasta la semana 12. Muchos embarazos no se planean."
+            },
+            {
+              "id": "b",
+              "texto": "\"Ya no sirve, así que no lo tomes\"",
+              "porque": "Falso. Sigue indicado hasta la semana 12: se empieza ahora."
+            },
+            {
+              "id": "c",
+              "texto": "\"Espera al control de la semana 12 para que te lo formulen\"",
+              "porque": "Falso. En la 12 termina la etapa en que se indica. Se empieza hoy."
+            },
+            {
+              "id": "d",
+              "texto": "\"Toma el doble esta semana para recuperar lo que faltó\"",
+              "porque": "Falso. No se recupera doblando la dosis. Se empieza con la habitual."
+            }
+          ],
+          "fuentes": [
+            "oms-hierro-folico",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Tatiana tiene epilepsia, toma un tratamiento que la controla y quiere un embarazo. ¿Qué ácido fólico indica la Resolución 3280 en su caso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ninguno, porque estorba el tratamiento de la epilepsia",
+              "porque": "Falso. Al contrario, la norma le indica una dosis más alta."
+            },
+            {
+              "id": "b",
+              "texto": "0,4 mg al día, como a las demás",
+              "porque": "Falso. Con epilepsia, la norma indica una dosis mayor."
+            },
+            {
+              "id": "c",
+              "texto": "4 mg al día, desde antes de concebir",
+              "correcta": true,
+              "porque": "Correcto. Lo formula un profesional, que además revisa su tratamiento sin suspenderlo de golpe."
+            },
+            {
+              "id": "d",
+              "texto": "4 mg al día, pero solo a partir de la semana 12",
+              "porque": "Falso. En la 12 el tubo neural ya se cerró. Se empieza antes de concebir."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "nice-ng247"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hierro-calcio",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo se toman el hierro y el calcio en el mismo día?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Juntos y con leche, para que caigan mejor al estómago",
+          "porque": "Falso. El calcio y la leche estorban la absorción del hierro."
+        },
+        {
+          "id": "b",
+          "texto": "En días alternos, uno cada día",
+          "porque": "Falso. Los dos se toman a diario; lo que cambia es la hora."
+        },
+        {
+          "id": "c",
+          "texto": "Juntos, pero siempre con el estómago vacío",
+          "porque": "Falso. Aunque no haya comida, el calcio estorba al hierro."
+        },
+        {
+          "id": "d",
+          "texto": "Separados al menos una hora, y sin leche",
+          "correcta": true,
+          "porque": "Correcto. Lo pide la guía colombiana de 2013."
+        }
+      ],
+      "fuentes": [
+        "gpc-embarazo-2013",
+        "sp-hierro"
+      ],
+      "seccion": "hierro-y-calcio-a-horas-distintas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Para qué se indica calcio en Colombia desde la semana 14?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para bajar el riesgo de preeclampsia",
+              "correcta": true,
+              "porque": "Correcto. La norma indica 1.200 mg al día."
+            },
+            {
+              "id": "b",
+              "texto": "Para que el hierro se absorba mejor",
+              "porque": "Falso. Hace lo contrario: estorba al hierro. Por eso se separan."
+            },
+            {
+              "id": "c",
+              "texto": "Para evitar los calambres de las piernas en la noche",
+              "porque": "Falso. No es la razón de la norma, que lo da por el riesgo de preeclampsia."
+            },
+            {
+              "id": "d",
+              "texto": "Para prevenir los defectos del tubo neural del feto",
+              "porque": "Falso. Eso lo hace el ácido fólico, y a la semana 14 el tubo ya se cerró."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "gpc-embarazo-2013"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Luz tiene 20 semanas. Toma a la vez el hierro, el calcio y un vaso de leche, \"para no olvidar ninguno\". ¿Qué le propones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dejar el calcio y seguir con la leche",
+              "porque": "Falso. El calcio sigue indicado. Solo cambia la hora."
+            },
+            {
+              "id": "b",
+              "texto": "Mover el calcio y la leche a otra hora",
+              "correcta": true,
+              "porque": "Correcto. Así se absorbe mejor el hierro. Una alarma en el teléfono le ayuda a recordar."
+            },
+            {
+              "id": "c",
+              "texto": "Dejar el hierro hasta que termine la caja de calcio",
+              "porque": "Falso. Se quedaría sin hierro varias semanas. Los dos se toman, a horas distintas."
+            },
+            {
+              "id": "d",
+              "texto": "Seguir igual, porque lo importante es que no olvida nada",
+              "porque": "Falso. Así aprovecha menos el hierro. Se puede conservar la rutina con dos horarios."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "sp-hierro"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una caja dice \"sulfato ferroso 300 mg\". Un estudiante concluye que cada tableta aporta 300 mg de hierro. ¿Cuál es el error?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ninguno: el número de la caja es siempre el hierro que se absorbe",
+              "porque": "Falso. Es el peso de la sal, y además no todo se absorbe."
+            },
+            {
+              "id": "b",
+              "texto": "La tableta aporta más, porque el sulfato multiplica el hierro",
+              "porque": "Falso. Aporta menos: el sulfato también pesa."
+            },
+            {
+              "id": "c",
+              "texto": "Confunde el peso de la sal con el hierro elemental",
+              "correcta": true,
+              "porque": "Correcto. Esa tableta trae cerca de 60 mg de hierro elemental."
+            },
+            {
+              "id": "d",
+              "texto": "El sulfato ferroso no tiene hierro, sino calcio",
+              "porque": "Falso. Es una de las sales de hierro más usadas."
+            }
+          ],
+          "fuentes": [
+            "oms-hierro-folico",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Sandra dejó el hierro hace dos semanas porque la estriñe. No se lo contó a nadie. ¿Qué respuesta le ayuda más?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Hiciste bien: si cae mal, es que no lo necesitas\"",
+              "porque": "Falso. Que moleste no significa que sobre. Hay formas de ajustarlo."
+            },
+            {
+              "id": "b",
+              "texto": "\"Vuelve a tomarlo igual y aguanta: es por tu bien\"",
+              "porque": "Falso. Así lo volverá a dejar. Se busca cómo hacerlo tolerable."
+            },
+            {
+              "id": "c",
+              "texto": "\"Tómalo con leche, que así no estriñe\"",
+              "porque": "Falso. La leche estorba su absorción y no resuelve el estreñimiento."
+            },
+            {
+              "id": "d",
+              "texto": "\"Gracias por contarlo. Miremos cómo ajustarlo\"",
+              "correcta": true,
+              "porque": "Correcto. Estreñir es un efecto conocido. Se ajusta con quien la controla, sin dejarlo."
+            }
+          ],
+          "fuentes": [
+            "sp-hierro",
+            "gpc-embarazo-2013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hablar-del-peso",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué se hace primero antes de pesar a una embarazada?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Decirle cuánto debería haber subido",
+          "porque": "Falso. Empezar por la meta suena a examen. Primero se pide permiso."
+        },
+        {
+          "id": "b",
+          "texto": "Pedirle permiso y explicarle para qué sirve",
+          "correcta": true,
+          "porque": "Correcto. También se busca un lugar privado y se pregunta si quiere saber la cifra."
+        },
+        {
+          "id": "c",
+          "texto": "Calcular su índice de masa corporal a simple vista y anotarlo",
+          "porque": "Falso. No se calcula a ojo, y falta lo primero: su permiso."
+        },
+        {
+          "id": "d",
+          "texto": "Preguntarle qué comió ayer, para compararlo con la cifra",
+          "porque": "Falso. Parece un interrogatorio. Primero se pide permiso y se explica."
+        }
+      ],
+      "fuentes": [
+        "nice-ng247",
+        "gpc-embarazo-2013"
+      ],
+      "seccion": "como-hablar-del-peso",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué se recomienda si el peso es alto durante el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una dieta baja en calorías",
+              "porque": "Falso. La guía colombiana de 2013 no la recomienda: no ayuda y puede causar daño."
+            },
+            {
+              "id": "b",
+              "texto": "Saltarse la cena mientras no haya náuseas",
+              "porque": "Falso. Es una restricción, y en el embarazo no se busca bajar de peso."
+            },
+            {
+              "id": "c",
+              "texto": "Comer mejor, sin buscar bajar de peso",
+              "correcta": true,
+              "porque": "Correcto. Lo dicen la guía colombiana de 2013 y la inglesa de 2025."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar al parto para volver a hablar de comida",
+              "porque": "Falso. Sí se habla de alimentación y se ofrece apoyo, sin restringir."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "nice-ng247"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Karol sube a la báscula mirando al techo y dice: \"No me digas cuánto peso\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Anotarlo y no decirle la cifra",
+              "correcta": true,
+              "porque": "Correcto. Puede elegir no saberla. Después se le pregunta, con tacto, cómo se siente con la comida."
+            },
+            {
+              "id": "b",
+              "texto": "Decírselo igual, porque es un dato suyo y debe conocerlo",
+              "porque": "Falso. Tiene derecho a conocerlo y también a no querer oírlo."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle solo si subió mucho, para que se cuide",
+              "porque": "Falso. Es contarle justo lo que pidió no oír, y con un juicio."
+            },
+            {
+              "id": "d",
+              "texto": "Dejar de pesarla en todos los controles, sin preguntarle",
+              "porque": "Falso. Se decide con ella. Con su permiso, el dato sirve."
+            }
+          ],
+          "fuentes": [
+            "nice-ng247",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Pilar tiene 22 semanas. Cuenta que vomita a propósito después de comer, \"para no pasarme\". ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Felicitarla por cuidarse y pesarla más",
+              "porque": "Falso. Vomitar a propósito es una señal de alarma, y pesarla más puede empeorarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Explicarle los riesgos y volver a verla en el control siguiente",
+              "porque": "Falso. Informar no basta y esperar es peligroso para ella."
+            },
+            {
+              "id": "c",
+              "texto": "Darle una dieta estricta y controles",
+              "porque": "Falso. Restringir suele empeorar el problema."
+            },
+            {
+              "id": "d",
+              "texto": "Ofrecerle pronto apoyo de nutrición y salud mental",
+              "correcta": true,
+              "porque": "Correcto. Puede ser un trastorno de la conducta alimentaria. Se escucha sin juzgar."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "nice-ng247"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Rosalba dice, con vergüenza, que tiene ganas de comer tierra. ¿Cómo se entiende?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es un antojo: no hace falta anotarlo",
+              "porque": "Falso. Se anota y se conversa: la norma pide preguntar por ello."
+            },
+            {
+              "id": "b",
+              "texto": "Es pica: se anota y se estudia, sin burla",
+              "correcta": true,
+              "porque": "Correcto. Es el deseo de comer cosas que no son alimento. La Resolución 3280 pide buscarlo."
+            },
+            {
+              "id": "c",
+              "texto": "Es falta de calcio: que tome leche",
+              "porque": "Falso. No se puede concluir eso por el antojo. Primero se conversa y se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Es una forma de llamar la atención de la familia",
+              "porque": "Falso. Es un síntoma conocido, no una actuación. Se atiende con respeto."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "sp-hierro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuanto-peso",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿De qué depende el aumento de peso que se espera en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De la edad y de cuántos embarazos ha tenido antes",
+          "porque": "Falso. Las tablas no parten de ahí, aunque esos datos importan para otras cosas."
+        },
+        {
+          "id": "b",
+          "texto": "Del peso que se calcula para el feto en la ecografía",
+          "porque": "Falso. Las tablas parten del cuerpo de ella antes del embarazo."
+        },
+        {
+          "id": "c",
+          "texto": "Del índice de masa corporal antes del embarazo",
+          "correcta": true,
+          "porque": "Correcto. A menor índice, más aumento se espera."
+        },
+        {
+          "id": "d",
+          "texto": "Del aumento que tuvo su mamá en cada embarazo",
+          "porque": "Falso. No es un criterio de ninguna de las dos tablas."
+        }
+      ],
+      "fuentes": [
+        "res-2465-2016",
+        "res-3280-2018"
+      ],
+      "seccion": "cuanto-peso-se-espera",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "La tabla de Colombia y la de Estados Unidos no coinciden. ¿Qué precaución evita un error?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No mezclar el índice de una con los kilos de la otra",
+              "correcta": true,
+              "porque": "Correcto. Los cortes son distintos. En Colombia se usan los de la norma colombiana."
+            },
+            {
+              "id": "b",
+              "texto": "Promediar las dos cifras y dar el resultado como meta para ella",
+              "porque": "Falso. El promedio no viene de ninguna guía."
+            },
+            {
+              "id": "c",
+              "texto": "Usar siempre la que permita ganar menos peso",
+              "porque": "Falso. No se elige por restringir. Se usa completa la tabla del país."
+            },
+            {
+              "id": "d",
+              "texto": "Usar la de Estados Unidos si ella ha tenido otros embarazos",
+              "porque": "Falso. El número de embarazos no decide la tabla."
+            }
+          ],
+          "fuentes": [
+            "res-2465-2016",
+            "barbour-2012"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Marcela tiene 30 años y un solo feto. Antes del embarazo, su índice de masa corporal era 22. Según la norma colombiana, ¿qué aumento total se espera?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De 6 a 7 kg",
+              "porque": "Falso. Es lo que se espera con un índice de 30 o más."
+            },
+            {
+              "id": "b",
+              "texto": "De 7 a 10 kg",
+              "porque": "Falso. Es lo que se espera con un índice de 25 a 29,9."
+            },
+            {
+              "id": "c",
+              "texto": "De 10 a 13 kg",
+              "correcta": true,
+              "porque": "Correcto. Corresponde a un índice de 20 a 24,9."
+            },
+            {
+              "id": "d",
+              "texto": "De 12 a 18 kg",
+              "porque": "Falso. Es lo que se espera con un índice menor de 20."
+            }
+          ],
+          "fuentes": [
+            "res-2465-2016",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Paola, adulta y con un solo feto, tenía un índice de 19 antes del embarazo. En Colombia se esperan de 12 a 18 kg. En la tabla de Estados Unidos le salen de 11,5 a 16 kg. ¿Por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque una de las tablas es para gemelos",
+              "porque": "Falso. Las dos son para un solo feto."
+            },
+            {
+              "id": "b",
+              "texto": "Porque 19 cae en grupos distintos según la tabla",
+              "correcta": true,
+              "porque": "Correcto. En Colombia el primer grupo llega hasta 20; en Estados Unidos, hasta 18,5."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el índice se calcula con una fórmula distinta en cada país",
+              "porque": "Falso. La fórmula es la misma. Cambian los cortes."
+            },
+            {
+              "id": "d",
+              "texto": "Porque una tabla usa el peso del parto",
+              "porque": "Falso. Las dos parten del peso de antes del embarazo. Lo que cambia son los cortes."
+            }
+          ],
+          "fuentes": [
+            "res-2465-2016",
+            "barbour-2012"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Con 33 semanas, Ofelia sube 3 kg en una semana y tiene la cara y las manos hinchadas. Una compañera propone hablarle de porciones. ¿Qué es más urgente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pedirle un registro de comidas por siete días",
+              "porque": "Falso. No explica un cambio tan rápido, y hace perder tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "Quitarle la sal y pesarla en un mes",
+              "porque": "Falso. Puede ser preeclampsia. Se revisa hoy."
+            },
+            {
+              "id": "c",
+              "texto": "Explicarle que la hinchazón es normal",
+              "porque": "Falso. La de los pies al final del día suele serlo. De golpe y en cara y manos, no."
+            },
+            {
+              "id": "d",
+              "texto": "Tomarle la presión hoy mismo y revisarla",
+              "correcta": true,
+              "porque": "Correcto. Un aumento de golpe con esa hinchazón puede ser preeclampsia."
+            }
+          ],
+          "fuentes": [
+            "nice-ng133",
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alimentos-evitar",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué se evitan la leche cruda y sus quesos en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque pueden traer listeria",
+          "correcta": true,
+          "porque": "Correcto. Es una bacteria que crece incluso en la nevera y puede causar la pérdida del embarazo."
+        },
+        {
+          "id": "b",
+          "texto": "Porque tienen demasiado mercurio",
+          "porque": "Falso. El mercurio es el problema de peces grandes, como el tiburón."
+        },
+        {
+          "id": "c",
+          "texto": "Porque tienen demasiada vitamina A",
+          "porque": "Falso. Ese es el problema del hígado en exceso."
+        },
+        {
+          "id": "d",
+          "texto": "Porque el calcio de la leche cruda no se absorbe",
+          "porque": "Falso. Sí se absorbe. El problema es la infección, y por eso se elige pasteurizada."
+        }
+      ],
+      "fuentes": [
+        "cdc-alimentos-embarazo",
+        "sp-listeriosis"
+      ],
+      "seccion": "alimentos-que-conviene-evitar",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué se aconseja sobre el pescado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Evitarlo todo, por el mercurio",
+              "porque": "Falso. No se prohíbe: se eligen los que tienen poco."
+            },
+            {
+              "id": "b",
+              "texto": "Comer solo los grandes, porque son los más nutritivos",
+              "porque": "Falso. Los grandes que cazan a otros, como el tiburón, son los que más mercurio acumulan."
+            },
+            {
+              "id": "c",
+              "texto": "Comerlo crudo, porque al cocinarlo se concentra el mercurio",
+              "porque": "Falso. Crudo puede traer infecciones, y el mercurio no se evita así."
+            },
+            {
+              "id": "d",
+              "texto": "Elegir los de poco mercurio, y cocidos",
+              "correcta": true,
+              "porque": "Correcto. La sardina y la tilapia son ejemplos."
+            }
+          ],
+          "fuentes": [
+            "fda-pescado",
+            "invima-mercurio"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Azucena está embarazada, tiene un gato y le dijeron que debe regalarlo. ¿Qué le aconsejas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Regalarlo hoy mismo, por precaución",
+              "porque": "Falso. El parásito sale en las heces, no se contagia por estar cerca."
+            },
+            {
+              "id": "b",
+              "texto": "Que otra persona limpie la arena cada día",
+              "correcta": true,
+              "porque": "Correcto. Si lo hace ella, con guantes y lavándose las manos. El gato se queda."
+            },
+            {
+              "id": "c",
+              "texto": "Que limpie la arena ella misma, pero solo una vez al mes",
+              "porque": "Falso. Las heces de más de un día son las que pueden contagiar. Se limpia a diario."
+            },
+            {
+              "id": "d",
+              "texto": "Darle carne cruda, para que se fortalezca y no se enferme",
+              "porque": "Falso. La carne cruda es una forma de infectar al gato."
+            }
+          ],
+          "fuentes": [
+            "cdc-toxoplasmosis",
+            "sp-toxoplasmosis-congenita"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Brenda compra queso campesino con etiqueta \"pasteurizado\". Pregunta si puede comerlo frío. ¿Cuál es la respuesta más segura?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Sí, porque la leche pasteurizada elimina cualquier riesgo\"",
+              "porque": "Falso. Se puede contaminar después, al prepararlo."
+            },
+            {
+              "id": "b",
+              "texto": "\"Sí, si lo guardas siempre en la nevera\"",
+              "porque": "Falso. La listeria crece incluso en la nevera."
+            },
+            {
+              "id": "c",
+              "texto": "\"Mejor caliéntalo hasta que humee\"",
+              "correcta": true,
+              "porque": "Correcto. Es lo que aconseja Estados Unidos en 2026 para los quesos frescos."
+            },
+            {
+              "id": "d",
+              "texto": "\"No, porque en el embarazo no se come ningún queso\"",
+              "porque": "Falso. Hay quesos permitidos, como los duros pasteurizados, y el fresco se puede calentar."
+            }
+          ],
+          "fuentes": [
+            "cdc-alimentos-embarazo",
+            "nhs-alimentos-evitar"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Fabiola tiene 24 semanas. Hace unos días comió queso de leche cruda, y desde anoche tiene fiebre y malestar como de gripa. ¿Qué hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Espera: la gripa se quita sola",
+              "porque": "Falso. Con fiebre en el embarazo no se espera, y menos después de ese queso."
+            },
+            {
+              "id": "b",
+              "texto": "Toma un antigripal y consulta solo si aparece diarrea",
+              "porque": "Falso. La listeriosis puede dar solo fiebre y malestar. Además, un antigripal puede traer un antiinflamatorio."
+            },
+            {
+              "id": "c",
+              "texto": "Se queda tranquila: ya pasaron varios días",
+              "porque": "Falso. Los días que pasaron no descartan la infección."
+            },
+            {
+              "id": "d",
+              "texto": "Consulta hoy y cuenta lo del queso",
+              "correcta": true,
+              "porque": "Correcto. Puede ser listeriosis, que a veces empieza así de leve."
+            }
+          ],
+          "fuentes": [
+            "sp-listeriosis",
+            "nhs-alimentos-evitar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cafeina",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál es el límite de cafeína al día que aconsejan Estados Unidos y el Reino Unido en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "100 mg",
+          "porque": "Falso. Está por debajo del límite que dan esas guías."
+        },
+        {
+          "id": "b",
+          "texto": "200 mg",
+          "correcta": true,
+          "porque": "Correcto. Son unas dos tazas de café instantáneo."
+        },
+        {
+          "id": "c",
+          "texto": "300 mg",
+          "porque": "Falso. Es la cifra desde la cual la Organización Mundial de la Salud aconseja bajar el consumo."
+        },
+        {
+          "id": "d",
+          "texto": "400 mg",
+          "porque": "Falso. Es el doble de lo que aconsejan."
+        }
+      ],
+      "fuentes": [
+        "acog-cafeina",
+        "nhs-alimentos-evitar"
+      ],
+      "seccion": "cafeina-cuanto-es-demasiado",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cómo se explica que una guía diga 200 mg y otra, 300 mg?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una habla de café molido y la otra, de café instantáneo",
+              "porque": "Falso. Las dos cuentan miligramos de cafeína, venga de donde venga."
+            },
+            {
+              "id": "b",
+              "texto": "La de 300 mg es más nueva y reemplazó a la de 200 mg",
+              "porque": "Falso. No la reemplazó: la de 200 mg se reafirmó en 2026."
+            },
+            {
+              "id": "c",
+              "texto": "La de 200 mg es para quien tiene la presión alta",
+              "porque": "Falso. Es un límite para todas las embarazadas."
+            },
+            {
+              "id": "d",
+              "texto": "Son guías distintas, y la prudencia es quedarse en 200",
+              "correcta": true,
+              "porque": "Correcto. La Organización Mundial de la Salud aconseja bajar a quien pasa de 300."
+            }
+          ],
+          "fuentes": [
+            "oms-cafeina",
+            "acog-cafeina"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Lorena dejó el café \"por el embarazo\", pero toma dos bebidas energizantes, varios tés y gaseosa de cola cada día. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que todo eso también suma cafeína",
+              "correcta": true,
+              "porque": "Correcto. Se cuenta el total del día, no solo el café."
+            },
+            {
+              "id": "b",
+              "texto": "Que está bien: solo el café tiene cafeína",
+              "porque": "Falso. También la tienen el té, la cola, el chocolate y los energizantes."
+            },
+            {
+              "id": "c",
+              "texto": "Que debe dejar el té, y que lo demás no importa",
+              "porque": "Falso. Los energizantes son los que más conviene evitar."
+            },
+            {
+              "id": "d",
+              "texto": "Que el azúcar de esas bebidas anula el efecto de la cafeína",
+              "porque": "Falso. No lo anula, y además suma azúcar."
+            }
+          ],
+          "fuentes": [
+            "nhs-alimentos-evitar",
+            "acog-cafeina"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "baja",
+          "enunciado": "Violeta toma una taza pequeña de café instantáneo cada mañana. La regañaron y ahora tiene miedo. Es la única cafeína de su día. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Déjalo hoy: una sola taza ya es peligrosa\"",
+              "porque": "Falso. Las guías no piden dejarla del todo."
+            },
+            {
+              "id": "b",
+              "texto": "\"Cámbialo por una bebida energizante, que cansa menos\"",
+              "porque": "Falso. También trae cafeína, y mucha azúcar."
+            },
+            {
+              "id": "c",
+              "texto": "\"Puedes seguir: estás por debajo del límite\"",
+              "correcta": true,
+              "porque": "Correcto. Una taza trae cerca de la mitad de los 200 mg."
+            },
+            {
+              "id": "d",
+              "texto": "\"Tómalo solo los fines de semana\"",
+              "porque": "Falso. No hace falta: su consumo de cada día está dentro de lo aconsejado."
+            }
+          ],
+          "fuentes": [
+            "acog-cafeina",
+            "nhs-alimentos-evitar"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Regina calcula 350 mg de cafeína al día. Pregunta si es demasiado. ¿Qué respuesta es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No, porque la OMS permite hasta 400 mg",
+              "porque": "Falso. Esa organización aconseja bajar a quien pasa de 300 mg."
+            },
+            {
+              "id": "b",
+              "texto": "Sí, para todas las guías que vimos",
+              "correcta": true,
+              "porque": "Correcto. Pasa de 200 mg y también de 300 mg. Se le ayuda a bajar poco a poco."
+            },
+            {
+              "id": "c",
+              "texto": "Solo si está en el primer trimestre",
+              "porque": "Falso. El límite vale para todo el embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Solo si toda viene del café",
+              "porque": "Falso. Cuenta la suma, venga de donde venga."
+            }
+          ],
+          "fuentes": [
+            "nhs-alimentos-evitar",
+            "oms-cafeina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valorar-medicamento",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Además del posible daño del medicamento, ¿qué hay que poner siempre en la balanza?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El precio del medicamento frente al de otros parecidos",
+          "porque": "Falso. Puede importar para conseguirlo, pero no es lo que decide el riesgo."
+        },
+        {
+          "id": "b",
+          "texto": "La opinión de su familia sobre las pastillas",
+          "porque": "Falso. La decisión es de ella, con información."
+        },
+        {
+          "id": "c",
+          "texto": "El riesgo de no tratar la enfermedad",
+          "correcta": true,
+          "porque": "Correcto. A veces dejarlo hace más daño que tomarlo."
+        },
+        {
+          "id": "d",
+          "texto": "La letra que tenía el medicamento en los libros anteriores",
+          "porque": "Falso. Esas letras se retiraron porque confundían."
+        }
+      ],
+      "fuentes": [
+        "cdc-medicamentos-embarazo",
+        "nhs-medicamentos-embarazo"
+      ],
+      "seccion": "como-se-valora-un-medicamento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "Una ficha dice \"no hay datos suficientes en el embarazo\". ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no se sabe si es seguro o dañino",
+              "correcta": true,
+              "porque": "Correcto. Es muy común: menos del 10 % de los aprobados desde 1980 tiene información suficiente."
+            },
+            {
+              "id": "b",
+              "texto": "Que es seguro, porque nadie ha informado de daños",
+              "porque": "Falso. Que nadie lo haya estudiado no demuestra que sea seguro."
+            },
+            {
+              "id": "c",
+              "texto": "Que es dañino, aunque la ficha no lo diga",
+              "porque": "Falso. La falta de estudios tampoco demuestra daño."
+            },
+            {
+              "id": "d",
+              "texto": "Que está prohibido hasta que existan estudios",
+              "porque": "Falso. A veces se usa, si la enfermedad lo exige y no hay otra opción mejor."
+            }
+          ],
+          "fuentes": [
+            "cdc-medicamentos-embarazo",
+            "sp-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué Estados Unidos retiró las letras A, B, C, D y X?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque se demostró que todos los medicamentos son seguros",
+              "porque": "Falso. Algunos sí causan daño. Lo que cambió es cómo se informa."
+            },
+            {
+              "id": "b",
+              "texto": "Porque confundían el riesgo con la falta de estudios",
+              "correcta": true,
+              "porque": "Correcto. Hoy la etiqueta trae un texto con el riesgo y los datos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque se cambiaron por números del 1 al 5",
+              "porque": "Falso. No hay otra escala: hay un texto."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo servían para los medicamentos de venta libre",
+              "porque": "Falso. Se usaban en los medicamentos con fórmula."
+            }
+          ],
+          "fuentes": [
+            "fda-etiquetas",
+            "sp-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Un compañero lee en una aplicación antigua: \"categoría B\". Y le dice a la paciente: \"Es seguro\". ¿Qué le corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la B significa que es peligroso y hay que suspenderlo",
+              "porque": "Falso. Tampoco quería decir eso, y no se suspende por una letra."
+            },
+            {
+              "id": "b",
+              "texto": "Que la B solo vale si está en el tercer trimestre",
+              "porque": "Falso. Esas letras no dependían del trimestre, y ya no se usan."
+            },
+            {
+              "id": "c",
+              "texto": "Que la letra es válida, pero falta decirle la dosis",
+              "porque": "Falso. Las letras se retiraron en 2015. La dosis sí importa, pero con información actual."
+            },
+            {
+              "id": "d",
+              "texto": "Que esa letra se retiró y no garantizaba seguridad",
+              "correcta": true,
+              "porque": "Correcto. Hay que buscar información actual del medicamento."
+            }
+          ],
+          "fuentes": [
+            "fda-etiquetas",
+            "sp-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Miriam usa un inhalador que controla su asma. Una vecina le dice: \"Suspéndelo, por si acaso\". ¿Qué pregunta cambia más la decisión?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"¿Cuántas personas en internet lo dejaron?\"",
+              "porque": "Falso. Lo que hicieron otras no dice qué necesita ella."
+            },
+            {
+              "id": "b",
+              "texto": "\"¿Qué letra tenía el inhalador en el libro?\"",
+              "porque": "Falso. Esas letras ya no se usan."
+            },
+            {
+              "id": "c",
+              "texto": "\"¿Qué pasa con tu asma si lo dejas?\"",
+              "correcta": true,
+              "porque": "Correcto. Una crisis pone en peligro a la embarazada. Ese riesgo pesa en la balanza."
+            },
+            {
+              "id": "d",
+              "texto": "\"¿Se puede cambiar por una planta que ayude a respirar?\"",
+              "porque": "Falso. Una planta no reemplaza ese tratamiento, y natural no significa seguro."
+            }
+          ],
+          "fuentes": [
+            "cdc-medicamentos-embarazo",
+            "nhs-medicamentos-embarazo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consultar-hoy",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué el ácido valproico no se suspende por cuenta propia, si se evita en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque su efecto dañino solo aparece al dejarlo",
+          "porque": "Falso. El daño viene de tomarlo durante el embarazo."
+        },
+        {
+          "id": "b",
+          "texto": "Porque dejarlo de golpe puede causar convulsiones",
+          "correcta": true,
+          "porque": "Correcto. Se cambia rápido, pero con un especialista."
+        },
+        {
+          "id": "c",
+          "texto": "Porque después de la prueba positiva ya no causa daño",
+          "porque": "Falso. Sí puede: el cerebro se desarrolla durante todo el embarazo. Por eso se consulta hoy."
+        },
+        {
+          "id": "d",
+          "texto": "Porque no existe ningún otro tratamiento para la epilepsia",
+          "porque": "Falso. Hay otros. El cambio lo dirige un especialista."
+        }
+      ],
+      "fuentes": [
+        "mhra-valproato",
+        "sp-valproico"
+      ],
+      "seccion": "medicamentos-que-obligan-a-consultar-hoy",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué se hace con el enalapril o el losartán cuando se confirma un embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se siguen igual, para no perder el control",
+              "porque": "Falso. La presión se trata, pero con otro medicamento."
+            },
+            {
+              "id": "b",
+              "texto": "Se suspenden y se espera a que la presión suba para actuar",
+              "porque": "Falso. Quedaría sin tratamiento. Se cambia por otro."
+            },
+            {
+              "id": "c",
+              "texto": "Se cambian después de la semana 20, cuando empieza el riesgo",
+              "porque": "Falso. En esa mitad es cuando más dañan el riñón del feto. Se cambian antes."
+            },
+            {
+              "id": "d",
+              "texto": "Se cambian pronto por otro para la presión",
+              "correcta": true,
+              "porque": "Correcto. La guía inglesa dice que, de preferencia, en 2 días hábiles."
+            }
+          ],
+          "fuentes": [
+            "nice-ng133",
+            "bumps-ieca"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Carolina toma isotretinoína para el acné y hoy la prueba de embarazo salió positiva. ¿Qué hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La deja ya y consulta hoy mismo",
+              "correcta": true,
+              "porque": "Correcto. Es una de las que más malformaciones causan, y dejarla no la pone en peligro."
+            },
+            {
+              "id": "b",
+              "texto": "La deja y espera al control del mes siguiente",
+              "porque": "Falso. Dejarla es correcto, pero la consulta es hoy, para recibir información y apoyo."
+            },
+            {
+              "id": "c",
+              "texto": "Baja la dosis a la mitad",
+              "porque": "Falso. No hay una dosis segura en el embarazo. Se deja por completo."
+            },
+            {
+              "id": "d",
+              "texto": "La sigue tomando hasta que la atiendan",
+              "porque": "Falso. Es la excepción: esta sí se deja de inmediato."
+            }
+          ],
+          "fuentes": [
+            "sp-isotretinoina",
+            "sp-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Amparo tiene una válvula mecánica en el corazón y toma warfarina. Tiene un retraso de una semana y la prueba es positiva. ¿Qué es lo más seguro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Suspenderla hoy mismo, por el feto",
+              "porque": "Falso. El riesgo existe, pero sin ella puede formarse un coágulo en la válvula."
+            },
+            {
+              "id": "b",
+              "texto": "Cambiarla por ácido acetilsalicílico hasta la cita",
+              "porque": "Falso. No protege igual una válvula mecánica. El cambio lo decide un especialista."
+            },
+            {
+              "id": "c",
+              "texto": "Seguir tomándola y consultar de urgencia",
+              "correcta": true,
+              "porque": "Correcto. Un especialista decide cómo cambiarla, sin dejar la válvula desprotegida."
+            },
+            {
+              "id": "d",
+              "texto": "Seguir tomándola y contarlo en el primer control prenatal",
+              "porque": "Falso. No suspenderla es correcto, pero la consulta no espera."
+            }
+          ],
+          "fuentes": [
+            "bumps-warfarina",
+            "sp-warfarina"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Gladys toma metotrexato cada viernes por artritis. Es miércoles y acaba de saber que está embarazada. Quiere continuar el embarazo. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Toma la dosis del viernes y consulta la otra semana\"",
+              "porque": "Falso. Puede causar pérdida del embarazo y malformaciones. Se consulta antes de otra dosis."
+            },
+            {
+              "id": "b",
+              "texto": "\"Llama hoy a quien te lo formula, antes del viernes\"",
+              "correcta": true,
+              "porque": "Correcto. Hay otros tratamientos para la artritis que se pueden usar."
+            },
+            {
+              "id": "c",
+              "texto": "\"Toma la mitad el viernes, para que no te duela\"",
+              "porque": "Falso. La mitad también es riesgosa. Se llama antes de la siguiente dosis."
+            },
+            {
+              "id": "d",
+              "texto": "\"Es una dosis por semana, así que no afecta el embarazo\"",
+              "porque": "Falso. Aunque sea semanal, puede causar pérdida y malformaciones."
+            }
+          ],
+          "fuentes": [
+            "bumps-metotrexato",
+            "sp-metotrexato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolor-y-fiebre",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué se evita el ibuprofeno desde la semana 20?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque deja de quitar el dolor",
+          "porque": "Falso. Sigue quitándolo. El problema es el daño al feto."
+        },
+        {
+          "id": "b",
+          "texto": "Porque causa anemia en ella",
+          "porque": "Falso. No es la razón de la advertencia, que habla del riñón del feto."
+        },
+        {
+          "id": "c",
+          "texto": "Porque puede dañar el riñón del feto",
+          "correcta": true,
+          "porque": "Correcto. Entonces orina menos y baja el líquido."
+        },
+        {
+          "id": "d",
+          "texto": "Porque cierra el tubo neural antes de tiempo",
+          "porque": "Falso. El tubo neural se cierra hacia la semana 6. Lo que puede cerrar antes de tiempo es un vaso del corazón."
+        }
+      ],
+      "fuentes": [
+        "fda-aine-2020",
+        "mtb-ibuprofeno"
+      ],
+      "seccion": "dolor-y-fiebre-que-se-usa",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué se sabe hoy del paracetamol y el autismo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que lo causa, si se toma en el primer trimestre",
+              "porque": "Falso. Ninguna agencia afirma que se haya demostrado."
+            },
+            {
+              "id": "b",
+              "texto": "Que lo previene, si se usa para bajar la fiebre",
+              "porque": "Falso. No se da para eso. Tratar la fiebre tiene otros beneficios."
+            },
+            {
+              "id": "c",
+              "texto": "Que lo causa solo cuando se combina con cafeína",
+              "porque": "Falso. No hay demostración de eso."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se ha demostrado que lo cause",
+              "correcta": true,
+              "porque": "Correcto. En eso coinciden incluso las agencias que piden más cautela."
+            }
+          ],
+          "fuentes": [
+            "acog-paracetamol",
+            "ema-paracetamol"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Con 18 semanas, Nidia tiene fiebre de 39 °C. No toma nada porque leyó que el paracetamol causa autismo. ¿Qué le aconsejas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tomarlo y consultar hoy por la fiebre",
+              "correcta": true,
+              "porque": "Correcto. No se ha demostrado que cause autismo, y la fiebre sin tratar también hace daño. Falta buscar la causa."
+            },
+            {
+              "id": "b",
+              "texto": "Aguantar la fiebre, porque es más segura que cualquier pastilla",
+              "porque": "Falso. La fiebre sin tratar también tiene riesgos para ella y para el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Tomarlo cada día hasta el parto, para prevenir otra fiebre",
+              "porque": "Falso. Se usa la menor dosis y el menor tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "Tomar ibuprofeno, que no tiene esa discusión",
+              "porque": "Falso. Los antiinflamatorios se evitan desde la 20 y antes también se consultan."
+            }
+          ],
+          "fuentes": [
+            "acog-paracetamol",
+            "smfm-paracetamol"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Beatriz le indicaron una dosis baja de ácido acetilsalicílico por su riesgo de preeclampsia. A la semana 22 lee que \"los antiinflamatorios se evitan desde la 20\" y quiere dejarla. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que haga una pausa hasta la semana 30",
+              "porque": "Falso. No hay que hacer pausas por esa advertencia."
+            },
+            {
+              "id": "b",
+              "texto": "Que esa dosis baja es la excepción",
+              "correcta": true,
+              "porque": "Correcto. Sigue tomándola como se la indicaron, y puede resolver sus dudas con quien la controla."
+            },
+            {
+              "id": "c",
+              "texto": "Que la cambie por ibuprofeno, que es más suave",
+              "porque": "Falso. El ibuprofeno sí se evita desde la 20, y no previene la preeclampsia."
+            },
+            {
+              "id": "d",
+              "texto": "Que la deje, porque la advertencia es para todos",
+              "porque": "Falso. La misma advertencia exceptúa esa dosis baja indicada por un profesional."
+            }
+          ],
+          "fuentes": [
+            "fda-aine-2020",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Con 31 semanas, Olga toma diclofenaco desde hace tres días por dolor de espalda. Un familiar se lo compró. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le dices que siga dos días más, para completar el tratamiento",
+              "porque": "Falso. No hay un tratamiento que completar, y a esta altura se evita."
+            },
+            {
+              "id": "b",
+              "texto": "La tranquilizas: no llega al feto",
+              "porque": "Falso. Sí llega. Puede afectar el riñón y un vaso del corazón."
+            },
+            {
+              "id": "c",
+              "texto": "Le pides que no tome más y la revisan hoy",
+              "correcta": true,
+              "porque": "Correcto. Conviene mirar cómo está el feto y buscar otro alivio, sin culparla."
+            },
+            {
+              "id": "d",
+              "texto": "Le cambias el diclofenaco por naproxeno, que dura más",
+              "porque": "Falso. Es del mismo grupo y tiene el mismo problema."
+            }
+          ],
+          "fuentes": [
+            "fda-aine-2020",
+            "mtb-ibuprofeno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-suspender",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Una embarazada toma un tratamiento diario y duda si es seguro. ¿Qué hace mientras consigue la cita?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lo deja, y lo retoma si se siente mal",
+          "porque": "Falso. Dejar la enfermedad sin tratar puede ser peor."
+        },
+        {
+          "id": "b",
+          "texto": "Lo toma un día sí y otro no, para reducir el riesgo",
+          "porque": "Falso. Así tampoco queda bien tratada. No se cambia por cuenta propia."
+        },
+        {
+          "id": "c",
+          "texto": "Lo cambia por el de una familiar que ya tuvo hijos",
+          "porque": "Falso. Cada tratamiento es para una persona. Puede ser inútil o peligroso."
+        },
+        {
+          "id": "d",
+          "texto": "Lo sigue tomando y llama hoy mismo",
+          "correcta": true,
+          "porque": "Correcto. Hay pocas excepciones, como la isotretinoína, que se deja de inmediato."
+        }
+      ],
+      "fuentes": [
+        "nhs-medicamentos-embarazo",
+        "cdc-medicamentos-embarazo"
+      ],
+      "seccion": "nunca-suspender-sola-un-tratamiento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué el tratamiento del VIH se mantiene durante el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque cuida a la embarazada y evita el contagio al bebé",
+              "correcta": true,
+              "porque": "Correcto. Con el virus controlado, el riesgo de que pase es mucho menor."
+            },
+            {
+              "id": "b",
+              "texto": "Porque elimina el virus por completo",
+              "porque": "Falso. El tratamiento lo controla, pero no lo elimina."
+            },
+            {
+              "id": "c",
+              "texto": "Porque solo sirve durante el parto",
+              "porque": "Falso. Sirve durante todo el embarazo y después."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el embarazo impide que el virus llegue a la sangre",
+              "porque": "Falso. El embarazo no lo frena. Lo que lo frena es el tratamiento."
+            }
+          ],
+          "fuentes": [
+            "hivinfo-embarazo",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Jimena está estable con sertralina. Al saber de su embarazo, su pareja le botó las pastillas \"por el bebé\". Lleva dos días sin tomarlas. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Decirle que ya pasó lo peor y que siga sin ellas",
+              "porque": "Falso. Puede recaer, y dejarlas de golpe también da síntomas."
+            },
+            {
+              "id": "b",
+              "texto": "Ayudarle a retomar el tratamiento hoy, con quien la controla",
+              "correcta": true,
+              "porque": "Correcto. Se le pregunta en privado cómo está y si se siente segura en casa."
+            },
+            {
+              "id": "c",
+              "texto": "Cambiarlas por una planta relajante hasta el parto",
+              "porque": "Falso. No reemplaza el tratamiento, y algunas plantas chocan con él."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar a que vuelva la tristeza para decidir si las necesita",
+              "porque": "Falso. Evitar la recaída es justo para lo que las toma."
+            }
+          ],
+          "fuentes": [
+            "acog-depresion",
+            "bumps-isrs"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Leonor toma levotiroxina por hipotiroidismo y tiene 6 semanas de embarazo. Pregunta si debe dejarla. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Déjala: el embarazo produce esa hormona de sobra\"",
+              "porque": "Falso. Con hipotiroidismo, suele faltar más en el embarazo, no menos."
+            },
+            {
+              "id": "b",
+              "texto": "\"Tómala solo si te sientes cansada\"",
+              "porque": "Falso. No se toma según el síntoma, sino todos los días."
+            },
+            {
+              "id": "c",
+              "texto": "\"Síguela y pide control pronto\"",
+              "correcta": true,
+              "porque": "Correcto. En el embarazo suele necesitarse una dosis mayor, y se ajusta con exámenes."
+            },
+            {
+              "id": "d",
+              "texto": "\"Síguela igual, y te haces el examen después del parto\"",
+              "porque": "Falso. Seguir es correcto, pero la dosis se revisa ahora y durante el embarazo."
+            }
+          ],
+          "fuentes": [
+            "acog-tiroides",
+            "sp-levotiroxina"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Con 9 semanas, Aurora vomita todo desde ayer, incluidas las pastillas de la epilepsia. No ha tenido convulsiones. ¿Qué es lo más seguro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que espere a que pase el vómito y las retome",
+              "porque": "Falso. Mientras tanto queda sin protección contra las convulsiones."
+            },
+            {
+              "id": "b",
+              "texto": "Que tome doble dosis cada vez que vomite",
+              "porque": "Falso. No sabe cuánto retuvo y puede intoxicarse."
+            },
+            {
+              "id": "c",
+              "texto": "Que cambie las pastillas por un té para las náuseas",
+              "porque": "Falso. El té no protege de las convulsiones."
+            },
+            {
+              "id": "d",
+              "texto": "Que busque atención hoy mismo",
+              "correcta": true,
+              "porque": "Correcto. Si no retiene las pastillas, pueden volver las convulsiones. También se trata el vómito."
+            }
+          ],
+          "fuentes": [
+            "nhs-epilepsia-embarazo",
+            "sp-valproico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lo-tome-sin-saber",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Alguien tomó un medicamento sin saber que estaba embarazada. ¿Qué significa esa exposición?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No significa, por sí sola, que haya daño",
+          "correcta": true,
+          "porque": "Correcto. Depende de qué fue, cuánto y en qué semana. Por eso se anota y se consulta."
+        },
+        {
+          "id": "b",
+          "texto": "Que el bebé nacerá con una malformación, aunque sea leve",
+          "porque": "Falso. De muchos medicamentos es poco probable que causen daño."
+        },
+        {
+          "id": "c",
+          "texto": "Que hay que interrumpir el embarazo",
+          "porque": "Falso. Una exposición, por sí sola, no obliga a interrumpir."
+        },
+        {
+          "id": "d",
+          "texto": "Que no hay nada que averiguar, porque ya ocurrió",
+          "porque": "Falso. Saber qué fue y cuándo permite explicar el riesgo y planear controles."
+        }
+      ],
+      "fuentes": [
+        "cdc-medicamentos-embarazo",
+        "bumps-isrs"
+      ],
+      "seccion": "lo-tome-sin-saber-que-estaba-embarazada",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué datos sirven más para valorar una exposición?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El precio, la marca y la farmacia donde se compró",
+              "porque": "Falso. La marca puede ayudar a saber qué contenía, pero lo demás no cambia el riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "Qué tomó, cuánto y qué días",
+              "correcta": true,
+              "porque": "Correcto. Con las fechas se sabe en qué semana estaba."
+            },
+            {
+              "id": "c",
+              "texto": "Si alguna amiga lo tomó y cómo le fue",
+              "porque": "Falso. El caso de otra persona no dice cuál es su riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Si el medicamento le quitó el dolor y en cuánto tiempo",
+              "porque": "Falso. Que haya funcionado no dice si es riesgoso para el embarazo."
+            }
+          ],
+          "fuentes": [
+            "cdc-medicamentos-embarazo",
+            "nhs-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Antes de saber de su embarazo, Elsa tomó su pastilla de la presión todos los días y un analgésico una sola vez. No recuerda los nombres. ¿Qué le pides mientras la atienden hoy?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que suspenda las dos cosas hasta averiguar los nombres",
+              "porque": "Falso. La de la presión no la deja sola: puede subirle a cifras peligrosas."
+            },
+            {
+              "id": "b",
+              "texto": "Que siga con las dos, porque ya las venía tomando",
+              "porque": "Falso. El analgésico era ocasional: no se repite sin preguntar."
+            },
+            {
+              "id": "c",
+              "texto": "Que traiga los empaques y siga con la de la presión",
+              "correcta": true,
+              "porque": "Correcto. Si es una de las que se evitan, se la cambian hoy. El analgésico no lo repite sin preguntar."
+            },
+            {
+              "id": "d",
+              "texto": "Que deje la de la presión y siga con el analgésico",
+              "porque": "Falso. Es al revés: lo diario no se suspende sola, y lo ocasional no se repite."
+            }
+          ],
+          "fuentes": [
+            "cdc-medicamentos-embarazo",
+            "nhs-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una embarazada tomó por error muchas tabletas de paracetamol hace una hora. Se siente bien. ¿Qué se hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Observarla en casa por si le duele algo",
+              "porque": "Falso. Al comienzo puede sentirse bien aunque sea grave."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerla vomitar y darle leche",
+              "porque": "Falso. Puede hacerle más daño y retrasa la atención."
+            },
+            {
+              "id": "c",
+              "texto": "Llamar a la línea de toxicología y esperar en casa",
+              "porque": "Falso. La línea orienta, pero no reemplaza ir a urgencias."
+            },
+            {
+              "id": "d",
+              "texto": "Llevarla ya a urgencias, aunque se sienta bien",
+              "correcta": true,
+              "porque": "Correcto. No se esperan síntomas. En el camino, la línea de toxicología puede orientar."
+            }
+          ],
+          "fuentes": [
+            "minsalud-toxicologia",
+            "cdc-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Consuelo tomó un antibiótico por tres días sin saber que estaba embarazada. Pregunta, llorando: \"¿Mi bebé viene mal?\". ¿Qué respuesta es la mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"No te preocupes: seguro que no pasa nada\"",
+              "porque": "Falso. Consuela, pero promete algo que no sabes todavía."
+            },
+            {
+              "id": "b",
+              "texto": "\"No lo sabemos solo por eso. Miremos cuál fue y cuándo\"",
+              "correcta": true,
+              "porque": "Correcto. Es honesta y da un paso concreto. Una exposición no es un diagnóstico."
+            },
+            {
+              "id": "c",
+              "texto": "\"Es posible, y por eso los antibióticos nunca se toman en el embarazo\"",
+              "porque": "Falso. Algunos se usan en el embarazo, porque una infección sin tratar hace daño."
+            },
+            {
+              "id": "d",
+              "texto": "\"Eso lo dirá la ecografía de la semana 20, no antes\"",
+              "porque": "Falso. Desde hoy se puede averiguar qué tomó y explicarle el riesgo."
+            }
+          ],
+          "fuentes": [
+            "cdc-medicamentos-embarazo",
+            "bumps-isrs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plantas",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es cierto sobre los remedios de plantas en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son seguros si los recomienda alguien con hijos sanos",
+          "porque": "Falso. La experiencia de una persona no demuestra que sea seguro."
+        },
+        {
+          "id": "b",
+          "texto": "Son seguros: no son medicamentos",
+          "porque": "Falso. Tienen sustancias activas y pueden chocar con otros medicamentos."
+        },
+        {
+          "id": "c",
+          "texto": "De muchos no se sabe qué efecto tienen",
+          "correcta": true,
+          "porque": "Correcto. Natural no es sinónimo de seguro."
+        },
+        {
+          "id": "d",
+          "texto": "Todos causan malformaciones, incluso una taza de manzanilla",
+          "porque": "Falso. Una bebida suave, en cantidad moderada, se acepta. Lo que falta, para muchas plantas, son datos."
+        }
+      ],
+      "fuentes": [
+        "nhs-hierbas",
+        "sp-suplementos-hierbas"
+      ],
+      "seccion": "plantas-remedios-y-automedicacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué hay que preguntar por plantas a quien toma warfarina o un antidepresivo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque algunas plantas interactúan con esos medicamentos",
+              "correcta": true,
+              "porque": "Correcto. Pueden causar efectos dañinos o hacer que el medicamento funcione menos."
+            },
+            {
+              "id": "b",
+              "texto": "Porque permiten suspenderlos sin riesgo",
+              "porque": "Falso. No los reemplazan, y suspenderlos por cuenta propia es peligroso."
+            },
+            {
+              "id": "c",
+              "texto": "Porque juntos siempre hacen más efecto, y eso le conviene",
+              "porque": "Falso. Algunas aumentan el efecto y otras lo reducen. Las dos cosas pueden hacerle daño."
+            },
+            {
+              "id": "d",
+              "texto": "Porque algunas plantas los reemplazan bien",
+              "porque": "Falso. Ninguna reemplaza esos tratamientos."
+            }
+          ],
+          "fuentes": [
+            "nhs-hierbas",
+            "sp-suplementos-hierbas"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A Rubiela le ofrecen unas gotas \"100 % naturales\" para el dolor, sin lista de ingredientes. Está de 16 semanas. ¿Qué es lo más prudente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tomar la mitad de lo que dice el frasco",
+              "porque": "Falso. Si no se sabe qué contiene, la mitad tampoco es segura."
+            },
+            {
+              "id": "b",
+              "texto": "Tomarlas solo de noche y con comida",
+              "porque": "Falso. La hora no cambia lo que pasa por la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "Tomarlas si ya pasó el primer trimestre",
+              "porque": "Falso. Algunos productos hacen daño más adelante, como los antiinflamatorios."
+            },
+            {
+              "id": "d",
+              "texto": "No tomarlas y consultar por el dolor",
+              "correcta": true,
+              "porque": "Correcto. No se sabe qué contienen, y el dolor merece una causa y un alivio."
+            }
+          ],
+          "fuentes": [
+            "nhs-hierbas",
+            "nhs-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Milena toma una taza de manzanilla en la noche porque la relaja. Pregunta si hace mal. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que debe dejarla, porque toda planta es peligrosa",
+              "porque": "Falso. Una taza de una aromática suave se acepta."
+            },
+            {
+              "id": "b",
+              "texto": "Que una taza al día está bien",
+              "correcta": true,
+              "porque": "Correcto. El Reino Unido pone el límite en 4 tazas diarias."
+            },
+            {
+              "id": "c",
+              "texto": "Que tome toda la que quiera, porque es natural",
+              "porque": "Falso. Hay un límite: natural no significa que cualquier cantidad sea segura."
+            },
+            {
+              "id": "d",
+              "texto": "Que la cambie por regaliz, que relaja más",
+              "porque": "Falso. El regaliz es justamente uno de los que se evitan."
+            }
+          ],
+          "fuentes": [
+            "nhs-alimentos-evitar",
+            "nhs-hierbas"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Con 28 semanas, Judith toma paracetamol por un resfriado y va a sumar un antigripal de venta libre. ¿Qué riesgo revisas primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el antigripal le quite el hambre",
+              "porque": "Falso. Puede molestar, pero lo más importante es lo que contiene."
+            },
+            {
+              "id": "b",
+              "texto": "Que el resfriado dure más si no toma los dos",
+              "porque": "Falso. Sumarlos no lo acorta, y puede repetir sustancias."
+            },
+            {
+              "id": "c",
+              "texto": "Que repita el paracetamol o traiga un antiinflamatorio",
+              "correcta": true,
+              "porque": "Correcto. Se lee la etiqueta. Muchos antigripales combinan varios."
+            },
+            {
+              "id": "d",
+              "texto": "Que el antigripal necesite fórmula, y por eso sea más fuerte",
+              "porque": "Falso. Es de venta libre, y eso no lo hace seguro en el embarazo."
+            }
+          ],
+          "fuentes": [
+            "fda-aine-2020",
+            "nhs-medicamentos-embarazo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sustancias",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué cantidad de alcohol es segura en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una copa de vino a la semana",
+          "porque": "Falso. No se ha demostrado que esa cantidad sea segura."
+        },
+        {
+          "id": "b",
+          "texto": "Una cerveza al día, después de la semana 12",
+          "porque": "Falso. No hay un momento seguro conocido."
+        },
+        {
+          "id": "c",
+          "texto": "La que no alcance a emborrachar",
+          "porque": "Falso. El alcohol llega al feto aunque ella no sienta nada."
+        },
+        {
+          "id": "d",
+          "texto": "No se conoce una cantidad segura",
+          "correcta": true,
+          "porque": "Correcto. Tampoco un momento. Y nunca es tarde para parar."
+        }
+      ],
+      "fuentes": [
+        "cdc-alcohol-embarazo",
+        "sp-alcoholismo-fetal"
+      ],
+      "seccion": "alcohol-tabaco-y-otras-sustancias",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué se sabe de los vapeadores en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Son una forma segura de dejar el cigarrillo",
+              "porque": "Falso. No se conocen como seguros en el embarazo. Hay otros apoyos para dejar de fumar."
+            },
+            {
+              "id": "b",
+              "texto": "Suelen traer nicotina y se evitan",
+              "correcta": true,
+              "porque": "Correcto. La nicotina daña el cerebro y el pulmón del feto."
+            },
+            {
+              "id": "c",
+              "texto": "Solo afectan a quien los respira cerca, no a quien los usa",
+              "porque": "Falso. Afectan a quien los usa y también al feto."
+            },
+            {
+              "id": "d",
+              "texto": "Son seguros si el sabor es de frutas o de menta",
+              "porque": "Falso. El sabor no cambia lo que contienen."
+            }
+          ],
+          "fuentes": [
+            "acog-tabaco-drogas",
+            "nhs-dejar-fumar"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Un estudiante no le preguntó a Verónica por el alcohol \"porque se ve muy juiciosa\". ¿Qué le corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que debía preguntarlo delante de la familia, para confirmar",
+              "porque": "Falso. Se pregunta en privado. Con otros presentes puede no contarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Que debía avisarle que beber es una falta grave",
+              "porque": "Falso. Culpar hace que la gente lo calle."
+            },
+            {
+              "id": "c",
+              "texto": "Que se pregunta a todas, por igual",
+              "correcta": true,
+              "porque": "Correcto. Lo pide la Resolución 3280. En privado y sin juzgar."
+            },
+            {
+              "id": "d",
+              "texto": "Que debía pedirle un examen de sangre sin explicarle para qué",
+              "porque": "Falso. Ningún examen se hace sin explicarlo y sin permiso. Primero se pregunta."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "cdc-alcohol-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Teresa bebe media botella de aguardiente cada día. Hoy supo que está embarazada y decidió no volver a tomar. A las pocas horas tiembla y suda. ¿Qué hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Va a urgencias, aunque crea que se le pasará",
+              "correcta": true,
+              "porque": "Correcto. Puede ser abstinencia, que a veces llega a convulsiones. Dejarlo es buena idea, pero con ayuda médica."
+            },
+            {
+              "id": "b",
+              "texto": "Aguanta en casa hasta que se le pase",
+              "porque": "Falso. Puede empeorar y llegar a convulsiones."
+            },
+            {
+              "id": "c",
+              "texto": "Vuelve a beber lo de siempre y aplaza la decisión",
+              "porque": "Falso. La decisión es buena. Lo que necesita es apoyo médico hoy."
+            },
+            {
+              "id": "d",
+              "texto": "Pide una cita para la próxima semana",
+              "porque": "Falso. La abstinencia avanza en horas o días. No puede esperar una semana."
+            }
+          ],
+          "fuentes": [
+            "nhs-abstinencia-alcohol",
+            "cdc-alcohol-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Liliana tomó varias cervezas en una fiesta, a las 5 semanas, sin saber que estaba embarazada. Desde que lo supo no ha vuelto a beber. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Ya es tarde: el daño está hecho\"",
+              "porque": "Falso. No se puede afirmar que haya daño, y haber parado ayuda."
+            },
+            {
+              "id": "b",
+              "texto": "\"No lo cuentes, para que no te juzguen\"",
+              "porque": "Falso. Contarlo permite acompañarla mejor, y es confidencial."
+            },
+            {
+              "id": "c",
+              "texto": "\"Como no pasó nada, puedes tomar de vez en cuando\"",
+              "porque": "Falso. No se sabe si pasó algo, y no hay una cantidad segura conocida."
+            },
+            {
+              "id": "d",
+              "texto": "\"Parar fue lo mejor. Cuéntalo en tu control\"",
+              "correcta": true,
+              "porque": "Correcto. Es lo más importante que podía hacer, y no es motivo de regaño."
+            }
+          ],
+          "fuentes": [
+            "cdc-alcohol-embarazo",
+            "sp-alcoholismo-fetal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vacunas",
+      "tema": "nutricion-medicamentos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué la triple viral no se aplica en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque contiene virus vivos debilitados",
+          "correcta": true,
+          "porque": "Correcto. Se aplica antes del embarazo o después del parto."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el embarazo ya protege contra el sarampión",
+          "porque": "Falso. El embarazo no protege del sarampión."
+        },
+        {
+          "id": "c",
+          "texto": "Porque pierde efecto con el ácido fólico",
+          "porque": "Falso. No hay relación entre los dos."
+        },
+        {
+          "id": "d",
+          "texto": "Porque solo existe para niños",
+          "porque": "Falso. También se aplica a personas adultas que la necesitan, fuera del embarazo."
+        }
+      ],
+      "fuentes": [
+        "cdc-vacunas-embarazo",
+        "nhs-vacunas-embarazo"
+      ],
+      "seccion": "vacunas-las-que-tocan-y-las-que-esperan",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "Un documento dice que la Tdap se pone desde la semana 26 y otro, desde la 20. ¿Cuál se sigue hoy en Colombia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La 26, porque es de una resolución",
+              "porque": "Falso. El esquema se actualiza. El de 2026 dice desde la 20."
+            },
+            {
+              "id": "b",
+              "texto": "La 20, porque es la del esquema de 2026",
+              "correcta": true,
+              "porque": "Correcto. La 26 venía de la Resolución 3280, de 2018."
+            },
+            {
+              "id": "c",
+              "texto": "La que prefiera cada institución, porque las dos están vigentes",
+              "porque": "Falso. Rige el esquema nacional más reciente."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna, porque la Tdap se aplica solo después del parto",
+              "porque": "Falso. Se aplica en cada embarazo, y parte de las defensas pasa al bebé."
+            }
+          ],
+          "fuentes": [
+            "minsalud-vacunas-2026",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Hoy Edith cumple 30 semanas. Tiene al día influenza, COVID-19 y Tdap. ¿Qué vacuna del esquema de la gestante le falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La triple viral, que se pone desde la 28",
+              "porque": "Falso. Tiene virus vivos y no se aplica en el embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Otra dosis de Tdap, que se repite cada mes",
+              "porque": "Falso. Es una sola dosis en cada embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "La del virus sincitial respiratorio",
+              "correcta": true,
+              "porque": "Correcto. Se aplica entre las semanas 28 y 36."
+            },
+            {
+              "id": "d",
+              "texto": "La de la varicela, para proteger al bebé al nacer",
+              "porque": "Falso. Tiene virus vivos. Si la necesita, se pone después del parto."
+            }
+          ],
+          "fuentes": [
+            "minsalud-vacunas-2026",
+            "minsalud-pai-2026"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Gloria le pusieron la triple viral y dos semanas después supo que ya estaba embarazada. ¿Qué es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aplicar pronto otra dosis para que el efecto se equilibre",
+              "porque": "Falso. Otra dosis sería volver a aplicar virus vivos en el embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Interrumpir el embarazo, porque el daño es seguro",
+              "porque": "Falso. Una exposición no significa daño, y no obliga a interrumpir."
+            },
+            {
+              "id": "c",
+              "texto": "No decirle nada, para no preocuparla",
+              "porque": "Falso. Tiene derecho a saberlo y a que le expliquen el riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Contarlo en el control y explicarle el riesgo",
+              "correcta": true,
+              "porque": "Correcto. Se evita por precaución. Se anota la fecha y se resuelven sus dudas."
+            }
+          ],
+          "fuentes": [
+            "cdc-vacunas-embarazo",
+            "cdc-medicamentos-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Mónica tiene 13 semanas y quiere ponerse hoy todas las vacunas que ya le corresponden según el esquema colombiano de 2026. No ha recibido ninguna en este embarazo, y su última dosis contra COVID-19 fue hace dos años. ¿Cuál puede recibir hoy?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La de influenza",
+              "porque": "Falso. Le toca desde la semana 14: muy pronto."
+            },
+            {
+              "id": "b",
+              "texto": "La de COVID-19",
+              "correcta": true,
+              "porque": "Correcto. Se aplica desde la semana 12. La de influenza empieza en la 14."
+            },
+            {
+              "id": "c",
+              "texto": "La Tdap, de tosferina",
+              "porque": "Falso. Se aplica desde la semana 20."
+            },
+            {
+              "id": "d",
+              "texto": "La del virus sincitial",
+              "porque": "Falso. Se aplica entre las semanas 28 y 36."
+            }
+          ],
+          "fuentes": [
+            "minsalud-vacunas-2026",
+            "res-118-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

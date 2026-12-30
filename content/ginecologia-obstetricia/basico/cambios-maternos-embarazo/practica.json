@@ -1,0 +1,2461 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "corazon-bombea-mas",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué el corazón de la embarazada bombea más sangre por minuto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque las arterias se relajan y lo compensa",
+          "correcta": true,
+          "porque": "Correcto. Hay menos resistencia, y el corazón expulsa más sangre en cada latido."
+        },
+        {
+          "id": "b",
+          "texto": "Porque la sangre se vuelve más espesa y cuesta moverla",
+          "porque": "Falso. Es al revés: se diluye y circula con más facilidad."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la presión sube desde las primeras semanas",
+          "porque": "Falso. Al comienzo la presión baja un poco."
+        },
+        {
+          "id": "d",
+          "texto": "Porque el útero aprieta el corazón contra el pecho",
+          "porque": "Falso. El cambio empieza en las primeras semanas, cuando el útero todavía es pequeño."
+        }
+      ],
+      "fuentes": [
+        "soma-pillay-2016",
+        "msd-fisiologia-embarazo"
+      ],
+      "seccion": "el-corazon-bombea-mas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cuándo empieza a aumentar la sangre que bombea el corazón en un minuto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando el útero llega al ombligo",
+              "porque": "Falso. Para entonces ya está cerca de su máximo."
+            },
+            {
+              "id": "b",
+              "texto": "Durante las contracciones del parto",
+              "porque": "Falso. Con el trabajo de parto sube aún más, pero venía alto desde mucho antes."
+            },
+            {
+              "id": "c",
+              "texto": "En las primeras semanas del embarazo",
+              "correcta": true,
+              "porque": "Correcto. Llega a su máximo a mitad del embarazo, cerca de la semana 24."
+            },
+            {
+              "id": "d",
+              "texto": "En el tercer trimestre, por el peso del bebé",
+              "porque": "Falso. El aumento empieza temprano y no depende del peso del bebé."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Yolanda, de 20 semanas, nota de vez en cuando un latido \"saltado\" que dura un instante. No tiene dolor, desmayo ni falta de aire. Al auscultarla, con su permiso, oyes un soplo suave y su pulso y su presión son normales. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Como una arritmia que necesita urgencias",
+              "porque": "Falso. Lo sería si no cediera o viniera con desmayo, dolor o falta de aire."
+            },
+            {
+              "id": "b",
+              "texto": "Como un cambio frecuente en el embarazo sano",
+              "correcta": true,
+              "porque": "Correcto. Los latidos sueltos y el soplo suave son comunes. Se le explica qué señales la harían volver."
+            },
+            {
+              "id": "c",
+              "texto": "Como una falla del corazón que apenas comienza",
+              "porque": "Falso. No hay falta de aire, ni pulso rápido, ni otros datos que la sugieran."
+            },
+            {
+              "id": "d",
+              "texto": "Como una anemia grave que ya afecta el corazón",
+              "porque": "Falso. Ni el latido suelto ni el soplo suave la demuestran; la hemoglobina se mide en los controles."
+            }
+          ],
+          "fuentes": [
+            "soma-pillay-2016",
+            "socn-corazon-2026"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Nora, de 28 semanas, lleva una hora con el corazón muy rápido, y hace un rato casi se desmaya. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le explicas que el pulso sube en el embarazo",
+              "porque": "Falso. Sube unos pocos latidos en promedio. No explica un episodio de una hora con casi desmayo."
+            },
+            {
+              "id": "b",
+              "texto": "Le pides un electrocardiograma para el próximo control",
+              "porque": "Falso. El examen es el correcto, pero hace falta ahora."
+            },
+            {
+              "id": "c",
+              "texto": "Le aconsejas descansar de lado y llamar mañana si sigue",
+              "porque": "Falso. De lado mejora el mareo por estar boca arriba, no una arritmia."
+            },
+            {
+              "id": "d",
+              "texto": "La envías a urgencias en este momento",
+              "correcta": true,
+              "porque": "Correcto. Hay que buscar una arritmia u otra enfermedad del corazón, con examen y electrocardiograma."
+            }
+          ],
+          "fuentes": [
+            "socn-corazon-2026",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Un texto dice que el pulso \"se dispara\" en el embarazo. ¿Qué mostraron los estudios que midieron a miles de mujeres?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que baja hasta la mitad del embarazo y luego se recupera",
+              "porque": "Falso. Eso se parece a lo que hace la presión, no el pulso."
+            },
+            {
+              "id": "b",
+              "texto": "Que se mantiene igual desde el comienzo hasta el parto",
+              "porque": "Falso. Sube, aunque poco."
+            },
+            {
+              "id": "c",
+              "texto": "Que el promedio sube poco: menos de 10 latidos más",
+              "correcta": true,
+              "porque": "Correcto. En la revisión de 39 estudios pasó de 79 a 87 por minuto."
+            },
+            {
+              "id": "d",
+              "texto": "Que casi todas superan los 120 latidos al final",
+              "porque": "Falso. Los valores centrales al final estuvieron entre 87 y 91."
+            }
+          ],
+          "fuentes": [
+            "loerup-2019",
+            "green-2020"
+          ],
+          "seccion": "el-pulso-sube-poco"
+        }
+      ]
+    },
+    {
+      "id": "presion-limite",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál de estas lecturas NO puede explicarse como un cambio normal del embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "102/60 en la semana 18, sin síntomas",
+          "porque": "Falso. Es explicable: en la primera mitad la presión baja un poco."
+        },
+        {
+          "id": "b",
+          "texto": "118/76 en la semana 39",
+          "porque": "Falso. Es explicable: al final la presión vuelve a subir, sin llegar al límite."
+        },
+        {
+          "id": "c",
+          "texto": "128/92 en la semana 26",
+          "correcta": true,
+          "porque": "Correcto. Basta con que uno de los dos números llegue al límite, y el segundo pasa de 90."
+        },
+        {
+          "id": "d",
+          "texto": "112/70 en la semana 12",
+          "porque": "Falso. Es explicable: está cerca de los valores que se midieron en embarazadas sanas."
+        }
+      ],
+      "fuentes": [
+        "nice-ng133",
+        "res-3280-2018"
+      ],
+      "seccion": "la-presion-baja-un-poco-y-luego-vuelve",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Sara, de 32 semanas, tiene 146/94. Dice que venía corriendo y que se siente bien. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Anotas que la presión sube al final y la citas en un mes",
+              "porque": "Falso. Al final vuelve a subir, pero no hasta 140/90."
+            },
+            {
+              "id": "b",
+              "texto": "La repites bien tomada y la valoras hoy mismo",
+              "correcta": true,
+              "porque": "Correcto. El apuro puede influir, y por eso se repite; pero no se deja para otro día."
+            },
+            {
+              "id": "c",
+              "texto": "Le recomiendas menos sal y otra toma en una semana",
+              "porque": "Falso. Una semana es demasiado: puede ser una preeclampsia sin síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "La tranquilizas, porque sin síntomas no hay preeclampsia",
+              "porque": "Falso. Que no tenga síntomas no la descarta."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué ocurre con la presión en la primera mitad de un embarazo sano?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sube, porque hay más sangre que mover",
+              "porque": "Falso. Hay más sangre, pero las arterias se relajan y la presión no sube."
+            },
+            {
+              "id": "b",
+              "texto": "Cae tanto que casi todas se desmayan",
+              "porque": "Falso. La bajada medida fue de 1 a 3 mmHg en promedio."
+            },
+            {
+              "id": "c",
+              "texto": "Sube y baja a lo largo del día por las hormonas de la placenta",
+              "porque": "Falso. El cambio que se describe es una bajada pequeña y sostenida, no un vaivén."
+            },
+            {
+              "id": "d",
+              "texto": "Baja un poco, porque las arterias se relajan",
+              "correcta": true,
+              "porque": "Correcto. Después vuelve a subir hacia el final."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Mariela, de 34 semanas, tiene 164/112 en la primera toma. ¿Qué indica la Resolución 3280 de 2018?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar 4 horas y repetirla antes de decidir",
+              "porque": "Falso. Las dos tomas separadas valen desde 140/90; con 160/110 basta una."
+            },
+            {
+              "id": "b",
+              "texto": "Citarla al día siguiente con un especialista",
+              "porque": "Falso. Con esa cifra no se espera a mañana."
+            },
+            {
+              "id": "c",
+              "texto": "Medir la presión en casa durante una semana",
+              "porque": "Falso. Es una cifra grave, y el estudio es inmediato."
+            },
+            {
+              "id": "d",
+              "texto": "Llevarla ya a un hospital, con una sola toma",
+              "correcta": true,
+              "porque": "Correcto. Con 160/110 o más basta una sola toma para el estudio inmediato."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Beatriz, de 30 semanas, tiene 144/92, dolor de cabeza fuerte y ve luces. ¿Qué haces mientras repites la toma?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le das algo para el dolor y esperas a que ceda",
+              "porque": "Falso. Aliviar el dolor no descarta la preeclampsia ni baja el riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "Organizas ya su traslado a urgencias",
+              "correcta": true,
+              "porque": "Correcto. Con esos síntomas no se espera la segunda toma para actuar."
+            },
+            {
+              "id": "c",
+              "texto": "Esperas las 4 horas entre una toma y la otra",
+              "porque": "Falso. Ese plazo no se usa si hay síntomas de alarma."
+            },
+            {
+              "id": "d",
+              "texto": "Le revisas la vista y pides cita con el oculista",
+              "porque": "Falso. Ver luces con presión alta apunta a preeclampsia, no a un problema del ojo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celulas-de-la-sangre",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál de estos cambios en un hemograma es esperable en un embarazo sano?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Plaquetas en 80 000 por microlitro",
+          "porque": "Falso. Por debajo de 100 000 no se atribuye al embarazo."
+        },
+        {
+          "id": "b",
+          "texto": "Leucocitos en 2 000 por microlitro",
+          "porque": "Falso. En el embarazo suben; un valor tan bajo se estudia."
+        },
+        {
+          "id": "c",
+          "texto": "Leucocitos en 13 000 por microlitro",
+          "correcta": true,
+          "porque": "Correcto. Son habituales de 6 000 a 16 000."
+        },
+        {
+          "id": "d",
+          "texto": "Plaquetas en 60 000, si ella no sangra",
+          "porque": "Falso. Que no sangre no lo vuelve normal: hay que buscar la causa."
+        }
+      ],
+      "fuentes": [
+        "glowm-hematologia",
+        "sp-fisiologia-embarazo"
+      ],
+      "seccion": "las-otras-celulas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Gloria, de 24 semanas, tiene 14 000 leucocitos en un control. No tiene fiebre, dolor ni molestias al orinar. ¿Cómo lo lees?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Como una infección escondida que necesita antibiótico",
+              "porque": "Falso. Sin síntomas ni fiebre, ese número no prueba una infección."
+            },
+            {
+              "id": "b",
+              "texto": "Como un error del laboratorio",
+              "porque": "Falso. Es un valor habitual en el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Como una enfermedad de la sangre que hay que estudiar",
+              "porque": "Falso. Está dentro de lo habitual, de 6 000 a 16 000."
+            },
+            {
+              "id": "d",
+              "texto": "Como un valor habitual en el embarazo",
+              "correcta": true,
+              "porque": "Correcto. Los leucocitos suben. Se pregunta por síntomas y, si no los hay, se sigue el control."
+            }
+          ],
+          "fuentes": [
+            "glowm-hematologia",
+            "sp-fisiologia-embarazo"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Irene, de 26 semanas, tiene 38,5 °C y 14 000 leucocitos. Un compañero dice: \"Es normal en el embarazo\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene razón: hasta 16 000 no hay infección",
+              "porque": "Falso. Ese número no la descarta, y ella tiene fiebre."
+            },
+            {
+              "id": "b",
+              "texto": "Que el número no descarta nada y hay fiebre",
+              "correcta": true,
+              "porque": "Correcto. Se busca la infección ese mismo día."
+            },
+            {
+              "id": "c",
+              "texto": "Que hay que repetir el hemograma en una semana",
+              "porque": "Falso. La fiebre no espera una semana, sea cual sea el hemograma."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo hay infección si pasan de 20 000",
+              "porque": "Falso. No hay un número de leucocitos que haga falta para sospecharla."
+            }
+          ],
+          "fuentes": [
+            "glowm-hematologia",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué se hace con unas plaquetas en 130 000 al final del embarazo, sin otros problemas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se vigilan; suele ser un cambio del embarazo",
+              "correcta": true,
+              "porque": "Correcto. Entre 5 y 10 de cada 100 quedan entre 100 000 y 150 000 sin enfermedad."
+            },
+            {
+              "id": "b",
+              "texto": "Se adelanta el parto antes de que bajen más",
+              "porque": "Falso. Con ese valor y sin otros problemas no hay motivo."
+            },
+            {
+              "id": "c",
+              "texto": "Se ignoran, porque nunca indican enfermedad",
+              "porque": "Falso. Suelen ser esperables, pero se siguen: si bajan de 100 000 se busca la causa."
+            },
+            {
+              "id": "d",
+              "texto": "Se transfunden plaquetas antes del trabajo de parto",
+              "porque": "Falso. Es una bajada leve que no lo necesita."
+            }
+          ],
+          "fuentes": [
+            "soma-pillay-2016",
+            "glowm-hematologia"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Olga, de 35 semanas, tiene 85 000 plaquetas y 142/90 de presión. ¿Qué sugiere?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La bajada leve que ocurre al final del embarazo",
+              "porque": "Falso. Esa bajada no pasa de 100 000 hacia abajo, y su presión está alta."
+            },
+            {
+              "id": "b",
+              "texto": "La dilución de la sangre por el plasma",
+              "porque": "Falso. La dilución baja un poco las plaquetas, no hasta ese nivel."
+            },
+            {
+              "id": "c",
+              "texto": "Una preeclampsia grave, que se estudia ya",
+              "correcta": true,
+              "porque": "Correcto. Menos de 100 000 con presión alta es un dato de gravedad: va al hospital."
+            },
+            {
+              "id": "d",
+              "texto": "La falta de hierro, que baja todas las células",
+              "porque": "Falso. La falta de hierro baja la hemoglobina, y no explica la presión alta."
+            }
+          ],
+          "fuentes": [
+            "soma-pillay-2016",
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corte-anemia",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "A nivel del mar, ¿cuál es el corte de anemia de la OMS (2024) en el segundo trimestre?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "12,0 g/dL",
+          "porque": "Falso. Es el corte fuera del embarazo."
+        },
+        {
+          "id": "b",
+          "texto": "11,0 g/dL",
+          "porque": "Falso. Es el del primer y el tercer trimestre."
+        },
+        {
+          "id": "c",
+          "texto": "10,5 g/dL",
+          "correcta": true,
+          "porque": "Correcto. Es más bajo porque la sangre está más diluida en ese momento."
+        },
+        {
+          "id": "d",
+          "texto": "10,0 g/dL",
+          "porque": "Falso. Con ese valor ya hay anemia en cualquier trimestre."
+        }
+      ],
+      "fuentes": [
+        "oms-hemoglobina-2024"
+      ],
+      "seccion": "cuando-si-es-anemia",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué el corte de anemia es más bajo en el segundo trimestre?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el bebé toma todo el hierro en esas semanas",
+              "porque": "Falso. El bebé usa hierro durante todo el embarazo; eso puede causar anemia, no cambia el corte."
+            },
+            {
+              "id": "b",
+              "texto": "Porque ella fabrica menos glóbulos rojos",
+              "porque": "Falso. Fabrica más que antes."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la anemia es menos peligrosa a mitad del embarazo",
+              "porque": "Falso. El corte refleja la dilución, no un menor riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el corte ya tiene en cuenta la dilución",
+              "correcta": true,
+              "porque": "Correcto. El plasma aumenta más que los glóbulos rojos, y la hemoglobina baja un poco."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Teresa vive a nivel del mar. En la semana 20 tiene 9,8 g/dL de hemoglobina y en su historia dice \"anemia fisiológica, control normal\". ¿Qué opinas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es correcto: a mitad del embarazo siempre baja",
+              "porque": "Falso. Baja un poco, pero no por debajo de 10,5."
+            },
+            {
+              "id": "b",
+              "texto": "Es un error: tiene anemia y hay que buscar la causa",
+              "correcta": true,
+              "porque": "Correcto. El corte ya descuenta la dilución. Se estudia, casi siempre es falta de hierro, y se trata."
+            },
+            {
+              "id": "c",
+              "texto": "Es correcto si ella no se siente cansada ni pálida",
+              "porque": "Falso. El diagnóstico lo da el valor, aunque no tenga síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "Es un error: debió anotarse como anemia por sangrado",
+              "porque": "Falso. No hay datos de sangrado; primero se busca la causa."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Rocío, a nivel del mar, tiene 10,8 g/dL en la semana 34. ¿Cómo está frente al corte de la OMS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tiene anemia: en el tercer trimestre el corte es 11,0",
+              "correcta": true,
+              "porque": "Correcto. En el segundo ese valor no lo sería; ahora sí."
+            },
+            {
+              "id": "b",
+              "texto": "No tiene anemia, porque supera el corte de 10,5",
+              "porque": "Falso. Ese corte es el del segundo trimestre."
+            },
+            {
+              "id": "c",
+              "texto": "No se puede saber hasta después del parto",
+              "porque": "Falso. Cada trimestre tiene su corte, y hace falta tratarla antes del parto."
+            },
+            {
+              "id": "d",
+              "texto": "No tiene anemia, porque la dilución explica hasta 10,0",
+              "porque": "Falso. Por debajo del corte, la dilución no es excusa."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué dice la Resolución 3280 de 2018 sobre la hemoglobina, en su lista de motivos para remitir?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el corte es de 10,5 en los tres trimestres del embarazo",
+              "porque": "Falso. El 10,5 es de la OMS, y solo para el segundo trimestre."
+            },
+            {
+              "id": "b",
+              "texto": "Que solo se remite por debajo de 7,0",
+              "porque": "Falso. Su lista habla de 11,0, corregido por la altura."
+            },
+            {
+              "id": "c",
+              "texto": "Que la anemia del embarazo no necesita estudio",
+              "porque": "Falso. La incluye entre los motivos para remitir."
+            },
+            {
+              "id": "d",
+              "texto": "Que es anemia menos de 11,0, corregido por la altura",
+              "correcta": true,
+              "porque": "Correcto. En ese apartado no da un corte distinto para cada trimestre."
+            }
+          ],
+          "fuentes": [
+            "oms-hemoglobina-2024",
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "altura-y-corte",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Adriana vive a 2 700 metros, donde la OMS suma 1,8 g/dL al corte. En el primer trimestre tiene 12,4. ¿Cómo lo interpretas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No tiene anemia, porque pasa de 11,0",
+          "porque": "Falso. Ese es el corte a nivel del mar."
+        },
+        {
+          "id": "b",
+          "texto": "Tiene anemia: su corte es 12,8",
+          "correcta": true,
+          "porque": "Correcto. 11,0 + 1,8 = 12,8, y está por debajo."
+        },
+        {
+          "id": "c",
+          "texto": "No tiene anemia: su corte es 9,2",
+          "porque": "Falso. El ajuste se suma al corte, no se resta."
+        },
+        {
+          "id": "d",
+          "texto": "Está en el límite, porque su corte es 12,3",
+          "porque": "Falso. 12,3 sería su corte en el segundo trimestre, y tampoco lo alcanza por mucho."
+        }
+      ],
+      "fuentes": [
+        "oms-hemoglobina-2024"
+      ],
+      "seccion": "si-vive-en-un-lugar-alto-el-corte-sube",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Por qué el corte de anemia es más alto para quien vive en una ciudad alta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque en la altura se come menos hierro",
+              "porque": "Falso. El ajuste no depende de la dieta."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la sangre se diluye más en la altura",
+              "porque": "Falso. La dilución viene del embarazo, no de la altura."
+            },
+            {
+              "id": "c",
+              "texto": "Porque allí el cuerpo fabrica más hemoglobina",
+              "correcta": true,
+              "porque": "Correcto. Con menos oxígeno en el aire, lo normal es tener más."
+            },
+            {
+              "id": "d",
+              "texto": "Porque los laboratorios de esas ciudades usan otras unidades",
+              "porque": "Falso. La unidad es la misma; cambia lo que es normal."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Dos embarazadas de 20 semanas tienen 11,5 g/dL. Paula vive a nivel del mar y Rita, a 2 600 metros, donde se suman 1,8. ¿Quién tiene anemia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Las dos, porque no llegan a 12,0",
+              "porque": "Falso. 12,0 es el corte fuera del embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Ninguna, porque las dos pasan de 10,5",
+              "porque": "Falso. Para Rita el corte sube a 12,3."
+            },
+            {
+              "id": "c",
+              "texto": "Paula, porque vive a nivel del mar",
+              "porque": "Falso. Su corte es 10,5 y lo supera."
+            },
+            {
+              "id": "d",
+              "texto": "Rita, porque su corte es más alto",
+              "correcta": true,
+              "porque": "Correcto. Su corte es 10,5 + 1,8 = 12,3."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Una compañera olvidó el ajuste por altura al revisar a sus pacientes de una ciudad a 2 600 metros. ¿Qué error es más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Diagnosticar anemia a quienes no la tienen",
+              "porque": "Falso. Pasaría si sumara de más. Sin el ajuste ocurre lo contrario."
+            },
+            {
+              "id": "b",
+              "texto": "Dejar sin diagnóstico a mujeres con anemia",
+              "correcta": true,
+              "porque": "Correcto. Con el corte del nivel del mar, sus valores parecen normales."
+            },
+            {
+              "id": "c",
+              "texto": "Pensar que las plaquetas de todas están bajas",
+              "porque": "Falso. El ajuste es de la hemoglobina, no de las plaquetas."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno, porque el ajuste solo importa fuera del embarazo",
+              "porque": "Falso. La OMS lo aplica también en el embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Lorena vive a 1 600 metros, donde se suman 1,1 g/dL. En el tercer trimestre tiene 12,5. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene anemia, porque su corte es 12,8",
+              "porque": "Falso. 12,8 sería a más de 2 500 metros."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene anemia, porque en la altura todas la tienen",
+              "porque": "Falso. Se decide con el valor y el corte de cada una."
+            },
+            {
+              "id": "c",
+              "texto": "Que no tiene anemia: su corte es 12,1",
+              "correcta": true,
+              "porque": "Correcto. 11,0 + 1,1 = 12,1, y lo supera."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se puede interpretar hasta que baje a nivel del mar",
+              "porque": "Falso. Para eso existe el ajuste por altura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pierna-hinchada",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Camila, de 14 semanas, tiene la pantorrilla izquierda hinchada, caliente y dolorosa desde ayer. ¿Qué piensas primero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En la retención de líquido, común en el embarazo",
+          "porque": "Falso. Esa suele hinchar los dos pies, y sin dolor."
+        },
+        {
+          "id": "b",
+          "texto": "En una preeclampsia que apenas comienza",
+          "porque": "Falso. Hincha de golpe la cara y las manos, y suele aparecer después de la semana 20."
+        },
+        {
+          "id": "c",
+          "texto": "En una trombosis de las venas de la pierna",
+          "correcta": true,
+          "porque": "Correcto. Es de un solo lado y duele. El riesgo existe desde el primer trimestre."
+        },
+        {
+          "id": "d",
+          "texto": "En un calambre, que se alivia con un masaje",
+          "porque": "Falso. Un calambre dura poco. Con una pierna hinchada no se dan masajes: se descarta una trombosis."
+        }
+      ],
+      "fuentes": [
+        "rcog-37b",
+        "nhs-trombosis"
+      ],
+      "seccion": "la-sangre-coagula-con-mas-facilidad",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿En qué momento es más alto el riesgo de trombosis?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En las primeras semanas del embarazo",
+              "porque": "Falso. El riesgo comienza en el primer trimestre, pero no es su punto más alto."
+            },
+            {
+              "id": "b",
+              "texto": "A mitad del embarazo, con la sangre diluida",
+              "porque": "Falso. La dilución no es la que la aumenta."
+            },
+            {
+              "id": "c",
+              "texto": "Durante el trabajo de parto",
+              "porque": "Falso. El riesgo no se limita a esas horas."
+            },
+            {
+              "id": "d",
+              "texto": "En las semanas después del parto",
+              "correcta": true,
+              "porque": "Correcto. Por eso las señales se explican también antes del alta."
+            }
+          ],
+          "fuentes": [
+            "soma-pillay-2016",
+            "rcog-37b"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Elena, de 33 semanas, tiene los dos pies hinchados cada noche. Amanecen normales, no le duelen y su presión es 112/70. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es esperable, y cuándo debe volver",
+              "correcta": true,
+              "porque": "Correcto. Ayuda descansar con los pies en alto y caminar. Una sola pierna, o la cara y las manos de golpe, son alarma."
+            },
+            {
+              "id": "b",
+              "texto": "Que necesita hoy una ecografía de las venas",
+              "porque": "Falso. Se hace si la hinchazón es de una pierna, con dolor o calor."
+            },
+            {
+              "id": "c",
+              "texto": "Que tiene una preeclampsia leve",
+              "porque": "Falso. Su presión es normal y la hinchazón cede al descansar."
+            },
+            {
+              "id": "d",
+              "texto": "Que debe tomar menos agua hasta el parto",
+              "porque": "Falso. El agua no causa la hinchazón, y tomar poca puede deshidratarla."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Valeria, de 29 semanas, tiene desde ayer una pierna hinchada, y ahora le duele el pecho al respirar. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pides la ecografía de la pierna para mañana",
+              "porque": "Falso. Con dolor en el pecho no se espera a mañana."
+            },
+            {
+              "id": "b",
+              "texto": "Le das calor local y la revisas en unas horas",
+              "porque": "Falso. Retrasa la atención de algo que amenaza su vida."
+            },
+            {
+              "id": "c",
+              "texto": "La envías ya a urgencias en una ambulancia",
+              "correcta": true,
+              "porque": "Correcto. El coágulo pudo llegar al pulmón. Es una emergencia inmediata."
+            },
+            {
+              "id": "d",
+              "texto": "Pides un dímero D y decides según el resultado",
+              "porque": "Falso. Sube con el embarazo normal y no se recomienda para esto."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Por qué el dímero D no ayuda a descartar una trombosis en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque es un examen que le hace daño al bebé",
+              "porque": "Falso. Es un examen de sangre de ella; el problema es otro."
+            },
+            {
+              "id": "b",
+              "texto": "Porque también sube en un embarazo que va bien",
+              "correcta": true,
+              "porque": "Correcto. Por eso ante la sospecha se hace una ecografía de las venas."
+            },
+            {
+              "id": "c",
+              "texto": "Porque en el embarazo baja y oculta los coágulos",
+              "porque": "Falso. Es al contrario: sube."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo sirve después de confirmar la trombosis",
+              "porque": "Falso. En otras personas se usa antes, para descartarla."
+            }
+          ],
+          "fuentes": [
+            "rcog-37b",
+            "glowm-hematologia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "respiracion",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo respira más aire por minuto la embarazada?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con respiraciones más rápidas y cortas",
+          "porque": "Falso. La frecuencia casi no cambia, y eso sería una alarma."
+        },
+        {
+          "id": "b",
+          "texto": "Con respiraciones más hondas",
+          "correcta": true,
+          "porque": "Correcto. En cada una entra más aire."
+        },
+        {
+          "id": "c",
+          "texto": "Con respiraciones más lentas durante la noche",
+          "porque": "Falso. El cambio es la profundidad, y ocurre todo el día."
+        },
+        {
+          "id": "d",
+          "texto": "Con un pulmón más grande que antes",
+          "porque": "Falso. El útero empuja el diafragma hacia arriba; el pulmón no crece."
+        }
+      ],
+      "fuentes": [
+        "green-2020",
+        "soma-pillay-2016"
+      ],
+      "seccion": "respira-mas-hondo-no-mas-rapido",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Daniela, de 31 semanas, siente a ratos que \"le falta el aire\" al hablar, pero camina y duerme acostada sin problema. Tiene 15 respiraciones por minuto, 97 % de saturación y pulso de 84. ¿Qué es lo más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un coágulo en el pulmón",
+              "porque": "Falso. No empezó de golpe, no hay dolor y sus signos vitales son normales."
+            },
+            {
+              "id": "b",
+              "texto": "Una falla del corazón",
+              "porque": "Falso. Duerme acostada sin ahogarse y no tiene pulso rápido."
+            },
+            {
+              "id": "c",
+              "texto": "Una anemia grave, que se nota al hablar",
+              "porque": "Falso. Nada en sus datos la muestra; la hemoglobina se mide en los controles."
+            },
+            {
+              "id": "d",
+              "texto": "La falta de aire leve del embarazo",
+              "correcta": true,
+              "porque": "Correcto. Es suave, no la limita y el oxígeno es normal. Se le dice cuándo volver."
+            }
+          ],
+          "fuentes": [
+            "soma-pillay-2016",
+            "rcp-disnea-2019"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Julia, de 27 semanas, tiene falta de aire desde esta mañana, 26 respiraciones por minuto y 95 % de saturación. ¿Qué concluyes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es normal: en el embarazo se respira más rápido",
+              "porque": "Falso. Se respira más hondo; la frecuencia casi no cambia."
+            },
+            {
+              "id": "b",
+              "texto": "Que puede esperar, porque la saturación pasa de 94 %",
+              "porque": "Falso. Basta uno de los dos datos, y su frecuencia está alta."
+            },
+            {
+              "id": "c",
+              "texto": "Que va a urgencias: más de 20 no es del embarazo",
+              "correcta": true,
+              "porque": "Correcto. Se busca un coágulo, una infección, asma o una falla del corazón."
+            },
+            {
+              "id": "d",
+              "texto": "Que es ansiedad, porque la saturación es normal",
+              "porque": "Falso. No se atribuye a la ansiedad sin descartar antes las causas graves."
+            }
+          ],
+          "fuentes": [
+            "socn-disnea-2026"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué pregunta ayuda más a separar la falta de aire esperable de una enfermedad del corazón?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"¿Puede dormir acostada?\"",
+              "correcta": true,
+              "porque": "Correcto. Ahogarse al acostarse es una señal de alarma."
+            },
+            {
+              "id": "b",
+              "texto": "\"¿Es su primer embarazo?\"",
+              "porque": "Falso. La falta de aire leve puede aparecer en cualquier embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "\"¿Cuánto peso ha ganado hasta hoy?\"",
+              "porque": "Falso. No separa una de otra, y puede hacerla sentir juzgada."
+            },
+            {
+              "id": "d",
+              "texto": "\"¿El bebé se mueve mucho por la noche?\"",
+              "porque": "Falso. Importa para el bebé, pero no dice nada del corazón de ella."
+            }
+          ],
+          "fuentes": [
+            "socn-disnea-2026"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Pilar, de 30 semanas, llega a urgencias con falta de aire intensa. El médico duda en pedir la tomografía \"porque está embarazada\". ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cambiarla por un dímero D, que no usa radiación",
+              "porque": "Falso. En el embarazo sube y no ayuda a descartar un coágulo."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar a que nazca el bebé para hacerla",
+              "porque": "Falso. El peligro es ahora, y para ella."
+            },
+            {
+              "id": "c",
+              "texto": "Hacerla solo si ya no responde al oxígeno",
+              "porque": "Falso. Esperar a que empeore le quita tiempo al tratamiento."
+            },
+            {
+              "id": "d",
+              "texto": "Hacerla ahora, si es la que se necesita",
+              "correcta": true,
+              "porque": "Correcto. Un examen necesario no se niega por el embarazo. Su vida es la prioridad."
+            }
+          ],
+          "fuentes": [
+            "socn-disnea-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creatinina",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Laura, de 28 semanas, tiene una creatinina de 0,96 mg/dL. El laboratorio la da como normal. ¿Cómo la interpretas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Normal, porque no trae asterisco",
+          "porque": "Falso. El laboratorio la compara con mujeres no embarazadas."
+        },
+        {
+          "id": "b",
+          "texto": "Baja, porque en el embarazo la creatinina sube",
+          "porque": "Falso. En el embarazo baja, y 0,96 es alta."
+        },
+        {
+          "id": "c",
+          "texto": "Alta para una embarazada: se estudia",
+          "correcta": true,
+          "porque": "Correcto. Pasa de 0,87. Se repite pronto y se mira la presión y la orina."
+        },
+        {
+          "id": "d",
+          "texto": "Alta, pero esperable por el trabajo extra del riñón",
+          "porque": "Falso. Justo porque el riñón filtra más, debería estar baja."
+        }
+      ],
+      "fuentes": [
+        "wiles-2019",
+        "skinner-2024"
+      ],
+      "seccion": "los-rinones-filtran-mas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Por qué baja la creatinina en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque ella tiene menos músculo",
+              "porque": "Falso. No es el músculo lo que cambia el valor."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el riñón filtra más sangre",
+              "correcta": true,
+              "porque": "Correcto. Elimina más creatinina, y queda menos en la sangre."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el bebé la gasta para crecer",
+              "porque": "Falso. Es un desecho; el bebé no la usa."
+            },
+            {
+              "id": "d",
+              "texto": "Porque orina menos veces y la retiene",
+              "porque": "Falso. Orina más seguido, y retenerla la subiría."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Dos mujeres tienen creatinina de 0,92 mg/dL: Ana no está embarazada y Luz tiene 25 semanas. ¿Cuál necesita estudio por ese valor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Las dos, porque pasan de 0,87",
+              "porque": "Falso. Ese límite es el del embarazo. Para Ana vale el habitual, cerca de 1,0."
+            },
+            {
+              "id": "b",
+              "texto": "Ninguna, porque no llegan a 1,0",
+              "porque": "Falso. Para Luz pasa de 0,87, el límite en el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Ana, porque sin embarazo debe ser más baja",
+              "porque": "Falso. Es al revés: fuera del embarazo suele ser más alta."
+            },
+            {
+              "id": "d",
+              "texto": "Luz, porque en el embarazo ya es alta",
+              "correcta": true,
+              "porque": "Correcto. El mismo número significa cosas distintas."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Marcela, de 22 semanas, orina mucho desde el comienzo del embarazo. Desde ayer además le arde. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tome más agua y consulte si pasa de una semana",
+              "porque": "Falso. El agua está bien, pero una semana es demasiado: puede llegar al riñón."
+            },
+            {
+              "id": "b",
+              "texto": "Que todo es del embarazo, porque el útero aprieta la vejiga",
+              "porque": "Falso. Eso explica que orine seguido, no el ardor."
+            },
+            {
+              "id": "c",
+              "texto": "Que orinar mucho es esperable, pero el ardor no",
+              "correcta": true,
+              "porque": "Correcto. Hace falta hoy un examen de orina: una infección sube con más facilidad."
+            },
+            {
+              "id": "d",
+              "texto": "Que orine menos veces, para no irritarse",
+              "porque": "Falso. Aguantar la orina no ayuda y favorece que se estanque."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "soma-pillay-2016"
+          ],
+          "seccion": "los-rinones-filtran-mas"
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué una infección de orina llega con más facilidad al riñón en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque los uréteres se ensanchan y la orina se frena",
+              "correcta": true,
+              "porque": "Correcto. La progesterona los relaja y el útero los aprieta."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el riñón filtra menos y se llena de bacterias",
+              "porque": "Falso. Filtra más que antes."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la orina tiene más creatinina, que las alimenta",
+              "porque": "Falso. La creatinina no las alimenta; el problema es que la orina se queda quieta."
+            },
+            {
+              "id": "d",
+              "texto": "Porque las defensas dejan de funcionar",
+              "porque": "Falso. Los leucocitos incluso suben; lo que cambia son los conductos."
+            }
+          ],
+          "fuentes": [
+            "msd-fisiologia-embarazo",
+            "soma-pillay-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digestivo",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué cambio explica a la vez la acidez y el estreñimiento?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El estómago fabrica mucho más ácido",
+          "porque": "Falso. No fabrica más; el ácido se devuelve porque la válvula está relajada."
+        },
+        {
+          "id": "b",
+          "texto": "El hígado deja de producir bilis",
+          "porque": "Falso. El hígado sigue trabajando; no es la causa de estas molestias."
+        },
+        {
+          "id": "c",
+          "texto": "El músculo del tubo digestivo se relaja",
+          "correcta": true,
+          "porque": "Correcto. Lo relaja la progesterona, y todo avanza más despacio."
+        },
+        {
+          "id": "d",
+          "texto": "El intestino absorbe menos agua que antes",
+          "porque": "Falso. Absorbe más, y por eso las heces se endurecen."
+        }
+      ],
+      "fuentes": [
+        "msd-fisiologia-embarazo",
+        "sp-fisiologia-embarazo"
+      ],
+      "seccion": "nauseas-acidez-y-estrenimiento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Karen, de 9 semanas, lleva desde ayer sin retener ni el agua, está mareada y casi no orina. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le explicas que las náuseas ceden solas hacia la semana 12",
+              "porque": "Falso. Suelen ceder, pero ella ya está deshidratada."
+            },
+            {
+              "id": "b",
+              "texto": "La envías hoy a urgencias para hidratarla",
+              "correcta": true,
+              "porque": "Correcto. Necesita líquidos y exámenes. No poder beber en más de 8 horas ya es un límite."
+            },
+            {
+              "id": "c",
+              "texto": "Le recomiendas comidas pequeñas y una cita en una semana",
+              "porque": "Falso. Eso sirve para las náuseas leves, no para quien no retiene nada."
+            },
+            {
+              "id": "d",
+              "texto": "Le pides que espere un día más, a ver si retiene",
+              "porque": "Falso. Un día más puede empeorar la deshidratación."
+            }
+          ],
+          "fuentes": [
+            "nhs-vomito-embarazo",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Miriam, de 33 semanas, tiene un dolor fuerte en la boca del estómago. Tomó el antiácido que le habían indicado y no cedió. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le dices que duerma con la cabecera alta",
+              "porque": "Falso. Alivia la acidez, pero este dolor es fuerte y no cedió."
+            },
+            {
+              "id": "b",
+              "texto": "Le cambias el antiácido por otro",
+              "porque": "Falso. Antes hay que descartar algo grave."
+            },
+            {
+              "id": "c",
+              "texto": "Le pides una endoscopia para la próxima semana",
+              "porque": "Falso. Retrasa lo que se puede saber en un minuto con el tensiómetro."
+            },
+            {
+              "id": "d",
+              "texto": "Le tomas la presión y la envías a urgencias",
+              "correcta": true,
+              "porque": "Correcto. Puede ser una preeclampsia, aunque parezca acidez."
+            }
+          ],
+          "fuentes": [
+            "nice-ng133",
+            "nhs-hinchazon-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Fabiola, de 28 semanas, siente ardor en el pecho al acostarse después de cenar. Su presión es 108/68 y no tiene otras molestias. ¿Qué le sugieres?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que cene más, para que el estómago no quede vacío",
+              "porque": "Falso. Un estómago muy lleno empeora la acidez."
+            },
+            {
+              "id": "b",
+              "texto": "Que compre cualquier antiácido, porque todos son iguales",
+              "porque": "Falso. Algunos no convienen en el embarazo: antes se pregunta."
+            },
+            {
+              "id": "c",
+              "texto": "Que no se acueste recién comida y eleve la cabecera",
+              "correcta": true,
+              "porque": "Correcto. Son medidas sencillas. Si no basta, hay tratamientos que se pueden usar."
+            },
+            {
+              "id": "d",
+              "texto": "Que se acueste boca arriba, para descansar el estómago",
+              "porque": "Falso. Facilita que el ácido suba, y al final del embarazo puede marearla."
+            }
+          ],
+          "fuentes": [
+            "nhs-acidez-embarazo",
+            "owh-cambios-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Según el CDC, ¿cuál de estas situaciones pide atención inmediata por las náuseas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Llevar más de 8 horas sin poder beber nada",
+              "correcta": true,
+              "porque": "Correcto. También más de 24 horas sin poder comer."
+            },
+            {
+              "id": "b",
+              "texto": "Tener náuseas todas las mañanas en la semana 8",
+              "porque": "Falso. Es lo habitual al comienzo, si puede comer y beber."
+            },
+            {
+              "id": "c",
+              "texto": "Vomitar una vez al día y comer bien el resto",
+              "porque": "Falso. Se comenta en el control, pero no es una urgencia."
+            },
+            {
+              "id": "d",
+              "texto": "No tolerar el olor de algunas comidas",
+              "porque": "Falso. Es una molestia frecuente; ayuda evitarlos."
+            }
+          ],
+          "fuentes": [
+            "cdc-alarma-materna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azucar-tiroides",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Para qué sirve la resistencia a la insulina en un embarazo sano?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para que ella guarde más azúcar en sus músculos",
+          "porque": "Falso. Ocurre lo contrario: sus células toman menos azúcar."
+        },
+        {
+          "id": "b",
+          "texto": "Para dejar más azúcar disponible para el bebé",
+          "correcta": true,
+          "porque": "Correcto. Ella usa más grasa como energía."
+        },
+        {
+          "id": "c",
+          "texto": "Para que el bebé fabrique menos insulina",
+          "porque": "Falso. El cambio es en el cuerpo de ella, por hormonas de la placenta."
+        },
+        {
+          "id": "d",
+          "texto": "Para evitar que ella suba de peso en el tercer trimestre",
+          "porque": "Falso. No tiene esa función."
+        }
+      ],
+      "fuentes": [
+        "soma-pillay-2016",
+        "sp-fisiologia-embarazo"
+      ],
+      "seccion": "el-azucar",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cuándo es mayor la resistencia a la insulina?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En las primeras semanas",
+              "porque": "Falso. Al comienzo la insulina actúa incluso mejor."
+            },
+            {
+              "id": "b",
+              "texto": "Al final del primer trimestre",
+              "porque": "Falso. Empieza después, en el segundo."
+            },
+            {
+              "id": "c",
+              "texto": "Durante la lactancia",
+              "porque": "Falso. Baja al salir la placenta, que fabrica las hormonas que estorban."
+            },
+            {
+              "id": "d",
+              "texto": "En el tercer trimestre",
+              "correcta": true,
+              "porque": "Correcto. Empieza en el segundo y llega a su máximo en el tercero."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Lucía, de 25 semanas, no quiere el examen de azúcar: \"Me siento perfecta y no como dulces\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sin síntomas puede dejarlo para después del parto",
+              "porque": "Falso. El examen se hace entre las semanas 24 y 28, justo ahora."
+            },
+            {
+              "id": "b",
+              "texto": "Que solo lo necesita si empieza a tener mucha sed",
+              "porque": "Falso. Esperar síntomas haría llegar tarde el diagnóstico."
+            },
+            {
+              "id": "c",
+              "texto": "Que no se nota y que depende también de la placenta",
+              "correcta": true,
+              "porque": "Correcto. No es culpa de lo que come. Con esa información, ella decide."
+            },
+            {
+              "id": "d",
+              "texto": "Que tiene razón, porque la causa es comer dulces",
+              "porque": "Falso. La causan las hormonas de la placenta y un páncreas que no alcanza a compensar."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "soma-pillay-2016"
+          ],
+          "seccion": "el-azucar"
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué baja un poco la TSH al comienzo del embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la hCG también estimula la tiroides",
+              "correcta": true,
+              "porque": "Correcto. Se parece a la TSH y hace parte de su trabajo."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la tiroides deja de funcionar unas semanas",
+              "porque": "Falso. Al contrario, trabaja más."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el bebé consume la TSH de la madre",
+              "porque": "Falso. El cambio viene de la hCG, no del consumo del bebé."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la sangre se diluye y todo baja igual",
+              "porque": "Falso. La dilución no explica este cambio; la causa es la hCG."
+            }
+          ],
+          "fuentes": [
+            "lee-2022-tiroides",
+            "soma-pillay-2016"
+          ],
+          "seccion": "la-tiroides"
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Sofía, de 9 semanas, tiene una TSH de 0,3 mUI/L. El laboratorio la marca baja: su rango va de 0,5 a 4,5 y no tiene uno para embarazadas. Se siente bien. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene la tiroides muy acelerada y necesita tratamiento",
+              "porque": "Falso. Ese valor, solo y sin síntomas, no lo demuestra."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene la tiroides lenta, porque la TSH está baja",
+              "porque": "Falso. Una tiroides lenta suele subir la TSH."
+            },
+            {
+              "id": "c",
+              "texto": "Que el embarazo va mal, porque la hCG es insuficiente",
+              "porque": "Falso. Es justo la hCG la que baja la TSH."
+            },
+            {
+              "id": "d",
+              "texto": "Que es aceptable, porque al comienzo se admite desde 0,1",
+              "correcta": true,
+              "porque": "Correcto. El rango marcado es el de fuera del embarazo."
+            }
+          ],
+          "fuentes": [
+            "lee-2022-tiroides",
+            "sp-tiroides-embarazo"
+          ],
+          "seccion": "la-tiroides"
+        }
+      ]
+    },
+    {
+      "id": "picazon",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Angélica, de 32 semanas, tiene desde hace tres noches una picazón fuerte en las palmas y las plantas. No tiene brote. ¿Qué haces?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Le recomiendas una crema sin perfume y otra cita en un mes",
+          "porque": "Falso. La crema alivia, pero no se espera un mes: puede ser el hígado."
+        },
+        {
+          "id": "b",
+          "texto": "Le pides que cambie de jabón y observe unas semanas",
+          "porque": "Falso. Una alergia al jabón suele dar brote, y aquí el lugar es la pista."
+        },
+        {
+          "id": "c",
+          "texto": "La valoras hoy, con ácidos biliares y pruebas del hígado",
+          "correcta": true,
+          "porque": "Correcto. Palmas, plantas y de noche hacen pensar en una colestasis."
+        },
+        {
+          "id": "d",
+          "texto": "La tranquilizas: la piel pica porque se estira",
+          "porque": "Falso. Eso explica la del abdomen, no la de palmas y plantas."
+        }
+      ],
+      "fuentes": [
+        "nhs-picazon-embarazo",
+        "sp-colestasis"
+      ],
+      "seccion": "la-picazon",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué picazón es la esperable en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La del abdomen que se estira",
+              "correcta": true,
+              "porque": "Correcto. Alivian los baños frescos y las cremas sin perfume."
+            },
+            {
+              "id": "b",
+              "texto": "La de las plantas de los pies",
+              "porque": "Falso. Esa se consulta: puede ser una colestasis."
+            },
+            {
+              "id": "c",
+              "texto": "La que no deja dormir",
+              "porque": "Falso. Empeorar de noche es una señal de alarma."
+            },
+            {
+              "id": "d",
+              "texto": "La de las palmas, sin brote",
+              "porque": "Falso. Sin brote y en las palmas es justo la que se estudia."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Ximena, de 29 semanas, le picaban las palmas. Los ácidos biliares salieron normales hace dos semanas, pero la picazón sigue. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Descartar el hígado, porque el examen fue normal",
+              "porque": "Falso. La picazón puede aparecer semanas antes de que suban los ácidos biliares."
+            },
+            {
+              "id": "b",
+              "texto": "Tratarla como una alergia hasta el parto",
+              "porque": "Falso. Dejaría sin buscar una colestasis."
+            },
+            {
+              "id": "c",
+              "texto": "Pedir una biopsia de la piel de las palmas",
+              "porque": "Falso. El problema que se sospecha está en el hígado, y se busca con sangre."
+            },
+            {
+              "id": "d",
+              "texto": "Repetir los exámenes, porque sigue la picazón",
+              "correcta": true,
+              "porque": "Correcto. Un primer resultado normal no la descarta."
+            }
+          ],
+          "fuentes": [
+            "sp-colestasis"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué le ocurre a la embarazada en la colestasis?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le falta hierro y la piel se reseca",
+              "porque": "Falso. La falta de hierro causa anemia, no esta picazón."
+            },
+            {
+              "id": "b",
+              "texto": "El hígado no logra eliminar bien la bilis",
+              "correcta": true,
+              "porque": "Correcto. Los ácidos biliares se acumulan y pica, sobre todo en palmas y plantas."
+            },
+            {
+              "id": "c",
+              "texto": "El riñón filtra menos y retiene desechos en la piel",
+              "porque": "Falso. En el embarazo filtra más, y el problema es del hígado."
+            },
+            {
+              "id": "d",
+              "texto": "La piel se inflama por el roce con la ropa",
+              "porque": "Falso. Suele venir sin brote, porque la causa no está en la piel."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A Jimena, de 35 semanas, le confirmaron una colestasis. Le dicen: \"Solo es picazón, aguante hasta el parto\". ¿Qué está mal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que se cura con dieta en unos días, sin aguantar",
+              "porque": "Falso. No se cura con dieta: necesita controles."
+            },
+            {
+              "id": "b",
+              "texto": "Nada: la colestasis solo incomoda",
+              "porque": "Falso. También trae riesgos para el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Que tiene riesgos y necesita controles",
+              "correcta": true,
+              "porque": "Correcto. A ella no la deja dormir, y al bebé le aumenta el riesgo de nacer antes o de morir."
+            },
+            {
+              "id": "d",
+              "texto": "Que debía tomar antibióticos desde el primer día",
+              "porque": "Falso. No es una infección."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animo",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Alejandra, de 24 semanas, lleva un mes triste casi todos los días y ya no disfruta nada. Dice que no piensa en hacerse daño. Su familia opina que \"son las hormonas\". ¿Qué le dices?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que las hormonas causan eso y se pasa al nacer el bebé",
+          "porque": "Falso. La depresión tiene varias causas, y sin tratamiento puede seguir después del parto."
+        },
+        {
+          "id": "b",
+          "texto": "Que puede ser una depresión, y que tiene tratamiento",
+          "correcta": true,
+          "porque": "Correcto. No es su culpa. Necesita una consulta en los próximos días."
+        },
+        {
+          "id": "c",
+          "texto": "Que intente pensar en el bebé cuando se sienta triste",
+          "porque": "Falso. No se trata de voluntad, y puede hacerla sentir culpable."
+        },
+        {
+          "id": "d",
+          "texto": "Que todas se sienten así y no hace falta consultar",
+          "porque": "Falso. El cansancio y las dudas son comunes; esta tristeza continua, no."
+        }
+      ],
+      "fuentes": [
+        "nhs-depresion-embarazo",
+        "sp-depresion-perinatal"
+      ],
+      "seccion": "animo-cuerpo-y-sexualidad",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cuál de estos cambios del ánimo es esperable en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dejar de disfrutar lo que antes le gustaba",
+              "porque": "Falso. Es un síntoma de depresión."
+            },
+            {
+              "id": "b",
+              "texto": "Sentirse sin esperanza casi todo el tiempo",
+              "porque": "Falso. No es un cambio normal: necesita consulta."
+            },
+            {
+              "id": "c",
+              "texto": "Pensar que su familia estaría mejor sin ella",
+              "porque": "Falso. Es una señal de peligro: se pregunta si ha pensado en hacerse daño y no se deja sola."
+            },
+            {
+              "id": "d",
+              "texto": "Estar más irritable algunos días",
+              "correcta": true,
+              "porque": "Correcto. También más cansada, o con dudas."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A solas, Carolina, de 30 semanas, te dice que ha pensado en hacerse daño. Afuera hay más pacientes. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le das el número de la línea 106 y sigues la consulta",
+              "porque": "Falso. La línea ayuda, pero no reemplaza acompañarla ahora."
+            },
+            {
+              "id": "b",
+              "texto": "Le prometes no contarlo y la citas mañana a primera hora",
+              "porque": "Falso. Necesita ayuda ahora, y no puedes prometer un secreto que la ponga en riesgo."
+            },
+            {
+              "id": "c",
+              "texto": "Te quedas con ella y buscas ayuda ahora mismo",
+              "correcta": true,
+              "porque": "Correcto. No se deja sola. Si el peligro es inmediato, va a urgencias."
+            },
+            {
+              "id": "d",
+              "texto": "Cambias de tema, para no empeorar la idea",
+              "porque": "Falso. Hablar del tema no la empeora y abre la puerta a la ayuda."
+            }
+          ],
+          "fuentes": [
+            "minsalud-lineas-2026",
+            "oms-suicidio"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Patricia, de 20 semanas y con un embarazo sin problemas, dice con pena que tiene más deseo que antes. Pregunta si le hace daño al bebé. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que espere a que nazca, por prudencia",
+              "porque": "Falso. Si todo va bien, no hay motivo para prohibirlo."
+            },
+            {
+              "id": "b",
+              "texto": "Que el deseo debería bajar, y conviene estudiarlo",
+              "porque": "Falso. Puede subir, bajar o cambiar, y todo es normal."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede, pero solo hasta la semana 28",
+              "porque": "Falso. No hay una semana límite si el embarazo va bien."
+            },
+            {
+              "id": "d",
+              "texto": "Que es normal, y que puede si ella quiere",
+              "correcta": true,
+              "porque": "Correcto. El bebé está protegido. Se evita si hay sangrado, líquido, dolor o placenta previa."
+            }
+          ],
+          "fuentes": [
+            "nidirect-sexo-embarazo",
+            "msd-obstetrica"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Una embarazada toma un antidepresivo y se siente bien. ¿Qué recomendación es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dejarlo hoy mismo, por el bebé",
+              "porque": "Falso. Suspenderlo de golpe puede traer una recaída, que también es un riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "No suspenderlo sin hablar con su médico",
+              "correcta": true,
+              "porque": "Correcto. Con quien la trata revisa beneficios y riesgos, y decide."
+            },
+            {
+              "id": "c",
+              "texto": "Tomar la mitad de la dosis hasta que nazca",
+              "porque": "Falso. Cambiar la dosis sola puede dejarla sin tratamiento suficiente."
+            },
+            {
+              "id": "d",
+              "texto": "Cambiarlo por una infusión para dormir",
+              "porque": "Falso. No trata la depresión y la deja sin su tratamiento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dos-trampas",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Verónica, de 30 semanas, tiene una crisis de asma. Está agotada y su pCO₂ es de 40 mmHg. ¿Qué significa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que está bien, porque de 35 a 40 es normal",
+          "porque": "Falso. Es lo normal fuera del embarazo; en ella debería estar entre 27 y 32."
+        },
+        {
+          "id": "b",
+          "texto": "Que respira de más y necesita calmarse",
+          "porque": "Falso. Respirar de más bajaría la pCO₂."
+        },
+        {
+          "id": "c",
+          "texto": "Que ya elimina mal el CO₂ y es muy grave",
+          "correcta": true,
+          "porque": "Correcto. Se está agotando. Necesita ayuda inmediata."
+        },
+        {
+          "id": "d",
+          "texto": "Que su bebé está fabricando demasiado CO₂",
+          "porque": "Falso. El valor refleja que ella no alcanza a eliminarlo."
+        }
+      ],
+      "fuentes": [
+        "emcrit-embarazo",
+        "socn-disnea-2026"
+      ],
+      "seccion": "dos-trampas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cómo cambia la pCO₂ en un embarazo normal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Baja, porque respira más hondo",
+              "correcta": true,
+              "porque": "Correcto. Queda entre 27 y 32 mmHg, frente a 35 a 40 fuera del embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Sube, porque el bebé también produce CO₂",
+              "porque": "Falso. Lo produce, pero ella elimina más."
+            },
+            {
+              "id": "c",
+              "texto": "Sube, porque el útero aprieta los pulmones",
+              "porque": "Falso. Aun así, mueve más aire por minuto."
+            },
+            {
+              "id": "d",
+              "texto": "No cambia, porque el riñón la mantiene estable",
+              "porque": "Falso. El riñón ajusta el bicarbonato, pero la pCO₂ baja."
+            }
+          ],
+          "fuentes": [
+            "soma-pillay-2016",
+            "emcrit-embarazo"
+          ],
+          "seccion": "los-valores-que-cambian"
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Ingrid, de 37 semanas, tiene la fosfatasa alcalina al doble de lo normal. La bilirrubina y las transaminasas son normales, y no tiene síntomas. ¿Qué la explica mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una hepatitis que apenas empieza",
+              "porque": "Falso. Subiría las transaminasas."
+            },
+            {
+              "id": "b",
+              "texto": "Una piedra en la vesícula",
+              "porque": "Falso. Suele dar dolor, y puede subir la bilirrubina."
+            },
+            {
+              "id": "c",
+              "texto": "Una colestasis del embarazo",
+              "porque": "Falso. Causa picazón, y ella no tiene síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "La placenta, que la fabrica",
+              "correcta": true,
+              "porque": "Correcto. En el tercer trimestre puede subir de 2 a 4 veces."
+            }
+          ],
+          "fuentes": [
+            "sp-higado-embarazo",
+            "msd-fisiologia-embarazo"
+          ],
+          "seccion": "dos-trampas"
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "En la semana 34, Fernanda tiene altas la fosfatasa alcalina y las transaminasas. Un compañero dice que \"es la placenta\". ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene razón: la placenta sube las dos",
+              "porque": "Falso. Solo sube la fosfatasa."
+            },
+            {
+              "id": "b",
+              "texto": "Que las transaminasas no suben por el embarazo",
+              "correcta": true,
+              "porque": "Correcto. Hay que buscar la causa, y tomarle la presión enseguida."
+            },
+            {
+              "id": "c",
+              "texto": "Que ninguna de las dos cambia en un embarazo sano",
+              "porque": "Falso. La fosfatasa sí sube, sobre todo al final."
+            },
+            {
+              "id": "d",
+              "texto": "Que se repiten después del parto, cuando se normalizan",
+              "porque": "Falso. Unas transaminasas altas no esperan: pueden indicar algo grave."
+            }
+          ],
+          "fuentes": [
+            "sp-higado-embarazo",
+            "msd-fisiologia-embarazo"
+          ],
+          "seccion": "dos-trampas"
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "El laboratorio no marca ningún valor fuera de rango en una embarazada. ¿Qué precaución falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Repetir todo, porque el embarazo altera los aparatos",
+              "porque": "Falso. No altera los aparatos: cambia lo que es normal para ella."
+            },
+            {
+              "id": "b",
+              "texto": "Pedir los mismos exámenes a su pareja para comparar",
+              "porque": "Falso. Compararla con otra persona no dice si sus valores son normales."
+            },
+            {
+              "id": "c",
+              "texto": "Ver si ese rango vale para sus semanas",
+              "correcta": true,
+              "porque": "Correcto. Muchos rangos son de mujeres no embarazadas y dejan pasar valores altos."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna, porque sin asteriscos todo está bien",
+              "porque": "Falso. Una creatinina de 0,95 puede llegar sin asterisco y ser alta."
+            }
+          ],
+          "fuentes": [
+            "glowm-hematologia",
+            "lee-2022-tiroides"
+          ],
+          "seccion": "los-valores-que-cambian"
+        }
+      ]
+    },
+    {
+      "id": "esperable-o-alarma",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Liliana, de 36 semanas, amaneció con la cara y las manos tan hinchadas que no puede quitarse los anillos. Ayer no estaba así. ¿Qué haces primero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Le sugieres poner los pies en alto",
+          "porque": "Falso. Ayuda a la hinchazón de los pies; esta es súbita y de otro lugar."
+        },
+        {
+          "id": "b",
+          "texto": "Le pides que tome menos sal unos días",
+          "porque": "Falso. Deja pasar días en algo que puede ser una preeclampsia."
+        },
+        {
+          "id": "c",
+          "texto": "Le tomas la presión y la envías a urgencias",
+          "correcta": true,
+          "porque": "Correcto. La hinchazón de golpe en cara y manos es una alarma, aunque la presión salga normal."
+        },
+        {
+          "id": "d",
+          "texto": "Le preguntas si comió algo que le diera alergia y la citas mañana",
+          "porque": "Falso. Preguntar está bien, pero no puede esperar a mañana."
+        }
+      ],
+      "fuentes": [
+        "nhs-hinchazon-embarazo",
+        "nice-ng133"
+      ],
+      "seccion": "esperable-o-alarma",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cuál de estos dolores de cabeza no se puede atribuir al embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El leve de las primeras semanas",
+              "porque": "Falso. Es frecuente y suele mejorar con el tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "El fuerte, con visión borrosa",
+              "correcta": true,
+              "porque": "Correcto. Puede ser una preeclampsia: va a urgencias."
+            },
+            {
+              "id": "c",
+              "texto": "El suave que se va después de dormir",
+              "porque": "Falso. Que ceda y sea leve lo hace menos preocupante."
+            },
+            {
+              "id": "d",
+              "texto": "El leve de un día de calor, que cede con agua",
+              "porque": "Falso. Es leve y tiene una explicación que se resolvió."
+            }
+          ],
+          "fuentes": [
+            "nice-ng133",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Dos embarazadas consultan por mareo. A Berta le pasa al levantarse rápido y cede al sentarse. Norma se desmayó hoy en la cocina, sin aviso. ¿A quién no le puedes decir \"es del embarazo\"?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A Berta, que se marea al levantarse",
+              "porque": "Falso. Su mareo es corto, con una causa clara, y es de los esperables."
+            },
+            {
+              "id": "b",
+              "texto": "A ninguna: las dos van a urgencias",
+              "porque": "Falso. A Berta le basta levantarse despacio y saber qué la haría volver."
+            },
+            {
+              "id": "c",
+              "texto": "A las dos se les puede decir, si no sangran",
+              "porque": "Falso. Un desmayo se estudia aunque no haya sangrado."
+            },
+            {
+              "id": "d",
+              "texto": "A Norma, que se desmayó hoy sin aviso",
+              "correcta": true,
+              "porque": "Correcto. Un desmayo es una señal de alarma: necesita urgencias."
+            }
+          ],
+          "fuentes": [
+            "nhs-molestias-embarazo",
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué pista separa mejor una molestia esperable de una alarma?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La semana del embarazo en que aparece",
+              "porque": "Falso. Ayuda, pero una trombosis puede ocurrir en cualquier trimestre."
+            },
+            {
+              "id": "b",
+              "texto": "El número de embarazos que ha tenido",
+              "porque": "Falso. Haberla tenido antes no la vuelve inofensiva ahora."
+            },
+            {
+              "id": "c",
+              "texto": "Cómo empezó, su fuerza y con qué viene",
+              "correcta": true,
+              "porque": "Correcto. Lo intenso, lo súbito y lo de un solo lado se estudian."
+            },
+            {
+              "id": "d",
+              "texto": "Si otras mujeres de su familia sintieron lo mismo",
+              "porque": "Falso. Que sea común en la familia no descarta una causa grave."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Amparo, de 34 semanas, fue a urgencias por un dolor de cabeza fuerte. Todo salió normal y se siente mejor. Dice: \"Qué pena, molesté por nada\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Hizo bien. Si se repite, vuelva\"",
+              "correcta": true,
+              "porque": "Correcto. Esas señales no se distinguen en casa, y tiene que sentirse libre de volver."
+            },
+            {
+              "id": "b",
+              "texto": "\"La próxima vez espere a ver si se le pasa\"",
+              "porque": "Falso. Esperar puede ser peligroso si se trata de una preeclampsia."
+            },
+            {
+              "id": "c",
+              "texto": "\"Ya no le puede pasar, porque los exámenes salieron bien\"",
+              "porque": "Falso. La preeclampsia puede aparecer después, incluso tras el parto."
+            },
+            {
+              "id": "d",
+              "texto": "\"Era cansancio; le conviene no preocuparse tanto\"",
+              "porque": "Falso. Le quita importancia, y puede que no consulte la próxima vez."
+            }
+          ],
+          "fuentes": [
+            "cdc-alarma-materna",
+            "nhs-hinchazon-embarazo"
+          ],
+          "seccion": "si-te-equivocas-que-sea-hacia-este-lado"
+        }
+      ]
+    },
+    {
+      "id": "despues-del-parto",
+      "tema": "cambios-maternos-embarazo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Hace 6 días que Diana tuvo a su bebé. Desde anoche tiene un dolor de cabeza fuerte y ve borroso. ¿Qué piensas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En el cansancio de las primeras noches",
+          "porque": "Falso. El cansancio es real, pero no explica ver borroso."
+        },
+        {
+          "id": "b",
+          "texto": "En una preeclampsia que llega tras el parto",
+          "correcta": true,
+          "porque": "Correcto. Puede aparecer entonces. Va a urgencias de inmediato."
+        },
+        {
+          "id": "c",
+          "texto": "En que ya no hay riesgo, porque salió la placenta",
+          "porque": "Falso. El riesgo sigue después del parto."
+        },
+        {
+          "id": "d",
+          "texto": "En la falta de lentes, por mirar tanto al bebé",
+          "porque": "Falso. Con dolor de cabeza fuerte, primero se descarta una preeclampsia."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "cdc-alarma-materna"
+      ],
+      "seccion": "despues-del-parto",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Hasta cuándo mantiene el CDC sus señales de alarma después del parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hasta que sale del hospital",
+              "porque": "Falso. Varias complicaciones aparecen ya en casa."
+            },
+            {
+              "id": "b",
+              "texto": "Hasta que deja de sangrar",
+              "porque": "Falso. Una trombosis o una depresión pueden llegar más tarde."
+            },
+            {
+              "id": "c",
+              "texto": "Hasta que termina de amamantar",
+              "porque": "Falso. El plazo no depende de la lactancia."
+            },
+            {
+              "id": "d",
+              "texto": "Hasta un año después",
+              "correcta": true,
+              "porque": "Correcto. Por eso en urgencias se pregunta si tuvo un parto hace poco."
+            }
+          ],
+          "fuentes": [
+            "cdc-alarma-materna"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Hace 4 días que Paola tuvo a su bebé. Llora con facilidad, pero se alegra a ratos, come y duerme cuando puede. No piensa en hacerse daño. ¿Qué es lo más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una depresión que necesita medicinas hoy",
+              "porque": "Falso. Es pronto y es leve; todavía no cumple con ese diagnóstico."
+            },
+            {
+              "id": "b",
+              "texto": "Una señal de que no quiere a su bebé",
+              "porque": "Falso. No lo es, y decirlo la haría sentir culpable."
+            },
+            {
+              "id": "c",
+              "texto": "La tristeza de los primeros días",
+              "correcta": true,
+              "porque": "Correcto. Pasa en menos de 2 semanas. Se le ofrece apoyo y se le dice cuándo consultar."
+            },
+            {
+              "id": "d",
+              "texto": "Una psicosis posparto",
+              "porque": "Falso. Cursa con confusión, o con ver u oír cosas que no existen."
+            }
+          ],
+          "fuentes": [
+            "msd-depresion-posparto",
+            "sp-depresion-perinatal"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Hace 5 semanas que Mónica tuvo a su bebé. Sigue triste todos los días, casi no come y siente que no puede con nada. No piensa en hacerse daño. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la tristeza después del parto dura hasta 2 meses",
+              "porque": "Falso. La de los primeros días pasa en menos de 2 semanas."
+            },
+            {
+              "id": "b",
+              "texto": "Que lo comente en el próximo control del bebé, el mes que viene",
+              "porque": "Falso. Esperar un mes retrasa la ayuda que necesita ella."
+            },
+            {
+              "id": "c",
+              "texto": "Que descanse más, porque solo es falta de sueño",
+              "porque": "Falso. Dormir ayuda, pero no trata una depresión."
+            },
+            {
+              "id": "d",
+              "texto": "Que puede ser una depresión, y que buscan ayuda ya",
+              "correcta": true,
+              "porque": "Correcto. Dura más de 2 semanas y no la deja hacer su vida. Tiene tratamiento."
+            }
+          ],
+          "fuentes": [
+            "msd-depresion-posparto",
+            "nhs-depresion-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Hace 10 días que Raquel tuvo una cesárea. Tiene la pantorrilla derecha hinchada y dolorosa. Le dijeron que \"ya no está embarazada, no es eso\". ¿Qué está mal en esa frase?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la trombosis solo ocurre en la pierna izquierda",
+              "porque": "Falso. Puede ocurrir en cualquiera de las dos."
+            },
+            {
+              "id": "b",
+              "texto": "Que el riesgo de trombosis es mayor después del parto",
+              "correcta": true,
+              "porque": "Correcto. Va a urgencias hoy, para una ecografía de las venas."
+            },
+            {
+              "id": "c",
+              "texto": "Que la causa es la herida, y se cura al quitar los puntos",
+              "porque": "Falso. La herida no hincha una pantorrilla; hay que buscar un coágulo."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: el riesgo termina con el nacimiento",
+              "porque": "Falso. Es justo en esas semanas cuando es más alto."
+            }
+          ],
+          "fuentes": [
+            "rcog-37b",
+            "res-3280-2018"
+          ]
+        }
+      ]
+    }
+  ]
+}

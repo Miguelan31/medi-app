@@ -1,0 +1,278 @@
+{
+ "pulso-presion": {
+  "tipo": "patrones",
+  "titulo": "El pulso avisa antes; la presión cae al final",
+  "leer": "Toca un signo. De izquierda a derecha, va perdiendo más sangre.",
+  "practica": "Con pulso rápido y presión normal, repite los signos a los pocos minutos.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-choque-hemorragico"
+   }
+  ],
+  "nota": "Es una idea general, sin cifras ni tiempos: cada persona responde distinto. En el embarazo la reserva de sangre retrasa aún más el aviso.",
+  "elige": "Elige un signo",
+  "hasta": 100,
+  "extremos": [
+   "Pierde poca sangre",
+   "Pierde mucha"
+  ],
+  "patrones": [
+   {
+    "nombre": "Pulso",
+    "estado": "Sube pronto",
+    "texto": "El corazón se acelera para compensar.",
+    "cinta": "rosa",
+    "curva": [
+     [
+      0,
+      22
+     ],
+     [
+      22,
+      34
+     ],
+     [
+      50,
+      62
+     ],
+     [
+      78,
+      84
+     ],
+     [
+      100,
+      94
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-choque-hemorragico"
+     }
+    ]
+   },
+   {
+    "nombre": "Presión",
+    "estado": "Se sostiene y luego cae",
+    "texto": "Una presión normal no descarta una hemorragia.",
+    "cinta": "azul",
+    "curva": [
+     [
+      0,
+      74
+     ],
+     [
+      30,
+      74
+     ],
+     [
+      62,
+      70
+     ],
+     [
+      80,
+      42
+     ],
+     [
+      100,
+      12
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-choque-hemorragico"
+     },
+     {
+      "fuente": "sp-hemorragia-posparto"
+     }
+    ]
+   }
+  ]
+ },
+ "segunda-mitad": {
+  "tipo": "alternar",
+  "titulo": "Sin dolor hace pensar en previa; con dolor, en desprendimiento",
+  "leer": "Cambia el lugar de la placenta y mira por dónde sale la sangre.",
+  "practica": "Ante cualquiera de los dos: urgencias y ningún tacto vaginal hasta ver la placenta en la ecografía.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-sangrado-tardio"
+   },
+   {
+    "fuente": "sp-placenta-previa"
+   }
+  ],
+  "nota": "El dolor orienta, no decide. También existen la ruptura del útero y la vasa previa, en la tabla.",
+  "elige": "Elige una causa",
+  "imagen": "sangrados",
+  "cuadros": 3,
+  "situaciones": [
+   {
+    "boton": "Lo habitual",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Placenta arriba",
+      "texto": "Lejos del cuello y bien pegada"
+     }
+    ],
+    "final": {
+     "titulo": "No sangra",
+     "texto": "La salida del útero está libre."
+    },
+    "respaldo": [
+     {
+      "fuente": "msd-sangrado-tardio"
+     }
+    ]
+   },
+   {
+    "boton": "Previa",
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "Placenta previa",
+      "texto": "Cubre la salida del útero"
+     }
+    ],
+    "final": {
+     "titulo": "Sangre roja y sin dolor",
+     "texto": "Aparece de repente. Tocarla puede causar una hemorragia grave."
+    },
+    "llego": true,
+    "respaldo": [
+     {
+      "fuente": "msd-sangrado-tardio"
+     },
+     {
+      "fuente": "sp-placenta-previa"
+     }
+    ]
+   },
+   {
+    "boton": "Se separa",
+    "cuadros": [
+     {
+      "en": 2,
+      "nombre": "Desprendimiento",
+      "texto": "Se separa antes de tiempo y la sangre se junta detrás"
+     }
+    ],
+    "final": {
+     "titulo": "Dolor continuo y útero duro",
+     "texto": "Puede salir poca sangre y ser mucha: se queda por dentro."
+    },
+    "llego": true,
+    "respaldo": [
+     {
+      "fuente": "msd-sangrado-tardio"
+     },
+     {
+      "fuente": "sp-desprendimiento-placenta"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Es \"ya\" o puede llegar hoy o en días?",
+  "leer": "Decide cuánto puede esperar cada una.",
+  "practica": "Si dudas entre dos opciones, elige la más rápida.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-alarma-materna"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Hoy o en días",
+    "Ya"
+   ],
+   "cartas": [
+    {
+     "nombre": "Empapa una toalla cada hora desde hace cuatro horas",
+     "grupo": 1,
+     "porque": "Es una hemorragia, esté o no embarazada.",
+     "respaldo": [
+      {
+       "fuente": "cdc-regla-abundante"
+      },
+      {
+       "fuente": "acog-regla-abundante"
+      }
+     ]
+    },
+    {
+     "nombre": "Una mancha años después de la menopausia, y está bien",
+     "grupo": 0,
+     "porque": "En días: cita prioritaria, que se pide hoy. No se deja pasar.",
+     "respaldo": [
+      {
+       "fuente": "nice-ng12"
+      },
+      {
+       "fuente": "sp-sangrado-posmenopausico"
+      }
+     ]
+    },
+    {
+     "nombre": "Embarazada con 164/112 en una sola toma",
+     "grupo": 1,
+     "porque": "Desde 160/110 no se espera una segunda toma.",
+     "respaldo": [
+      {
+       "fuente": "res-3280-2018"
+      },
+      {
+       "fuente": "nice-ng133"
+      }
+     ]
+    },
+    {
+     "nombre": "Embarazada que pierde líquido claro, sin dolor",
+     "grupo": 0,
+     "porque": "Hoy, también de noche: no amanece en casa.",
+     "respaldo": [
+      {
+       "fuente": "sp-ruptura-membranas"
+      }
+     ]
+    },
+    {
+     "nombre": "Diez días después del parto, confundida y sin dormir",
+     "grupo": 1,
+     "porque": "Puede ser una psicosis posparto. No se la deja sola.",
+     "respaldo": [
+      {
+       "fuente": "nhs-psicosis-posparto"
+      }
+     ]
+    },
+    {
+     "nombre": "Reglas de nueve días, cansada y con signos normales",
+     "grupo": 0,
+     "porque": "En días, con examen de hemoglobina.",
+     "respaldo": [
+      {
+       "fuente": "cdc-regla-abundante"
+      }
+     ]
+    },
+    {
+     "nombre": "Fiebre y flujo con mal olor después del parto",
+     "grupo": 1,
+     "porque": "Una infección en el posparto puede empeorar en horas.",
+     "respaldo": [
+      {
+       "fuente": "res-3280-2018"
+      },
+      {
+       "fuente": "nice-ng255"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

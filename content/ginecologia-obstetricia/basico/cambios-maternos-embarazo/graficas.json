@@ -1,0 +1,478 @@
+{
+ "sangre": {
+  "tipo": "alternar",
+  "titulo": "Hay más glóbulos rojos, pero en mucho más líquido",
+  "leer": "Cambia entre antes y durante el embarazo. Mira cuánto crece cada parte.",
+  "practica": "Esa reserva engaña: puede perder mucha sangre y verse bien, hasta que se descompensa.",
+  "practicaRespaldo": [
+   {
+    "fuente": "socn-disnea-2026"
+   }
+  ],
+  "nota": "Tubos dibujados en proporción aproximada: el plasma aumenta cerca de un 50 % y los glóbulos rojos, de 20 a 30 %.",
+  "elige": "Elige el momento",
+  "imagen": "sangre",
+  "cuadros": 2,
+  "situaciones": [
+   {
+    "boton": "Antes",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Fuera del embarazo",
+      "texto": "En amarillo, el plasma. En rojo, los glóbulos"
+     }
+    ],
+    "final": {
+     "titulo": "Su hemoglobina de siempre",
+     "texto": "Es el punto de partida para comparar."
+    },
+    "respaldo": [
+     {
+      "fuente": "msd-fisiologia-embarazo"
+     },
+     {
+      "fuente": "glowm-hematologia"
+     }
+    ]
+   },
+   {
+    "boton": "En el embarazo",
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "Sangre diluida",
+      "texto": "Crecen las dos partes, y más el plasma"
+     }
+    ],
+    "final": {
+     "titulo": "La hemoglobina baja un poco",
+     "texto": "No perdió glóbulos rojos: están más repartidos."
+    },
+    "respaldo": [
+     {
+      "fuente": "msd-fisiologia-embarazo"
+     },
+     {
+      "fuente": "glowm-hematologia"
+     }
+    ]
+   }
+  ]
+ },
+ "corte-altura": {
+  "tipo": "escala",
+  "titulo": "A mayor altura, más alto el corte de anemia",
+  "leer": "Toca una altura. Hay anemia si la hemoglobina cae dentro de la barra.",
+  "practica": "Antes de decir \"está normal\", pregunta a qué altura vive.",
+  "practicaRespaldo": [
+   {
+    "fuente": "oms-hemoglobina-2024"
+   }
+  ],
+  "nota": "Ejemplo con el segundo trimestre, cuyo corte al nivel del mar es 10,5. En el primero y el tercero se suma lo mismo a 11,0.",
+  "elige": "Elige una altura",
+  "eje": {
+   "desde": 9,
+   "hasta": 14,
+   "nombre": "Hemoglobina en g/dL, segundo trimestre",
+   "marcas": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  "inicio": "2 500 a 2 999 m",
+  "tramos": [
+   {
+    "nombre": "Nivel del mar",
+    "desde": 9,
+    "hasta": 10.5,
+    "valor": "Menos de 10,5",
+    "texto": "Es el corte de la OMS sin ajuste.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "oms-hemoglobina-2024"
+     }
+    ]
+   },
+   {
+    "nombre": "1 000 a 1 499 m",
+    "desde": 9,
+    "hasta": 11.3,
+    "valor": "Menos de 11,3",
+    "texto": "Se suman 0,8.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "oms-hemoglobina-2024"
+     }
+    ]
+   },
+   {
+    "nombre": "2 000 a 2 499 m",
+    "desde": 9,
+    "hasta": 11.9,
+    "valor": "Menos de 11,9",
+    "texto": "Se suman 1,4.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "oms-hemoglobina-2024"
+     }
+    ]
+   },
+   {
+    "nombre": "2 500 a 2 999 m",
+    "desde": 9,
+    "hasta": 12.3,
+    "valor": "Menos de 12,3",
+    "texto": "Se suman 1,8. Con 11,9 ya tiene anemia.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "oms-hemoglobina-2024"
+     }
+    ]
+   }
+  ]
+ },
+ "respirar": {
+  "tipo": "patrones",
+  "titulo": "Respira más hondo, no más rápido",
+  "leer": "Toca un patrón. La altura dice cuánto aire entra, y la distancia entre ondas, cada cuánto respira.",
+  "practica": "Cuenta las respiraciones un minuto completo antes de decir \"es normal\".",
+  "practicaRespaldo": [
+   {
+    "fuente": "socn-disnea-2026"
+   }
+  ],
+  "nota": "Son curvas de ejemplo: importa la forma, no el volumen exacto.",
+  "elige": "Elige un patrón",
+  "hasta": 20,
+  "extremos": [
+   "0 segundos",
+   "20 segundos"
+  ],
+  "patrones": [
+   {
+    "nombre": "Antes del embarazo",
+    "estado": "Su ritmo de siempre",
+    "texto": "Es el punto de partida.",
+    "cinta": "azul",
+    "curva": [
+     [
+      0,
+      12
+     ],
+     [
+      2.0,
+      48
+     ],
+     [
+      4,
+      12
+     ],
+     [
+      6.0,
+      48
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      10.0,
+      48
+     ],
+     [
+      12,
+      12
+     ],
+     [
+      14.0,
+      48
+     ],
+     [
+      16,
+      12
+     ],
+     [
+      18.0,
+      48
+     ],
+     [
+      20,
+      12
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "green-2020"
+     },
+     {
+      "fuente": "soma-pillay-2016"
+     }
+    ]
+   },
+   {
+    "nombre": "En el embarazo",
+    "estado": "Más hondo, al mismo ritmo",
+    "texto": "Unas 15 por minuto, igual hasta el final.",
+    "cinta": "verde",
+    "curva": [
+     [
+      0,
+      12
+     ],
+     [
+      2.0,
+      88
+     ],
+     [
+      4,
+      12
+     ],
+     [
+      6.0,
+      88
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      10.0,
+      88
+     ],
+     [
+      12,
+      12
+     ],
+     [
+      14.0,
+      88
+     ],
+     [
+      16,
+      12
+     ],
+     [
+      18.0,
+      88
+     ],
+     [
+      20,
+      12
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "green-2020"
+     },
+     {
+      "fuente": "soma-pillay-2016"
+     }
+    ]
+   },
+   {
+    "nombre": "Señal de alarma",
+    "estado": "Rápido",
+    "texto": "Más de 20 por minuto no se atribuye al embarazo: va a urgencias.",
+    "cinta": "rosa",
+    "curva": [
+     [
+      0,
+      14
+     ],
+     [
+      1.11,
+      58
+     ],
+     [
+      2.22,
+      14
+     ],
+     [
+      3.33,
+      58
+     ],
+     [
+      4.44,
+      14
+     ],
+     [
+      5.56,
+      58
+     ],
+     [
+      6.67,
+      14
+     ],
+     [
+      7.78,
+      58
+     ],
+     [
+      8.89,
+      14
+     ],
+     [
+      10.0,
+      58
+     ],
+     [
+      11.11,
+      14
+     ],
+     [
+      12.22,
+      58
+     ],
+     [
+      13.33,
+      14
+     ],
+     [
+      14.44,
+      58
+     ],
+     [
+      15.56,
+      14
+     ],
+     [
+      16.67,
+      58
+     ],
+     [
+      17.78,
+      14
+     ],
+     [
+      18.89,
+      58
+     ],
+     [
+      20.0,
+      14
+     ]
+    ],
+    "respaldo": [
+     {
+      "fuente": "socn-disnea-2026"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Es esperable o no se atribuye al embarazo?",
+  "leer": "Lee cada caso y decide.",
+  "practica": "Lo intenso, lo que llega de golpe y lo de un solo lado se estudia.",
+  "practicaRespaldo": [
+   {
+    "fuente": "nhs-hinchazon-embarazo"
+   },
+   {
+    "fuente": "cdc-alarma-materna"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Esperable",
+    "Se estudia"
+   ],
+   "cartas": [
+    {
+     "nombre": "Los dos pies hinchados al final del día",
+     "grupo": 0,
+     "porque": "Mejora al descansar con los pies en alto.",
+     "respaldo": [
+      {
+       "fuente": "nhs-hinchazon-embarazo"
+      }
+     ]
+    },
+    {
+     "nombre": "Una sola pierna hinchada y dolorosa",
+     "grupo": 1,
+     "porque": "Puede ser una trombosis: urgencias el mismo día.",
+     "respaldo": [
+      {
+       "fuente": "rcog-37b"
+      },
+      {
+       "fuente": "cdc-alarma-materna"
+      }
+     ]
+    },
+    {
+     "nombre": "142/90 en la semana 24, sin molestias",
+     "grupo": 1,
+     "porque": "Desde 140/90 nunca es un cambio normal, aunque se sienta bien.",
+     "respaldo": [
+      {
+       "fuente": "nice-ng133"
+      },
+      {
+       "fuente": "res-3280-2018"
+      }
+     ]
+    },
+    {
+     "nombre": "Mareo al levantarse rápido, que pasa al sentarse",
+     "grupo": 0,
+     "porque": "La presión baja un poco en la primera mitad.",
+     "respaldo": [
+      {
+       "fuente": "nhs-molestias-embarazo"
+      }
+     ]
+    },
+    {
+     "nombre": "Picazón de noche en palmas y plantas",
+     "grupo": 1,
+     "porque": "Puede ser una colestasis. Suele venir sin brote.",
+     "respaldo": [
+      {
+       "fuente": "nhs-picazon-embarazo"
+      },
+      {
+       "fuente": "sp-colestasis"
+      }
+     ]
+    },
+    {
+     "nombre": "Creatinina de 0,95, sin asterisco",
+     "grupo": 1,
+     "porque": "Es alta en el embarazo. El rango del laboratorio es de mujeres no embarazadas.",
+     "respaldo": [
+      {
+       "fuente": "wiles-2019"
+      },
+      {
+       "fuente": "skinner-2024"
+      }
+     ]
+    },
+    {
+     "nombre": "Un latido saltado que pasa solo",
+     "grupo": 0,
+     "porque": "Es frecuente. Si no cede o viene con desmayo, cambia.",
+     "respaldo": [
+      {
+       "fuente": "soma-pillay-2016"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

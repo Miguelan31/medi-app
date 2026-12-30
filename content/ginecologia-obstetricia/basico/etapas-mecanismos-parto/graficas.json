@@ -1,0 +1,392 @@
+{
+ "cuello": {
+  "tipo": "etapas",
+  "titulo": "Borrarse es adelgazar; dilatarse es abrirse",
+  "leer": "Avanza y mira los dos cambios del cuello.",
+  "practica": "Al anotar un tacto, escribe los dos datos: borramiento y dilatación.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-parto-normal"
+   },
+   {
+    "fuente": "openstax-parto-factores"
+   }
+  ],
+  "nota": "Es el orden habitual en un primer parto. Si ya tuvo partos, los dos cambios pueden ir juntos. Sin escala.",
+  "imagen": "cuello",
+  "descripcion": "El cuello del útero en cuatro momentos del parto",
+  "etapas": [
+   {
+    "nombre": "Cuello largo",
+    "boton": "0 cm",
+    "estado": "0 % borrado",
+    "texto": "Está cerrado y grueso, debajo de la cabeza del bebé.",
+    "corto": "0 % borrado, 0 cm.",
+    "pines": [
+     {
+      "x": 50,
+      "y": 20,
+      "nombre": "Cabeza",
+      "hacia": "derecha"
+     },
+     {
+      "x": 42,
+      "y": 58,
+      "nombre": "Cuello",
+      "hacia": "izquierda"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "msd-parto-normal"
+     },
+     {
+      "fuente": "openstax-parto-factores"
+     }
+    ]
+   },
+   {
+    "nombre": "Se borra",
+    "boton": "1 cm",
+    "estado": "100 % borrado",
+    "texto": "Se adelgaza y se acorta, y casi no se abre.",
+    "corto": "Se adelgaza.",
+    "pines": [
+     {
+      "x": 42,
+      "y": 63,
+      "nombre": "Cuello",
+      "hacia": "izquierda"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "msd-parto-normal"
+     },
+     {
+      "fuente": "healthlink-borramiento"
+     }
+    ]
+   },
+   {
+    "nombre": "Se dilata",
+    "boton": "5 cm",
+    "estado": "100 % borrado",
+    "texto": "Las contracciones lo abren y la cabeza baja.",
+    "corto": "Se abre.",
+    "pines": [
+     {
+      "x": 37,
+      "y": 62,
+      "nombre": "Se abre",
+      "hacia": "izquierda"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "msd-parto-normal"
+     },
+     {
+      "fuente": "sp-cuello-dilatacion"
+     }
+    ]
+   },
+   {
+    "nombre": "Dilatación completa",
+    "boton": "10 cm",
+    "estado": "Completa",
+    "texto": "Ya no queda cuello delante de la cabeza. Empieza el expulsivo.",
+    "corto": "10 cm: completa.",
+    "pines": [
+     {
+      "x": 50,
+      "y": 52,
+      "nombre": "La cabeza pasa",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "msd-parto-normal"
+     },
+     {
+      "fuente": "sp-parto-normal"
+     }
+    ]
+   }
+  ]
+ },
+ "fase-activa": {
+  "tipo": "escala",
+  "titulo": "La fase activa no empieza en el mismo número para todos",
+  "leer": "Toca una guía. La barra empieza donde esa guía dice \"activa\".",
+  "practica": "En Colombia manda la Resolución 3280. Al escribir \"activa\", anota también los centímetros.",
+  "practicaRespaldo": [
+   {
+    "fuente": "res-3280-2018"
+   }
+  ],
+  "nota": "Los 4 cm de la Resolución 3280 son un criterio para pensar en el ingreso, no el comienzo de la fase activa.",
+  "elige": "Elige una guía",
+  "eje": {
+   "desde": 0,
+   "hasta": 10,
+   "nombre": "Dilatación en centímetros",
+   "marcas": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "inicio": "Colombia, Resolución 3280",
+  "tramos": [
+   {
+    "nombre": "OMS, 2018",
+    "desde": 5,
+    "hasta": 10,
+    "valor": "Desde 5 cm",
+    "texto": "No recomienda acelerar antes si ella y el bebé están bien.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "oms-guia-parto-2020"
+     }
+    ]
+   },
+   {
+    "nombre": "ACOG, 2024",
+    "desde": 6,
+    "hasta": 10,
+    "valor": "Desde 6 cm",
+    "texto": "Antes de 6 no se habla de fase activa detenida.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "acog-parto-2024"
+     }
+    ]
+   },
+   {
+    "nombre": "Colombia, Resolución 3280",
+    "desde": 6,
+    "hasta": 10,
+    "valor": "Más de 6 cm",
+    "texto": "Con contracciones regulares.",
+    "cinta": "oro",
+    "respaldo": [
+     {
+      "fuente": "res-3280-2018"
+     }
+    ]
+   },
+   {
+    "nombre": "Colombia, guía de 2013",
+    "desde": 4,
+    "hasta": 10,
+    "valor": "Más de 4 cm",
+    "texto": "Con contracciones regulares.",
+    "cinta": "oro",
+    "respaldo": [
+     {
+      "fuente": "gpc-embarazo-2013"
+     }
+    ]
+   },
+   {
+    "nombre": "NICE, 2023",
+    "desde": 4,
+    "hasta": 10,
+    "valor": "Desde 4 cm",
+    "texto": "La llama fase establecida.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "nice-ng235"
+     }
+    ]
+   }
+  ]
+ },
+ "giros": {
+  "tipo": "etapas",
+  "titulo": "La cabeza gira para pasar por lo más ancho",
+  "leer": "Mira la pelvis desde abajo: arriba está el pubis y abajo, la espalda de la madre.",
+  "practica": "Estos giros los hace el bebé. Quien atiende acompaña: no le tuerce el cuello ni tira de la cabeza.",
+  "practicaRespaldo": [
+   {
+    "fuente": "glowm-mecanismo-parto"
+   }
+  ],
+  "nota": "Con la nuca hacia delante, lo más favorable. El rombo de la cabeza es la fontanela que queda del lado de la frente. Sin escala.",
+  "imagen": "giros",
+  "descripcion": "La cabeza del bebé en cuatro pasos, vista desde abajo",
+  "etapas": [
+   {
+    "nombre": "Entra de lado",
+    "estado": "Encajamiento y flexión",
+    "texto": "La entrada es más ancha de lado a lado. El mentón va pegado al pecho.",
+    "corto": "Mira a un costado.",
+    "pines": [
+     {
+      "x": 21,
+      "y": 50,
+      "nombre": "Cara",
+      "hacia": "arriba"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "glowm-mecanismo-parto"
+     },
+     {
+      "fuente": "sp-parto-normal"
+     }
+    ]
+   },
+   {
+    "nombre": "Gira adentro",
+    "estado": "Rotación interna",
+    "texto": "La salida es más ancha de adelante hacia atrás: la nuca queda bajo el pubis.",
+    "corto": "Mira a la espalda de la madre.",
+    "pines": [
+     {
+      "x": 50,
+      "y": 29,
+      "nombre": "Nuca",
+      "hacia": "derecha"
+     },
+     {
+      "x": 50,
+      "y": 75,
+      "nombre": "Cara",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "glowm-mecanismo-parto"
+     },
+     {
+      "fuente": "medline-presentacion"
+     }
+    ]
+   },
+   {
+    "nombre": "Sale la cabeza",
+    "estado": "Extensión",
+    "texto": "Levanta el mentón y la nuca hace de bisagra bajo el pubis.",
+    "corto": "Sigue mirando a la espalda.",
+    "pines": [
+     {
+      "x": 50,
+      "y": 8,
+      "nombre": "Pubis",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "glowm-mecanismo-parto"
+     },
+     {
+      "fuente": "medline-presentacion"
+     }
+    ]
+   },
+   {
+    "nombre": "Gira afuera",
+    "estado": "Rotación externa",
+    "texto": "La cabeza se alinea con los hombros, que todavía están adentro.",
+    "corto": "Mira a un muslo.",
+    "pines": [
+     {
+      "x": 50,
+      "y": 24,
+      "nombre": "Hombro",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "glowm-mecanismo-parto"
+     },
+     {
+      "fuente": "medline-presentacion"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "En casa se rompe la bolsa y se ve el cordón. ¿Qué haces?",
+  "leer": "La ambulancia todavía no ha llegado. Marca todo lo que corresponde.",
+  "practica": "Al llamar al 123, di la frase completa: \"embarazada, se salió el cordón\".",
+  "practicaRespaldo": [
+   {
+    "fuente": "rcog-prolapso-cordon"
+   },
+   {
+    "fuente": "crc-emergencias-2020"
+   }
+  ],
+  "reto": {
+   "forma": "marcar",
+   "opciones": [
+    {
+     "nombre": "Ponerla de rodillas, con el pecho abajo y la cadera arriba",
+     "correcta": true,
+     "porque": "Le quita peso al cordón, que el bebé está aplastando.",
+     "respaldo": [
+      {
+       "fuente": "rcog-prolapso-cordon"
+      },
+      {
+       "fuente": "sp-prolapso-cordon"
+      }
+     ]
+    },
+    {
+     "nombre": "Meter el cordón con la mano limpia",
+     "porque": "El cordón no se toca, no se mete y no se jala.",
+     "respaldo": [
+      {
+       "fuente": "rcog-prolapso-cordon"
+      }
+     ]
+    },
+    {
+     "nombre": "Darle agua mientras espera",
+     "porque": "No come ni bebe, porque puede necesitar una cirugía.",
+     "respaldo": [
+      {
+       "fuente": "rcog-prolapso-cordon"
+      }
+     ]
+    },
+    {
+     "nombre": "Si no puede arrodillarse, de lado con almohadas bajo la cadera",
+     "correcta": true,
+     "porque": "Es la otra postura, y la que lleva en la ambulancia.",
+     "respaldo": [
+      {
+       "fuente": "rcog-prolapso-cordon"
+      }
+     ]
+    },
+    {
+     "nombre": "Esperar a que empiecen las contracciones",
+     "porque": "El bebé tiene que nacer pronto. Cada minuto cuenta.",
+     "respaldo": [
+      {
+       "fuente": "rcog-prolapso-cordon"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

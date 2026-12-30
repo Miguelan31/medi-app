@@ -1,0 +1,2426 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "primigesta-nulipara",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué quiere decir que una mujer es nulípara?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que todavía no ha tenido ningún parto",
+          "correcta": true,
+          "porque": "Correcto. Su paridad es cero, haya estado embarazada antes o no."
+        },
+        {
+          "id": "b",
+          "texto": "Que está en su primer embarazo",
+          "porque": "Falso. Eso es primigesta: la palabra cuenta embarazos, no partos."
+        },
+        {
+          "id": "c",
+          "texto": "Que nunca ha estado embarazada hasta ahora",
+          "porque": "Falso. Una nulípara puede haber tenido embarazos que terminaron muy pronto."
+        },
+        {
+          "id": "d",
+          "texto": "Que ha tenido un solo parto en su vida",
+          "porque": "Falso. Quien ha tenido un parto es primípara."
+        }
+      ],
+      "fuentes": [
+        "patient-paridad",
+        "acog-datos"
+      ],
+      "seccion": "primigesta-nulipara-y-multipara",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Camila está en su tercer embarazo. Los dos anteriores terminaron a las 7 y a las 9 semanas. ¿Cómo se describe?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Primigesta y nulípara",
+              "porque": "Falso. Primigesta sería si este fuera su primer embarazo, y es el tercero."
+            },
+            {
+              "id": "b",
+              "texto": "Multigesta y nulípara",
+              "correcta": true,
+              "porque": "Correcto. Lleva varios embarazos y ninguno llegó a contar como parto."
+            },
+            {
+              "id": "c",
+              "texto": "Multigesta y multípara",
+              "porque": "Falso. Multípara exige más de un parto, y no ha tenido ninguno."
+            },
+            {
+              "id": "d",
+              "texto": "Primigesta y primípara",
+              "porque": "Falso. Ni es su primer embarazo ni ha tenido un parto."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué par de palabras cuenta embarazos y no partos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nulípara y primípara",
+              "porque": "Falso. Las dos cuentan partos: ninguno y uno."
+            },
+            {
+              "id": "b",
+              "texto": "Primípara y multípara",
+              "porque": "Falso. Las dos cuentan partos: uno y más de uno."
+            },
+            {
+              "id": "c",
+              "texto": "Primigesta y multigesta",
+              "correcta": true,
+              "porque": "Correcto. Una está en su primer embarazo y la otra ha tenido varios."
+            },
+            {
+              "id": "d",
+              "texto": "Primigesta y multípara, juntas",
+              "porque": "Falso. La primera cuenta embarazos, pero la segunda cuenta partos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Rosa tuvo un parto a las 39 semanas y no ha tenido otros embarazos. Hoy consulta por un control ginecológico. ¿Qué palabra describe sus partos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nulípara, porque hoy no está embarazada",
+              "porque": "Falso. La palabra cuenta los partos que ya tuvo, no el momento actual."
+            },
+            {
+              "id": "b",
+              "texto": "Primípara, porque ha tenido un parto",
+              "correcta": true,
+              "porque": "Correcto. Tuvo uno solo, y eso es lo que nombra la palabra."
+            },
+            {
+              "id": "c",
+              "texto": "Multípara, porque su bebé nació a término",
+              "porque": "Falso. Multípara exige más de un parto; la semana no cambia eso."
+            },
+            {
+              "id": "d",
+              "texto": "Primigesta, porque fue su primer embarazo",
+              "porque": "Falso como respuesta: esa palabra cuenta embarazos, y se preguntan sus partos."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Un compañero dice: \"primigesta y nulípara significan lo mismo\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tiene razón: las dos hablan del primer embarazo",
+              "porque": "Falso. Nulípara habla de partos, no de embarazos."
+            },
+            {
+              "id": "b",
+              "texto": "Tiene razón, si el embarazo actual va bien",
+              "porque": "Falso. El curso del embarazo no cambia lo que cuenta cada palabra."
+            },
+            {
+              "id": "c",
+              "texto": "No: una cuenta embarazos y la otra cuenta partos",
+              "correcta": true,
+              "porque": "Correcto. Por eso alguien puede ser nulípara en su tercer embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "No: nulípara se usa solo si nunca hubo un embarazo",
+              "porque": "Falso. También se usa si hubo embarazos que no llegaron a contar como parto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "que-cuenta-como-parto",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Para la paridad, ¿qué hace que un embarazo cuente como parto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el bebé nazca vivo y llore",
+          "porque": "Falso. Cuenta igual si nace sin vida, siempre que llegue a la semana límite."
+        },
+        {
+          "id": "b",
+          "texto": "Que llegue a cierta semana, nazca vivo o no",
+          "correcta": true,
+          "porque": "Correcto. El límite es la 20 para ACOG y la 24 en el Reino Unido."
+        },
+        {
+          "id": "c",
+          "texto": "Que el nacimiento sea por la vagina",
+          "porque": "Falso. La definición habla de semanas, no de la vía."
+        },
+        {
+          "id": "d",
+          "texto": "Que el embarazo llegue a término, sin importar la vía",
+          "porque": "Falso. No hace falta llegar a la semana 37 para que cuente."
+        }
+      ],
+      "fuentes": [
+        "acog-datos",
+        "patient-paridad"
+      ],
+      "seccion": "primigesta-nulipara-y-multipara",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Laura tuvo un solo embarazo, de gemelos, que nacieron a las 36 semanas. ¿Cuántos partos se cuentan?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dos, porque nacieron dos bebés",
+              "porque": "Falso. Se cuentan los partos, no los bebés."
+            },
+            {
+              "id": "b",
+              "texto": "Uno, aunque fueran gemelos",
+              "correcta": true,
+              "porque": "Correcto. Un embarazo de gemelos es un solo parto."
+            },
+            {
+              "id": "c",
+              "texto": "Ninguno, porque fue pretérmino",
+              "porque": "Falso. A las 36 semanas ya pasó cualquiera de los límites que se usan."
+            },
+            {
+              "id": "d",
+              "texto": "Dos, si los dos nacieron vivos",
+              "porque": "Falso. Nacer vivo no cambia la cuenta: fue un solo embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué la paridad de una misma mujer puede ser distinta en Estados Unidos y en el Reino Unido?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque en uno se cuentan los bebés y en el otro no",
+              "porque": "Falso. En los dos, unos gemelos son un solo parto."
+            },
+            {
+              "id": "b",
+              "texto": "Porque uno cuenta solo a los nacidos vivos",
+              "porque": "Falso. Los dos cuentan también a los que nacen sin vida."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el límite es la semana 20 en uno y la 24 en el otro",
+              "correcta": true,
+              "porque": "Correcto. Un nacimiento a las 22 semanas cuenta para ACOG y no con el criterio británico."
+            },
+            {
+              "id": "d",
+              "texto": "Porque uno cuenta las cesáreas y el otro las deja por fuera de la cuenta",
+              "porque": "Falso. Ninguna de las dos definiciones depende de la vía."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Elena tuvo un bebé que nació sin vida a las 30 semanas. Es su único embarazo. ¿Cómo se describe su paridad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nulípara, porque el bebé no nació vivo",
+              "porque": "Falso. Nacer sin vida no quita el parto de la cuenta."
+            },
+            {
+              "id": "b",
+              "texto": "Primípara, porque el embarazo pasó el límite",
+              "correcta": true,
+              "porque": "Correcto. A las 30 semanas cuenta tanto para ACOG como en el Reino Unido."
+            },
+            {
+              "id": "c",
+              "texto": "Nulípara, porque el embarazo no llegó a la semana 37",
+              "porque": "Falso. La semana 37 separa pretérmino de término; no decide si hubo parto."
+            },
+            {
+              "id": "d",
+              "texto": "Multípara, porque hubo una complicación",
+              "porque": "Falso. Multípara es haber tenido más de un parto."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "La Resolución 3280 de 2018 habla de nulíparas y multíparas al fijar el número de controles. ¿Qué dice?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Siete controles como mínimo para las dos",
+              "porque": "Falso. Siete es el mínimo solo para la multípara."
+            },
+            {
+              "id": "b",
+              "texto": "Mínimo 10 para la nulípara y 7 para la multípara",
+              "correcta": true,
+              "porque": "Correcto. Es para un embarazo que va normal."
+            },
+            {
+              "id": "c",
+              "texto": "Mínimo 7 para la nulípara y 10 para la multípara",
+              "porque": "Falso. Está al revés: la nulípara tiene más controles."
+            },
+            {
+              "id": "d",
+              "texto": "Diez controles como máximo para la nulípara, aunque los necesite",
+              "porque": "Falso. Es un mínimo: si hace falta, hay más."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limites-oms-termino",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "Para la OMS (CIE-11), ¿qué semanas son \"a término\"?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De 36+0 a 40+6",
+          "porque": "Falso. La semana 36 es pretérmino, y el término sigue hasta 41+6."
+        },
+        {
+          "id": "b",
+          "texto": "De 37+0 a 41+6",
+          "correcta": true,
+          "porque": "Correcto. Antes es pretérmino, y desde 42+0, postérmino."
+        },
+        {
+          "id": "c",
+          "texto": "De 38+0 a 42+6",
+          "porque": "Falso. Empieza en 37+0, y la semana 42 ya es postérmino."
+        },
+        {
+          "id": "d",
+          "texto": "De 39+0 a 40+6",
+          "porque": "Falso para la OMS. Ese es el término completo de ACOG."
+        }
+      ],
+      "fuentes": [
+        "cie11-guia"
+      ],
+      "seccion": "pretermino-a-termino-y-postermino",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Un bebé nace a las 36+6. ¿Cómo se llama ese parto según la OMS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A término, porque 36+6 se redondea a 37",
+              "porque": "Falso. Se usan semanas cumplidas, sin redondear."
+            },
+            {
+              "id": "b",
+              "texto": "Término temprano, por estar cerca de 37",
+              "porque": "Falso. El término temprano de ACOG empieza en 37+0."
+            },
+            {
+              "id": "c",
+              "texto": "Pretérmino: no cumplió 37 semanas",
+              "correcta": true,
+              "porque": "Correcto. Le faltó un día para las 37 cumplidas."
+            },
+            {
+              "id": "d",
+              "texto": "A término, si el bebé pesa lo esperado",
+              "porque": "Falso. El límite es de semanas, no de peso."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Desde cuándo se habla de postérmino?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Desde el día siguiente a la fecha probable de parto",
+              "porque": "Falso. Pasar esa fecha no es todavía postérmino."
+            },
+            {
+              "id": "b",
+              "texto": "Desde la semana 40 cumplida",
+              "porque": "Falso. La semana 40 es a término."
+            },
+            {
+              "id": "c",
+              "texto": "Desde la semana 41 cumplida",
+              "porque": "Falso. La semana 41 es a término para la OMS y término tardío para ACOG."
+            },
+            {
+              "id": "d",
+              "texto": "Desde la semana 42 cumplida",
+              "correcta": true,
+              "porque": "Correcto. Son 294 días o más."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Ana tiene 41+3 y le dijeron que su embarazo \"ya es postérmino\". ¿Qué le aclaras?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es cierto, porque ya pasó de 40 semanas",
+              "porque": "Falso. El postérmino empieza en 42+0."
+            },
+            {
+              "id": "b",
+              "texto": "Que es cierto, porque ya pasó su fecha de parto",
+              "porque": "Falso. La fecha es una referencia; el límite es 42+0."
+            },
+            {
+              "id": "c",
+              "texto": "Que aún es a término, y que su equipo la sigue de cerca",
+              "correcta": true,
+              "porque": "Correcto. Llega hasta 41+6, y conviene que tenga claros sus controles."
+            },
+            {
+              "id": "d",
+              "texto": "Que aún es a término, y que puede esperar en casa sin más controles",
+              "porque": "Falso en la segunda parte. Sigue a término, pero sus controles continúan."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cómo nombran la OMS y ACOG un parto a las 37+4?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pretérmino la OMS y término temprano ACOG",
+              "porque": "Falso en la primera parte. Para la OMS, 37+4 ya es a término."
+            },
+            {
+              "id": "b",
+              "texto": "A término la OMS y término temprano ACOG",
+              "correcta": true,
+              "porque": "Correcto. Es el mismo parto con dos nombres: por eso se escribe la semana y los días."
+            },
+            {
+              "id": "c",
+              "texto": "A término la OMS y término completo ACOG",
+              "porque": "Falso en la segunda parte. El completo empieza en 39+0."
+            },
+            {
+              "id": "d",
+              "texto": "Término temprano la OMS y a término ACOG",
+              "porque": "Falso. Está al revés: quien divide el término es ACOG."
+            }
+          ],
+          "fuentes": [
+            "cie11-guia",
+            "acog-579"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limite-aborto",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Antes de qué semana llama la OMS (CIE-11) aborto espontáneo a una pérdida?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Antes de la semana 12 cumplida",
+          "porque": "Falso. La OMS no pone ahí el límite."
+        },
+        {
+          "id": "b",
+          "texto": "Antes de la semana 20 cumplida",
+          "porque": "Falso para la OMS. Es el límite de Estados Unidos."
+        },
+        {
+          "id": "c",
+          "texto": "Antes de la semana 22 cumplida",
+          "correcta": true,
+          "porque": "Correcto. Si no se conoce la edad, usa menos de 500 g."
+        },
+        {
+          "id": "d",
+          "texto": "Antes de la semana 24 cumplida",
+          "porque": "Falso para la OMS. Es el límite del Reino Unido."
+        }
+      ],
+      "fuentes": [
+        "cie11-guia",
+        "cdc-mortinato",
+        "nhs-aborto"
+      ],
+      "seccion": "aborto-el-limite-cambia-segun-el-pais",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer pierde su embarazo de forma espontánea a las 21 semanas. ¿Cómo se nombra?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aborto espontáneo, igual en todos los países",
+              "porque": "Falso. En Estados Unidos el límite es la 20, y ya lo pasó."
+            },
+            {
+              "id": "b",
+              "texto": "Muerte fetal, igual en todos los países",
+              "porque": "Falso. Para la OMS y el Reino Unido todavía es aborto espontáneo."
+            },
+            {
+              "id": "c",
+              "texto": "Aborto espontáneo, pero solo si pesó menos de 500 g",
+              "porque": "Falso. La OMS usa el peso cuando no se conoce la edad, y aquí se conoce."
+            },
+            {
+              "id": "d",
+              "texto": "Aborto para la OMS y muerte fetal para el CDC",
+              "correcta": true,
+              "porque": "Correcto. El límite es 22 para la OMS y 20 en Estados Unidos: por eso se anota la semana exacta."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Si no se conoce la edad gestacional, ¿qué usa la OMS para separar aborto espontáneo de muerte fetal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La altura uterina de la última consulta",
+              "porque": "Falso. La OMS no usa esa medida para esto."
+            },
+            {
+              "id": "b",
+              "texto": "El tiempo que llevaba con síntomas",
+              "porque": "Falso. Los síntomas no dicen cuánto duró el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "El peso: menos de 500 g cuenta como aborto",
+              "correcta": true,
+              "porque": "Correcto. Es el reemplazo cuando falta la edad gestacional."
+            },
+            {
+              "id": "d",
+              "texto": "El peso: menos de 1.000 g cuenta como aborto",
+              "porque": "Falso. El límite que da la OMS es de 500 g."
+            }
+          ],
+          "fuentes": [
+            "cie11-guia"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Marta perdió su embarazo ayer y llora cuando oye la palabra \"aborto\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le explico que es el término correcto y lo sigo usando",
+              "porque": "Falso. Es correcto, pero con ella se puede hablar de otra forma."
+            },
+            {
+              "id": "b",
+              "texto": "Uso la palabra que ella use; el término va en la historia",
+              "correcta": true,
+              "porque": "Correcto. Se cuida a la persona y el registro sigue exacto."
+            },
+            {
+              "id": "c",
+              "texto": "Cambio el tema para no hacerla sufrir más",
+              "porque": "Falso. Evitarlo la deja sola con sus dudas."
+            },
+            {
+              "id": "d",
+              "texto": "Le digo que es algo muy común y que pronto podrá intentarlo otra vez",
+              "porque": "Falso. Cierra el tema y da por hecho lo que ella quiere."
+            }
+          ],
+          "fuentes": [
+            "cie11-guia"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo cuenta la OMS el aborto inducido?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Junto con el espontáneo, si es antes de la semana 22",
+              "porque": "Falso. No los suma, tenga las semanas que tenga."
+            },
+            {
+              "id": "b",
+              "texto": "Aparte del espontáneo y de la muerte fetal",
+              "correcta": true,
+              "porque": "Correcto. Es una interrupción provocada, y se registra por separado."
+            },
+            {
+              "id": "c",
+              "texto": "Como muerte fetal, si es después de la semana 22",
+              "porque": "Falso. También entonces se cuenta aparte."
+            },
+            {
+              "id": "d",
+              "texto": "Como aborto espontáneo, si no hubo complicaciones",
+              "porque": "Falso. Las complicaciones no cambian la categoría."
+            }
+          ],
+          "fuentes": [
+            "cie11-guia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puerperio-duracion",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuándo empieza y cuánto dura el puerperio, según la definición habitual?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Desde que nace el bebé hasta que le dan de alta en el hospital",
+          "porque": "Falso. No termina con el alta."
+        },
+        {
+          "id": "b",
+          "texto": "Desde que sale la placenta hasta unas 6 semanas después",
+          "correcta": true,
+          "porque": "Correcto. Son 42 días."
+        },
+        {
+          "id": "c",
+          "texto": "Desde que sale la placenta hasta que vuelve la regla",
+          "porque": "Falso. La regla puede volver antes o mucho después."
+        },
+        {
+          "id": "d",
+          "texto": "Desde que empiezan las contracciones hasta el día 10",
+          "porque": "Falso. Las contracciones son del parto, y dura más de 10 días."
+        }
+      ],
+      "fuentes": [
+        "sp-puerperio",
+        "ops-posnatal-2022",
+        "cie11-guia"
+      ],
+      "seccion": "puerperio",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Han pasado 4 semanas desde el parto de Diana. Dice que \"la dieta ya se acabó\" y que no necesita consultar por un dolor fuerte de cabeza. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que a las 4 semanas el puerperio ya terminó",
+              "porque": "Falso. Dura unas 6 semanas."
+            },
+            {
+              "id": "b",
+              "texto": "Que un dolor así es esperable por el cansancio",
+              "porque": "Falso. Un síntoma fuerte no se atribuye al cansancio sin valorarla."
+            },
+            {
+              "id": "c",
+              "texto": "Que sigue en el puerperio y ese dolor se valora hoy",
+              "correcta": true,
+              "porque": "Correcto. Aún hay riesgos propios de esta etapa, y es por su salud."
+            },
+            {
+              "id": "d",
+              "texto": "Que sigue en el puerperio y lo comente en su próximo control",
+              "porque": "Falso en la segunda parte. Un síntoma grave no espera al control."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Según la Resolución 3280 de 2018, ¿qué es el puerperio inmediato?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Las 2 primeras horas después del parto",
+              "correcta": true,
+              "porque": "Correcto. Es cuando ocurre la mayoría de las hemorragias."
+            },
+            {
+              "id": "b",
+              "texto": "Las 24 primeras horas después del parto",
+              "porque": "Falso. La norma pone el límite en 2 horas."
+            },
+            {
+              "id": "c",
+              "texto": "De las 2 a las 48 horas después del parto",
+              "porque": "Falso. Ese es el puerperio mediato."
+            },
+            {
+              "id": "d",
+              "texto": "Los 5 primeros días después del parto",
+              "porque": "Falso. Entre los días 3 y 5 va la consulta, no esta etapa."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Paula tuvo su parto hace 3 meses y llega con mucha dificultad para respirar. ¿Por qué importa preguntar por ese parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No importa: después de 42 días ya no hay relación",
+              "porque": "Falso. El día 42 no cierra el riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "Importa: puede haber complicaciones graves hasta el año",
+              "correcta": true,
+              "porque": "Correcto. La OMS registra muertes maternas tardías en ese plazo."
+            },
+            {
+              "id": "c",
+              "texto": "Importa solo si el parto fue por cesárea o tuvo hemorragia",
+              "porque": "Falso. El riesgo no depende solo de cómo fue el parto."
+            },
+            {
+              "id": "d",
+              "texto": "No importa: primero hay que saber si está lactando",
+              "porque": "Falso. Lactar o no, no quita la urgencia ni la pregunta."
+            }
+          ],
+          "fuentes": [
+            "cie11-guia"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué propone ACOG para el cuidado después del parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una sola consulta a las 6 semanas para todas",
+              "porque": "Falso. ACOG propone un cuidado continuo, no una visita única."
+            },
+            {
+              "id": "b",
+              "texto": "Un control diario durante las 12 primeras semanas",
+              "porque": "Falso. No pide verla todos los días."
+            },
+            {
+              "id": "c",
+              "texto": "Un contacto en 3 semanas y una consulta completa antes de la 12",
+              "correcta": true,
+              "porque": "Correcto. A ese tiempo lo llama \"cuarto trimestre\"."
+            },
+            {
+              "id": "d",
+              "texto": "Un contacto a las 12 semanas si ella tiene algún síntoma, y si no, ninguno",
+              "porque": "Falso. El contacto es para todas y empieza antes."
+            }
+          ],
+          "fuentes": [
+            "acog-736"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "situacion-presentacion",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué describe la \"situación\" del feto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Qué parte está más cerca de la pelvis",
+          "porque": "Falso. Eso es la presentación."
+        },
+        {
+          "id": "b",
+          "texto": "Hacia dónde mira la parte que está abajo",
+          "porque": "Falso. Eso es la posición."
+        },
+        {
+          "id": "c",
+          "texto": "Cómo está su columna frente a la de la madre",
+          "correcta": true,
+          "porque": "Correcto. Puede ser longitudinal, transversa u oblicua."
+        },
+        {
+          "id": "d",
+          "texto": "Si tiene los brazos y las piernas recogidos o estirados",
+          "porque": "Falso. Eso es la actitud."
+        }
+      ],
+      "fuentes": [
+        "msd-presentacion",
+        "sp-parto-normal"
+      ],
+      "seccion": "como-esta-colocado-el-bebe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Al palpar a Julia, la cabeza del bebé está a un lado del abdomen y las nalgas, al otro. ¿Qué sospechas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una situación longitudinal",
+              "porque": "Falso. Sería así si los polos estuvieran arriba y abajo."
+            },
+            {
+              "id": "b",
+              "texto": "Una situación transversa",
+              "correcta": true,
+              "porque": "Correcto. Su columna cruza la de la madre. Se confirma con ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Una presentación cefálica",
+              "porque": "Falso. La cabeza tendría que estar cerca de la pelvis."
+            },
+            {
+              "id": "d",
+              "texto": "Una actitud extendida",
+              "porque": "Falso. La actitud dice si está encogido o estirado, no hacia dónde se cruza."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "En la ecografía dice \"presentación podálica\". ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé está atravesado",
+              "porque": "Falso. Eso sería una situación transversa."
+            },
+            {
+              "id": "b",
+              "texto": "Que la cabeza está abajo y las piernas estiradas",
+              "porque": "Falso. Con la cabeza abajo es cefálica."
+            },
+            {
+              "id": "c",
+              "texto": "Que las nalgas están más cerca de la pelvis",
+              "correcta": true,
+              "porque": "Correcto. También se dice \"de nalgas\"."
+            },
+            {
+              "id": "d",
+              "texto": "Que tiene los pies cruzados por delante",
+              "porque": "Falso. La palabra dice qué parte está abajo, no cómo están los pies."
+            }
+          ],
+          "fuentes": [
+            "msd-presentacion",
+            "sp-leopold"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "A las 30 semanas la ecografía de Sara muestra al bebé de nalgas. Ella pregunta si ya le toca cesárea. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sí, porque a esta edad ya no gira",
+              "porque": "Falso. Todavía tiene espacio para girar."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí, y que conviene programarla desde ahora",
+              "porque": "Falso. En la semana 30 no se decide la vía por esto."
+            },
+            {
+              "id": "c",
+              "texto": "Que aún puede girar, y que se revisa hacia la semana 36",
+              "correcta": true,
+              "porque": "Correcto. Si entonces sigue de nalgas, se conversan las opciones con ella."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se preocupe, porque siempre se voltean solos antes del parto",
+              "porque": "Falso. De 3 a 4 de cada 100 siguen de nalgas al llegar a término."
+            }
+          ],
+          "fuentes": [
+            "sp-nalgas",
+            "res-3280-2018",
+            "nice-ng201"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Desde qué semana pide la Resolución 3280 valorar situación y presentación en los controles?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Desde la semana 24",
+              "porque": "Falso. Es la semana desde la que la guía de 2013 anota la altura uterina en una gráfica."
+            },
+            {
+              "id": "b",
+              "texto": "Desde la semana 28",
+              "porque": "Falso. En esa semana se repiten las preguntas sobre el ánimo."
+            },
+            {
+              "id": "c",
+              "texto": "Desde la semana 36",
+              "correcta": true,
+              "porque": "Correcto. Antes, el bebé puede girar con más facilidad."
+            },
+            {
+              "id": "d",
+              "texto": "Desde la semana 40",
+              "porque": "Falso. Sería tarde para conversar las opciones con ella."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "nice-ng201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "posicion-actitud",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Con la cabeza abajo, ¿qué quiere decir \"occipucio hacia delante\"?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que la cara mira hacia el pubis de la madre",
+          "porque": "Falso. Es al contrario: hacia el pubis está la nuca."
+        },
+        {
+          "id": "b",
+          "texto": "Que la nuca está hacia el pubis de la madre",
+          "correcta": true,
+          "porque": "Correcto. La cara mira hacia la espalda de ella."
+        },
+        {
+          "id": "c",
+          "texto": "Que la frente es lo que primero va a salir",
+          "porque": "Falso. El occipucio es la nuca, no la frente."
+        },
+        {
+          "id": "d",
+          "texto": "Que la cabeza ya está encajada en la pelvis",
+          "porque": "Falso. La posición no dice cuánto ha bajado."
+        }
+      ],
+      "fuentes": [
+        "msd-presentacion",
+        "medline-presentacion"
+      ],
+      "seccion": "como-esta-colocado-el-bebe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En la nota de Lina dice: \"longitudinal, cefálica, occipucio hacia atrás\". ¿Hacia dónde mira la cara del bebé?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hacia la espalda de la madre",
+              "porque": "Falso. Eso sería con el occipucio hacia delante."
+            },
+            {
+              "id": "b",
+              "texto": "Hacia el pubis de la madre",
+              "correcta": true,
+              "porque": "Correcto. Si la nuca va atrás, la cara queda adelante."
+            },
+            {
+              "id": "c",
+              "texto": "Hacia el fondo del útero",
+              "porque": "Falso. Con la cabeza abajo, la cara no mira arriba."
+            },
+            {
+              "id": "d",
+              "texto": "Hacia el lado izquierdo de ella",
+              "porque": "Falso. Eso pediría un occipucio hacia un lado."
+            }
+          ],
+          "fuentes": [
+            "msd-presentacion"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es la actitud habitual del feto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Estirado, con el mentón separado del pecho",
+              "porque": "Falso. Es lo contrario de lo habitual."
+            },
+            {
+              "id": "b",
+              "texto": "Atravesado, con la espalda hacia arriba",
+              "porque": "Falso. Estar atravesado es una situación, no una actitud."
+            },
+            {
+              "id": "c",
+              "texto": "Encogido, con el mentón contra el pecho",
+              "correcta": true,
+              "porque": "Correcto. Los brazos y las piernas también van recogidos."
+            },
+            {
+              "id": "d",
+              "texto": "Con la cabeza abajo y la nuca adelante",
+              "porque": "Falso. Es frecuente, pero eso es presentación y posición."
+            }
+          ],
+          "fuentes": [
+            "medline-presentacion",
+            "msd-presentacion"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Un informe dice \"cabeza abajo, con el cuello extendido\". ¿Qué palabra nombra lo del cuello?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La situación",
+              "porque": "Falso. Esa compara las dos columnas."
+            },
+            {
+              "id": "b",
+              "texto": "La presentación",
+              "porque": "Falso. Esa dice que la cabeza está abajo."
+            },
+            {
+              "id": "c",
+              "texto": "La posición",
+              "porque": "Falso. Esa dice hacia dónde mira la nuca."
+            },
+            {
+              "id": "d",
+              "texto": "La actitud",
+              "correcta": true,
+              "porque": "Correcto. Dice si el bebé está encogido o estirado."
+            }
+          ],
+          "fuentes": [
+            "medline-presentacion",
+            "msd-presentacion"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Qué combinación es la más frecuente al llegar al parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Longitudinal, de nalgas y flexionado",
+              "porque": "Falso. De nalgas es de 3 a 4 de cada 100 al llegar a término."
+            },
+            {
+              "id": "b",
+              "texto": "Transversa, de hombro y flexionado",
+              "porque": "Falso. Es poco frecuente y suele necesitar cesárea."
+            },
+            {
+              "id": "c",
+              "texto": "Longitudinal, cefálica y flexionado",
+              "correcta": true,
+              "porque": "Correcto. Además, lo más común es con la nuca hacia delante."
+            },
+            {
+              "id": "d",
+              "texto": "Longitudinal, cefálica y con el cuello estirado",
+              "porque": "Falso en lo último. Lo habitual es el mentón contra el pecho."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interrogatorio-violencia",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo se pregunta por la violencia en el embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Delante de su pareja, para oír a los dos",
+          "porque": "Falso. Quien la acompaña puede ser quien la agrede."
+        },
+        {
+          "id": "b",
+          "texto": "Solo si llega con golpes o moretones visibles",
+          "porque": "Falso. Muchas veces no hay señales a la vista."
+        },
+        {
+          "id": "c",
+          "texto": "A solas, con calma y a todas las mujeres",
+          "correcta": true,
+          "porque": "Correcto. Así puede responder sin riesgo."
+        },
+        {
+          "id": "d",
+          "texto": "Por escrito, en el formulario de la entrada",
+          "porque": "Falso. Quien la acompaña podría leerlo, y ella no tendría privacidad."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "nice-ng201"
+      ],
+      "seccion": "el-interrogatorio",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Tatiana contesta que sí cuando le preguntas a solas si alguien la golpeó en este embarazo. ¿Qué sigue?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pedirle que lo hable primero con su pareja",
+              "porque": "Falso. Puede ponerla en más peligro."
+            },
+            {
+              "id": "b",
+              "texto": "Anotarlo y volver a preguntarle en el próximo control",
+              "porque": "Falso. Un sí pide actuar desde hoy."
+            },
+            {
+              "id": "c",
+              "texto": "Activar la ruta de víctimas y ver si es seguro que vuelva a casa",
+              "correcta": true,
+              "porque": "Correcto. Es lo que pide la norma, y cuida su seguridad inmediata."
+            },
+            {
+              "id": "d",
+              "texto": "Llamar a su pareja para oír la otra versión antes de activar algo",
+              "porque": "Falso. Le avisa a quien puede estar agrediéndola."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Según la Resolución 3280, ¿qué se pregunta sobre el ánimo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si alguna vez en la vida tuvo una depresión, y nada más",
+              "porque": "Falso. La norma pregunta por el último mes."
+            },
+            {
+              "id": "b",
+              "texto": "Si en el último mes ha estado triste o sin interés",
+              "correcta": true,
+              "porque": "Correcto. Son dos preguntas cortas, y se repiten en la semana 28."
+            },
+            {
+              "id": "c",
+              "texto": "Si está feliz con la llegada del bebé",
+              "porque": "Falso. Da por hecha la respuesta y cierra la conversación."
+            },
+            {
+              "id": "d",
+              "texto": "Si su familia la ha notado diferente",
+              "porque": "Falso. Se le pregunta a ella por lo que siente."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "gpc-embarazo-2013"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Mónica llega a control con su pareja, que responde por ella a todas las preguntas. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sigo con los dos y dejo la violencia por fuera",
+              "porque": "Falso. Es un tema que se pregunta a todas."
+            },
+            {
+              "id": "b",
+              "texto": "Le pregunto a ella por la violencia ahí mismo, en voz baja",
+              "porque": "Falso. Su pareja puede oír o notar la pregunta."
+            },
+            {
+              "id": "c",
+              "texto": "Busco un momento a solas con ella, como con todas",
+              "correcta": true,
+              "porque": "Correcto. Decir que se hace con todas evita señalarla."
+            },
+            {
+              "id": "d",
+              "texto": "Le digo a su pareja que sospecho de su comportamiento",
+              "porque": "Falso. Puede ponerla en riesgo al salir."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cómo se pregunta por alcohol, tabaco y otras sustancias en el control prenatal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Solo a quienes parecen tener ese problema",
+              "porque": "Falso. La apariencia no dice quién consume."
+            },
+            {
+              "id": "b",
+              "texto": "A todas y sin culpar, para poder ayudar",
+              "correcta": true,
+              "porque": "Correcto. Así es más fácil que lo cuente."
+            },
+            {
+              "id": "c",
+              "texto": "A todas, advirtiendo antes del daño al bebé",
+              "porque": "Falso en la forma. Empezar con una advertencia hace que lo calle."
+            },
+            {
+              "id": "d",
+              "texto": "Solo a quien pida hablar del tema",
+              "porque": "Falso. La norma lo incluye en la historia de todas."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mareo-boca-arriba",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué una embarazada puede marearse al estar boca arriba?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el bebé empuja sus pulmones y se queda sin aire suficiente",
+          "porque": "Falso. El problema es la sangre que vuelve al corazón."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el útero aprieta la vena cava y baja la presión",
+          "correcta": true,
+          "porque": "Correcto. Llega menos sangre al corazón."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la sangre se le va toda a la cabeza",
+          "porque": "Falso. Pasa lo contrario: baja la presión."
+        },
+        {
+          "id": "d",
+          "texto": "Porque en esa postura se le baja el azúcar",
+          "porque": "Falso. La postura no cambia el azúcar."
+        }
+      ],
+      "fuentes": [
+        "sp-hipotension-supina",
+        "sp-leopold"
+      ],
+      "seccion": "antes-de-tocar-permiso-y-postura",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Mientras le mides el abdomen, Irene, de 34 semanas, se pone pálida, suda y dice que se va a desmayar. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La siento de golpe y le doy agua",
+              "porque": "Falso. Lo que alivia es quitar el peso del útero sobre la vena."
+            },
+            {
+              "id": "b",
+              "texto": "Termino rápido la medida y la dejo descansar",
+              "porque": "Falso. Seguir boca arriba empeora el mareo."
+            },
+            {
+              "id": "c",
+              "texto": "Paro el examen y la acomodo sobre su lado izquierdo",
+              "correcta": true,
+              "porque": "Correcto. Lo esperable es que mejore rápido."
+            },
+            {
+              "id": "d",
+              "texto": "Le subo las piernas y la dejo boca arriba hasta que pase",
+              "porque": "Falso. El útero seguiría apretando la vena."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿En qué postura conviene hacer el examen del abdomen al final del embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Boca arriba y del todo plana, para medir mejor",
+              "porque": "Falso. Es la postura que puede marearla."
+            },
+            {
+              "id": "b",
+              "texto": "De pie, con las manos en la cintura",
+              "porque": "Falso. Así el abdomen se tensa y no se palpa bien."
+            },
+            {
+              "id": "c",
+              "texto": "Semisentada, con un cojín bajo el lado derecho",
+              "correcta": true,
+              "porque": "Correcto. Quita peso sobre la vena cava y es más cómoda."
+            },
+            {
+              "id": "d",
+              "texto": "Boca arriba, con las piernas colgando de la camilla",
+              "porque": "Falso. Sigue plana, y además es incómodo."
+            }
+          ],
+          "fuentes": [
+            "sp-leopold",
+            "glowm-crecimiento"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Gloria, de 36 semanas, se marea en la camilla. La pones de lado y a los pocos minutos sigue pálida y sudorosa. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es la postura y hay que esperar un poco más",
+              "porque": "Falso. Si fuera la postura, ya debería estar mejorando."
+            },
+            {
+              "id": "b",
+              "texto": "Que son nervios por el examen, y se le pasará",
+              "porque": "Falso. No se atribuye a los nervios sin descartar algo grave."
+            },
+            {
+              "id": "c",
+              "texto": "Que fue la postura, y basta con citarla mañana temprano",
+              "porque": "Falso. No mejoró, y no puede esperar a mañana."
+            },
+            {
+              "id": "d",
+              "texto": "Que puede haber otra causa: signos vitales y ayuda ya",
+              "correcta": true,
+              "porque": "Correcto. Una hemorragia o una infección pueden empezar así."
+            }
+          ],
+          "fuentes": [
+            "sp-hipotension-supina"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "Antes de palpar el abdomen, ¿qué se hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se empieza, porque venir a la consulta ya es un permiso",
+              "porque": "Falso. Venir no autoriza cada examen."
+            },
+            {
+              "id": "b",
+              "texto": "Se le pide firmar un documento para cada maniobra",
+              "porque": "Falso. Basta explicarle y que ella acepte."
+            },
+            {
+              "id": "c",
+              "texto": "Se explica, se pide permiso y se le ofrece orinar",
+              "correcta": true,
+              "porque": "Correcto. Y se para si ella lo pide."
+            },
+            {
+              "id": "d",
+              "texto": "Se le pide tomar agua para llenar la vejiga y que se vea mejor",
+              "porque": "Falso. La vejiga llena molesta y oculta el contorno del bebé."
+            }
+          ],
+          "fuentes": [
+            "sp-leopold",
+            "figo-auscultacion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "altura-uterina-tecnica",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Entre qué dos puntos se mide la altura uterina?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Del ombligo al fondo del útero",
+          "porque": "Falso. El punto de abajo es el pubis, no el ombligo."
+        },
+        {
+          "id": "b",
+          "texto": "Del borde de arriba del pubis al fondo del útero",
+          "correcta": true,
+          "porque": "Correcto. Se mide en centímetros, por la curva del abdomen."
+        },
+        {
+          "id": "c",
+          "texto": "Del pubis a las costillas, pase lo que pase con el útero",
+          "porque": "Falso. Arriba se llega solo hasta el fondo del útero."
+        },
+        {
+          "id": "d",
+          "texto": "De un lado al otro del abdomen",
+          "porque": "Falso. Eso sería el ancho, no la altura."
+        }
+      ],
+      "fuentes": [
+        "glowm-crecimiento",
+        "haragan-2015"
+      ],
+      "seccion": "altura-uterina",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Un estudiante mide a Yolanda con la cinta y los números a la vista, y la va ajustando hasta que marca 28, porque ella tiene 28 semanas. ¿Qué cambiarías?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Nada: la medida debe coincidir con las semanas",
+              "porque": "Falso. Es una aproximación, no una meta."
+            },
+            {
+              "id": "b",
+              "texto": "Usar una cinta que se estire, para seguir la curva",
+              "porque": "Falso. Si se estira, la medida deja de ser fiable."
+            },
+            {
+              "id": "c",
+              "texto": "Poner los números hacia abajo y leerlos al final",
+              "correcta": true,
+              "porque": "Correcto. Así no se acomoda el resultado a lo esperado."
+            },
+            {
+              "id": "d",
+              "texto": "Medir solo si la ecografía ya mostró un problema de crecimiento",
+              "porque": "Falso. Se mide en los controles, para detectar cuándo hace falta la ecografía."
+            }
+          ],
+          "fuentes": [
+            "glowm-crecimiento"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Dónde se palpa el fondo del útero hacia la semana 20?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Apenas por encima del pubis",
+              "porque": "Falso. Ahí está hacia la semana 12."
+            },
+            {
+              "id": "b",
+              "texto": "A mitad de camino entre pubis y ombligo",
+              "porque": "Falso. Ahí está hacia la semana 16."
+            },
+            {
+              "id": "c",
+              "texto": "A la altura del ombligo",
+              "correcta": true,
+              "porque": "Correcto. Después, los centímetros se parecen a las semanas."
+            },
+            {
+              "id": "d",
+              "texto": "Justo debajo de las costillas",
+              "porque": "Falso. A las 20 semanas aún no llega tan arriba."
+            }
+          ],
+          "fuentes": [
+            "msd-obstetrica",
+            "sp-leopold"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer no sabe su última regla. El fondo de su útero está a mitad de camino entre el pubis y el ombligo. ¿Qué te sugiere?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Unas 12 semanas",
+              "porque": "Falso. A las 12 está apenas por encima del pubis."
+            },
+            {
+              "id": "b",
+              "texto": "Unas 16 semanas",
+              "correcta": true,
+              "porque": "Correcto. Es una aproximación: la edad se calcula con ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Unas 20 semanas",
+              "porque": "Falso. A las 20 está en el ombligo."
+            },
+            {
+              "id": "d",
+              "texto": "Unas 28 semanas",
+              "porque": "Falso. A las 28 ya pasó el ombligo."
+            }
+          ],
+          "fuentes": [
+            "msd-obstetrica",
+            "sp-leopold"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Para qué conviene que la mida siempre la misma persona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para que ella no tenga que desvestirse cada vez",
+              "porque": "Falso. Eso se cuida siempre, mida quien mida."
+            },
+            {
+              "id": "b",
+              "texto": "Para no tener que anotar la medida en cada control",
+              "porque": "Falso. Se anota siempre, junto a las semanas."
+            },
+            {
+              "id": "c",
+              "texto": "Para que la técnica cambie menos entre medidas",
+              "correcta": true,
+              "porque": "Correcto. Así las diferencias hablan del útero y no de la mano."
+            },
+            {
+              "id": "d",
+              "texto": "Para poder reemplazar la ecografía cuando no hay equipo",
+              "porque": "Falso. La cinta no reemplaza a la ecografía."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "glowm-crecimiento"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "altura-uterina-interpretar",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué indica la Resolución 3280 si la altura uterina está por debajo del percentil 10?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Repetir la medida en el siguiente control, sin más",
+          "porque": "Falso. Volver a medir ayuda, pero la norma pide la ecografía."
+        },
+        {
+          "id": "b",
+          "texto": "Adelantar el nacimiento para proteger al bebé",
+          "porque": "Falso. Una cinta no basta para decidir eso."
+        },
+        {
+          "id": "c",
+          "texto": "Pedir una ecografía obstétrica",
+          "correcta": true,
+          "porque": "Correcto. También la pide por encima del percentil 90."
+        },
+        {
+          "id": "d",
+          "texto": "Cambiar su alimentación y esperar",
+          "porque": "Falso. No se sabe aún la causa, y la norma pide estudiarla."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "gpc-embarazo-2013"
+      ],
+      "seccion": "altura-uterina",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Andrea tiene 33 semanas y su altura uterina es de 28 cm. Se siente bien. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le digo que el bebé no está creciendo bien",
+              "porque": "Falso. Es una sospecha; la cinta no diagnostica."
+            },
+            {
+              "id": "b",
+              "texto": "La cito en un mes, porque se siente bien",
+              "porque": "Falso. Sentirse bien no explica una diferencia de 5 cm."
+            },
+            {
+              "id": "c",
+              "texto": "Reviso las semanas, mido de nuevo y pido ecografía",
+              "correcta": true,
+              "porque": "Correcto. La diferencia pasa de 3 cm y hay que buscar la razón."
+            },
+            {
+              "id": "d",
+              "texto": "Le digo que es normal, porque hay mujeres con el abdomen pequeño",
+              "porque": "Falso. Puede ser una variación, pero no se afirma sin estudiarla."
+            }
+          ],
+          "fuentes": [
+            "glowm-crecimiento",
+            "sp-oligohidramnios",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estas situaciones hace que la altura uterina mida más de lo esperado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Poco líquido amniótico",
+              "porque": "Falso. Hace que mida menos."
+            },
+            {
+              "id": "b",
+              "texto": "Un embarazo de gemelos",
+              "correcta": true,
+              "porque": "Correcto. También el mucho líquido o los miomas."
+            },
+            {
+              "id": "c",
+              "texto": "Un bebé que crece poco",
+              "porque": "Falso. Hace que mida menos."
+            },
+            {
+              "id": "d",
+              "texto": "La vejiga recién vaciada",
+              "porque": "Falso. Vaciarla es parte de medir bien; no aumenta la medida."
+            }
+          ],
+          "fuentes": [
+            "msd-obstetrica",
+            "sp-polihidramnios"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "La altura uterina de Beatriz es la esperada en la semana 34. Ella pregunta: \"¿entonces el bebé está creciendo bien?\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sí, porque la cinta lo confirma",
+              "porque": "Falso. La cinta no puede confirmarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Que no se sabe nada hasta que nazca",
+              "porque": "Falso. La medida ayuda, y existe la ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Que es una buena señal, aunque no lo asegura",
+              "correcta": true,
+              "porque": "Correcto. Una medida normal no descarta un problema de crecimiento, y por eso siguen los controles."
+            },
+            {
+              "id": "d",
+              "texto": "Que sí, y que ya puede dejar las ecografías que le pidieron",
+              "porque": "Falso. Esos exámenes ven cosas que la cinta no detecta."
+            }
+          ],
+          "fuentes": [
+            "nice-ng201",
+            "glowm-crecimiento"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué se revisa primero si la medida no coincide con las semanas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si las semanas están bien calculadas",
+              "correcta": true,
+              "porque": "Correcto. Si la edad está mal, la comparación también. Después se vuelve a medir."
+            },
+            {
+              "id": "b",
+              "texto": "Si ella ha subido de peso lo suficiente",
+              "porque": "Falso como primer paso. Su peso no aclara si las semanas son correctas."
+            },
+            {
+              "id": "c",
+              "texto": "Si el bebé se mueve menos que ayer",
+              "porque": "Falso para esta duda. Se pregunta siempre, pero no explica la medida."
+            },
+            {
+              "id": "d",
+              "texto": "Si en su familia los bebés son pequeños",
+              "porque": "Falso como primer paso. Antes hay que saber si la comparación es válida."
+            }
+          ],
+          "fuentes": [
+            "glowm-crecimiento",
+            "nice-ng201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leopold-que-busca",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué busca la segunda maniobra de Leopold?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Qué parte del bebé está en el fondo",
+          "porque": "Falso. Eso lo busca la primera."
+        },
+        {
+          "id": "b",
+          "texto": "De qué lado está la espalda del bebé",
+          "correcta": true,
+          "porque": "Correcto. Al otro lado se sienten brazos y piernas."
+        },
+        {
+          "id": "c",
+          "texto": "Si la cabeza ya está encajada en la pelvis",
+          "porque": "Falso. Eso lo busca la tercera."
+        },
+        {
+          "id": "d",
+          "texto": "Cuánto pesa el bebé en ese momento",
+          "porque": "Falso. Ninguna maniobra da un peso fiable."
+        }
+      ],
+      "fuentes": [
+        "sp-leopold",
+        "msd-presentacion"
+      ],
+      "seccion": "las-maniobras-de-leopold",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En el fondo del útero de Nora palpas algo duro y redondo. ¿Qué sospechas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé viene de cabeza",
+              "porque": "Falso. Si la cabeza está arriba, no está cerca de la pelvis."
+            },
+            {
+              "id": "b",
+              "texto": "Que el bebé está de nalgas",
+              "correcta": true,
+              "porque": "Correcto. La cabeza está en el fondo. Se confirma con ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Que ahí están las nalgas",
+              "porque": "Falso. Las nalgas se sienten más blandas e irregulares."
+            },
+            {
+              "id": "d",
+              "texto": "Que el bebé está atravesado",
+              "porque": "Falso. Estando atravesado, la cabeza queda a un lado."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Palpas de un lado una superficie larga, lisa y firme. ¿Qué parte del bebé es?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La cabeza",
+              "porque": "Falso. La cabeza es dura y redonda, no larga."
+            },
+            {
+              "id": "b",
+              "texto": "Las nalgas",
+              "porque": "Falso. Son más blandas e irregulares."
+            },
+            {
+              "id": "c",
+              "texto": "La espalda",
+              "correcta": true,
+              "porque": "Correcto. Ahí se oye mejor el corazón."
+            },
+            {
+              "id": "d",
+              "texto": "Los brazos",
+              "porque": "Falso. Los brazos y las piernas son bultos pequeños."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A las 37 semanas palpas a Ximena y no logras saber si abajo está la cabeza o las nalgas. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Escribo \"cefálica\", que es lo más frecuente",
+              "porque": "Falso. Lo frecuente no reemplaza lo que no se pudo comprobar."
+            },
+            {
+              "id": "b",
+              "texto": "Palpo más fuerte hasta estar seguro",
+              "porque": "Falso. Le duele y no aclara la duda."
+            },
+            {
+              "id": "c",
+              "texto": "Le explico la duda y pido una ecografía",
+              "correcta": true,
+              "porque": "Correcto. Las maniobras se equivocan, y a esta edad importa saberlo."
+            },
+            {
+              "id": "d",
+              "texto": "Lo dejo anotado para que se revise cuando empiece el parto",
+              "porque": "Falso. Sería tarde para conversar las opciones con ella."
+            }
+          ],
+          "fuentes": [
+            "nice-ng201",
+            "sp-leopold"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "En la tercera maniobra, la parte que está sobre el pubis se mueve con facilidad. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé está de nalgas",
+              "porque": "Falso. Tanto la cabeza como las nalgas se pueden mover ahí."
+            },
+            {
+              "id": "b",
+              "texto": "Que todavía no está encajada",
+              "correcta": true,
+              "porque": "Correcto. La parte más ancha aún no entra en la pelvis."
+            },
+            {
+              "id": "c",
+              "texto": "Que el parto empieza ese mismo día",
+              "porque": "Falso. Que se mueva no anuncia el parto."
+            },
+            {
+              "id": "d",
+              "texto": "Que hay demasiado líquido y es peligroso",
+              "porque": "Falso. Es un hallazgo posible sin que haya un problema."
+            }
+          ],
+          "fuentes": [
+            "sp-leopold",
+            "medline-presentacion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corazon-fetal-rango",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué frecuencia cardiaca fetal es la habitual?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De 60 a 100 latidos por minuto",
+          "porque": "Falso. Está por debajo de 110: puede ser el pulso de la madre o una frecuencia baja, y se valora."
+        },
+        {
+          "id": "b",
+          "texto": "De 90 a 140 latidos por minuto",
+          "porque": "Falso. Por debajo de 110 se valora."
+        },
+        {
+          "id": "c",
+          "texto": "De 110 a 160 latidos por minuto",
+          "correcta": true,
+          "porque": "Correcto. Las guías lo describen durante el trabajo de parto."
+        },
+        {
+          "id": "d",
+          "texto": "De 140 a 200 latidos por minuto",
+          "porque": "Falso. Por encima de 160 se valora."
+        }
+      ],
+      "fuentes": [
+        "nice-ng229",
+        "figo-auscultacion",
+        "sp-trazado-fcf"
+      ],
+      "seccion": "el-corazon-del-bebe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En el control de Carolina oyes 84 latidos por minuto, al mismo ritmo que el pulso de su muñeca. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé tiene el corazón lento",
+              "porque": "Falso. No se puede decir: el ritmo coincide con el de ella."
+            },
+            {
+              "id": "b",
+              "texto": "Que probablemente oyes el corazón de ella",
+              "correcta": true,
+              "porque": "Correcto. Cambia de lugar y, si la duda sigue, pide una ecografía ya."
+            },
+            {
+              "id": "c",
+              "texto": "Que está todo bien, porque se oye un latido",
+              "porque": "Falso. Aún no sabes de quién es."
+            },
+            {
+              "id": "d",
+              "texto": "Que el aparato está dañado y basta con revisarlo otro día",
+              "porque": "Falso. El corazón del bebé sigue sin oírse, y eso se aclara ese mismo día."
+            }
+          ],
+          "fuentes": [
+            "nice-ng229",
+            "nottingham-auscultacion"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué se palpa el abdomen antes de buscar el corazón del bebé?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para despertar al bebé y que su corazón lata más fuerte",
+              "porque": "Falso. Palpar no se hace para eso."
+            },
+            {
+              "id": "b",
+              "texto": "Para medir cuánto líquido hay",
+              "porque": "Falso. El líquido se mide con ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Para encontrar su espalda, donde se oye mejor",
+              "correcta": true,
+              "porque": "Correcto. Eso lo dice la segunda maniobra."
+            },
+            {
+              "id": "d",
+              "texto": "Para no tener que tomarle el pulso a ella",
+              "porque": "Falso. Su pulso se toma siempre, a la vez."
+            }
+          ],
+          "fuentes": [
+            "figo-auscultacion",
+            "sp-leopold"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Con el Doppler no logras oír el corazón del bebé de Pilar, de 31 semanas. Cambiaste de lugar y la pusiste de lado. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le digo que no hay latido y llamo a su familia",
+              "porque": "Falso. No oírlo no permite afirmarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Le digo que el bebé está dormido y la cito mañana",
+              "porque": "Falso. Tranquiliza sin razón y retrasa el estudio."
+            },
+            {
+              "id": "c",
+              "texto": "Le explico que no lo oigo bien y pido ecografía ahora",
+              "correcta": true,
+              "porque": "Correcto. Es la verdad, sin alarmar ni tranquilizar, y la acompaño."
+            },
+            {
+              "id": "d",
+              "texto": "Le digo que todo está bien, pero que vuelva si nota algo raro",
+              "porque": "Falso. No se sabe si está bien, y no debe irse sin estudio."
+            }
+          ],
+          "fuentes": [
+            "nice-ng229",
+            "figo-auscultacion"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Cuánto tiempo se cuentan los latidos del bebé al escucharlo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "10 segundos, y se multiplica por 6",
+              "porque": "Falso. Un error pequeño se multiplica, y no se notan los cambios."
+            },
+            {
+              "id": "b",
+              "texto": "15 segundos, si suena regular",
+              "porque": "Falso. Que suene regular no acorta el conteo."
+            },
+            {
+              "id": "c",
+              "texto": "30 segundos, y se multiplica por 2",
+              "porque": "Falso. Las guías piden el doble de ese tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "1 minuto completo, sin multiplicar",
+              "correcta": true,
+              "porque": "Correcto. Lo piden la norma colombiana para el parto y FIGO."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "figo-auscultacion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corazon-fetal-conducta",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "La frecuencia fetal sigue en 175 después de comprobar el pulso de ella y repetir el conteo. ¿Qué corresponde?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Citarla en una semana para volver a contar",
+          "porque": "Falso. Está por encima de 160 y no puede esperar."
+        },
+        {
+          "id": "b",
+          "texto": "Valorarla en ese momento, con registro continuo",
+          "correcta": true,
+          "porque": "Correcto. Y también se mira a la madre: puede tener fiebre."
+        },
+        {
+          "id": "c",
+          "texto": "Decirle que un corazón rápido es señal de fuerza",
+          "porque": "Falso. Tranquiliza sin haber estudiado la causa."
+        },
+        {
+          "id": "d",
+          "texto": "Darle un medicamento para bajar la frecuencia y observar en casa",
+          "porque": "Falso. Primero se busca la causa, y no se hace en casa."
+        }
+      ],
+      "fuentes": [
+        "nice-ng229",
+        "figo-auscultacion"
+      ],
+      "seccion": "el-corazon-del-bebe",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Oyes 172 latidos en el bebé de Verónica. Ella está caliente y con escalofríos. ¿Qué haces además de valorar al bebé?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le digo que se abrigue y espere en la sala",
+              "porque": "Falso. La fiebre y los escalofríos pueden ser una infección grave."
+            },
+            {
+              "id": "b",
+              "texto": "Le tomo los signos vitales y busco una infección",
+              "correcta": true,
+              "porque": "Correcto. Su fiebre puede explicar el latido, y ella también necesita atención."
+            },
+            {
+              "id": "c",
+              "texto": "Me concentro en el bebé, que es quien está en riesgo",
+              "porque": "Falso. Ella también puede estar en riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Le doy algo para la fiebre y repito el conteo mañana",
+              "porque": "Falso. Bajar la fiebre no aclara la causa, y no espera a mañana."
+            }
+          ],
+          "fuentes": [
+            "sp-trazado-fcf",
+            "nice-ng229"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "El corazón del bebé se oye bien, a 140. ¿Qué dice ese dato?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el embarazo seguirá sin problemas",
+              "porque": "Falso. No predice lo que viene."
+            },
+            {
+              "id": "b",
+              "texto": "Que el bebé está creciendo lo esperado",
+              "porque": "Falso. El crecimiento se vigila de otra forma."
+            },
+            {
+              "id": "c",
+              "texto": "Que late a un ritmo esperado en ese minuto",
+              "correcta": true,
+              "porque": "Correcto. Es útil, pero no responde otras preguntas."
+            },
+            {
+              "id": "d",
+              "texto": "Que no hace falta preguntar por los movimientos del bebé",
+              "porque": "Falso. Se pregunta siempre, aunque el latido sea normal."
+            }
+          ],
+          "fuentes": [
+            "aafp-prenatal-2023",
+            "nice-ng229"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Sofía, de 35 semanas, siente que el bebé se mueve mucho menos desde ayer. Oyes 138 latidos por minuto. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La tranquilizo: el latido normal lo descarta todo",
+              "porque": "Falso. Un latido normal no explica por qué se mueve menos."
+            },
+            {
+              "id": "b",
+              "texto": "Le pido que cuente los movimientos y vuelva en 8 días",
+              "porque": "Falso. Es un signo de alarma y no espera."
+            },
+            {
+              "id": "c",
+              "texto": "La estudio hoy, aunque el latido esté bien",
+              "correcta": true,
+              "porque": "Correcto. Moverse menos es un signo de alarma de la norma colombiana."
+            },
+            {
+              "id": "d",
+              "texto": "Le digo que al final del embarazo es normal que se mueva menos",
+              "porque": "Falso. Es una creencia frecuente que retrasa la consulta."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "aafp-prenatal-2023"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué se toma el pulso de la madre mientras se escucha al bebé?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para saber si ella está nerviosa",
+              "porque": "Falso. No es la razón de hacerlo a la vez."
+            },
+            {
+              "id": "b",
+              "texto": "Para sumar las dos frecuencias y sacar un promedio",
+              "porque": "Falso. No se suman: son dos corazones distintos."
+            },
+            {
+              "id": "c",
+              "texto": "Para no confundir su corazón con el del bebé",
+              "correcta": true,
+              "porque": "Correcto. Si van al mismo ritmo, probablemente es el de ella."
+            },
+            {
+              "id": "d",
+              "texto": "Para calcular la frecuencia del bebé a partir de la suya",
+              "porque": "Falso. La del bebé se cuenta directamente."
+            }
+          ],
+          "fuentes": [
+            "nice-ng229",
+            "nottingham-auscultacion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sangrado-no-tacto",
+      "tema": "semiologia-terminologia-obstetrica",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué no se hace tacto vaginal si hay sangrado en la segunda mitad del embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el tacto contagia siempre una infección",
+          "porque": "Falso. Puede aumentar ese riesgo, pero no es la razón principal aquí."
+        },
+        {
+          "id": "b",
+          "texto": "Porque, si hay placenta previa, puede causar una hemorragia",
+          "correcta": true,
+          "porque": "Correcto. Por eso primero se descarta con ecografía."
+        },
+        {
+          "id": "c",
+          "texto": "Porque el tacto adelanta el parto en todas las mujeres",
+          "porque": "Falso. No es un efecto que ocurra siempre, ni la razón."
+        },
+        {
+          "id": "d",
+          "texto": "Porque con sangrado no se alcanza a sentir el cuello del útero",
+          "porque": "Falso. El problema es el riesgo, no la dificultad."
+        }
+      ],
+      "fuentes": [
+        "msd-placenta-previa",
+        "sp-placenta-previa"
+      ],
+      "seccion": "si-hay-sangrado-no-hagas-tacto-vaginal",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Adriana, de 32 semanas, llega con sangrado rojo, sin dolor. Aún no hay ecografía. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un tacto suave para ver si el cuello se abrió",
+              "porque": "Falso. Aunque sea suave, puede causar una hemorragia grave."
+            },
+            {
+              "id": "b",
+              "texto": "La acuesto a descansar y espero a que pare",
+              "porque": "Falso. Esperar retrasa la atención que necesita."
+            },
+            {
+              "id": "c",
+              "texto": "Miro su estado y sus signos vitales, y pido ayuda",
+              "correcta": true,
+              "porque": "Correcto. Ella va primero, mientras se consigue la ecografía."
+            },
+            {
+              "id": "d",
+              "texto": "Le pido una ecografía para esta semana y la envío a su casa",
+              "porque": "Falso. Necesita urgencias hoy, no una cita."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Una mujer de 34 semanas sangra sin dolor. ¿Qué se puede concluir?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es una placenta previa, porque no duele",
+              "porque": "Falso. Es una sospecha; los síntomas solos no bastan."
+            },
+            {
+              "id": "b",
+              "texto": "Que no es grave, porque no duele",
+              "porque": "Falso. Puede sangrar mucho sin dolor."
+            },
+            {
+              "id": "c",
+              "texto": "Que hace falta una ecografía para saber la causa",
+              "correcta": true,
+              "porque": "Correcto. Con los síntomas no se distingue bien de un desprendimiento."
+            },
+            {
+              "id": "d",
+              "texto": "Que es un desprendimiento, y ya no hace falta la ecografía",
+              "porque": "Falso. El desprendimiento suele doler, y la ecografía sí hace falta."
+            }
+          ],
+          "fuentes": [
+            "msd-placenta-previa"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Lucía sangra a las 30 semanas. Trae una ecografía de hace una semana: la placenta está arriba, lejos del cuello. ¿Cómo la usas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es de otro día, así que no sirve de nada",
+              "porque": "Falso. Dónde está la placenta es un dato que ayuda a decidir."
+            },
+            {
+              "id": "b",
+              "texto": "Ayuda a decidir, y ella igual va a urgencias",
+              "correcta": true,
+              "porque": "Correcto. Hace menos probable una previa, pero el sangrado tiene otras causas que se estudian ya."
+            },
+            {
+              "id": "c",
+              "texto": "Descarta cualquier problema, y puede irse a casa",
+              "porque": "Falso. No explica por qué sangra."
+            },
+            {
+              "id": "d",
+              "texto": "Permite hacerle un tacto sin preguntarle, porque ya no hay riesgo",
+              "porque": "Falso. Todo tacto necesita un motivo y su permiso."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿En qué se diferencian el espéculo y el tacto si se sospecha placenta previa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En nada: los dos están prohibidos en todo momento",
+              "porque": "Falso. El espéculo no tiene la misma prohibición."
+            },
+            {
+              "id": "b",
+              "texto": "El espéculo es más riesgoso que el tacto",
+              "porque": "Falso. El riesgo conocido es el del dedo sobre la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "El tacto se evita; el espéculo lo decide el equipo",
+              "correcta": true,
+              "porque": "Correcto. MSD y el RCOG lo consideran seguro; StatPearls lo deja para después de la ecografía."
+            },
+            {
+              "id": "d",
+              "texto": "El tacto se permite si es breve, y el espéculo, si ella está anestesiada",
+              "porque": "Falso. La duración no quita el riesgo, y no hace falta anestesia."
+            }
+          ],
+          "fuentes": [
+            "msd-placenta-previa",
+            "rcog-placenta-previa",
+            "sp-placenta-previa"
+          ]
+        }
+      ]
+    }
+  ]
+}

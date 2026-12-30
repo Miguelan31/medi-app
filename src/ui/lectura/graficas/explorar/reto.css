@@ -28,6 +28,8 @@
 .reto-carta > div:first-child:not(:has(.objeto))::before { content: ''; position: absolute; inset: 0 0 auto; height: 6px; background: url('../cintas/oro.webp') 0 / auto 44px; }
 .reto-carta .objeto { width: min(15rem, 100%); aspect-ratio: 1.5; object-fit: cover; }
 .reto-carta p { font-size: 1.25rem; font-weight: var(--peso-fuerte); line-height: 1.25; text-wrap: balance; }
+.reto-carta > *, .reto-tabla > * { min-width: 0; }
+.reto-carta p, .reto-grupos button, .reto-tabla :is(h4, li), .reto-respuesta { overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 11 4 4; }
 .reto-grupos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e2); }
 .reto-grupos button { min-height: var(--e12); padding: var(--e2); border: 2px solid var(--serie-2); border-radius: var(--r-control); background: none; color: var(--serie-2); font-weight: var(--peso-fuerte); line-height: 1.2; }
 .reto-grupos [data-grupo='2'] { border-color: var(--serie-1); color: var(--serie-1); }
@@ -52,3 +54,5 @@
 [aria-pressed='true'] > .reto-casilla { border: 7px solid var(--accion); }
 .reto-repetir { justify-self: start; }
 @container (min-width: 34em) { .reto-cuadros { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Reúne las fuentes de todas las cartas: con letra grande no caben en un renglón. */
+.reto :is(.cita-union, .cita) { white-space: normal; }
