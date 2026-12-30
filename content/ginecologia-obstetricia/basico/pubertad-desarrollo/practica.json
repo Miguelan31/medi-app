@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "relojes",
@@ -40,7 +40,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 9 años tiene vello púbico escaso y olor corporal. No hay tejido mamario al palpar. ¿Qué proceso explica mejor lo que ocurre?",
           "opciones": [
@@ -69,7 +68,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"sin adrenarquia no puede haber pubertad\". ¿Cuál es el error?",
           "opciones": [
@@ -98,7 +96,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente cuyas suprarrenales producen muy pocos andrógenos tiene un eje normal. ¿Qué esperas en su pubertad?",
           "opciones": [
@@ -127,7 +124,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pareja une bien el órgano con el cambio que produce?",
           "opciones": [
@@ -195,7 +191,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Se dice que el eje de la reproducción \"se enciende por primera vez\" en la pubertad. ¿Qué lo desmiente?",
           "opciones": [
@@ -224,7 +219,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En una niña que aún no tiene desarrollo de la mama, un estudio encuentra pulsos de LH solo mientras duerme. ¿Qué sugiere?",
           "opciones": [
@@ -253,7 +247,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente tiene dañadas las neuronas que producen kisspeptina, y el ovario y la hipófisis son normales. ¿Qué esperas?",
           "opciones": [
@@ -282,7 +275,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es el orden correcto de la señal que termina en el crecimiento de la mama?",
           "opciones": [
@@ -350,7 +342,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se dice que la leptina es un permiso y no el interruptor de la pubertad?",
           "opciones": [
@@ -379,7 +370,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos hermanas sanas: una tiene obesidad y la otra, un peso habitual. ¿Qué es más probable en la primera?",
           "opciones": [
@@ -408,7 +398,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una familia pregunta si los plásticos y cosméticos adelantaron la pubertad de su hija. ¿Qué respuesta es correcta?",
           "opciones": [
@@ -437,7 +426,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 12 años con una enfermedad intestinal mal controlada ha perdido peso y su desarrollo se detuvo. ¿Qué relación es la más razonable?",
           "opciones": [
@@ -505,7 +493,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 10 años acaba de notar un botón bajo la areola. Su madre pregunta si la menstruación llegará el mes próximo. ¿Qué le explicas?",
           "opciones": [
@@ -534,7 +521,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cambio indica que la pubertad ya está avanzada, y no empezando?",
           "opciones": [
@@ -563,7 +549,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente de 13 años ya menstrúa y le preocupa quedarse \"de la misma estatura\". ¿Qué le dices?",
           "opciones": [
@@ -592,7 +577,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un compañero escribe: \"la pubertad comienza con la menarquia\". ¿Cómo lo corriges?",
           "opciones": [
@@ -660,7 +644,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué hallazgo es una variante normal del comienzo de la pubertad?",
           "opciones": [
@@ -689,7 +672,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "El botón mamario de una niña de 9 años apareció en un solo lado hace dos meses. La familia pide \"una biopsia para salir de dudas\". ¿Qué es lo correcto?",
           "opciones": [
@@ -718,7 +700,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "\"Si el vello aparece antes que la mama, siempre hay una enfermedad.\" ¿Qué falla en la frase?",
           "opciones": [
@@ -747,7 +728,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "baja",
           "enunciado": "Una niña de 11 años con mama en estadio 3 nota un flujo blanquecino, sin olor ni picazón. Aún no ha menstruado. ¿Cómo lo interpretas?",
@@ -816,7 +796,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué distingue el estadio 4 de la mama del estadio 3?",
           "opciones": [
@@ -845,7 +824,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente pregunta si su mama \"se quedó en el estadio 4\" porque es pequeña. El contorno es único y la areola ya no sobresale. ¿Qué le explicas?",
           "opciones": [
@@ -874,7 +852,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un informe dice solo \"Tanner 3\". ¿Qué le falta?",
           "opciones": [
@@ -903,7 +880,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Entre dos consultas, una adolescente pasó de mama 2 y vello 2 a mama 3 y vello 2. ¿Qué concluyes?",
           "opciones": [
@@ -970,7 +946,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué mirar no basta para decir que la mama empezó a desarrollarse?",
           "opciones": [
@@ -999,7 +974,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al palpar a una niña con obesidad, el centro bajo la areola se siente hundido y blando, sin botón. ¿Cómo lo interpretas?",
           "opciones": [
@@ -1028,7 +1002,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Vas a palpar para distinguir grasa de glándula. La niña acepta, pero a mitad del examen dice que ya no quiere seguir. ¿Qué haces?",
@@ -1058,7 +1031,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué afirmación sobre la telarquia es correcta?",
           "opciones": [
@@ -1126,7 +1098,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la AAFP (2025), ¿qué signo en una niña obliga a pensar en una pubertad precoz?",
           "opciones": [
@@ -1155,7 +1126,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña afrodescendiente de 7 años tiene desarrollo de la mama. Un colega dice que \"en ella es normal y no se estudia\". ¿Qué le respondes?",
           "opciones": [
@@ -1184,7 +1154,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una niña de 5 años tiene desarrollo de la mama, dolor de cabeza frecuente y ve peor desde hace un mes. ¿Qué te preocupa más?",
@@ -1214,7 +1183,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una familia oye \"pubertad precoz\" y supone que hay un tumor. ¿Qué es cierto?",
           "opciones": [
@@ -1282,7 +1250,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Desde qué edad se estudia la falta de desarrollo de la mama?",
           "opciones": [
@@ -1311,7 +1278,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente de 14 años tiene vello púbico en estadio 3 y ningún tejido mamario. La familia cree que \"va bien, porque ya tiene vello\". ¿Qué explicas?",
           "opciones": [
@@ -1340,7 +1306,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué define un retraso constitucional de la pubertad?",
           "opciones": [
@@ -1369,7 +1334,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "El desarrollo de la mama de una niña empezó a los 10 años y lleva mucho tiempo sin avanzar. Hoy tiene 12. Un colega sugiere esperar a los 13. ¿Qué opinas?",
@@ -1439,7 +1403,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Además de la edad, ¿qué intervalo obliga a estudiar la falta de menarquia?",
           "opciones": [
@@ -1468,7 +1431,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "El desarrollo de la mama de una adolescente empezó a los 9 años. Tiene 13 y no ha menstruado. ¿Hay que estudiarla?",
@@ -1498,7 +1460,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 14 años tuvo el botón mamario a los 12 y no ha menstruado. Crece bien y el desarrollo avanza. ¿Qué le dices?",
           "opciones": [
@@ -1527,7 +1488,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un texto dice 16 años y otro, 15, para estudiar la falta de menarquia. ¿Cómo se maneja esa diferencia?",
           "opciones": [
@@ -1595,7 +1555,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dato hace sospechar que un sangrado en una niña no es una menarquia?",
           "opciones": [
@@ -1624,7 +1583,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 6 años sin signos de pubertad tiene sangrado y flujo con mal olor. ¿Qué buscas primero?",
           "opciones": [
@@ -1653,7 +1611,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al preguntar por un sangrado, una niña sin desarrollo de la mama dice que alguien le hizo daño. ¿Qué es lo primero?",
           "opciones": [
@@ -1682,7 +1639,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "\"Todo sangrado vaginal antes de los 8 años es una pubertad precoz.\" ¿Por qué es falso?",
           "opciones": [
@@ -1750,7 +1706,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué margen de duración del ciclo se espera en la adolescencia?",
           "opciones": [
@@ -1779,7 +1734,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 16 años, con menarquia a los 12, tiene ciclos de 60 a 80 días desde hace más de un año. Le dijeron que \"es la edad\". ¿Qué opinas?",
           "opciones": [
@@ -1808,7 +1762,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué los primeros ciclos varían tanto?",
           "opciones": [
@@ -1837,7 +1790,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pasa con los ciclos hacia el tercer año después de la menarquia?",
           "opciones": [
@@ -1904,7 +1856,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "\"Sus ciclos son irregulares porque aún no ovula, así que no puede estar embarazada.\" ¿Qué falla?",
           "opciones": [
@@ -1933,7 +1884,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 17 años consulta por un sangrado distinto al habitual. Siempre ha tenido ciclos variables y cree que \"es lo mismo de siempre\". ¿Qué haces?",
           "opciones": [
@@ -1962,7 +1912,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué situación obliga a descartar un embarazo en una adolescente?",
           "opciones": [
@@ -1991,7 +1940,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A solas, una adolescente sin regla desde hace más de 90 días acepta la prueba de embarazo, que sale negativa. ¿Qué sigue?",
@@ -2059,7 +2007,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dato indica que una regla es demasiado abundante?",
           "opciones": [
@@ -2088,7 +2035,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente sangra 11 días en cada ciclo y se siente muy cansada. Su tía dice que \"todas en la familia sangran así\". ¿Qué haces?",
           "opciones": [
@@ -2117,7 +2063,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estos sangrados se estudia en una adolescente?",
           "opciones": [
@@ -2146,7 +2091,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven llega mareada: lleva varias horas empapando una toalla cada hora. ¿Cómo lo manejas?",
           "opciones": [
@@ -2214,7 +2158,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dato sencillo puede ser la primera pista de un problema de la pubertad?",
           "opciones": [
@@ -2243,7 +2186,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 9 años empieza a desarrollar la mama. La madre prefiere no hablarle de la menstruación \"hasta que llegue\". ¿Qué le aconsejas?",
           "opciones": [
@@ -2272,7 +2214,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente que se desarrolló antes que sus compañeras tiene notas más bajas y evita el deporte. Su examen es normal para la edad. ¿Qué haces además?",
           "opciones": [
@@ -2301,7 +2242,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pregunta sobre la familia ayuda más a interpretar una pubertad que tarda?",
           "opciones": [

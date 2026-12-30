@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 8
 minutos: 15
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: endotext-pubertad, sp-pubertad, sp-tanner, sp-menarquia, sp-pubertad-retrasada, sp-pubertad-precoz, aafp-pubertad-2017, aafp-pubertad-2025, msd-pubertad-retrasada, msd-pubertad-precoz, msd-endocrino, farello-2019, abreu-2016, hillard-2008, rosenfield-2013, acog-651, jansen-2015, villamor-2017, acog-754
 ---

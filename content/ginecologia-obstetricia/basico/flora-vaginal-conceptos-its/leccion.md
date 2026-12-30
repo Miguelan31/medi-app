@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 11
 minutos: 17
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: sp-vaginitis, gpc-its-2013, oms-its-hoja, sp-its, msd-examen-pelvico, sp-consentimiento, msd-vaginitis, microbiota-2022, microbiota-2018, ravel-2011, cdc-flujo, sp-atrofica, sp-candidiasis, owh-duchas, cdc-vaginosis, oms-vaginosis, msd-vaginitis-ninas, sp-cuerpo-extrano, cdc-candidiasis, cdc-tricomoniasis, msd-its, cdc-clamidia, cdc-vih-pruebas, sp-vih-pruebas, cdc-vih, cdc-sifilis-lab, sp-sifilis, cdc-vih-pep-2025, cdc-its-prevencion, res-3280-2018, cdc-tamizacion, cdc-repetir, cdc-parejas, acog-737, cdc-epi, cdc-sifilis, cdph-vaginosis, res-1995-1999, decreto-780-2016, msd-epi, oms-sifilis, sp-cervicitis, cdc-its-agresion
 ---
@@ -210,7 +210,7 @@ La persona puede contarlo ella, traer a su pareja a la consulta o autorizar a qu
 
 ## Confidencialidad y lenguaje sin culpa
 
-La consulta es individual, privada y confidencial, con palabras sencillas y sin juicios [^gpc-its-2013]. La historia clínica es reservada en todos los casos [^res-1995-1999].
+La consulta es individual, privada y confidencial, con palabras sencillas y sin juicios [^gpc-its-2013]. La historia clínica es reservada: otras personas solo la conocen con autorización del paciente o en los casos que prevé la ley [^res-1995-1999].
 
 ### Lo que dice la norma sobre el VIH
 

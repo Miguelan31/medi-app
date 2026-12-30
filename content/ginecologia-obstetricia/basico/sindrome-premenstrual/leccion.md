@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 9
 minutos: 14
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: msd-premenstrual, sp-premenstrual, sp-premenstrual-2023, aafp-premenstrual-2016, aafp-acog-premenstrual, aafp-isrs-2026, acog-cpg7, rcog-gtg48, cochrane-isrs-2024, cochrane-drospirenona-2023, cochrane-progesterona-2012, cochrane-gnrh-2025, carlini-2022, verkaik-2017, exacerbacion-premenstrual-2024, alopregnanolona-2020, suecia-premenstrual-2024, oms-suicidio, msd-suicidio, minsalud-lineas-2026, sp-isrs, paroxetina-2016, cdc-mec-2024, sp-vitamina-b6
 ---

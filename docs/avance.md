@@ -1,18 +1,18 @@
 # Avance
 
-**Fase actual:** contenido, tanda 1: cinco temas básicos escritos, en borrador, en un solo pull request sin fusionar.
-**Después:** aprobar la tanda 1 (lecciones, bancos y variantes) y hacer sus ilustraciones. No empezar otra sin aviso.
+**Fase actual:** contenido, tanda 1: cinco temas básicos aprobados, en un solo pull request sin fusionar.
+**Después:** fusionar la tanda 1 y hacer sus ilustraciones pendientes. No empezar otra sin aviso.
 
 ## Tanda 1, tema por tema
-Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
+Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
 
 | Tema | Estado |
 | --- | --- |
-| 1. `pubertad-desarrollo` | Escrito, en borrador |
-| 2. `sindrome-premenstrual` | Escrito, en borrador |
-| 3. `metodos-anticonceptivos` | Escrito, en borrador |
-| 4. `flora-vaginal-conceptos-its` | Escrito, en borrador |
-| 5. `vph-carcinogenesis-prevencion` | Escrito, en borrador |
+| 1. `pubertad-desarrollo` | Aprobado, `verificado` |
+| 2. `sindrome-premenstrual` | Aprobado, `verificado` |
+| 3. `metodos-anticonceptivos` | Aprobado, `verificado` |
+| 4. `flora-vaginal-conceptos-its` | Aprobado, `verificado` |
+| 5. `vph-carcinogenesis-prevencion` | Aprobado, `verificado` |
 
 ### Ilustraciones pendientes de la tanda 1
 Cada una lleva hoy un esquema limpio.

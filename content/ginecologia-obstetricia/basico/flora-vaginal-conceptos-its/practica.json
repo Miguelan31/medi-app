@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "acidez",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué papel tiene el estrógeno en la flora vaginal?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una estudiante lee \"bacterias en la vagina\" en un informe y se asusta. No tiene molestias. ¿Qué le explicas?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tras la menopausia, una mujer tiene menos lactobacilos que antes. ¿Cuál es la causa principal?",
           "opciones": [
@@ -126,7 +123,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué orden ocurre la cadena que protege la vagina?",
           "opciones": [
@@ -143,7 +139,7 @@
             },
             {
               "id": "c",
-              "texto": "Ácido láctico, estrógeno, lactobacilos",
+              "texto": "Ácido láctico, estrógeno, lactobacilos, azúcar",
               "porque": "Falso: el ácido lo producen los lactobacilos, así que va al final."
             },
             {
@@ -193,9 +189,8 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
-          "enunciado": "Una mujer afrocolombiana sin molestias tiene un pH de 4,8. ¿Cómo lo interpretas?",
+          "enunciado": "Una mujer de 26 años sin molestias tiene un pH de 4,8. ¿Cómo lo interpretas?",
           "opciones": [
             {
               "id": "a",
@@ -222,7 +217,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se habla con respeto de las diferencias de flora entre grupos de mujeres?",
           "opciones": [
@@ -251,7 +245,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un informe dice \"pocos lactobacilos\". La paciente está bien y no está embarazada. ¿Qué haces?",
           "opciones": [
@@ -280,7 +273,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué quiere decir que el pH de una muestra sea bajo?",
           "opciones": [
@@ -347,7 +339,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 62 años, sin molestias, tiene un pH vaginal de 6. ¿Qué piensas?",
           "opciones": [
@@ -376,7 +367,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Se mide el pH a una mujer de 28 años en el segundo día de la regla y sale en 5,5. ¿Qué haces con ese dato?",
           "opciones": [
@@ -405,7 +395,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué puede hacer que una muestra dé un pH falsamente alto?",
           "opciones": [
@@ -434,7 +423,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué suele pasar con la flora vaginal en un embarazo normal?",
           "opciones": [
@@ -501,7 +489,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer tiene picazón vaginal unos días después de tomar un antibiótico para la garganta. ¿Qué pudo pasar?",
           "opciones": [
@@ -514,7 +501,7 @@
             {
               "id": "b",
               "texto": "El antibiótico le subió el estrógeno",
-              "porque": "Falso: el antibiótico no sube el estrógeno, y el estrógeno alto no reseca."
+              "porque": "Falso: el antibiótico no sube el estrógeno; lo que puede bajar son los lactobacilos."
             },
             {
               "id": "c",
@@ -534,7 +521,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente quiere hacerse una ducha vaginal antes de la consulta \"para llegar limpia\". ¿Qué le dices?",
           "opciones": [
@@ -563,7 +549,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué se sabe de la relación entre las duchas vaginales y las infecciones?",
           "opciones": [
@@ -592,7 +577,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer tuvo una relación sin condón y se hizo una ducha vaginal para no quedar embarazada. ¿Qué le explicas primero?",
           "opciones": [
@@ -659,7 +643,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven nota flujo claro y elástico a mitad del ciclo, sin olor ni picazón. ¿Qué le dices?",
           "opciones": [
@@ -688,7 +671,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pregunta ayuda más a saber si un flujo es normal en una persona?",
           "opciones": [
@@ -717,7 +699,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años dice que su flujo de siempre ahora huele fuerte y le arde. ¿Qué corresponde?",
           "opciones": [
@@ -746,7 +727,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Una mujer de 58 años, ya sin regla, tiene flujo acuoso con sangre. ¿Cuál es la conducta correcta?",
@@ -819,7 +799,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuándo es normal que una niña tenga flujo?",
           "opciones": [
@@ -848,7 +827,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 6 años tiene irritación en la vulva, sin sangre ni flujo que persista. Usa baños de espuma. ¿Qué es lo más probable?",
           "opciones": [
@@ -877,7 +855,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al examinar por fuera a una niña con flujo, ves un moretón en la vulva y ella se asusta. ¿Qué haces primero?",
           "opciones": [
@@ -906,7 +883,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Hace falta mirar dentro de la vagina de una niña. ¿Cómo se hace?",
           "opciones": [
@@ -973,7 +949,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué se necesita para saber la causa de un flujo anormal?",
           "opciones": [
@@ -1002,7 +977,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "De estas causas de flujo anormal, ¿cuál es sin duda una ITS?",
           "opciones": [
@@ -1035,7 +1009,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente trató su flujo dos veces con cremas para hongos y sigue igual. ¿Cuál es el siguiente paso?",
           "opciones": [
@@ -1064,7 +1037,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "No hay microscopio en el puesto de salud, y una mujer tiene flujo con mal olor. ¿Qué conducta es la mejor?",
           "opciones": [
@@ -1135,7 +1107,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es un límite importante del manejo por síndromes?",
           "opciones": [
@@ -1164,7 +1135,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un puesto rural sin laboratorio, una mujer consulta por flujo anormal. Según la guía colombiana de 2013, ¿qué se hace?",
           "opciones": [
@@ -1193,7 +1163,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pide la OMS (2026) sobre el manejo por síndromes?",
           "opciones": [
@@ -1222,7 +1191,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer recibió tratamiento por síndrome de flujo vaginal y mejoró. Pregunta si ya sabe \"qué tenía\". ¿Qué le dices?",
           "opciones": [
@@ -1289,7 +1257,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se prefiere decir ITS en lugar de ETS?",
           "opciones": [
@@ -1318,7 +1285,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un hombre dice: \"Me siento perfecto, así que no tengo nada\". Su pareja tiene clamidia. ¿Qué le explicas?",
           "opciones": [
@@ -1351,7 +1317,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estas ITS se cura con medicamentos?",
           "opciones": [
@@ -1383,7 +1348,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer embarazada pregunta si una ITS solo puede pasar en las relaciones. ¿Qué respondes?",
           "opciones": [
@@ -1454,7 +1418,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer trató bien su clamidia. Dos meses después vuelve a salir positiva. Su pareja no se trató. ¿Qué es lo más probable?",
           "opciones": [
@@ -1483,7 +1446,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué son frecuentes las coinfecciones?",
           "opciones": [
@@ -1512,7 +1474,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer le confirman tricomoniasis. ¿Qué más se le ofrece?",
           "opciones": [
@@ -1545,7 +1506,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Para qué se repite la prueba 3 meses después de tratar una clamidia?",
           "opciones": [
@@ -1617,7 +1577,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un joven tuvo una relación de riesgo hace 12 días. Su prueba rápida de VIH es negativa. ¿Qué le dices?",
           "opciones": [
@@ -1646,7 +1605,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una mujer consulta 20 horas después de una relación con riesgo de VIH. La prueba de hoy es negativa. ¿Qué es lo más urgente?",
@@ -1680,7 +1638,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "La úlcera de la sífilis puede salir entre 10 y 90 días después de la exposición. ¿Qué describe ese dato?",
           "opciones": [
@@ -1713,7 +1670,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una mujer tiene una úlcera genital que no duele, desde hace 3 días. Su prueba de sífilis es negativa. ¿Qué piensas?",
@@ -1785,13 +1741,12 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una embarazada sin síntomas pregunta por qué le ofrecen pruebas de VIH y sífilis. ¿Qué le explicas?",
           "opciones": [
             {
               "id": "a",
-              "texto": "Que se ofrecen a todas para cuidar al bebé",
+              "texto": "Que se ofrecen a todas, para cuidarla a ella y al bebé",
               "correcta": true,
               "porque": "Están en el control prenatal colombiano. No significan que se sospeche algo de ella."
             },
@@ -1807,7 +1762,7 @@
             },
             {
               "id": "d",
-              "texto": "Que con hacerlas una vez, al comienzo, siempre basta",
+              "texto": "Que con hacerlas una sola vez, al comienzo del embarazo, basta",
               "porque": "Falso: en Colombia, la del VIH se repite cada trimestre y en el parto."
             }
           ],
@@ -1818,7 +1773,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 21 años, con vida sexual y sin molestias, consulta por anticoncepción. ¿Qué se le puede ofrecer además, según los CDC?",
           "opciones": [
@@ -1847,7 +1801,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Contra cuáles de estas ITS hay vacuna?",
           "opciones": [
@@ -1880,7 +1833,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un hombre de 40 años rechaza la prueba del VIH que le ofreces. ¿Qué haces?",
           "opciones": [
@@ -1951,7 +1903,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja recibe tratamiento por tricomoniasis. ¿Cuándo pueden volver a tener relaciones?",
           "opciones": [
@@ -1984,7 +1935,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una mujer con clamidia te dice, a solas: \"Si se lo cuento, me pega\". ¿Qué haces?",
@@ -2017,7 +1967,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En cuál de estos casos no se trata a la pareja si no tiene molestias?",
           "opciones": [
@@ -2050,7 +1999,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A un hombre le diagnostican sífilis reciente. Su pareja de hace 3 semanas tiene la prueba negativa. ¿Qué indican los CDC?",
@@ -2120,7 +2068,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "La madre de una paciente de 30 años pide el resultado de la prueba de VIH de su hija. ¿Qué respondes?",
           "opciones": [
@@ -2153,7 +2100,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer casada hace 4 años tiene tricomoniasis y pregunta: \"¿Él me fue infiel?\". ¿Qué respondes?",
           "opciones": [
@@ -2185,7 +2131,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estas preguntas evita culpar?",
           "opciones": [
@@ -2218,7 +2163,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Un hombre con VIH pide ayuda porque no sabe cómo contárselo a su esposa. ¿Cuál es el primer paso?",
@@ -2289,7 +2233,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer tiene una úlcera en la vulva que no le duele y quiere esperar a que se cierre. ¿Qué le dices?",
           "opciones": [
@@ -2322,7 +2265,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una embarazada tiene flujo, fiebre y dolor pélvico, y se sospecha una infección pélvica. ¿Dónde se atiende?",
           "opciones": [
@@ -2354,7 +2296,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Durante el examen con espéculo por flujo con mal olor, la paciente dice: \"Pare, por favor\". ¿Qué haces?",
           "opciones": [
@@ -2387,7 +2328,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Una mujer de 35 años sangra después de las relaciones desde hace un mes. No tiene dolor. ¿Qué corresponde?",

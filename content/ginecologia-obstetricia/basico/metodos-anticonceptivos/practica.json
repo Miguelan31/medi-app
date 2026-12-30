@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "actua",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer quiere un método que no lleve hormonas y que no dependa de recordar nada. ¿Cuál cumple las dos condiciones?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué tienen en común la ligadura de trompas y la vasectomía?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un hombre se hizo la vasectomía hace dos semanas y pregunta si ya puede dejar el condón. ¿Qué le dices?",
           "opciones": [
@@ -126,7 +123,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer cree que el DIU de cobre \"funciona porque suelta hormonas\". ¿Cómo la corriges?",
           "opciones": [
@@ -194,7 +190,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Se lee: \"Este método tiene un uso típico de 7\". ¿Qué quiere decir?",
           "opciones": [
@@ -223,7 +218,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una estudiante compara dos métodos. El A tiene 0,1 en uso perfecto y 0,1 en típico; el B, 4 y 20. ¿Qué concluye bien?",
           "opciones": [
@@ -252,7 +246,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja usó condón todo el año y una vez lo olvidó. Ella quedó embarazada de esa relación. ¿En qué cifra se cuenta ese embarazo?",
           "opciones": [
@@ -281,7 +274,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el implante tiene casi la misma cifra en uso perfecto y en uso típico?",
           "opciones": [
@@ -348,7 +340,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer dice: \"Lo más importante para mí es que casi no falle, y soy muy olvidadiza\". ¿Qué opciones encajan mejor con lo que pide?",
           "opciones": [
@@ -377,7 +368,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una tabla da 13 fallas para el condón externo y otra da 18, las dos con uso típico. ¿Qué haces?",
           "opciones": [
@@ -406,7 +396,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden va del que menos falla al que más falla, con uso típico?",
           "opciones": [
@@ -435,7 +424,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja usa el retiro y pregunta: \"¿Sirve de algo?\". ¿Qué respuesta es correcta y respetuosa?",
           "opciones": [
@@ -502,7 +490,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Después de eyacular, ¿cómo se retira bien el condón externo?",
           "opciones": [
@@ -531,7 +518,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja cuenta que el condón \"se quedó dentro\" al terminar. ¿Qué paso explica mejor lo que pasó?",
           "opciones": [
@@ -560,7 +546,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Para qué se aprieta la punta del condón al desenrollarlo?",
           "opciones": [
@@ -589,7 +574,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Antes de una relación, alguien encuentra un condón en un empaque abierto, con fecha vigente. ¿Qué hace?",
           "opciones": [
@@ -657,7 +641,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estos productos se puede usar con un condón de látex?",
           "opciones": [
@@ -686,7 +669,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un joven lleva desde hace meses un condón en la billetera \"por si acaso\". ¿Qué le explicas?",
           "opciones": [
@@ -715,7 +697,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona tiene ronchas y picazón cada vez que usa condones de látex. Quiere seguir protegida de infecciones. ¿Qué opción tiene?",
           "opciones": [
@@ -744,7 +725,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es la causa más común de que el condón externo falle?",
           "opciones": [
@@ -811,7 +791,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "La pareja de una mujer se niega a usar condón. Ella quiere protegerse de infecciones y del embarazo. ¿Qué método puede controlar ella?",
           "opciones": [
@@ -840,7 +819,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué no se combinan un condón externo y uno interno en la misma relación?",
           "opciones": [
@@ -869,7 +847,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se usa el diafragma?",
           "opciones": [
@@ -898,7 +875,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer se puso el condón interno dos horas antes de la relación y teme que ya no sirva. ¿Qué le respondes?",
           "opciones": [
@@ -965,7 +941,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué se sabe de los condones con nonoxinol-9?",
           "opciones": [
@@ -994,7 +969,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer sin riesgo de VIH se pone espermicida, y la relación ocurre tres horas después. ¿Qué falló?",
           "opciones": [
@@ -1023,7 +997,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja usa solo espermicida y tiene dos relaciones seguidas. ¿Qué deben hacer antes de la segunda?",
           "opciones": [
@@ -1052,7 +1025,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el espermicida suele acompañar a otro método, como el diafragma?",
           "opciones": [
@@ -1119,7 +1091,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cambio del moco anuncia que se acerca la ovulación?",
           "opciones": [
@@ -1148,7 +1119,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer solo se mide la temperatura y decide evitar relaciones \"desde que suba\". ¿Qué problema tiene su plan?",
           "opciones": [
@@ -1177,7 +1147,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente tuvo su primera regla hace un año. Sus ciclos duran entre 24 y 50 días. Quiere un método natural. ¿Qué le dices?",
           "opciones": [
@@ -1206,7 +1175,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el método sintotérmico combina el moco y la temperatura?",
           "opciones": [
@@ -1273,7 +1241,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Usa días fijos. En el último año, tres de sus ciclos duraron 35 días o más. ¿Qué le recomiendas?",
           "opciones": [
@@ -1302,7 +1269,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer usa días fijos y tuvo una relación sin protección el día 13, hace dos días. No desea un embarazo. ¿Qué corresponde?",
           "opciones": [
@@ -1331,7 +1297,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué condición hace falta para usar el método de días fijos?",
           "opciones": [
@@ -1360,7 +1325,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con ciclos de 28 días usa días fijos, pero no quiere dejar de tener relaciones del 8 al 19. ¿Qué puede hacer esos días?",
           "opciones": [
@@ -1428,7 +1392,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un bebé de 4 meses toma pecho y tres biberones de fórmula al día. A su madre no le ha vuelto la regla. ¿Está protegida por la lactancia?",
           "opciones": [
@@ -1457,7 +1420,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuáles son las tres condiciones para que la lactancia evite el embarazo?",
           "opciones": [
@@ -1486,7 +1448,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer que solo da pecho cumple hoy 6 meses desde el parto. Sigue sin regla y no quiere otro embarazo. ¿Qué corresponde?",
           "opciones": [
@@ -1515,7 +1476,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué amamantar puede evitar el embarazo durante un tiempo?",
           "opciones": [
@@ -1583,7 +1543,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué es la doble protección?",
           "opciones": [
@@ -1612,7 +1571,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Después de una ligadura de trompas, una mujer pregunta de qué sigue sin estar protegida. ¿Qué respondes?",
           "opciones": [
@@ -1641,7 +1599,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿De qué infecciones protege menos el condón, aunque se use bien?",
           "opciones": [
@@ -1670,7 +1627,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja usa condones de membrana natural porque \"son iguales, pero más suaves\". ¿Qué les aclaras?",
           "opciones": [
@@ -1738,7 +1694,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tras la asesoría, una mujer elige el condón. Tú preferirías el implante, porque falla menos. ¿Qué haces?",
           "opciones": [
@@ -1767,7 +1722,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la Resolución 3280 de 2018, ¿sobre qué métodos se informa en la asesoría?",
           "opciones": [
@@ -1796,7 +1750,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer dice: \"Quiero quitarme el implante\". Lo tolera bien y le queda un año. ¿Qué actitud es la correcta?",
           "opciones": [
@@ -1825,7 +1778,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una persona cuenta que usa el retiro. ¿Qué respuesta facilita que siga hablando contigo?",
           "opciones": [
@@ -1892,7 +1844,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 13 años pide un método. Cuenta que ya tuvo relaciones con penetración. ¿Qué ordena la norma colombiana?",
           "opciones": [
@@ -1921,7 +1872,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A solas, una mujer cuenta que su pareja le esconde las pastillas \"porque quiere un hijo\". ¿Cómo se llama esto?",
           "opciones": [
@@ -1950,7 +1900,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se pregunta a solas si alguien la presiona para embarazarse?",
           "opciones": [
@@ -1979,7 +1928,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una madre pide que le pongan un implante a su hija de 15 años. La joven, a solas, dice que no lo quiere. ¿Qué haces?",
           "opciones": [
@@ -2045,7 +1993,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estas situaciones permite estar razonablemente segura de que no hay embarazo, si no hay síntomas?",
           "opciones": [
@@ -2074,7 +2021,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tuvo una relación sin protección hace 3 días, en la mitad del ciclo. Su prueba de hoy es negativa. No desea un embarazo. ¿Qué haces primero?",
           "opciones": [
@@ -2103,7 +2049,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dio a luz hace 3 semanas, no amamanta y quiere empezar un método. No tiene síntomas de embarazo. ¿Se puede descartar un embarazo nuevo?",
           "opciones": [
@@ -2132,7 +2077,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "No cumple ningún criterio y su prueba es negativa. Quiere un método distinto del DIU. ¿Qué proponen los CDC?",
           "opciones": [
@@ -2200,7 +2144,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tuvo una relación sin protección hace 4 días y cree que \"ya pasó el tiempo de la pastilla\". No desea un embarazo. ¿Qué le dices?",
           "opciones": [
@@ -2229,7 +2172,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Han pasado 6 días desde una relación con riesgo de VIH. Pide \"la pastilla para no infectarse\". ¿Qué corresponde?",
           "opciones": [
@@ -2258,7 +2200,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Tomó anticoncepción de emergencia. ¿Cuándo debe hacerse una prueba de embarazo?",
           "opciones": [
@@ -2287,7 +2228,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Pide anticoncepción de emergencia. A solas, cuenta que la relación no fue consentida. No tiene heridas. ¿Qué haces?",
           "opciones": [

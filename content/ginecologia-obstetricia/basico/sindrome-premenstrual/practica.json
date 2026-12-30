@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "umbral",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Cada mes, en los días previos a la regla, una mujer falta al trabajo y discute con su pareja. Al tercer día de sangrado vuelve a sentirse bien. ¿Qué la distingue de una molestia habitual?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué frase describe mejor un síndrome premenstrual?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un texto dice: \"Nueve de cada diez mujeres tienen síndrome premenstrual\". ¿Cuál es el error?",
           "opciones": [
@@ -126,7 +123,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer cree que su cansancio previo a la regla \"no cuenta\" porque no está triste. Ha dejado de estudiar esos días durante meses. ¿Qué le explicas?",
           "opciones": [
@@ -194,7 +190,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con ciclos regulares anota irritabilidad y dolor en las mamas desde 4 días antes de la regla hasta el segundo día de sangrado. ¿Es compatible con un trastorno premenstrual?",
           "opciones": [
@@ -223,7 +218,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué semana del ciclo debería estar libre de síntomas en un trastorno premenstrual?",
           "opciones": [
@@ -252,7 +246,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven tiene cólicos fuertes que empiezan con el sangrado y duran dos días. Antes de la regla se siente bien. ¿Qué piensas?",
           "opciones": [
@@ -281,7 +274,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el alivio al empezar la regla apoya el diagnóstico?",
           "opciones": [
@@ -349,7 +341,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es la hipótesis principal sobre la causa de los trastornos premenstruales?",
           "opciones": [
@@ -378,7 +369,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué relación tiene la alopregnanolona con estos síntomas?",
           "opciones": [
@@ -407,7 +397,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos hermanas tienen los mismos niveles de estradiol y progesterona. Una tiene un trastorno disfórico y la otra no. ¿Qué lo explica mejor?",
           "opciones": [
@@ -436,7 +425,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué frenar la ovulación puede aliviar los síntomas?",
           "opciones": [
@@ -504,7 +492,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cuatro síntomas son los principales del trastorno disfórico premenstrual?",
           "opciones": [
@@ -533,7 +520,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente tiene irritabilidad intensa, ansiedad, llanto fácil, insomnio y dificultad para concentrarse. Ocurre en 3 de los 12 ciclos del último año. ¿Qué criterio no se cumple?",
           "opciones": [
@@ -562,7 +548,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer cumple los síntomas, pero dice que \"no le cambian nada\": trabaja, descansa y convive igual, sin malestar. ¿Qué concluyes sobre el trastorno disfórico?",
           "opciones": [
@@ -591,7 +576,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué se diferencia el trastorno disfórico del síndrome premenstrual?",
           "opciones": [
@@ -659,7 +643,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué separa el empeoramiento premenstrual de un trastorno premenstrual?",
           "opciones": [
@@ -688,7 +671,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con epilepsia tiene más crisis en los días previos a la regla, y algunas también en otras semanas. ¿Cómo se llama y qué implica?",
           "opciones": [
@@ -721,7 +703,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una paciente con ansiedad ya tratada está bien casi todo el mes. La semana previa a la regla aparecen llanto, irritabilidad y desesperanza que antes no tenía, y luego se van. ¿Qué es más probable?",
@@ -751,7 +732,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Unos síntomas suben y bajan sin orden, tanto antes como después de la regla. ¿Qué se hace?",
           "opciones": [
@@ -818,7 +798,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué no basta con preguntar \"¿le pasa antes de la regla?\"?",
           "opciones": [
@@ -847,7 +826,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente anotó solo los días malos. Trae una hoja con seis fechas y ningún dato del resto del mes. ¿Qué le falta al registro?",
           "opciones": [
@@ -876,7 +854,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué debe incluir cada día un registro útil?",
           "opciones": [
@@ -905,7 +882,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente con síntomas graves pregunta si debe esperar dos meses de registro para recibir ayuda. ¿Qué le respondes?",
           "opciones": [
@@ -973,7 +949,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuándo se piden análisis en un posible trastorno premenstrual?",
           "opciones": [
@@ -1002,7 +977,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 47 años con ciclos cada vez más irregulares tiene irritabilidad que a veces sigue después de la regla. ¿Qué factor conviene considerar?",
           "opciones": [
@@ -1035,7 +1009,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente toma alcohol casi solo los fines de semana, y su ansiedad aparece los lunes, sin importar el momento del ciclo. ¿Qué orienta?",
           "opciones": [
@@ -1064,7 +1037,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se pregunta por temporadas de euforia o de energía excesiva?",
           "opciones": [
@@ -1136,7 +1108,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la consulta, una mujer dice que hoy piensa en quitarse la vida y que no se siente a salvo. ¿Qué corresponde?",
           "opciones": [
@@ -1165,7 +1136,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dice la Organización Mundial de la Salud sobre preguntar por el suicidio?",
           "opciones": [
@@ -1194,7 +1164,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente cuenta que tuvo ideas de hacerse daño el mes pasado. Hoy dice estar bien y a salvo. ¿Qué haces?",
           "opciones": [
@@ -1223,7 +1192,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo encaja la línea 106 en la atención de una persona con ideas de suicidio en Colombia?",
           "opciones": [
@@ -1295,7 +1263,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué significa que el calcio tenga evidencia \"nivel B\" en la AAFP (2016)?",
           "opciones": [
@@ -1324,7 +1291,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente mejora con calcio y ejercicio y pregunta si \"ya está demostrado que cura\". ¿Qué le dices?",
           "opciones": [
@@ -1353,7 +1319,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es la limitación principal del respaldo al ejercicio en estos síntomas?",
           "opciones": [
@@ -1382,7 +1347,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con síntomas graves recibe solo el consejo de \"dormir mejor\" durante un año, sin mejoría. ¿Qué faltó?",
           "opciones": [
@@ -1450,7 +1414,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente con trastorno disfórico prefiere no tomar un antidepresivo todo el mes. No hay contraindicaciones. ¿Qué puede saber?",
           "opciones": [
@@ -1479,7 +1442,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un colega dice que un ISRS \"tardará semanas, como en la depresión\". ¿Cómo lo corriges para los trastornos premenstruales?",
           "opciones": [
@@ -1508,7 +1470,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se habla de certeza \"moderada\" y no \"alta\" para los ISRS?",
           "opciones": [
@@ -1537,7 +1498,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer empieza un ISRS y a los dos días tiene náuseas leves. Está a salvo y su ánimo no ha empeorado. ¿Cómo lo interpretas?",
           "opciones": [
@@ -1606,7 +1566,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué síntoma mejora menos con los anticonceptivos combinados?",
           "opciones": [
@@ -1635,7 +1594,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dejó sin responder la revisión Cochrane de 2023 sobre la drospirenona?",
           "opciones": [
@@ -1664,7 +1622,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente con trastorno disfórico, sobre todo con tristeza y ansiedad, toma un anticonceptivo combinado desde hace 4 meses. El cuerpo mejoró; el ánimo, no. Está a salvo. ¿Qué lo explica?",
           "opciones": [
@@ -1693,7 +1650,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer que busca un embarazo pregunta por un anticonceptivo para sus síntomas premenstruales. ¿Qué le explicas?",
           "opciones": [
@@ -1761,7 +1717,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué los análogos de GnRH alivian los trastornos premenstruales?",
           "opciones": [
@@ -1790,7 +1745,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué lugar ocupa la cirugía de ovarios en estos trastornos?",
           "opciones": [
@@ -1819,7 +1773,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente con síntomas leves leyó que los análogos de GnRH \"son los que mejor funcionan\" y los pide. ¿Qué respondes?",
           "opciones": [
@@ -1848,7 +1801,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer recibe un análogo de GnRH por un trastorno disfórico grave y le añaden estrógeno y progesterona. Pregunta por qué, si \"las hormonas eran el problema\". ¿Qué le explicas?",
           "opciones": [
@@ -1916,7 +1868,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cuatro cosas se preguntan antes de un anticonceptivo combinado?",
           "opciones": [
@@ -1945,7 +1896,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente toma otro medicamento que aumenta la serotonina y alguien quiere añadirle un ISRS. ¿Cuál es el riesgo?",
           "opciones": [
@@ -1974,7 +1924,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer fuma 20 cigarrillos al día, tiene 38 años y quiere un anticonceptivo combinado para la hinchazón. ¿Qué le dices?",
           "opciones": [
@@ -2003,7 +1952,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se pregunta por embarazo antes de elegir un ISRS?",
           "opciones": [
@@ -2070,7 +2018,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Hasta qué edad se vigilan de forma especial las ideas de suicidio con un ISRS?",
           "opciones": [
@@ -2099,7 +2046,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Los padres de una adolescente preguntan si el aviso sobre el suicidio significa que \"nunca debe tomar un ISRS\". ¿Qué explicas?",
           "opciones": [
@@ -2128,7 +2074,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos semanas después de empezar un ISRS, una joven de 19 años dice que tiene ideas de hacerse daño que antes no tenía. ¿Qué haces?",
           "opciones": [
@@ -2157,7 +2102,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué se acuerda con una joven antes de empezar un ISRS?",
           "opciones": [
@@ -2226,7 +2170,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente trae un frasco de sauzgatillo y dice que \"los estudios lo prueban\". ¿Qué respuesta es más justa?",
           "opciones": [
@@ -2259,7 +2202,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer toma vitamina B6 en cantidades muy altas \"porque es una vitamina\" y ahora siente hormigueo en los pies. ¿Qué piensas?",
           "opciones": [
@@ -2292,7 +2234,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "\"No ha demostrado servir\" ¿qué quiere decir en este tema?",
           "opciones": [
@@ -2321,7 +2262,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente gasta mucho en magnesio y vitamina D para sus síntomas, y aplaza la consulta porque \"eso ya es tratamiento\". ¿Qué le dices?",
           "opciones": [

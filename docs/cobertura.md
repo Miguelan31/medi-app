@@ -62,9 +62,9 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Pubertad normal | pubertad-desarrollo | el-orden-de-los-cambios | Borrador |
+| Pubertad normal | pubertad-desarrollo | el-orden-de-los-cambios | Verificado |
 | Pubertad precoz y retrasada | pubertad-precoz-retrasada |  | En preparación |
-| Síndrome premenstrual | sindrome-premenstrual | que-es-y-que-no-es | Borrador |
+| Síndrome premenstrual | sindrome-premenstrual | que-es-y-que-no-es | Verificado |
 | Algoritmo de sangrado uterino anormal | sangrado-uterino-anormal |  | En preparación |
 | Oligomenorrea y polimenorrea: qué términos usa hoy FIGO | sangrado-uterino-anormal |  | En preparación |
 | Amenorrea primaria | amenorreas |  | En preparación |
@@ -108,11 +108,11 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Métodos de barrera | metodos-anticonceptivos | otros-metodos-de-barrera | Borrador |
-| Métodos naturales | metodos-anticonceptivos | reconocer-los-dias-fertiles | Borrador |
-| Eficacia | metodos-anticonceptivos | que-significa-la-eficacia | Borrador |
-| Salud sexual | metodos-anticonceptivos | que-protege-de-las-infecciones | Borrador |
-| Consejería | metodos-anticonceptivos | acompanar-la-decision | Borrador |
+| Métodos de barrera | metodos-anticonceptivos | otros-metodos-de-barrera | Verificado |
+| Métodos naturales | metodos-anticonceptivos | reconocer-los-dias-fertiles | Verificado |
+| Eficacia | metodos-anticonceptivos | que-significa-la-eficacia | Verificado |
+| Salud sexual | metodos-anticonceptivos | que-protege-de-las-infecciones | Verificado |
+| Consejería | metodos-anticonceptivos | acompanar-la-decision | Verificado |
 | Métodos hormonales, DIU y de emergencia | anticoncepcion-hormonal-diu-emergencia |  | En preparación |
 | Complicaciones | anticoncepcion-hormonal-diu-emergencia |  | En preparación |
 | Criterios de elegibilidad | anticoncepcion-condiciones-medicas-especiales |  | En preparación |
@@ -123,8 +123,8 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Flora vaginal | flora-vaginal-conceptos-its | la-flora-vaginal | Borrador |
-| Conceptos de ITS | flora-vaginal-conceptos-its | infeccion-no-es-lo-mismo-que-enfermedad | Borrador |
+| Flora vaginal | flora-vaginal-conceptos-its | la-flora-vaginal | Verificado |
+| Conceptos de ITS | flora-vaginal-conceptos-its | infeccion-no-es-lo-mismo-que-enfermedad | Verificado |
 | Candidiasis simple | vaginitis-infecciones-transmision-sexual |  | En preparación |
 | Tricomoniasis | vaginitis-infecciones-transmision-sexual |  | En preparación |
 | Vaginosis bacteriana | vaginitis-infecciones-transmision-sexual |  | En preparación |
@@ -143,8 +143,8 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| VPH, carcinogénesis y prevención | vph-carcinogenesis-prevencion | de-la-infeccion-al-cancer | Borrador |
-| Tumores benignos y malignos: diferencias | vph-carcinogenesis-prevencion | tumor-benigno-y-tumor-maligno | Borrador |
+| VPH, carcinogénesis y prevención | vph-carcinogenesis-prevencion | de-la-infeccion-al-cancer | Verificado |
+| Tumores benignos y malignos: diferencias | vph-carcinogenesis-prevencion | tumor-benigno-y-tumor-maligno | Verificado |
 | Citología y prueba de VPH | tamizacion-cancer-cuello-uterino-mama |  | En preparación |
 | Lesiones precancerosas del cuello uterino | lesiones-precancerosas-cuello-uterino |  | En preparación |
 | Biopsias | lesiones-precancerosas-cuello-uterino |  | En preparación |

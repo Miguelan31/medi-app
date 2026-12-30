@@ -5,9 +5,9 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 12
 minutos: 17
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
-fuentes: oms-vph, nci-cancer-cuello, nci-vph, oms-cancer-cuello, oms-vph-2022, sp-vph, msd-vph, nci-vacuna-vph, cdc-vph-its, minsalud-vph, minsalud-pai-2026, minsalud-esquema-2026, sp-nic, sp-cancer-cuello, msd-cancer-cuello, seer-terminos, nci-pdq-cuello, msd-cancer-bases, vph-integracion-2025, nci-anticonceptivos, colaboracion-aco-2007, medline-tumor, nci-cancer, tumores-benignos-2025, sp-leiomiosarcoma, msd-tumor, sp-mioma, nci-grado, seer-tipos, msd-miomas, res-3280-2018, msd-vacuna-vph, cdc-vph-vacuna, kff-vph-2026, oms-gacvs-vph, nice-ng12, msd-examen-pelvico, sp-consentimiento, nci-resultados
+fuentes: oms-vph, nci-cancer-cuello, nci-vph, oms-cancer-cuello, oms-vph-2022, sp-vph, msd-vph, nci-vacuna-vph, cdc-vph-its, minsalud-vph, minsalud-pai-2026, minsalud-esquema-2026, sp-nic, sp-cancer-cuello, msd-cancer-cuello, seer-terminos, nci-pdq-cuello, msd-cancer-bases, vph-integracion-2025, nci-anticonceptivos, colaboracion-aco-2007, medline-tumor, nci-cancer, tumores-benignos-2025, sp-leiomiosarcoma, msd-tumor, sp-mioma, nci-grado, seer-tipos, seer-tumores, msd-miomas, res-3280-2018, msd-vacuna-vph, cdc-vph-vacuna, kff-vph-2026, oms-gacvs-vph, nice-ng12, msd-examen-pelvico, sp-consentimiento, nci-resultados
 ---
 
 ## Qué vas a poder explicar
@@ -149,6 +149,14 @@ Un **tumor** o neoplasia es una masa de células que crecen más de lo debido [^
 | **-oma** | Casi siempre, benigno [^seer-terminos] | Mioma, del músculo del útero [^sp-mioma] |
 | **Carcinoma** | Maligno, de un epitelio [^seer-tipos] | El de células escamosas, el más frecuente del cuello uterino [^sp-cancer-cuello] |
 | **Sarcoma** | Maligno, de tejidos como músculo, hueso o grasa [^seer-tipos] | Leiomiosarcoma, del músculo del útero [^sp-leiomiosarcoma] |
+
+El comienzo de la palabra dice de qué tejido nace [^seer-tumores]:
+
+| Prefijo {en-fila} | Tejido | Benigno | Maligno |
+| --- | --- | --- | --- |
+| **Adeno-** | Glándula | Adenoma [^seer-tumores] | Adenocarcinoma [^seer-tumores] |
+| **Osteo-** | Hueso | Osteoma [^seer-tumores] | Osteosarcoma [^seer-tumores] |
+| **Leiomio-** | Músculo liso, como el del útero | Leiomioma [^seer-tumores] | Leiomiosarcoma [^seer-tumores] |
 
 **Cuidado con las excepciones:** el linfoma y el mieloma terminan en -oma y son malignos [^seer-tipos].
 

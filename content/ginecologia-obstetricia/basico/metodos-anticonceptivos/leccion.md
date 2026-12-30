@@ -5,9 +5,9 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 10
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
-fuentes: res-3280-2018, res-1350-2026, cdc-metodos-2024, cdc-no-embarazo-2024, cdc-dias-fijos-2024, cdc-emergencia-2024, cdc-permanente-2024, cdc-spr-2024, cdc-mec-barrera-2024, cdc-mela-2024, cdc-its-prevencion, cdc-condon-externo, cdc-condon-interno, cdc-vih-pep-2025, cdc-its-agresion, oms-condones, oms-emergencia, oms-planificacion, msd-anticoncepcion, msd-barrera, msd-fertilidad, msd-emergencia, attini-2020, urrutia-2018, sp-planificacion-natural, sp-condones, acog-554, acog-cs1
+fuentes: res-3280-2018, cdc-metodos-2024, cdc-no-embarazo-2024, cdc-dias-fijos-2024, cdc-emergencia-2024, cdc-permanente-2024, cdc-spr-2024, cdc-mec-barrera-2024, cdc-mela-2024, cdc-its-prevencion, cdc-condon-externo, cdc-condon-interno, cdc-vih-pep-2025, cdc-its-agresion, oms-condones, oms-emergencia, oms-planificacion, msd-anticoncepcion, msd-barrera, msd-fertilidad, msd-emergencia, attini-2020, urrutia-2018, sp-planificacion-natural, sp-condones, acog-554, acog-cs1
 ---
 
 ## Qué vas a poder explicar
@@ -35,7 +35,7 @@ No existe "el mejor método" para todas las personas. El mejor es el que alguien
 
 Los hormonales y el DIU se explican en [Anticoncepción hormonal, DIU y de emergencia](leccion:anticoncepcion-hormonal-diu-emergencia). Qué método puede usar una persona con una enfermedad está en [Anticoncepción en condiciones médicas especiales](leccion:anticoncepcion-condiciones-medicas-especiales).
 
-**Utilidad clínica:** la vasectomía no protege desde el primer día. Hay que usar otro método hasta que un examen de semen confirme que funcionó [^cdc-permanente-2024]. La ligadura sí protege de inmediato [^cdc-permanente-2024].
+**Utilidad clínica:** la vasectomía no protege desde el primer día. Hay que usar otro método hasta que un examen de semen, entre 8 y 16 semanas después, confirme que funcionó [^cdc-permanente-2024]. La ligadura sí protege de inmediato [^cdc-permanente-2024]. {critico}
 
 ## Qué significa la eficacia
 
@@ -105,7 +105,7 @@ El diafragma clásico necesita que alguien capacitado pruebe la talla, y hay que
 
 ### Espermicida
 
-Es una sustancia que daña a los espermatozoides. Se pone en la vagina como máximo una hora antes, y se repite en cada relación [^msd-barrera][^cdc-metodos-2024]. Solo, es de los métodos que más fallan [^cdc-metodos-2024][^msd-anticoncepcion].
+Es una sustancia que daña a los espermatozoides. Se pone en la vagina como máximo una hora antes, y se repite en cada relación [^msd-barrera][^cdc-metodos-2024]. Solo, es de los métodos que más fallan [^cdc-metodos-2024][^msd-anticoncepcion]: con uso típico, 21 de cada 100 mujeres quedan embarazadas en el primer año, según los CDC [^cdc-metodos-2024]. {critico}
 
 **Signo de alarma:** el más común, el **nonoxinol-9**, puede irritar la mucosa y aumentar el riesgo de contraer VIH si se usa mucho. Quien tiene alto riesgo de VIH no debe usarlo, ni solo ni con diafragma o capuchón [^cdc-mec-barrera-2024][^cdc-its-prevencion]. Los condones con nonoxinol-9 no protegen más [^cdc-its-prevencion][^sp-condones].
 
@@ -184,7 +184,7 @@ La Resolución 3280 de 2018, numeral 13.5, pide [^res-3280-2018]: {critico}
 - Reconocer su derecho a decidir si quiere tener hijos, cuántos y cuándo.
 - Dejar que las adolescentes asistan solas o acompañadas, como prefieran.
 
-La política nacional adoptada con la Resolución 1350 de 2026 reafirma el derecho a decidir **sin presiones, discriminación, coerción ni violencia** [^res-1350-2026]. {critico}
+El mismo numeral pide dar "especial énfasis" a los métodos reversibles de larga duración: el implante y los DIU. Informar de ellos **no es imponerlos**: decide la persona [^res-3280-2018]. {critico}
 
 Si es menor de 14 años y ya tuvo relaciones con penetración, el mismo numeral 13.5 ordena dos cosas a la vez: **dar la asesoría y el método**, y activar la ruta de violencia sexual con aviso a las autoridades. Lo segundo nunca frena lo primero [^res-3280-2018]. {critico}
 
@@ -230,6 +230,8 @@ Vale para un condón roto, un olvido, un retiro fallido o una relación en días
 La **anticoncepción de emergencia** sirve hasta 5 días después de la relación, y las pastillas funcionan mejor cuanto antes se toman [^cdc-emergencia-2024][^oms-emergencia]. Hay pastillas y DIU de cobre; el DIU es el más eficaz [^oms-emergencia][^msd-emergencia]. {critico}
 
 No interrumpe un embarazo que ya existe [^oms-emergencia]. No protege de otras relaciones de ese mismo ciclo: hace falta un método desde ese día [^res-3280-2018][^cdc-emergencia-2024].
+
+**Paso de seguridad:** si tomó **ulipristal**, los métodos hormonales se empiezan o retoman a partir de los 5 días, y mientras tanto se usa condón. Después, condón 7 días más o hasta la siguiente regla, lo que llegue primero. Con **levonorgestrel** se pueden empezar ese mismo día, con condón durante 7 días [^cdc-emergencia-2024]. {critico}
 
 Si no llega la regla en 3 semanas, se hace una prueba de embarazo [^cdc-emergencia-2024][^res-3280-2018]. {critico}
 

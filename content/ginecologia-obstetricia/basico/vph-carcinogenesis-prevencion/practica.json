@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "persistencia",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos hermanas tuvieron una prueba positiva para VPH 16. A los 18 meses, Ana ya no lo tiene y Luz sí. ¿Quién tiene más riesgo de una lesión?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "\"El VPH es necesario, pero no suficiente\" para el cáncer de cuello uterino. ¿Qué quiere decir?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 23 años supo que tiene VPH y pide \"el antibiótico para sacarlo\". No tiene lesiones. ¿Qué le explicas?",
           "opciones": [
@@ -126,7 +123,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Quién elimina la mayoría de las infecciones por VPH?",
           "opciones": [
@@ -193,7 +189,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con verrugas genitales teme que \"se vuelvan cáncer\". ¿Qué le explicas?",
           "opciones": [
@@ -222,7 +217,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se da tanta importancia al 16 y al 18?",
           "opciones": [
@@ -251,7 +245,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un informe dice \"VPH 33 detectado\". Un compañero responde: \"No es 16 ni 18, no importa\". ¿Qué le corriges?",
           "opciones": [
@@ -280,7 +273,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Además del cuello uterino, ¿dónde puede causar cáncer el VPH?",
           "opciones": [
@@ -347,7 +339,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer que solo ha tenido una pareja en su vida pregunta cómo pudo tener VPH. ¿Qué le respondes?",
           "opciones": [
@@ -376,7 +367,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué contacto puede transmitir el VPH genital?",
           "opciones": [
@@ -405,7 +395,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos mujeres son pareja y no usan juguetes ni tienen penetración. Preguntan si el VPH les concierne. ¿Qué les dices?",
           "opciones": [
@@ -434,7 +423,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué consejo sobre el condón y el VPH es correcto?",
           "opciones": [
@@ -501,7 +489,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un laboratorio, unas células con VPH 16 tienen el ADN dañado y aun así no mueren. ¿Qué proteína les falta?",
           "opciones": [
@@ -530,7 +517,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Al integrarse en el ADN de la célula, el virus suele perder el gen E2. ¿Qué consecuencia tiene?",
           "opciones": [
@@ -559,7 +545,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una estudiante dice: \"El VPH mata las células del cuello, y de esa herida sale el cáncer\". ¿Qué le corriges?",
           "opciones": [
@@ -588,7 +573,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué un tipo de alto riesgo es más peligroso que uno de bajo riesgo?",
           "opciones": [
@@ -655,7 +639,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una biopsia dice: \"Células muy anormales en todo el epitelio. Membrana basal intacta\". ¿Qué tiene la paciente?",
           "opciones": [
@@ -684,7 +667,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Dónde nace casi siempre el cáncer de cuello uterino?",
           "opciones": [
@@ -713,7 +695,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente con NIC 1 llora: \"Tengo cáncer\". ¿Qué le aclaras?",
           "opciones": [
@@ -742,7 +723,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué lesión tiene más probabilidad de avanzar si no se trata?",
           "opciones": [
@@ -809,7 +789,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con VIH que no recibe tratamiento tiene una lesión por VPH. ¿Qué cambia en ella?",
           "opciones": [
@@ -838,7 +817,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué la tamización logra evitar muchos cánceres de cuello uterino?",
           "opciones": [
@@ -867,7 +845,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 45 años tiene cáncer de cuello uterino y dice: \"Me contagié el mes pasado\". ¿Qué es más probable?",
           "opciones": [
@@ -896,7 +873,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué etapa del camino permite evitar el cáncer con un tratamiento?",
           "opciones": [
@@ -963,7 +939,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con VPH 16 que fuma pregunta qué puede hacer ella. ¿Qué tiene respaldo?",
           "opciones": [
@@ -992,7 +967,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué se sabe de los anticonceptivos orales y el cáncer de cuello uterino?",
@@ -1027,7 +1001,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Usa la píldora hace 7 años, está contenta con ella y su tamización está al día. Leyó que \"da cáncer\". ¿Qué le dices?",
@@ -1062,7 +1035,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el VIH aumenta el riesgo de cáncer de cuello uterino?",
           "opciones": [
@@ -1129,7 +1101,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Informe del útero: \"Tumor de 9 cm, borde definido, sin invasión, células parecidas al músculo normal\". ¿Qué sugiere?",
           "opciones": [
@@ -1158,7 +1129,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué es una metástasis?",
           "opciones": [
@@ -1187,7 +1157,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos informes de biopsia. Uno dice \"bien diferenciado\"; el otro, \"poco diferenciado\". ¿Cuál suele crecer más rápido, y por qué?",
           "opciones": [
@@ -1216,7 +1185,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo suele ser el borde de un mioma, comparado con el de un leiomiosarcoma?",
           "opciones": [
@@ -1283,7 +1251,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una paciente lee \"leiomioma\" en su ecografía y cree que es cáncer. ¿Qué le explicas del nombre?",
           "opciones": [
@@ -1312,7 +1279,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estos nombres engaña, porque termina en -oma y es maligno?",
           "opciones": [
@@ -1341,7 +1307,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un informe dice \"leiomiosarcoma\". ¿Qué te dice la terminación?",
           "opciones": [
@@ -1370,7 +1335,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un tumor maligno que nace de una glándula, ¿cómo se llama?",
           "opciones": [
@@ -1387,12 +1351,12 @@
             },
             {
               "id": "c",
-              "texto": "Osteosarcoma óseo",
+              "texto": "Un osteosarcoma",
               "porque": "Falso: es el tumor maligno del hueso."
             },
             {
               "id": "d",
-              "texto": "Leiomioma uterino",
+              "texto": "Un leiomioma",
               "porque": "Falso: es el tumor benigno del músculo liso."
             }
           ]
@@ -1437,7 +1401,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con miomas tiene reglas muy abundantes, cansancio y palidez. Le dijeron: \"Es benigno, no se preocupe\". ¿Qué falta?",
           "opciones": [
@@ -1470,7 +1433,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué confirma si un tumor es benigno o maligno?",
           "opciones": [
@@ -1503,7 +1465,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer tiene un mioma pequeño, visto por casualidad. No sangra de más ni le duele. ¿Qué le explicas?",
           "opciones": [
@@ -1536,7 +1497,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué afirmación sobre los tumores benignos es correcta?",
           "opciones": [
@@ -1604,7 +1564,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un niño sano de 10 años va a vacunarse en Colombia. Su papá dice: \"Esa es solo para niñas\". ¿Qué le respondes?",
           "opciones": [
@@ -1633,7 +1592,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según el esquema de MinSalud de 2026, ¿qué cambia si la niña o el niño tiene las defensas bajas?",
           "opciones": [
@@ -1662,7 +1620,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una niña de 12 años que vive con VIH ya recibió una dosis contra el VPH en Colombia. ¿Está completo su esquema?",
           "opciones": [
@@ -1691,7 +1648,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "Un artículo de Estados Unidos (2024) indica tres dosis a una joven sana de 16 años. En Colombia le corresponde una. ¿Por qué?",
@@ -1764,7 +1720,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años, vacunada en el colegio, dice que no necesita la prueba de VPH. ¿Qué le explicas?",
           "opciones": [
@@ -1793,7 +1748,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según los CDC (2024), ¿puede vacunarse una joven de 20 años que tuvo una citología anormal?",
           "opciones": [
@@ -1827,7 +1781,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con una lesión de alto grado pide \"la vacuna, en vez del tratamiento\". ¿Qué le dices?",
           "opciones": [
@@ -1856,7 +1809,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué la vacuna no puede causar una infección por VPH?",
           "opciones": [
@@ -1923,7 +1875,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer recibió la vacuna y a la semana supo que estaba embarazada. Pregunta si debe interrumpir el embarazo. ¿Qué le explicas?",
           "opciones": [
@@ -1953,7 +1904,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se deja a un adolescente sentado 15 minutos después de la vacuna?",
           "opciones": [
@@ -1982,7 +1932,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 24 años está embarazada y pide empezar la vacuna contra el VPH. ¿Qué se hace?",
           "opciones": [
@@ -2012,7 +1961,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué concluyó en 2017 el comité de seguridad de vacunas de la OMS sobre la del VPH?",
           "opciones": [
@@ -2082,7 +2030,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tiene 38 años, sangra tras las relaciones y su prueba de VPH de hace seis meses fue negativa. ¿Qué propones?",
           "opciones": [
@@ -2111,7 +2058,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al examinar a una mujer con su permiso, ves una lesión en el cuello que sangra al tocarla. Su citología reciente es normal. ¿Qué haces?",
           "opciones": [
@@ -2140,7 +2086,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué sangrado se estudia siempre, sin importar el resultado de la tamización?",
           "opciones": [
@@ -2169,7 +2114,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 61 años, con cinco citologías normales, vuelve a sangrar 9 años después de su última regla. ¿Qué piensas?",
           "opciones": [
@@ -2236,7 +2180,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Entra con su esposo y te pide el resultado: VPH positivo. ¿Cómo empiezas?",
           "opciones": [
@@ -2265,7 +2208,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué una prueba de VPH positiva no demuestra una infidelidad?",
           "opciones": [
@@ -2294,7 +2236,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Con su primera prueba positiva, una mujer dice: \"Prefiero no volver, para no oír que tengo cáncer\". ¿Qué le ayuda más?",
           "opciones": [
@@ -2312,7 +2253,7 @@
             {
               "id": "c",
               "texto": "Oír que, si no vuelve, morirá",
-              "porque": "Falso: asustarla no es cierto ni ayuda; casi siempre la infección se va sola."
+              "porque": "Falso: no es cierto, y asustarla no ayuda. Casi siempre la infección se va sola."
             },
             {
               "id": "d",
@@ -2323,7 +2264,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué frase es correcta al entregar una prueba de VPH positiva?",
           "opciones": [
