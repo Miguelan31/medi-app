@@ -160,16 +160,16 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Signos y síntomas del embarazo | diagnostico-embarazo-edad-gestacional | lo-que-hace-sospechar-y-lo-que-confirma | Borrador |
-| Trimestres | diagnostico-embarazo-edad-gestacional | los-trimestres | Borrador |
-| Fecha probable de parto | diagnostico-embarazo-edad-gestacional | la-fecha-probable-de-parto | Borrador |
-| Discrepancias de datación | diagnostico-embarazo-edad-gestacional | si-la-ecografia-no-coincide-con-la-regla | Borrador |
-| Terminología obstétrica | semiologia-terminologia-obstetrica | primigesta-nulipara-y-multipara | Borrador |
-| Cordón umbilical | desarrollo-fisiologia-fetal | el-cordon-umbilical | Borrador |
-| Desarrollo por semanas | desarrollo-fisiologia-fetal | de-embrion-a-feto | Borrador |
-| Circulación fetal | desarrollo-fisiologia-fetal | el-camino-de-la-sangre-antes-de-nacer | Borrador |
-| Cambios cardiovasculares maternos | cambios-maternos-embarazo | el-corazon-bombea-mas | Borrador |
-| Cambios respiratorios maternos | cambios-maternos-embarazo | respira-mas-hondo-no-mas-rapido | Borrador |
+| Signos y síntomas del embarazo | diagnostico-embarazo-edad-gestacional | lo-que-hace-sospechar-y-lo-que-confirma | Verificado |
+| Trimestres | diagnostico-embarazo-edad-gestacional | los-trimestres | Verificado |
+| Fecha probable de parto | diagnostico-embarazo-edad-gestacional | la-fecha-probable-de-parto | Verificado |
+| Discrepancias de datación | diagnostico-embarazo-edad-gestacional | si-la-ecografia-no-coincide-con-la-regla | Verificado |
+| Terminología obstétrica | semiologia-terminologia-obstetrica | primigesta-nulipara-y-multipara | Verificado |
+| Cordón umbilical | desarrollo-fisiologia-fetal | el-cordon-umbilical | Verificado |
+| Desarrollo por semanas | desarrollo-fisiologia-fetal | de-embrion-a-feto | Verificado |
+| Circulación fetal | desarrollo-fisiologia-fetal | el-camino-de-la-sangre-antes-de-nacer | Verificado |
+| Cambios cardiovasculares maternos | cambios-maternos-embarazo | el-corazon-bombea-mas | Verificado |
+| Cambios respiratorios maternos | cambios-maternos-embarazo | respira-mas-hondo-no-mas-rapido | Verificado |
 
 ## 11. Control prenatal y bienestar fetal
 
@@ -181,7 +181,7 @@ lección ya escrita o si el estado no es el real.
 | Signos vitales | control-prenatal-resolucion-3280 |  | En preparación |
 | Exámenes y su interpretación conjunta | control-prenatal-resolucion-3280 |  | En preparación |
 | Alto riesgo | control-prenatal-resolucion-3280 |  | En preparación |
-| Suplementos | nutricion-medicamentos-embarazo | hierro-y-calcio-a-horas-distintas | Borrador |
+| Suplementos | nutricion-medicamentos-embarazo | hierro-y-calcio-a-horas-distintas | Verificado |
 | Ecografía obstétrica | ecografia-obstetrica |  | En preparación |
 | Perfil biofísico | pruebas-bienestar-fetal |  | En preparación |
 | Vacunación en el embarazo | vacunacion-embarazo |  | En preparación |
@@ -212,9 +212,9 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Contracciones | etapas-mecanismos-parto | las-contracciones | Borrador |
-| Dilatación | etapas-mecanismos-parto | borramiento-y-dilatacion | Borrador |
-| Borramiento | etapas-mecanismos-parto | borramiento-y-dilatacion | Borrador |
+| Contracciones | etapas-mecanismos-parto | las-contracciones | Verificado |
+| Dilatación | etapas-mecanismos-parto | borramiento-y-dilatacion | Verificado |
+| Borramiento | etapas-mecanismos-parto | borramiento-y-dilatacion | Verificado |
 | Presentación | pelvis-mecanismo-parto |  | En preparación |
 | Posición | pelvis-mecanismo-parto |  | En preparación |
 | Pelvimetría | pelvis-mecanismo-parto |  | En preparación |
@@ -245,9 +245,9 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Signos de alarma | signos-alarma-ginecologicos-obstetricos | ya-hoy-o-en-dias | Borrador |
-| Sangrado vaginal | signos-alarma-ginecologicos-obstetricos | sangrado-fuera-del-embarazo | Borrador |
-| Hemorragia del primer trimestre | signos-alarma-ginecologicos-obstetricos | sangrado-en-el-primer-trimestre | Borrador |
+| Signos de alarma | signos-alarma-ginecologicos-obstetricos | ya-hoy-o-en-dias | Verificado |
+| Sangrado vaginal | signos-alarma-ginecologicos-obstetricos | sangrado-fuera-del-embarazo | Verificado |
+| Hemorragia del primer trimestre | signos-alarma-ginecologicos-obstetricos | sangrado-en-el-primer-trimestre | Verificado |
 | Abdomen agudo | dolor-pelvico-agudo-torsion-ovarica |  | En preparación |
 | Código rojo | hemorragia-posparto-codigo-rojo |  | En preparación |
 | Choque hemorrágico | choque-hemorragico-reanimacion-materna |  | En preparación |
@@ -277,7 +277,7 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Farmacología: seguridad en el embarazo | nutricion-medicamentos-embarazo | como-se-valora-un-medicamento | Borrador |
+| Farmacología: seguridad en el embarazo | nutricion-medicamentos-embarazo | como-se-valora-un-medicamento | Verificado |
 | Farmacología: seguridad en la lactancia | lactancia-materna |  | En preparación |
 | Farmacología: anticonceptivos | anticoncepcion-hormonal-diu-emergencia |  | En preparación |
 | Farmacología: terapia hormonal de la menopausia | climaterio-menopausia |  | En preparación |
@@ -297,7 +297,7 @@ lección ya escrita o si el estado no es el real.
 | Farmacología: anticoagulantes | tromboembolia |  | En preparación |
 | Farmacología: metotrexato | embarazo-ectopico |  | En preparación |
 | Laboratorio: hemograma | anemia-embarazo |  | En preparación |
-| Laboratorio: beta-hCG | diagnostico-embarazo-edad-gestacional | como-se-interpreta-el-resultado | Borrador |
+| Laboratorio: beta-hCG | diagnostico-embarazo-edad-gestacional | como-se-interpreta-el-resultado | Verificado |
 | Laboratorio: perfil hormonal | amenorreas |  | En preparación |
 | Laboratorio: pruebas infecciosas | infecciones-transmision-sexual |  | En preparación |
 | Laboratorio: función renal y hepática | trastornos-hipertensivos-embarazo |  | En preparación |
@@ -315,4 +315,4 @@ lección ya escrita o si el estado no es el real.
 | Ética: objeción de conciencia | interrupcion-voluntaria-embarazo-atencion-marco-legal |  | En preparación |
 | Ética: autonomía en el parto | parto-respetado-violencia-obstetrica |  | En preparación |
 | Razonamiento clínico: del síntoma al diagnóstico | sintomas-ginecologicos-diagnostico-diferencial |  | En preparación |
-| Razonamiento clínico: reconocer una urgencia | signos-alarma-ginecologicos-obstetricos | cinco-preguntas-siempre-en-el-mismo-orden | Borrador |
+| Razonamiento clínico: reconocer una urgencia | signos-alarma-ginecologicos-obstetricos | cinco-preguntas-siempre-en-el-mismo-orden | Verificado |

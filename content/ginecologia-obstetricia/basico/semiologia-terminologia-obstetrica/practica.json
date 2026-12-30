@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "primigesta-nulipara",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Camila está en su tercer embarazo. Los dos anteriores terminaron a las 7 y a las 9 semanas. ¿Cómo se describe?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué par de palabras cuenta embarazos y no partos?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Rosa tuvo un parto a las 39 semanas y no ha tenido otros embarazos. Hoy consulta por un control ginecológico. ¿Qué palabra describe sus partos?",
           "opciones": [
@@ -126,7 +123,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Un compañero dice: \"primigesta y nulípara significan lo mismo\". ¿Qué le respondes?",
@@ -194,7 +190,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Laura tuvo un solo embarazo, de gemelos, que nacieron a las 36 semanas. ¿Cuántos partos se cuentan?",
           "opciones": [
@@ -223,7 +218,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué la paridad de una misma mujer puede ser distinta en Estados Unidos y en el Reino Unido?",
           "opciones": [
@@ -252,7 +246,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Elena tuvo un bebé que nació sin vida a las 30 semanas. Es su único embarazo. ¿Cómo se describe su paridad?",
@@ -282,7 +275,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "La Resolución 3280 de 2018 habla de nulíparas y multíparas al fijar el número de controles. ¿Qué dice?",
           "opciones": [
@@ -351,7 +343,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un bebé nace a las 36+6. ¿Cómo se llama ese parto según la OMS?",
           "opciones": [
@@ -380,7 +371,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Desde cuándo se habla de postérmino?",
           "opciones": [
@@ -409,7 +399,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Ana tiene 41+3 y le dijeron que su embarazo \"ya es postérmino\". ¿Qué le aclaras?",
           "opciones": [
@@ -438,7 +427,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cómo nombran la OMS y ACOG un parto a las 37+4?",
@@ -511,7 +499,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer pierde su embarazo de forma espontánea a las 21 semanas. ¿Cómo se nombra?",
           "opciones": [
@@ -540,7 +527,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si no se conoce la edad gestacional, ¿qué usa la OMS para separar aborto espontáneo de muerte fetal?",
           "opciones": [
@@ -572,7 +558,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Marta perdió su embarazo ayer y llora cuando oye la palabra \"aborto\". ¿Qué haces?",
@@ -605,7 +590,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo cuenta la OMS el aborto inducido?",
           "opciones": [
@@ -676,7 +660,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Han pasado 4 semanas desde el parto de Diana. Dice que \"la dieta ya se acabó\" y que no necesita consultar por un dolor fuerte de cabeza. ¿Qué le explicas?",
           "opciones": [
@@ -705,7 +688,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la Resolución 3280 de 2018, ¿qué es el puerperio inmediato?",
           "opciones": [
@@ -737,7 +719,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Paula tuvo su parto hace 3 meses y llega con mucha dificultad para respirar. ¿Por qué importa preguntar por ese parto?",
@@ -770,7 +751,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué propone ACOG para el cuidado después del parto?",
@@ -841,7 +821,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al palpar a Julia, la cabeza del bebé está a un lado del abdomen y las nalgas, al otro. ¿Qué sospechas?",
           "opciones": [
@@ -870,7 +849,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En la ecografía dice \"presentación podálica\". ¿Qué significa?",
           "opciones": [
@@ -903,7 +881,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A las 30 semanas la ecografía de Sara muestra al bebé de nalgas. Ella pregunta si ya le toca cesárea. ¿Qué le dices?",
@@ -938,7 +915,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Desde qué semana pide la Resolución 3280 valorar situación y presentación en los controles?",
@@ -1010,7 +986,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la nota de Lina dice: \"longitudinal, cefálica, occipucio hacia atrás\". ¿Hacia dónde mira la cara del bebé?",
           "opciones": [
@@ -1042,7 +1017,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es la actitud habitual del feto?",
           "opciones": [
@@ -1075,7 +1049,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un informe dice \"cabeza abajo, con el cuello extendido\". ¿Qué palabra nombra lo del cuello?",
           "opciones": [
@@ -1108,7 +1081,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué combinación es la más frecuente al llegar al parto?",
@@ -1176,7 +1148,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tatiana contesta que sí cuando le preguntas a solas si alguien la golpeó en este embarazo. ¿Qué sigue?",
           "opciones": [
@@ -1205,7 +1176,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la Resolución 3280, ¿qué se pregunta sobre el ánimo?",
           "opciones": [
@@ -1238,7 +1208,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Mónica llega a control con su pareja, que responde por ella a todas las preguntas. ¿Qué haces?",
           "opciones": [
@@ -1267,7 +1236,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cómo se pregunta por alcohol, tabaco y otras sustancias en el control prenatal?",
@@ -1338,7 +1306,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Mientras le mides el abdomen, Irene, de 34 semanas, se pone pálida, suda y dice que se va a desmayar. ¿Qué haces primero?",
           "opciones": [
@@ -1367,7 +1334,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué postura conviene hacer el examen del abdomen al final del embarazo?",
           "opciones": [
@@ -1400,7 +1366,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Gloria, de 36 semanas, se marea en la camilla. La pones de lado y a los pocos minutos sigue pálida y sudorosa. ¿Qué piensas?",
@@ -1433,7 +1398,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "Antes de palpar el abdomen, ¿qué se hace?",
@@ -1505,7 +1469,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un estudiante mide a Yolanda con la cinta y los números a la vista, y la va ajustando hasta que marca 28, porque ella tiene 28 semanas. ¿Qué cambiarías?",
           "opciones": [
@@ -1537,7 +1500,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Dónde se palpa el fondo del útero hacia la semana 20?",
@@ -1571,7 +1533,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer no sabe su última regla. El fondo de su útero está a mitad de camino entre el pubis y el ombligo. ¿Qué te sugiere?",
           "opciones": [
@@ -1604,7 +1565,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Para qué conviene que la mida siempre la misma persona?",
           "opciones": [
@@ -1675,7 +1635,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Andrea tiene 33 semanas y su altura uterina es de 28 cm. Se siente bien. ¿Qué haces?",
           "opciones": [
@@ -1709,7 +1668,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál de estas situaciones hace que la altura uterina mida más de lo esperado?",
           "opciones": [
@@ -1742,7 +1700,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "La altura uterina de Beatriz es la esperada en la semana 34. Ella pregunta: \"¿entonces el bebé está creciendo bien?\". ¿Qué le respondes?",
           "opciones": [
@@ -1775,7 +1732,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué se revisa primero si la medida no coincide con las semanas?",
@@ -1847,7 +1803,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En el fondo del útero de Nora palpas algo duro y redondo. ¿Qué sospechas?",
           "opciones": [
@@ -1876,7 +1831,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Palpas de un lado una superficie larga, lisa y firme. ¿Qué parte del bebé es?",
           "opciones": [
@@ -1905,7 +1859,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A las 37 semanas palpas a Ximena y no logras saber si abajo está la cabeza o las nalgas. ¿Qué haces?",
@@ -1939,7 +1892,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En la tercera maniobra, la parte que está sobre el pubis se mueve con facilidad. ¿Qué significa?",
           "opciones": [
@@ -2011,7 +1963,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En el control de Carolina oyes 84 latidos por minuto, al mismo ritmo que el pulso de su muñeca. ¿Qué piensas?",
           "opciones": [
@@ -2044,7 +1995,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué se palpa el abdomen antes de buscar el corazón del bebé?",
@@ -2078,7 +2028,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Con el Doppler no logras oír el corazón del bebé de Pilar, de 31 semanas. Cambiaste de lugar y la pusiste de lado. ¿Qué haces?",
@@ -2112,7 +2061,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cuánto tiempo se cuentan los latidos del bebé al escucharlo?",
@@ -2184,7 +2132,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Oyes 172 latidos en el bebé de Verónica. Ella está caliente y con escalofríos. ¿Qué haces además de valorar al bebé?",
           "opciones": [
@@ -2217,7 +2164,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "El corazón del bebé se oye bien, a 140. ¿Qué dice ese dato?",
@@ -2251,7 +2197,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Sofía, de 35 semanas, siente que el bebé se mueve mucho menos desde ayer. Oyes 138 latidos por minuto. ¿Qué haces?",
           "opciones": [
@@ -2284,7 +2229,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué se toma el pulso de la madre mientras se escucha al bebé?",
@@ -2356,7 +2300,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Adriana, de 32 semanas, llega con sangrado rojo, sin dolor. Aún no hay ecografía. ¿Qué haces primero?",
           "opciones": [
@@ -2385,7 +2328,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una mujer de 34 semanas sangra sin dolor. ¿Qué se puede concluir?",
           "opciones": [
@@ -2417,7 +2359,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Lucía sangra a las 30 semanas. Trae una ecografía de hace una semana: la placenta está arriba, lejos del cuello. ¿Cómo la usas?",
@@ -2447,7 +2388,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿En qué se diferencian el espéculo y el tacto si se sospecha placenta previa?",

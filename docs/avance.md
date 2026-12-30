@@ -4,17 +4,17 @@
 **Después:** los dibujos pendientes de la tanda 2 y, con aviso, el nivel intermedio.
 
 ## Tanda 2, tema por tema
-Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
+Cada tema: lección `verificado`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
 
 | Tema | Estado |
 | --- | --- |
-| 1. `semiologia-terminologia-obstetrica` | Revisado, en borrador |
-| 2. `diagnostico-embarazo-edad-gestacional` | Revisado, en borrador |
-| 3. `cambios-maternos-embarazo` | Revisado, en borrador |
-| 4. `desarrollo-fisiologia-fetal` | Revisado, en borrador |
-| 5. `nutricion-medicamentos-embarazo` | Revisado, en borrador |
-| 6. `etapas-mecanismos-parto` | Revisado, en borrador |
-| 7. `signos-alarma-ginecologicos-obstetricos` | Revisado, en borrador |
+| 1. `semiologia-terminologia-obstetrica` | Aprobado, `verificado` |
+| 2. `diagnostico-embarazo-edad-gestacional` | Aprobado, `verificado` |
+| 3. `cambios-maternos-embarazo` | Aprobado, `verificado` |
+| 4. `desarrollo-fisiologia-fetal` | Aprobado, `verificado` |
+| 5. `nutricion-medicamentos-embarazo` | Aprobado, `verificado` |
+| 6. `etapas-mecanismos-parto` | Aprobado, `verificado` |
+| 7. `signos-alarma-ginecologicos-obstetricos` | Aprobado, `verificado` |
 
 ### Gráficos pendientes de la tanda 2
 Las gráficas principales ya están. Estas son para una segunda vuelta: la lección se entiende sin ellas. Los dibujos nuevos se pintan con `docs/ilustraciones/lote6.py`.

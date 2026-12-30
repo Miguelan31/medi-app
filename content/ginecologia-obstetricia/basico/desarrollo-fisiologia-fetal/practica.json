@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "dos-relojes",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cuenta se usa en la consulta para decir de cuántas semanas está una embarazada?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Emilia está de 9 semanas desde su última regla y quiere leer en un libro de embriología qué ocurre ahora. El libro cuenta desde la fecundación. ¿Qué semana debe buscar?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Un estudiante escribe: \"Embarazo de 8 semanas según la ecografía. Según mi libro, a las 8 semanas ya termina la etapa de embrión\". ¿Qué error cometió?",
@@ -127,7 +124,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Dos textos hablan del mismo hecho. Uno dice \"semana 4\" y el otro, \"semana 6\". ¿Cuál es la explicación más probable?",
@@ -195,7 +191,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué distingue mejor la etapa de embrión de la de feto?",
@@ -229,7 +224,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Rocío está de 8 semanas desde su última regla. Pregunta si su bebé \"ya tiene todo\". ¿Qué respuesta es correcta?",
@@ -259,7 +253,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "En una ecografía por vagina, Greta está de 6 semanas y 5 días desde la última regla y se ve latir el corazón. Pregunta si es \"demasiado pronto\". ¿Qué le dices?",
@@ -293,7 +286,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué ocurre en el feto entre las semanas 25 y 28 desde la última regla?",
@@ -365,7 +357,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué órgano sigue formándose y desarrollándose durante todo el embarazo?",
@@ -399,7 +390,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Valeria, de 6 semanas desde la última regla, tomó un antibiótico hace una semana, sin saber del embarazo. No recuerda cuál y llora de miedo. ¿Qué haces primero?",
           "opciones": [
@@ -428,7 +418,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Isabel tiene epilepsia y acaba de saber que está de 7 semanas desde la última regla. Leyó que \"es la etapa más sensible\" y quiere dejar hoy su medicamento. ¿Qué le aconsejas?",
@@ -458,7 +447,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cuándo se cierra el tubo neural, que formará el cerebro y la médula?",
@@ -530,7 +518,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué lleva la sangre de las arterias umbilicales?",
           "opciones": [
@@ -559,7 +546,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Una compañera afirma: \"La vena umbilical lleva sangre con poco oxígeno, porque es una vena\". ¿Cómo la corriges?",
@@ -589,7 +575,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Después de un parto en Colombia, revisas la placenta y el cordón. ¿Qué anotas sobre los vasos, según la Resolución 3280?",
@@ -623,7 +608,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Para qué sirve la gelatina de Wharton?",
@@ -695,7 +679,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A Marcela, de 21 semanas, le informan \"arteria umbilical única\". La ecografía detallada no muestra nada más. Según la sociedad de Estados Unidos (SMFM, 2021), ¿qué sigue?",
           "opciones": [
@@ -724,7 +707,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al oír \"su cordón tiene dos vasos en vez de tres\", Noemí pregunta si hizo algo mal. ¿Cuál es la mejor respuesta?",
           "opciones": [
@@ -753,7 +735,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Por qué se busca con cuidado en el resto del cuerpo cuando hay una sola arteria umbilical?",
@@ -787,7 +768,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Pilar le encuentran una arteria umbilical única, y la ecografía detallada muestra además un problema en el corazón del feto. ¿Qué cambia?",
@@ -855,7 +835,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es la principal vía por la que sale el líquido de la bolsa?",
           "opciones": [
@@ -884,7 +863,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Además de amortiguar golpes, ¿qué hace el líquido amniótico?",
@@ -918,7 +896,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "En una ecografía de 20 semanas casi no hay líquido, y el feto no tiene riñones que produzcan orina. ¿Qué otro órgano preocupa más por la falta de líquido?",
@@ -952,7 +929,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Teresa, de 12 semanas, pregunta de dónde sale el líquido \"si el bebé casi no orina todavía\". ¿Qué le explicas?",
@@ -1020,7 +996,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la semana 32, el bolsillo mayor de líquido de Renata mide 1,5 cm. ¿Cómo lo interpretas?",
           "opciones": [
@@ -1053,7 +1028,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Sandra, de 34 semanas, dice que la ropa interior se le moja desde ayer, sin dolor. La ecografía muestra poco líquido. ¿Qué causa explica mejor las dos cosas?",
@@ -1087,7 +1061,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué significa la palabra oligohidramnios?",
@@ -1121,7 +1094,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A Lina, de 31 semanas, le informan \"polihidramnios leve\". Pregunta si eso confirma que su bebé está enfermo. ¿Qué le respondes?",
@@ -1189,7 +1161,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué dos partes comunica el foramen oval?",
@@ -1219,7 +1190,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué evita la sangre al pasar por el conducto arterioso?",
@@ -1253,7 +1223,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "En una ecografía se ve que el foramen oval de un feto de 28 semanas está casi cerrado. ¿A dónde le costará más llegar a la sangre con oxígeno?",
@@ -1287,7 +1256,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Un compañero dibuja el camino de la sangre fetal: \"placenta, arteria umbilical, hígado, corazón\". ¿Qué corriges?",
@@ -1359,7 +1327,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué ayuda a mantener abierto el conducto arterioso antes de nacer?",
           "opciones": [
@@ -1392,7 +1359,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Ángela, de 33 semanas, tomó ibuprofeno ayer por un dolor de espalda. Hoy pregunta si puede seguir. ¿Qué le dices?",
           "opciones": [
@@ -1425,7 +1391,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué pasaría si los vasos del pulmón fetal ofrecieran poca resistencia?",
@@ -1459,7 +1424,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Lucero, de 32 semanas, tiene artritis y toma un antiinflamatorio que le indicaron antes del embarazo. En el control nadie le ha preguntado por él. ¿Qué haces?",
@@ -1531,7 +1495,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se cierra el foramen oval con las primeras respiraciones?",
           "opciones": [
@@ -1564,7 +1527,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "En un bebé sano nacido a término, ¿cuándo deja de pasar sangre por el conducto arterioso?",
@@ -1598,7 +1560,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A Hernán, de 40 años y sin síntomas, le encuentran por casualidad un foramen oval que no se selló. Pregunta si es grave. ¿Qué le explicas?",
           "opciones": [
@@ -1631,7 +1592,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A los 2 días de nacido, en casa, el bebé de Inés tiene la lengua y los labios azulados y se cansa al comer. ¿Qué haces?",
@@ -1703,7 +1663,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cuándo suele haber surfactante suficiente, contando desde la última regla?",
@@ -1737,7 +1696,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un bebé nace en la semana 29 desde la última regla y le cuesta mucho respirar desde el primer momento. ¿Qué explica mejor el problema?",
           "opciones": [
@@ -1770,7 +1728,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Paula, sana y de 37 semanas, pide programar ya el nacimiento \"porque el pulmón está listo desde la 36\". ¿Qué le explicas?",
@@ -1804,7 +1761,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "El feto hace movimientos de respiración antes de nacer. ¿Para qué le sirven?",
@@ -1876,7 +1832,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué la sangre del feto puede tomar oxígeno de la sangre de su madre?",
           "opciones": [
@@ -1909,7 +1864,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A Dora, de 39 semanas, se le rompe la bolsa en casa. El líquido es verde y no tiene contracciones. Llama para saber qué hacer. ¿Qué le indicas?",
           "opciones": [
@@ -1942,7 +1896,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿De qué está hecho el meconio?",
@@ -1972,7 +1925,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "En la ecografía de las 24 semanas, el feto no tiene riñones y casi no hay líquido, pero ha crecido. La madre pregunta cómo ha podido crecer así. ¿Qué le explicas?",
@@ -2044,7 +1996,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué significa que un feto esté en el percentil 30 de peso?",
@@ -2078,7 +2029,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Karen, de 32 semanas, oye que su bebé está en el percentil 8 y pregunta: \"¿Está desnutrido por mi culpa?\". ¿Qué le respondes?",
           "opciones": [
@@ -2107,7 +2057,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "El peso estimado del bebé de Mónica estaba en el percentil 55 a las 26 semanas y en el 14 a las 33. Las semanas están bien calculadas. ¿Cómo lo interpretas?",
@@ -2141,7 +2090,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué ayuda más a distinguir a un feto pequeño y sano de uno con restricción del crecimiento?",
@@ -2213,7 +2161,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pasa con los movimientos en las últimas semanas del embarazo?",
           "opciones": [
@@ -2246,7 +2193,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Alicia está de 18 semanas en su primer embarazo y no ha sentido al bebé. Su hermana lo sintió a las 16 en su segundo embarazo. ¿Qué le dices?",
@@ -2280,7 +2226,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Beatriz, de 24 semanas, nunca ha sentido al bebé. No tiene dolor ni sangrado. ¿Qué corresponde?",
@@ -2314,7 +2259,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "Una embarazada tiene la placenta en la cara anterior del útero. ¿Cómo influye en los movimientos?",
@@ -2386,7 +2330,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Julia, de 34 semanas, consulta porque el bebé se mueve menos. Con su permiso, le oyes el corazón: 140 latidos por minuto. ¿Qué sigue?",
@@ -2420,7 +2363,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A Eugenia la revisaron hace cuatro días por menos movimientos, y todo salió bien. Hoy vuelve a notarlo y le da pena \"molestar otra vez\". ¿Qué le dices?",
@@ -2454,7 +2396,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "La guía colombiana de 2013 propone acostarse de lado y atender 2 horas cuando se nota menos movimiento. ¿Qué toma como lo más seguro esta lección?",
@@ -2488,7 +2429,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Ximena, de 30 semanas, nota menos movimientos. En casa tiene un aparato para oír el corazón, y lo oye. Pregunta si puede quedarse. ¿Qué respondes?",

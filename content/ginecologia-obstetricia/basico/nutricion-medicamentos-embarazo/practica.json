@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "comer-por-dos",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo cambia la cantidad de comida que se necesita a lo largo del embarazo?",
           "opciones": [
@@ -72,7 +71,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Zaira tiene 15 semanas. Cuenta en voz baja que en su casa hay días sin almuerzo. Ya le dieron una lista de alimentos ricos en hierro. ¿Qué falta?",
@@ -106,7 +104,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Irene no come carne y quiere aprovechar mejor el hierro del fríjol y la lenteja. ¿Qué cambio le ayuda más en el almuerzo?",
@@ -140,7 +137,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "baja",
           "enunciado": "Mireya está de 7 semanas. Su familia le sirve el doble \"para que el bebé crezca\" y ella queda con náuseas. ¿Qué le explicas a la familia?",
@@ -212,7 +208,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué se busca prevenir con el ácido fólico al comienzo del embarazo?",
@@ -246,7 +241,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "El primer hijo de Dalia nació con espina bífida y ahora busca otro embarazo. Piensa tomar diez multivitamínicos al día para llegar a la dosis alta. ¿Qué es lo correcto?",
@@ -280,7 +274,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Yurani acaba de saber que está de 6 semanas. No tomaba ácido fólico y se siente culpable. ¿Qué le dices?",
@@ -314,7 +307,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Tatiana tiene epilepsia, toma un tratamiento que la controla y quiere un embarazo. ¿Qué ácido fólico indica la Resolución 3280 en su caso?",
@@ -386,7 +378,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Para qué se indica calcio en Colombia desde la semana 14?",
@@ -420,7 +411,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Luz tiene 20 semanas. Toma a la vez el hierro, el calcio y un vaso de leche, \"para no olvidar ninguno\". ¿Qué le propones?",
@@ -454,7 +444,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una caja dice \"sulfato ferroso 300 mg\". Un estudiante concluye que cada tableta aporta 300 mg de hierro. ¿Cuál es el error?",
@@ -488,7 +477,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Sandra dejó el hierro hace dos semanas porque la estriñe. No se lo contó a nadie. ¿Qué respuesta le ayuda más?",
@@ -560,7 +548,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué se recomienda si el peso es alto durante el embarazo?",
@@ -594,7 +581,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Karol sube a la báscula mirando al techo y dice: \"No me digas cuánto peso\". ¿Qué haces?",
@@ -628,7 +614,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Pilar tiene 22 semanas. Cuenta que vomita a propósito después de comer, \"para no pasarme\". ¿Qué corresponde?",
@@ -662,7 +647,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Rosalba dice, con vergüenza, que tiene ganas de comer tierra. ¿Cómo se entiende?",
@@ -734,7 +718,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "La tabla de Colombia y la de Estados Unidos no coinciden. ¿Qué precaución evita un error?",
@@ -768,7 +751,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Marcela tiene 30 años y un solo feto. Antes del embarazo, su índice de masa corporal era 22. Según la norma colombiana, ¿qué aumento total se espera?",
@@ -802,7 +784,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Paola, adulta y con un solo feto, tenía un índice de 19 antes del embarazo. En Colombia se esperan de 12 a 18 kg. En la tabla de Estados Unidos le salen de 11,5 a 16 kg. ¿Por qué?",
@@ -836,7 +817,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Con 33 semanas, Ofelia sube 3 kg en una semana y tiene la cara y las manos hinchadas. Una compañera propone hablarle de porciones. ¿Qué es más urgente?",
@@ -908,7 +888,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué se aconseja sobre el pescado?",
@@ -942,7 +921,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Azucena está embarazada, tiene un gato y le dijeron que debe regalarlo. ¿Qué le aconsejas?",
@@ -976,7 +954,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Brenda compra queso campesino con etiqueta \"pasteurizado\". Pregunta si puede comerlo frío. ¿Cuál es la respuesta más segura?",
@@ -1010,7 +987,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Fabiola tiene 24 semanas. Hace unos días comió queso de leche cruda, y desde anoche tiene fiebre y malestar como de gripa. ¿Qué hace?",
@@ -1082,7 +1058,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cómo se explica que una guía diga 200 mg y otra, 300 mg?",
@@ -1116,7 +1091,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Lorena dejó el café \"por el embarazo\", pero toma dos bebidas energizantes, varios tés y gaseosa de cola cada día. ¿Qué le explicas?",
@@ -1150,7 +1124,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "baja",
           "enunciado": "Violeta toma una taza pequeña de café instantáneo cada mañana. La regañaron y ahora tiene miedo. Es la única cafeína de su día. ¿Qué le dices?",
@@ -1184,7 +1157,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Regina calcula 350 mg de cafeína al día. Pregunta si es demasiado. ¿Qué respuesta es correcta?",
@@ -1256,7 +1228,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "Una ficha dice \"no hay datos suficientes en el embarazo\". ¿Qué significa?",
@@ -1290,7 +1261,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué Estados Unidos retiró las letras A, B, C, D y X?",
@@ -1324,7 +1294,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Un compañero lee en una aplicación antigua: \"categoría B\". Y le dice a la paciente: \"Es seguro\". ¿Qué le corriges?",
@@ -1358,7 +1327,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Miriam usa un inhalador que controla su asma. Una vecina le dice: \"Suspéndelo, por si acaso\". ¿Qué pregunta cambia más la decisión?",
@@ -1430,7 +1398,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué se hace con el enalapril o el losartán cuando se confirma un embarazo?",
@@ -1464,7 +1431,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Carolina toma isotretinoína para el acné y hoy la prueba de embarazo salió positiva. ¿Qué hace?",
@@ -1498,7 +1464,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Amparo tiene una válvula mecánica en el corazón y toma warfarina. Tiene un retraso de una semana y la prueba es positiva. ¿Qué es lo más seguro?",
@@ -1532,7 +1497,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Gladys toma metotrexato cada viernes por artritis. Es miércoles y acaba de saber que está embarazada. Quiere continuar el embarazo. ¿Qué le dices?",
@@ -1604,7 +1568,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué se sabe hoy del paracetamol y el autismo?",
@@ -1638,7 +1601,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Con 18 semanas, Nidia tiene fiebre de 39 °C. No toma nada porque leyó que el paracetamol causa autismo. ¿Qué le aconsejas?",
@@ -1672,7 +1634,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Beatriz le indicaron una dosis baja de ácido acetilsalicílico por su riesgo de preeclampsia. A la semana 22 lee que \"los antiinflamatorios se evitan desde la 20\" y quiere dejarla. ¿Qué le explicas?",
@@ -1706,7 +1667,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Con 31 semanas, Olga toma diclofenaco desde hace tres días por dolor de espalda. Un familiar se lo compró. ¿Qué haces?",
@@ -1778,7 +1738,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué el tratamiento del VIH se mantiene durante el embarazo?",
@@ -1812,7 +1771,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Jimena está estable con sertralina. Al saber de su embarazo, su pareja le botó las pastillas \"por el bebé\". Lleva dos días sin tomarlas. ¿Qué corresponde?",
@@ -1846,7 +1804,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Leonor toma levotiroxina por hipotiroidismo y tiene 6 semanas de embarazo. Pregunta si debe dejarla. ¿Qué le dices?",
@@ -1880,7 +1837,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Con 9 semanas, Aurora vomita todo desde ayer, incluidas las pastillas de la epilepsia. No ha tenido convulsiones. ¿Qué es lo más seguro?",
@@ -1952,7 +1908,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué datos sirven más para valorar una exposición?",
@@ -1986,7 +1941,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Antes de saber de su embarazo, Elsa tomó su pastilla de la presión todos los días y un analgésico una sola vez. No recuerda los nombres. ¿Qué le pides mientras la atienden hoy?",
@@ -2020,7 +1974,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una embarazada tomó por error muchas tabletas de paracetamol hace una hora. Se siente bien. ¿Qué se hace?",
@@ -2054,7 +2007,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Consuelo tomó un antibiótico por tres días sin saber que estaba embarazada. Pregunta, llorando: \"¿Mi bebé viene mal?\". ¿Qué respuesta es la mejor?",
@@ -2126,7 +2078,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué hay que preguntar por plantas a quien toma warfarina o un antidepresivo?",
@@ -2160,7 +2111,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A Rubiela le ofrecen unas gotas \"100 % naturales\" para el dolor, sin lista de ingredientes. Está de 16 semanas. ¿Qué es lo más prudente?",
@@ -2194,7 +2144,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Milena toma una taza de manzanilla en la noche porque la relaja. Pregunta si hace mal. ¿Qué le respondes?",
@@ -2228,7 +2177,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Con 28 semanas, Judith toma paracetamol por un resfriado y va a sumar un antigripal de venta libre. ¿Qué riesgo revisas primero?",
@@ -2300,7 +2248,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué se sabe de los vapeadores en el embarazo?",
@@ -2334,7 +2281,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Un estudiante no le preguntó a Verónica por el alcohol \"porque se ve muy juiciosa\". ¿Qué le corriges?",
@@ -2368,7 +2314,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Teresa bebe media botella de aguardiente cada día. Hoy supo que está embarazada y decidió no volver a tomar. A las pocas horas tiembla y suda. ¿Qué hace?",
@@ -2402,7 +2347,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Liliana tomó varias cervezas en una fiesta, a las 5 semanas, sin saber que estaba embarazada. Desde que lo supo no ha vuelto a beber. ¿Qué le dices?",
@@ -2474,7 +2418,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "Un documento dice que la Tdap se pone desde la semana 26 y otro, desde la 20. ¿Cuál se sigue hoy en Colombia?",
@@ -2508,7 +2451,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Hoy Edith cumple 30 semanas. Tiene al día influenza, COVID-19 y Tdap. ¿Qué vacuna del esquema de la gestante le falta?",
@@ -2542,7 +2484,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Gloria le pusieron la triple viral y dos semanas después supo que ya estaba embarazada. ¿Qué es correcto?",
@@ -2576,7 +2517,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Mónica tiene 13 semanas y quiere ponerse hoy todas las vacunas que ya le corresponden según el esquema colombiano de 2026. No ha recibido ninguna en este embarazo, y su última dosis contra COVID-19 fue hace dos años. ¿Cuál puede recibir hoy?",

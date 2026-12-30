@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 14
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: openstax-28-3, rcog-movimientos, nice-ng201, acog-crecimiento, medline-desarrollo, msd-etapas-feto, sp-embriologia-semanas-6-8, nhs-movimientos, sadler-2000, openstax-28-2, sp-embriologia-corazon, sp-embriologia-cara, sp-cordon, sp-circulacion-fetal, res-3280-2018, sp-cordon-embriologia, smfm-57, sp-liquido-amniotico, sp-ila, sp-oligohidramnios, msd-oligohidramnios, sp-polihidramnios, msd-polihidramnios, neonatal-essentials, sp-embriologia-circulacion, sp-conducto-arterioso, singh-2018, sp-anatomia-conducto, openstax-28-5, msd-cardiopatias, msd-conducto-arterioso, chakkarapani-2023, sp-conducto-venoso, sp-foramen-oval, schittny-2017, sp-embriologia-pulmon, sp-surfactante, msd-dificultad-respiratoria, acog-579, sp-meconio, sp-hemoglobina-fetal, figo-crecimiento-2021, msd-pequeno, sp-restriccion-crecimiento, sp-movimientos-fetales, bradford-2019, north-tees-movimientos, gpc-embarazo-2013, rcog-57-resumen, nice-ng229
 ---

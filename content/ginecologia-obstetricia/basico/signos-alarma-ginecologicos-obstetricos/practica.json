@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "orden-del-razonamiento",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Diana, de 22 años, tiene dolor en el lado derecho del vientre. Está tranquila y sus signos vitales son normales. Dice que planifica y que la regla le llegó hace poco. ¿Qué dato falta primero?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Rosa habla de su sangrado con calma, aunque está pálida y sudorosa, y no termina las frases. ¿Qué es lo que más pesa en este momento?",
@@ -98,7 +96,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué se pregunta también por un embarazo en el último año?",
@@ -128,7 +125,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Camila, de 30 años, sangra más que en su regla. Un compañero quiere empezar por preguntarle cómo es el dolor, \"que es lo que más la molesta\". Aún no la han tocado. ¿Qué le respondes?",
@@ -196,7 +192,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una hora después de su parto, Julia tiene pulso de 116 y presión de 104/66. Dice que se siente \"un poco rara\". ¿Cómo lo interpretas?",
           "opciones": [
@@ -228,7 +223,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Cuatro mujeres con fiebre después del parto esperan a ser vistas. ¿Cuál de estos hallazgos es el más grave?",
@@ -262,7 +256,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué es el índice de choque?",
@@ -292,7 +285,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Marcela sangra después de su parto. A las 3:00 tenía pulso de 88 y presión de 116/72. A las 3:10, pulso de 108 y presión de 114/70. ¿Qué te dice la comparación?",
@@ -364,7 +356,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Laura, con ocho meses de embarazo, se siente a punto de desmayarse mientras está acostada boca arriba. Habla bien y respira bien. ¿Cuál es la mejor posición para ella?",
           "opciones": [
@@ -393,7 +384,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Vas a avisar por una paciente. ¿Cuál mensaje le sirve más a quien lo recibe?",
@@ -423,7 +413,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Sandra sangra mucho y está despierta. Hay que revisarla rápido, y dice: \"Espere, no me toque todavía\". ¿Qué haces?",
@@ -453,7 +442,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Según la norma colombiana, ¿qué define el grado de choque en una hemorragia posparto?",
@@ -524,7 +512,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Paola tiene siete meses de embarazo. Al final del día se le hinchan los dos pies, sin dolor, y amanecen bien. No tiene más molestias y en el control de hoy su presión es normal. ¿Qué le corresponde?",
           "opciones": [
@@ -557,7 +544,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Gloria, de 61 años, no tenía reglas hace nueve. Ayer manchó una sola vez. Se siente bien, no sangra ahora y sus signos vitales son normales. ¿Cuánto puede esperar?",
@@ -592,7 +578,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Son las once de la noche. Yuliana tiene ocho meses de embarazo y le sale un líquido claro que no puede contener. No le duele nada y no sangra. ¿Qué le dices?",
@@ -627,7 +612,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Cuándo una señal de \"hoy\" pasa a ser de \"ya\"?",
@@ -695,7 +679,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Verónica, de 38 años, empapa una toalla cada hora desde hace cuatro horas y se marea al pararse. La prueba de embarazo es negativa. ¿Qué corresponde?",
           "opciones": [
@@ -724,7 +707,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Natalia, de 27 años, tiene reglas de nueve días hace meses y se cansa más. Hoy es el octavo día, cambia una toalla cada cuatro horas, no se marea y sus signos vitales son normales. La prueba de embarazo es negativa. ¿Qué le corresponde?",
@@ -754,7 +736,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Teresa, de 58 años y sin reglas hace seis, consulta por un manchado leve. Está muy asustada: \"¿Es cáncer?\". Se ve bien. ¿Qué respuesta es más correcta?",
@@ -788,7 +769,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Ante un sangrado vaginal, ¿por qué la prueba de embarazo va antes que buscar miomas?",
@@ -859,7 +839,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Karen, de 19 años, tiene desde hace dos horas un dolor muy fuerte, solo en el lado izquierdo, que empezó de golpe, y ha vomitado tres veces. La prueba de embarazo es negativa y no tiene fiebre. ¿Qué piensas primero?",
           "opciones": [
@@ -888,7 +867,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Karina tuvo un dolor súbito y muy fuerte en el lado izquierdo, con vómito. El dolor le bajó, pero volvió igual de fuerte. En la ecografía, el ovario está grande y se ve sangre que le llega. ¿Qué significa?",
@@ -918,7 +896,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Andrea, sin embarazo, tiene un dolor que empezó cerca del ombligo y horas después pasó a la parte baja derecha. No quiere comer y tiene náuseas. ¿Qué orienta más hacia una apendicitis?",
@@ -951,7 +928,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Sofía, de 20 años, tiene el cólico de todos sus meses: empezó con la regla, es igual a siempre y cede con lo que suele tomar. La prueba de embarazo es negativa y se ve bien. ¿Qué corresponde?",
@@ -1022,7 +998,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Daniela, de 17 años, está en su regla y usa tampón. Desde esta mañana tiene fiebre alta, mareo, vómito y la piel roja como si se hubiera quemado al sol. ¿Qué piensas?",
           "opciones": [
@@ -1051,7 +1026,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Mónica tiene dolor en la parte baja del vientre desde hace tres días, flujo distinto y 38,2 grados. La prueba de embarazo es negativa, come bien y se ve tranquila. ¿Cuánto puede esperar?",
@@ -1085,7 +1059,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Cuatro personas tienen fiebre y dolor en la parte baja del vientre. ¿Cuál no puede esperar ni unas horas?",
@@ -1119,7 +1092,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué consejo sobre los tampones y las copas es correcto?",
@@ -1189,7 +1161,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Lucía cuenta que sufrió violencia sexual hace cuatro días. No tiene heridas y pregunta si \"ya para qué\". ¿Qué es lo correcto?",
           "opciones": [
@@ -1222,7 +1193,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Valeria llega 20 horas después de una violación. ¿Cuál de estas ayudas pierde antes su utilidad?",
@@ -1256,7 +1226,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Noelia consulta por violencia sexual y ya contó lo que pasó a dos personas del hospital. Una colega le dice: \"Cuéntemelo todo otra vez, desde el principio, con cada detalle\". ¿Qué propones?",
@@ -1286,7 +1255,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Irene consulta por violencia sexual. Acepta que le miren los brazos, pero no quiere examen genital. ¿Qué haces?",
@@ -1354,7 +1322,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Adriana tiene siete semanas de embarazo y mancha poco, sin dolor. Se ve bien. Aún no le han hecho ecografía. ¿Qué corresponde?",
           "opciones": [
@@ -1387,7 +1354,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Eliana tuvo una pérdida hace cinco días. Hoy tiene fiebre, escalofríos, dolor bajo y flujo con pus. ¿Qué piensas?",
@@ -1417,7 +1383,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Manuela perdió su embarazo de ocho semanas y dice: \"Fue porque cargué el mercado\". ¿Cuál respuesta es la más adecuada?",
@@ -1451,7 +1416,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una mujer Rh negativa sangra poco a las ocho semanas. El embarazo está dentro del útero. ¿Qué dicen las guías recientes de ACOG y NICE sobre la anti-D?",
@@ -1523,7 +1487,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Milena, con ocho meses de embarazo, sangra rojo y sin dolor. Alguien propone un tacto vaginal \"para ver si ya está dilatando\". ¿Qué respondes?",
           "opciones": [
@@ -1552,7 +1515,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Tatiana, con siete meses de embarazo, tiene un dolor continuo y el útero duro. Solo ve unas gotas de sangre oscura. Su pulso es de 112. ¿Cómo entiendes esas gotas?",
@@ -1586,7 +1548,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Jimena tuvo una cesárea y ahora está en trabajo de parto. De pronto siente un dolor intenso y las contracciones se detienen. ¿Cuál dato de su historia pesa más?",
@@ -1620,7 +1581,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué tiene de especial la vasa previa?",
@@ -1687,7 +1647,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Fernanda, con ocho meses de embarazo, cae y convulsiona. Alguien quiere ponerle una cuchara entre los dientes. ¿Qué haces?",
           "opciones": [
@@ -1720,7 +1679,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Leonor, con siete meses de embarazo, tuvo una convulsión en su casa que paró sola a los dos minutos. Su hermano dice que ella tiene epilepsia y que \"siempre se le pasa\". ¿Qué corresponde?",
@@ -1753,7 +1711,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Hace seis días, Claudia tuvo a su bebé. Tiene un dolor de cabeza muy fuerte y ve luces. ¿Qué dato falta con más urgencia?",
@@ -1787,7 +1744,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Ximena, con ocho meses de embarazo, tiene dolor en la boca del estómago y visión borrosa. Su presión es de 128/82. Un compañero dice: \"Con esa presión, es gastritis\". ¿Qué piensas?",
@@ -1858,7 +1814,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Nueve días después de su parto, Lorena tiene 36,1 grados. Respira 27 veces por minuto, está confundida y le duele el vientre. ¿Qué interpretas?",
@@ -1888,7 +1843,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Magda tuvo a su bebé hace una semana y tiene una infección en la herida. Su esposo insiste: \"Ella no es así, no me reconoce bien\". Un compañero anota: \"Familiar ansioso\". ¿Qué valor tiene lo que él dice?",
@@ -1918,7 +1872,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Cuando se reconoce una sepsis en el embarazo, ¿cuándo se pone el antibiótico?",
@@ -1952,7 +1905,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Pilar tiene cinco meses de embarazo, 38,3 grados y ardor al orinar. Habla bien, respira 16 veces por minuto y no tiene dolor de vientre. ¿Qué le corresponde?",
@@ -2024,7 +1976,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Hace once días, Beatriz tuvo a su bebé. El sangrado era cada vez menor, pero hoy volvió a ser rojo y empapó dos toallas en una hora. ¿Qué piensas?",
           "opciones": [
@@ -2053,7 +2004,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Ocho días después de su parto, Inés tiene un flujo rosado, cada día más escaso y sin mal olor. No tiene dolor ni fiebre. Pregunta si debe ir a urgencias. ¿Qué le dices?",
@@ -2083,7 +2033,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Cuatro meses después de su cesárea, Olga llega con falta de aire y dolor en el pecho. En la entrada no dijo nada de su cesárea \"porque fue hace mucho\". ¿Qué cambia al saberlo?",
@@ -2117,7 +2066,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Esta noche, Viviana nota que su bebé se mueve menos que siempre. Tiene ocho meses de embarazo y se siente bien. En casa le dicen que tome algo dulce y cuente las patadas. ¿Qué le aconsejas?",
@@ -2188,7 +2136,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Seis días después de su parto, Marta llora con facilidad, pero disfruta a su bebé, duerme cuando puede y no piensa en hacerse daño. ¿Qué corresponde?",
           "opciones": [
@@ -2221,7 +2168,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Diez días después de su parto, Ángela casi no duerme, habla sin parar y asegura que los vecinos le cambiaron al bebé. Ella dice que se siente \"mejor que nunca\". ¿Qué haces?",
@@ -2255,7 +2201,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Cinco semanas después de su parto, Gabriela sigue triste casi todo el día. Cuida de sí y del bebé, y al preguntarle, no tiene ideas de hacerse daño. ¿Cuánto puede esperar?",
@@ -2289,7 +2234,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Por la noche, Ruth te llama: ha pensado en quitarse la vida y siente que lo puede hacer hoy. Está sola en su casa. ¿Qué haces?",
@@ -2360,7 +2304,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Liliana sangra mucho y llega a una clínica privada. En la entrada le piden un pago y le dicen que su afiliación está suspendida. ¿Qué dice la ley?",
           "opciones": [
@@ -2393,7 +2336,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Martha notó el sangrado a las 8 y pidió ayuda enseguida. La ambulancia tardó tres horas por el estado de la vía. En el hospital la atendieron al entrar. ¿Dónde estuvo la demora?",
@@ -2423,7 +2365,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Nubia llega tarde con una infección. Dice que no tenía con quién dejar a sus tres hijos. ¿Qué pregunta ayuda más?",
@@ -2453,7 +2394,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Según la Ley 100, ¿qué entidades deben dar la atención inicial de urgencias?",

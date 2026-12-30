@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "corazon-bombea-mas",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuándo empieza a aumentar la sangre que bombea el corazón en un minuto?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Yolanda, de 20 semanas, nota de vez en cuando un latido \"saltado\" que dura un instante. No tiene dolor, desmayo ni falta de aire. Al auscultarla, con su permiso, oyes un soplo suave y su pulso y su presión son normales. ¿Cómo lo interpretas?",
@@ -102,7 +100,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Nora, de 28 semanas, lleva una hora con el corazón muy rápido, y hace un rato casi se desmaya. ¿Qué haces?",
@@ -136,7 +133,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Un texto dice que el pulso \"se dispara\" en el embarazo. ¿Qué mostraron los estudios que midieron a miles de mujeres?",
@@ -209,7 +205,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Sara, de 32 semanas, tiene 146/94. Dice que venía corriendo y que se siente bien. ¿Qué haces?",
           "opciones": [
@@ -238,7 +233,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué ocurre con la presión en la primera mitad de un embarazo sano?",
           "opciones": [
@@ -267,7 +261,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Mariela, de 34 semanas, tiene 164/112 en la primera toma. ¿Qué indica la Resolución 3280 de 2018?",
@@ -300,7 +293,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Beatriz, de 30 semanas, tiene 144/92, dolor de cabeza fuerte y ve luces. ¿Qué haces mientras repites la toma?",
@@ -368,7 +360,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Gloria, de 24 semanas, tiene 14 000 leucocitos en un control. No tiene fiebre, dolor ni molestias al orinar. ¿Cómo lo lees?",
           "opciones": [
@@ -401,7 +392,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Irene, de 26 semanas, tiene 38,5 °C y 14 000 leucocitos. Un compañero dice: \"Es normal en el embarazo\". ¿Qué le respondes?",
@@ -435,7 +425,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué se hace con unas plaquetas en 130 000 al final del embarazo, sin otros problemas?",
           "opciones": [
@@ -468,7 +457,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Olga, de 35 semanas, tiene 85 000 plaquetas y 142/90 de presión. ¿Qué sugiere?",
@@ -539,7 +527,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué el corte de anemia es más bajo en el segundo trimestre?",
@@ -569,7 +556,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Teresa vive a nivel del mar. En la semana 20 tiene 9,8 g/dL de hemoglobina y en su historia dice \"anemia fisiológica, control normal\". ¿Qué opinas?",
@@ -599,7 +585,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Rocío, a nivel del mar, tiene 10,8 g/dL en la semana 34. ¿Cómo está frente al corte de la OMS?",
@@ -629,7 +614,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué dice la Resolución 3280 de 2018 sobre la hemoglobina, en su lista de motivos para remitir?",
@@ -700,7 +684,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Por qué el corte de anemia es más alto para quien vive en una ciudad alta?",
@@ -730,7 +713,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Dos embarazadas de 20 semanas tienen 11,5 g/dL. Paula vive a nivel del mar y Rita, a 2 600 metros, donde se suman 1,8. ¿Quién tiene anemia?",
@@ -760,7 +742,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Una compañera olvidó el ajuste por altura al revisar a sus pacientes de una ciudad a 2 600 metros. ¿Qué error es más probable?",
@@ -790,7 +771,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Lorena vive a 1 600 metros, donde se suman 1,1 g/dL. En el tercer trimestre tiene 12,5. ¿Qué le dices?",
@@ -858,7 +838,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué momento es más alto el riesgo de trombosis?",
           "opciones": [
@@ -891,7 +870,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Elena, de 33 semanas, tiene los dos pies hinchados cada noche. Amanecen normales, no le duelen y su presión es 112/70. ¿Qué le explicas?",
           "opciones": [
@@ -920,7 +898,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Valeria, de 29 semanas, tiene desde ayer una pierna hinchada, y ahora le duele el pecho al respirar. ¿Qué haces?",
@@ -950,7 +927,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Por qué el dímero D no ayuda a descartar una trombosis en el embarazo?",
@@ -1022,7 +998,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Daniela, de 31 semanas, siente a ratos que \"le falta el aire\" al hablar, pero camina y duerme acostada sin problema. Tiene 15 respiraciones por minuto, 97 % de saturación y pulso de 84. ¿Qué es lo más probable?",
@@ -1056,7 +1031,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Julia, de 27 semanas, tiene falta de aire desde esta mañana, 26 respiraciones por minuto y 95 % de saturación. ¿Qué concluyes?",
@@ -1089,7 +1063,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué pregunta ayuda más a separar la falta de aire esperable de una enfermedad del corazón?",
@@ -1122,7 +1095,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Pilar, de 30 semanas, llega a urgencias con falta de aire intensa. El médico duda en pedir la tomografía \"porque está embarazada\". ¿Qué es lo correcto?",
@@ -1193,7 +1165,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Por qué baja la creatinina en el embarazo?",
@@ -1223,7 +1194,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Dos mujeres tienen creatinina de 0,92 mg/dL: Ana no está embarazada y Luz tiene 25 semanas. ¿Cuál necesita estudio por ese valor?",
@@ -1253,7 +1223,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Marcela, de 22 semanas, orina mucho desde el comienzo del embarazo. Desde ayer además le arde. ¿Qué le dices?",
@@ -1288,7 +1257,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué una infección de orina llega con más facilidad al riñón en el embarazo?",
@@ -1360,7 +1328,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Karen, de 9 semanas, lleva desde ayer sin retener ni el agua, está mareada y casi no orina. ¿Qué haces?",
@@ -1394,7 +1361,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Miriam, de 33 semanas, tiene un dolor fuerte en la boca del estómago. Tomó el antiácido que le habían indicado y no cedió. ¿Qué haces primero?",
@@ -1428,7 +1394,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Fabiola, de 28 semanas, siente ardor en el pecho al acostarse después de cenar. Su presión es 108/68 y no tiene otras molestias. ¿Qué le sugieres?",
@@ -1462,7 +1427,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Según el CDC, ¿cuál de estas situaciones pide atención inmediata por las náuseas?",
@@ -1533,7 +1497,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cuándo es mayor la resistencia a la insulina?",
@@ -1563,7 +1526,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Lucía, de 25 semanas, no quiere el examen de azúcar: \"Me siento perfecta y no como dulces\". ¿Qué le explicas?",
@@ -1598,7 +1560,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué baja un poco la TSH al comienzo del embarazo?",
@@ -1633,7 +1594,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Sofía, de 9 semanas, tiene una TSH de 0,3 mUI/L. El laboratorio la marca baja: su rango va de 0,5 a 4,5 y no tiene uno para embarazadas. Se siente bien. ¿Qué piensas?",
@@ -1706,7 +1666,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Qué picazón es la esperable en el embarazo?",
@@ -1736,7 +1695,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Ximena, de 29 semanas, le picaban las palmas. Los ácidos biliares salieron normales hace dos semanas, pero la picazón sigue. ¿Qué corresponde?",
@@ -1769,7 +1727,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué le ocurre a la embarazada en la colestasis?",
@@ -1799,7 +1756,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A Jimena, de 35 semanas, le confirmaron una colestasis. Le dicen: \"Solo es picazón, aguante hasta el parto\". ¿Qué está mal?",
@@ -1867,7 +1823,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cuál de estos cambios del ánimo es esperable en el embarazo?",
@@ -1897,7 +1852,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A solas, Carolina, de 30 semanas, te dice que ha pensado en hacerse daño. Afuera hay más pacientes. ¿Qué haces?",
@@ -1931,7 +1885,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Patricia, de 20 semanas y con un embarazo sin problemas, dice con pena que tiene más deseo que antes. Pregunta si le hace daño al bebé. ¿Qué le respondes?",
@@ -1965,7 +1918,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Una embarazada toma un antidepresivo y se siente bien. ¿Qué recomendación es correcta?",
@@ -2033,7 +1985,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cómo cambia la pCO₂ en un embarazo normal?",
@@ -2068,7 +2019,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Ingrid, de 37 semanas, tiene la fosfatasa alcalina al doble de lo normal. La bilirrubina y las transaminasas son normales, y no tiene síntomas. ¿Qué la explica mejor?",
@@ -2103,7 +2053,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "En la semana 34, Fernanda tiene altas la fosfatasa alcalina y las transaminasas. Un compañero dice que \"es la placenta\". ¿Qué respondes?",
@@ -2138,7 +2087,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "El laboratorio no marca ningún valor fuera de rango en una embarazada. ¿Qué precaución falta?",
@@ -2211,7 +2159,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cuál de estos dolores de cabeza no se puede atribuir al embarazo?",
@@ -2245,7 +2192,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Dos embarazadas consultan por mareo. A Berta le pasa al levantarse rápido y cede al sentarse. Norma se desmayó hoy en la cocina, sin aviso. ¿A quién no le puedes decir \"es del embarazo\"?",
@@ -2279,7 +2225,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué pista separa mejor una molestia esperable de una alarma?",
@@ -2309,7 +2254,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Amparo, de 34 semanas, fue a urgencias por un dolor de cabeza fuerte. Todo salió normal y se siente mejor. Dice: \"Qué pena, molesté por nada\". ¿Qué le respondes?",
@@ -2382,7 +2326,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Hasta cuándo mantiene el CDC sus señales de alarma después del parto?",
@@ -2415,7 +2358,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Hace 4 días que Paola tuvo a su bebé. Llora con facilidad, pero se alegra a ratos, come y duerme cuando puede. No piensa en hacerse daño. ¿Qué es lo más probable?",
@@ -2449,7 +2391,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Hace 5 semanas que Mónica tuvo a su bebé. Sigue triste todos los días, casi no come y siente que no puede con nada. No piensa en hacerse daño. ¿Qué le dices?",
@@ -2483,7 +2424,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Hace 10 días que Raquel tuvo una cesárea. Tiene la pantorrilla derecha hinchada y dolorosa. Le dijeron que \"ya no está embarazada, no es eso\". ¿Qué está mal en esa frase?",

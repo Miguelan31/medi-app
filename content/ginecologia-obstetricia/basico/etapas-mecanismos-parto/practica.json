@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "medir-contracciones",
@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Durante 10 minutos, con permiso de Lina, dejas la mano sobre su abdomen. Se pone duro 4 veces, unos 45 segundos cada vez, y se ablanda entre una y otra. ¿Cómo lo interpretas?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Sara lleva 10 minutos con 7 contracciones, y el útero casi no se ablanda entre ellas. ¿Qué significa?",
@@ -98,7 +96,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el bebé no vuelve a subir cuando termina una contracción?",
           "opciones": [
@@ -127,7 +124,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué pasa cuando la cabeza del bebé presiona el cuello del útero?",
@@ -199,7 +195,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "El primer tacto de Mabel dice \"2 cm, borramiento del 30 %\". Horas después: \"2 cm, borramiento del 90 %\". Es su primer parto. ¿Qué cambió?",
@@ -229,7 +224,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Una compañera anota tras un tacto: \"Cuello en 3 cm\". ¿Qué dato le falta para describir los dos cambios del cuello?",
@@ -259,7 +253,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Al comparar el cuello del útero con el cuello alto de un buzo, ¿qué representa la dilatación?",
           "opciones": [
@@ -288,7 +281,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué es lo más habitual en el cuello durante un primer parto?",
@@ -360,7 +352,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Nora está de 39 semanas. Tuvo contracciones sin ritmo toda la tarde; se acostó, tomó agua y desaparecieron. El bebé se mueve como siempre y no hay sangrado ni líquido. ¿Qué es lo más probable?",
           "opciones": [
@@ -389,7 +380,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Irma está de 34 semanas y tiene contracciones regulares cada 8 minutos desde hace una hora, a las 2 de la madrugada. No hay sangrado. ¿Qué le recomiendas por teléfono?",
@@ -423,7 +413,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Teresa, de 40 semanas, tiene contracciones regulares y dolorosas. En dos tactos, con 4 horas de diferencia, el cuello está igual. Se siente avergonzada. ¿Qué le dices?",
@@ -457,7 +446,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Sale un moco rosado, con un hilo de sangre, a las 39 semanas. ¿Qué indica?",
@@ -529,7 +517,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Camila tiene 10 cm desde hace un rato, sin ganas de pujar. Ella y el bebé están bien. ¿En qué momento está?",
           "opciones": [
@@ -558,7 +545,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "El bebé de Gloria nació hace 5 minutos y descansa sobre su pecho. La placenta no ha salido. ¿En qué etapa del parto está Gloria?",
@@ -592,7 +578,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿A qué llaman algunos textos la \"cuarta etapa\" del parto?",
@@ -626,7 +611,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué describe mejor la fase latente?",
           "opciones": [
@@ -697,7 +681,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Olga tiene 4 cm y avanza despacio. Ella y el bebé están bien. Un estudiante propone acelerar el parto \"porque la fase activa se detuvo\". ¿Qué le respondes?",
@@ -727,7 +710,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Julia tiene 5 cm y contracciones regulares. Dos colegas discuten si está en fase activa. ¿Quién tiene razón?",
@@ -761,7 +743,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "En la Resolución 3280, ¿qué papel tienen los 4 cm de dilatación?",
@@ -794,7 +775,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Rosa tiene 3 cm, contracciones regulares y vive a 4 horas del hospital, por trocha. ¿Qué pide considerar la Resolución 3280?",
@@ -864,7 +844,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Pilar, en su primer parto, pasó de 5 a 8 cm en 5 horas. Ella y el bebé están bien. Pregunta si \"algo anda mal\". ¿Qué le respondes?",
           "opciones": [
@@ -893,7 +872,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Berta, en su primer parto, lleva 2 horas en el expulsivo. Los dos están bien y el bebé baja. Un familiar dice que \"ya se demoró demasiado\". ¿Qué es correcto según la OMS?",
@@ -923,7 +901,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cuánto dura la fase latente, según la OMS?",
@@ -953,7 +930,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Según la OMS, ¿en qué se diferencian los partos siguientes del primero?",
@@ -1021,7 +997,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuál es el orden correcto de estos movimientos?",
           "opciones": [
@@ -1050,7 +1025,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "En el parto de Zoe, la cabeza acaba de salir mirando hacia la espalda de su madre. Nadie la toca, y gira sola hacia un muslo. ¿Qué está pasando?",
@@ -1080,7 +1054,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Un estudiante dice: \"La cabeza de este bebé se encajó hace dos semanas, así que el parto ya empezó\". Es el primer embarazo de Alma y no tiene contracciones. ¿Qué le aclaras?",
@@ -1110,7 +1083,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Por qué se dice que los movimientos del parto no son una escalera?",
@@ -1178,7 +1150,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Marta está acostada boca arriba, y su bebé viene con la nuca hacia delante. Pregunta hacia dónde mirará cuando asome la cabeza. ¿Qué le dices?",
           "opciones": [
@@ -1207,7 +1178,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué se logra con la rotación interna?",
@@ -1237,7 +1207,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Un estudiante practica el recorrido con su cuerpo. Con el mentón abajo gira la cabeza, pero también gira los hombros. ¿Qué debe corregir en la rotación interna?",
@@ -1268,7 +1237,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "La cabeza ya salió y termina de girar hacia un muslo. ¿Qué parte del bebé guía ese final del giro?",
@@ -1341,7 +1309,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Diez minutos después de nacer su bebé, a Elsa le sale un chorro de sangre, el cordón se alarga y el útero se siente redondo y firme. Tiene buen pulso y buena presión. ¿Qué significa?",
@@ -1371,7 +1338,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "La placenta de Dora no ha salido y no hay señales de que se despegara. Alguien sin entrenamiento toma el cordón para tirar. ¿Qué riesgo quieres evitar?",
@@ -1405,7 +1371,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué se despega la placenta después de nacer el bebé?",
@@ -1439,7 +1404,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Fanny le pusieron oxitocina al nacer su bebé. Pasaron 35 minutos y la placenta no sale. Sangra poco y se siente bien. ¿Cómo lo interpretas?",
@@ -1511,7 +1475,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "El bebé de Karina acaba de nacer y está bien. Antes de ponerle la oxitocina, ¿qué comprueba el equipo según la Resolución 3280?",
@@ -1544,7 +1507,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "En un parto sin complicaciones, ¿cuándo se corta el cordón según la Resolución 3280?",
@@ -1574,7 +1536,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Al revisar la placenta de Nidia, falta un pedazo. Ella dice que se siente bien. ¿Por qué importa?",
@@ -1608,7 +1569,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Un médico entrenado va a hacer la tracción controlada del cordón. ¿En qué situación es correcto?",
@@ -1680,7 +1640,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una hora después del parto, Hilda ha perdido 350 mL medidos en la bolsa. Tiene pulso de 112 y presión de 96/58. ¿Qué indica el criterio de la OMS (2025)?",
@@ -1713,7 +1672,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Tras el parto de Iris todos miran al bebé, que está muy bien. Ella dice que tiene frío y está mareada. ¿Qué haces primero?",
@@ -1747,7 +1705,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué recomienda la OMS medir la sangre con una bolsa graduada?",
@@ -1780,7 +1737,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "Según la Resolución 3280, ¿cada cuánto se revisan los signos vitales y el sangrado en las 2 primeras horas?",
@@ -1851,7 +1807,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "El segundo hijo de Aura nació en 2 horas. Está de 38 semanas y acaban de empezar las contracciones, cada 10 minutos. ¿Qué es lo más prudente?",
@@ -1885,7 +1840,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Flor, de 38 semanas, tiene un dolor fuerte en el abdomen que no para desde hace 20 minutos. El abdomen no se ablanda. No hay sangrado. ¿Qué debe hacer?",
@@ -1919,7 +1873,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Celina, de 39 semanas, le salió un chorro de líquido claro por la vagina. No tiene contracciones y el bebé se mueve. Son las 11 de la noche. ¿Qué le dices?",
@@ -1953,7 +1906,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Una persona vive en una vereda lejana. ¿Cuándo se planea cómo llegará al hospital?",
@@ -2024,7 +1976,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Un vecino propone empujar el cordón hacia adentro \"para que no se enfríe\". ¿Qué le respondes?",
@@ -2054,7 +2005,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A Paola, de 40 semanas, le sale líquido verdoso. No tiene contracciones y se siente bien. ¿Qué debe hacer?",
@@ -2089,7 +2039,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué es una urgencia que el cordón salga antes que el bebé?",
@@ -2119,7 +2068,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Luisa, de 39 semanas, siente ganas incontenibles de pujar en casa y ya se ve la cabeza. Su hermana quiere llevarla en carro. ¿Qué es lo más seguro?",
@@ -2192,7 +2140,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "La placenta aún no sale y un familiar trae unas tijeras y un hilo para el cordón. El bebé está bien y la ambulancia llega en 10 minutos. ¿Qué haces?",
@@ -2222,7 +2169,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una hora después de un parto en casa, el bebé está rosado y tranquilo. Ella empapó dos toallas higiénicas y está mareada. ¿Qué es lo más urgente?",
@@ -2256,7 +2202,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Un recién nacido no llora al nacer en casa. ¿Qué se hace primero?",
@@ -2286,7 +2231,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Después de un parto en casa, los dos parecen estar muy bien. ¿Qué corresponde hacer ese día?",
@@ -2358,7 +2302,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Vas a hacerle un tacto a Mónica, de 40 semanas y sin sangrado. Aceptó, pero al empezar dice \"pare\". ¿Qué haces?",
           "opciones": [
@@ -2387,7 +2330,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Wendy está en fase activa, con 7 cm. El último tacto fue hace una hora y todo va bien. Un tercer estudiante quiere hacer otro \"para practicar\". ¿Qué es correcto?",
@@ -2421,7 +2363,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "A Tatiana le dicen que su hermana puede acompañarla en el parto \"si paga el ingreso\". ¿Qué dice la Ley 2244 de 2022?",
@@ -2455,7 +2396,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Cuál de estas prácticas **no** se recomienda de rutina en el parto?",

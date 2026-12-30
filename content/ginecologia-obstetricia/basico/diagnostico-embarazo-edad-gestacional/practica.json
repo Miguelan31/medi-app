@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "verificado",
   "preguntas": [
     {
       "id": "signos-certeza",
@@ -38,7 +38,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Marta tiene 5 semanas de retraso, náuseas y mamas sensibles. Está segura de su embarazo y pregunta si hace falta algo más. ¿Qué le explicas?",
           "opciones": [
@@ -71,7 +70,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué una prueba de embarazo positiva se clasifica como hallazgo probable y no de certeza?",
           "opciones": [
@@ -100,7 +98,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Al palpar el abdomen de Rosa, con su permiso, sientes que el feto se mueve bajo tu mano. ¿Qué valor tiene?",
@@ -130,7 +127,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué tienen en común los hallazgos de certeza?",
@@ -198,7 +194,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia hay entre la prueba en sangre y la de orina?",
           "opciones": [
@@ -227,7 +222,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Paola ovuló hace 6 días, según su aplicación, y hoy se hizo una prueba de orina: negativa. ¿Qué significa?",
           "opciones": [
@@ -256,7 +250,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Lina tiene ciclos regulares de 28 días. La regla le debía llegar ayer y quiere hacerse hoy la prueba de orina. ¿Qué le dices?",
@@ -286,7 +279,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Un compañero propone pedir siempre la prueba en sangre, \"porque es mejor\". ¿Qué le respondes?",
@@ -354,7 +346,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cuál es la causa más común de un falso negativo en orina?",
@@ -384,7 +375,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Antes de la prueba, a Sara le pidieron beber un litro de agua \"para que saliera bastante orina\". Tiene una semana de retraso y salió negativa. ¿Qué pudo pasar?",
           "opciones": [
@@ -417,7 +407,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "¿Qué es el efecto gancho en una prueba de embarazo?",
@@ -451,7 +440,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Elena llega a urgencias pálida, con dolor abdominal súbito y un desmayo. Su prueba de orina es negativa. ¿Qué lectura es correcta?",
@@ -524,7 +512,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A Nora le hicieron una radiografía de tórax y una semana después supo que estaba embarazada. Llora: cree que le hizo daño al bebé. ¿Qué le dices?",
           "opciones": [
@@ -553,7 +540,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué estudios de imagen no usan la radiación que preocupa en el embarazo?",
           "opciones": [
@@ -582,7 +568,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Carla, de 9 semanas, tiene un problema grave y el equipo cree que la tomografía es el examen que puede aclararlo. ¿Qué criterio es correcto?",
@@ -612,7 +597,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se pregunta por un posible embarazo antes de indicar ciertos medicamentos?",
           "opciones": [
@@ -683,7 +667,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Julia tiene prueba positiva y dolor en un lado del abdomen. Su hCG es de 700 mUI/mL. Le dicen: \"está muy baja para un ectópico\". ¿Es correcto?",
           "opciones": [
@@ -712,7 +695,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué es la zona discriminatoria?",
           "opciones": [
@@ -746,7 +728,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Inés desea su embarazo y se siente bien. Su hCG es de 1800 mUI/mL y la ecografía vaginal todavía no ve nada. ¿Qué interpretación es correcta?",
@@ -781,7 +762,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "alta",
           "enunciado": "\"Si la hCG no se duplica en dos días, el embarazo no es viable\". ¿Qué hay de cierto?",
@@ -854,7 +834,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Desde qué día se cuenta la edad gestacional?",
@@ -884,7 +863,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Tania sabe con certeza que la fecundación fue hace 6 semanas exactas. ¿Qué edad gestacional tiene?",
           "opciones": [
@@ -917,7 +895,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En cuál de estos casos es más fiable la última regla para calcular las semanas?",
           "opciones": [
@@ -951,7 +928,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué las semanas se cuentan desde la última regla y no desde la fecundación?",
@@ -1023,7 +999,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Gloria tiene 13+3. En un informe dice \"primer trimestre\" y en otro, \"segundo\". ¿Quién se equivocó?",
           "opciones": [
@@ -1052,7 +1027,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Desde qué semana empieza el tercer trimestre?",
           "opciones": [
@@ -1081,7 +1055,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Un formato pide \"trimestre\" y Yaneth tiene 27+5. ¿Qué escribes?",
@@ -1111,7 +1084,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Qué pide la Resolución 3280 sobre el comienzo de los controles?",
@@ -1183,7 +1155,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "¿Cómo se calcula la fecha probable de parto con la regla de Naegele?",
@@ -1213,7 +1184,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Última regla: 20 de abril de 2026. Una aplicación dice 25 de enero de 2027 y tú, con la regla de Naegele, obtienes 27 de enero. ¿Qué explica la diferencia?",
@@ -1243,7 +1213,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué significa que la fecha de parto sea \"probable\"?",
           "opciones": [
@@ -1272,7 +1241,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Pilar pasó ayer su fecha probable de parto y está asustada porque \"ya se le pasó el bebé\". Está bien y va a sus controles. ¿Qué le explicas?",
           "opciones": [
@@ -1339,7 +1307,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se corrige la fecha si los ciclos regulares no duran 28 días?",
           "opciones": [
@@ -1368,7 +1335,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "A Mónica le transfirieron un embrión de 5 días el 1 de septiembre de 2026. ¿Cómo se calcula su fecha probable de parto?",
@@ -1403,7 +1369,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Los ciclos de Karen van de 24 a 60 días. Recuerda bien su última regla y pide su fecha probable de parto. ¿Qué es lo correcto?",
           "opciones": [
@@ -1432,7 +1397,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Con ciclos regulares de 24 días, ¿qué se hace con la fecha que sale al sumar 280 días?",
           "opciones": [
@@ -1499,7 +1463,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Por la última regla, Eva tiene 12+0. La primera ecografía mide 11+3. Según ACOG, ¿qué fecha se usa?",
           "opciones": [
@@ -1528,7 +1491,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "¿Por qué el margen para cambiar la fecha crece con las semanas?",
@@ -1558,7 +1520,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Según ACOG, ¿cuándo se cambia la fecha si la primera ecografía se hace a las 18 semanas por la última regla?",
@@ -1588,7 +1549,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Por la regla tiene 10+0 y su primera ecografía mide 8+6. Laura oye que le \"bajaron\" las semanas y teme que el bebé vaya atrasado. ¿Qué le explicas?",
@@ -1657,7 +1617,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué riesgo tiene cambiar la fecha con una ecografía tardía?",
           "opciones": [
@@ -1686,7 +1645,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Irene llega a su primer control con 30+0 por la última regla, sin ecografías. La de hoy mide 28+6. ¿Qué es lo correcto?",
@@ -1716,7 +1674,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "baja",
           "enunciado": "Un embarazo tiene ecografías a las 8, 20 y 32 semanas. ¿Cuál se usa para fijar la fecha?",
@@ -1750,7 +1707,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "ACOG llama \"mal datado\" a un embarazo. ¿Qué quiere decir?",
@@ -1819,7 +1775,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Milena, de 6 semanas, tiene un dolor súbito y fuerte en el abdomen, está pálida y su pulso va rápido. No sangra por la vagina. ¿Qué lectura es correcta?",
@@ -1849,7 +1804,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "\"No tiene factores de riesgo, así que no es un ectópico\". ¿Qué hay de cierto?",
           "opciones": [
@@ -1882,7 +1836,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Patricia, de 5 semanas, tiene un sangrado escaso, sin dolor. ¿Qué recomienda la guía colombiana de 2013?",
           "opciones": [
@@ -1915,7 +1868,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Una embarazada sin síntomas tuvo un ectópico hace dos años. ¿Qué recomienda la guía colombiana?",
@@ -1987,7 +1939,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Adriana está estable y sin dolor. La ecografía no ve el embarazo. Su hCG pasó de 900 a 1530 en 48 horas, un 70 % más. Según NICE, ¿qué interpretación es correcta?",
@@ -2021,7 +1972,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Beatriz está estable. La ecografía no ve el embarazo y su hCG pasó de 1200 a 1500 en 48 horas, un 25 % más. ¿Qué corresponde, según NICE?",
@@ -2055,7 +2005,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "A una paciente estable le dicen: \"en la ecografía no hay nada, así que no está embarazada\". Su prueba fue positiva. ¿Cuál es el error?",
           "opciones": [
@@ -2088,7 +2037,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Ayer, a Claudia le dijeron que su hCG \"subió muy bien\" y se fue a casa. Hoy llama: tiene un dolor abdominal nuevo. ¿Qué le dices?",
@@ -2160,7 +2108,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "La mamá de Valeria, de 19 años, pide el resultado de su hija en el pasillo: \"yo la traje, tengo derecho\". ¿Qué haces?",
@@ -2190,7 +2137,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué no conviene felicitar al dar un resultado positivo?",
           "opciones": [
@@ -2219,7 +2165,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "media",
           "enunciado": "Al saber que está embarazada, Lorena se queda callada y mira al piso. ¿Qué respuesta es mejor?",
@@ -2249,7 +2194,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "dificultad": "media",
           "enunciado": "Además de cómo se siente, ¿qué conviene averiguar a solas al dar la noticia?",
@@ -2317,7 +2261,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Gina, de 8 semanas, dice: \"no sé qué hacer\". ¿Qué respuesta cumple la norma colombiana?",
           "opciones": [
@@ -2350,7 +2293,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Después de la semana 24, ¿en qué casos abortar no es delito en Colombia?",
           "opciones": [
@@ -2379,7 +2321,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Una niña de 13 años tiene la prueba positiva. Dice que su novio es de su edad y que nadie la obligó. ¿Qué corresponde?",
@@ -2414,7 +2355,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "caso",
           "dificultad": "alta",
           "enunciado": "Rocío, de 10 semanas, pidió interrumpir su embarazo. Le dicen que \"se tome 15 días para pensarlo\". ¿Qué dice la Resolución 1575 de 2026?",

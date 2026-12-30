@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 13
 minutos: 17
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: cie11-guia, acog-datos, acog-579, acog-736, cdc-mortinato, nhs-aborto, patient-paridad, msd-obstetrica, msd-postermino, msd-presentacion, medline-presentacion, res-3280-2018, gpc-embarazo-2013, nice-ng201, nice-ng229, figo-auscultacion, clap-1586, glowm-crecimiento, haragan-2015, sp-leopold, sp-nalgas, sp-hipotension-supina, sp-puerperio, sp-trazado-fcf, sp-parto-normal, sp-fecha-parto, sp-oligohidramnios, sp-polihidramnios, sp-placenta-previa, msd-placenta-previa, rcog-placenta-previa, aafp-prenatal-2023, ops-posnatal-2022, nottingham-auscultacion, ley-1751-2015
 ---

@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 17
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: cdc-medicamentos-embarazo, nhs-medicamentos-embarazo, icbf-gestantes-2018, acog-alimentacion, cdc-peso-embarazo, icbf-facilitador-2018, res-3280-2018, cdc-acido-folico, gpc-embarazo-2013, nice-ng247, oms-hierro-folico, koivu-2023, sp-hierro, sp-carbonato-calcio, res-2465-2016, barbour-2012, sp-listeriosis, cdc-alimentos-embarazo, sp-toxoplasmosis-congenita, cdc-toxoplasmosis, nhs-alimentos-evitar, fda-pescado, invima-mercurio, sp-vitamina-a, sp-cafeina, acog-cafeina, oms-cafeina, fda-etiquetas, sp-medicamentos-embarazo, sp-isotretinoina, mhra-valproato, bumps-metotrexato, sp-metotrexato, nice-ng133, bumps-ieca, sp-ara2, bumps-warfarina, sp-warfarina, bumps-tetraciclinas, sp-tetraciclina, bumps-misoprostol, sp-misoprostol, sp-valproico, fda-aine-2020, mtb-ibuprofeno, fda-paracetamol-2025, acog-paracetamol, ema-paracetamol, oms-paracetamol, smfm-paracetamol, nhs-epilepsia-embarazo, nhs-asma-embarazo, acog-depresion, bumps-isrs, acog-tiroides, sp-levotiroxina, nhs-hipertension-embarazo, hivinfo-embarazo, minsalud-lineas-2026, minsalud-toxicologia, sp-suplementos-hierbas, nhs-hierbas, cdc-alcohol-embarazo, sp-alcoholismo-fetal, nhs-dejar-fumar, acog-tabaco-drogas, acog-cannabis, nhs-abstinencia-alcohol, nhs-drogas, nhs-vacunas-embarazo, minsalud-vacunas-2026, res-118-2026, minsalud-pai-2026, cdc-vacunas-embarazo
 ---

@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 16
 minutos: 20
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: openstax-embarazo, msd-obstetrica, fda-prueba-embarazo, owh-prueba-embarazo, medline-prueba-embarazo, sp-hcg, sp-diagnostico-embarazo, aafp-ectopico-2020, msd-ectopico, nice-ng126, acog-723, acog-crecimiento, oms-trimestres, acog-700, sp-fecha-parto, res-3280-2018, gpc-embarazo-2013, nice-ng201, oms-ecografia-2022, sp-eco-edad-gestacional, sp-eco-primer-trimestre, sp-ectopico, rcog-ectopico, c-055-2022, res-1575-2026, minsalud-lineas-2026
 ---

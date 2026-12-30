@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 18
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: msd-parto-normal, openstax-parto-factores, openstax-parto-etapas, gpc-embarazo-2013, oms-guia-parto-2020, sp-cuello-dilatacion, sp-parto-normal, healthlink-borramiento, acog-inicio-parto, sp-braxton-hicks, nhs-inicio-parto, nhs-etapas-parto, acog-parto-2024, res-3280-2018, nice-ng235, glowm-mecanismo-parto, medline-presentacion, msd-parto-publico, sp-hemorragia-posparto, oms-hemorragia-2025, cdc-alarma-materna, rcog-prolapso-cordon, sp-prolapso-cordon, crc-emergencias-2020, osu-parto-imprevisto, dahlen-parto-imprevisto, ley-2244-2022, sentencia-c252-2026
 ---

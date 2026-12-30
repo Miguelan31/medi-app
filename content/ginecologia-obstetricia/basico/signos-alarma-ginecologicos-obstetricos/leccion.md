@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 19
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: oms-mortalidad-materna, msd-dolor-pelvico, msd-sangrado-vaginal, nice-ng255, res-3280-2018, nice-ng133, cdc-alarma-materna, sp-choque-hemorragico, oms-hemorragia-2025, indice-choque-2016, indice-choque-2025, sp-hemorragia-posparto, crc-emergencias-2020, sp-hipotension-supina, cdc-regla-abundante, acog-regla-abundante, sp-sangrado-posmenopausico, nice-ng12, msd-ectopico, rcog-ectopico, sp-torsion-ovarica, sp-apendicitis-embarazo, cdc-epi, nhs-choque-toxico, sp-choque-toxico, ley-1719-2014, cdc-vih-pep-2025, cdc-emergencia-2024, cdc-its-agresion, msd-sangrado-temprano, sp-sangrado-vaginal, gpc-embarazo-2013, sp-mola, asrm-rh-2026, nice-ng126, msd-aborto, sp-perdida-temprana, msd-sangrado-tardio, sp-desprendimiento-placenta, sp-ruptura-uterina, sp-placenta-previa, sp-eclampsia, cdc-convulsiones, socn-disnea-2026, msd-parto-normal, sp-ruptura-membranas, rcog-movimientos, rcog-37b, nhs-picazon-embarazo, nhs-hinchazon-embarazo, nhs-psicosis-posparto, oms-suicidio, msd-depresion-posparto, sp-depresion-perinatal, sp-psicosis-posparto, minsalud-lineas-2026, tres-demoras-2012, ley-100-1993, ley-1751-2015
 ---

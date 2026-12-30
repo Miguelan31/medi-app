@@ -5,7 +5,7 @@ materia: ginecologia-obstetricia
 nivel: basico
 orden: 15
 minutos: 18
-estado: borrador
+estado: verificado
 revisado: 2026-12-30
 fuentes: soma-pillay-2016, msd-fisiologia-embarazo, socn-corazon-2026, sp-fisiologia-embarazo, loerup-2019, green-2020, cdc-alarma-materna, sp-hipotension-supina, nhs-molestias-embarazo, nice-ng201, nice-ng133, res-3280-2018, glowm-hematologia, socn-disnea-2026, oms-hemoglobina-2024, rcog-37b, nhs-hinchazon-embarazo, medline-sintomas-embarazo, nhs-trombosis, rcp-disnea-2019, owh-cambios-embarazo, wiles-2019, skinner-2024, gpc-embarazo-2013, nhs-vomito-embarazo, nhs-acidez-embarazo, lee-2022-tiroides, sp-tiroides-embarazo, sp-estrias, nhs-picazon-embarazo, sp-colestasis, nhs-depresion-embarazo, sp-depresion-perinatal, nidirect-sexo-embarazo, msd-obstetrica, oms-suicidio, minsalud-lineas-2026, emcrit-embarazo, sp-higado-embarazo, nhs-cefalea-embarazo, msd-depresion-posparto
 ---
