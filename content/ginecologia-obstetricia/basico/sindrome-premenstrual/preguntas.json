@@ -1,0 +1,99 @@
+[
+  {
+    "id": "calendario",
+    "tipo": "comprension",
+    "seccion": "idea-central",
+    "pregunta": "¿Qué dato orienta más hacia un trastorno premenstrual: el tipo de síntoma o el momento en que aparece?",
+    "respuesta": "El momento: después de ovular, con alivio al llegar la regla y días libres.",
+    "explicacion": "Ningún síntoma es exclusivo. Si no hay días libres, hay que buscar otra explicación.",
+    "fuentes": [
+      "aafp-premenstrual-2016",
+      "sp-premenstrual",
+      "aafp-acog-premenstrual"
+    ]
+  },
+  {
+    "id": "molestia-sindrome",
+    "tipo": "comprension",
+    "seccion": "que-es-y-que-no-es",
+    "pregunta": "¿Qué convierte una molestia premenstrual en un síndrome premenstrual?",
+    "respuesta": "Que se repita en la fase lútea y afecte la vida diaria.",
+    "explicacion": "La mayoría nota algún síntoma leve. Se habla de síndrome cuando altera el estudio, el trabajo o las relaciones.",
+    "fuentes": [
+      "aafp-premenstrual-2016",
+      "sp-premenstrual"
+    ]
+  },
+  {
+    "id": "hormonas",
+    "tipo": "comprension",
+    "seccion": "por-que-ocurre",
+    "pregunta": "¿Por qué medir estrógeno y progesterona no confirma el diagnóstico?",
+    "respuesta": "Porque los niveles suelen ser normales.",
+    "explicacion": "Lo distinto parece ser la sensibilidad del cerebro a los cambios normales de la fase lútea.",
+    "fuentes": [
+      "sp-premenstrual",
+      "alopregnanolona-2020"
+    ]
+  },
+  {
+    "id": "disforico",
+    "tipo": "comprension",
+    "seccion": "el-trastorno-disforico-premenstrual",
+    "pregunta": "¿Qué se pide, en síntomas y en registro, para confirmar un trastorno disfórico premenstrual?",
+    "respuesta": "Al menos 5 síntomas, uno de ellos del ánimo, y un registro diario de 2 ciclos con síntomas.",
+    "explicacion": "Además deben afectar la vida, repetirse en la mayoría de los ciclos del último año y no explicarse por otra enfermedad.",
+    "fuentes": [
+      "sp-premenstrual",
+      "aafp-premenstrual-2016"
+    ]
+  },
+  {
+    "id": "empeoramiento",
+    "tipo": "comprension",
+    "seccion": "tres-patrones-que-se-confunden",
+    "pregunta": "¿Qué es el empeoramiento premenstrual?",
+    "respuesta": "Una enfermedad que está presente todo el ciclo y aumenta antes de la regla.",
+    "explicacion": "No hay días libres. Se trata la enfermedad de base, no solo los días previos.",
+    "fuentes": [
+      "exacerbacion-premenstrual-2024",
+      "aafp-acog-premenstrual"
+    ]
+  },
+  {
+    "id": "registro",
+    "tipo": "aplicacion",
+    "seccion": "como-se-confirma",
+    "pregunta": "Una paciente está segura de que \"todo le pasa antes de la regla\". ¿Por qué le pides anotar cada día?",
+    "respuesta": "Porque al recordar se exagera la relación con el ciclo.",
+    "explicacion": "Dos ciclos anotados muestran si hay días libres. El registro no impide ayudarla mientras tanto.",
+    "fuentes": [
+      "aafp-premenstrual-2016",
+      "sp-premenstrual"
+    ]
+  },
+  {
+    "id": "ideas-dano",
+    "tipo": "aplicacion",
+    "seccion": "preguntar-por-ideas-de-hacerse-dano",
+    "pregunta": "Una paciente dice que antes de la regla \"no quiere seguir\". Un compañero teme preguntar más. ¿Qué haces?",
+    "respuesta": "Preguntar de forma directa y en privado si piensa en hacerse daño, y no dejarla sola si hay peligro.",
+    "explicacion": "Preguntar no da la idea y puede aliviar. Con peligro inmediato se busca atención de urgencias.",
+    "fuentes": [
+      "oms-suicidio",
+      "msd-suicidio"
+    ]
+  },
+  {
+    "id": "antes-medicar",
+    "tipo": "aplicacion",
+    "seccion": "antes-de-cualquier-medicamento",
+    "pregunta": "Antes de proponer un anticonceptivo combinado o un ISRS, ¿qué preguntas primero?",
+    "respuesta": "Embarazo, enfermedades y medicamentos que toma.",
+    "explicacion": "Para el anticonceptivo importan los coágulos, la migraña con aura, la presión y el tabaco. Para el ISRS, otros medicamentos que aumentan la serotonina y las temporadas de euforia.",
+    "fuentes": [
+      "cdc-mec-2024",
+      "sp-isrs"
+    ]
+  }
+]

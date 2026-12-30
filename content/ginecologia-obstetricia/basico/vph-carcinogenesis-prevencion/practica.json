@@ -1,0 +1,2296 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "persistencia",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué infección por VPH puede llevar a un cáncer de cuello uterino?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La de un tipo de alto riesgo que persiste",
+          "correcta": true,
+          "porque": "El virus tiene que quedarse años para que las células cambien."
+        },
+        {
+          "id": "b",
+          "texto": "La de cualquier tipo, desde el primer contagio",
+          "porque": "Falso: la mayoría de las infecciones desaparece en 1 a 2 años y no causa cáncer."
+        },
+        {
+          "id": "c",
+          "texto": "La que produce verrugas en la vulva",
+          "porque": "Falso: las verrugas suelen venir del 6 y el 11, que son de bajo riesgo."
+        },
+        {
+          "id": "d",
+          "texto": "La que da ardor y flujo al comienzo",
+          "porque": "Falso: el VPH de alto riesgo no da síntomas. El ardor y el flujo tienen otras causas, que se estudian."
+        }
+      ],
+      "fuentes": [
+        "oms-vph-2022",
+        "nci-cancer-cuello"
+      ],
+      "seccion": "infeccion-pasajera-y-persistente",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Dos hermanas tuvieron una prueba positiva para VPH 16. A los 18 meses, Ana ya no lo tiene y Luz sí. ¿Quién tiene más riesgo de una lesión?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Luz, porque en ella el virus persiste",
+              "correcta": true,
+              "porque": "El riesgo sube cuando el mismo tipo sigue presente con el tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "Ana, porque su cuerpo ya gastó las defensas",
+              "porque": "Falso: controlar el virus no agota las defensas. En ella la infección fue pasajera."
+            },
+            {
+              "id": "c",
+              "texto": "Las dos por igual, porque tuvieron el mismo tipo",
+              "porque": "Falso: el tipo importa, pero también cuánto se queda el virus."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna, porque no han tenido síntomas",
+              "porque": "Falso: las lesiones precursoras casi nunca dan síntomas."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "\"El VPH es necesario, pero no suficiente\" para el cáncer de cuello uterino. ¿Qué quiere decir?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que casi no hay cáncer sin VPH, pero tenerlo no basta",
+              "correcta": true,
+              "porque": "Hace falta que persista y que se acumulen cambios en las células."
+            },
+            {
+              "id": "b",
+              "texto": "Que hay cáncer siempre que el virus entra al cuerpo de una mujer",
+              "porque": "Falso: eso sería \"suficiente\". La mayoría de las infecciones se va sola."
+            },
+            {
+              "id": "c",
+              "texto": "Que el virus no tiene relación con ese cáncer",
+              "porque": "Falso: la infección persistente es el paso necesario."
+            },
+            {
+              "id": "d",
+              "texto": "Que se necesitan dos tipos de VPH para enfermar",
+              "porque": "Falso: un solo tipo de alto riesgo que persista puede causarlo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 23 años supo que tiene VPH y pide \"el antibiótico para sacarlo\". No tiene lesiones. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no hay medicamento contra el virus; lo controla el cuerpo",
+              "correcta": true,
+              "porque": "Se tratan las verrugas y las lesiones, no el virus. A su edad, lo más probable es que se vaya solo."
+            },
+            {
+              "id": "b",
+              "texto": "Que tome el antibiótico, porque así el virus no llega a persistir",
+              "porque": "Falso: los antibióticos actúan contra bacterias, y el VPH es un virus."
+            },
+            {
+              "id": "c",
+              "texto": "Que ya no hay nada que hacer, porque el virus nunca se va",
+              "porque": "Falso: casi siempre desaparece, y ella debe seguir los controles que le indiquen."
+            },
+            {
+              "id": "d",
+              "texto": "Que la vacuna elimina el virus que ya tiene",
+              "porque": "Falso: la vacuna previene infecciones nuevas; no trata la presente."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Quién elimina la mayoría de las infecciones por VPH?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Las defensas de la persona",
+              "correcta": true,
+              "porque": "Por eso duran más cuando el sistema inmune está débil."
+            },
+            {
+              "id": "b",
+              "texto": "Los lavados vaginales frecuentes",
+              "porque": "Falso: el virus está dentro de las células del epitelio, y los lavados alteran la flora."
+            },
+            {
+              "id": "c",
+              "texto": "La regla de cada mes",
+              "porque": "Falso: la regla desprende el endometrio, no el epitelio del cuello."
+            },
+            {
+              "id": "d",
+              "texto": "Un óvulo con antibiótico, siempre",
+              "porque": "Falso: un antibiótico no actúa contra un virus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué tipos de VPH causan la mayoría de las verrugas genitales?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El 6 y el 11",
+          "correcta": true,
+          "porque": "Son de bajo riesgo: muy rara vez se relacionan con un cáncer."
+        },
+        {
+          "id": "b",
+          "texto": "El 16 y el 18",
+          "porque": "Falso: son los dos que más cáncer de cuello uterino causan."
+        },
+        {
+          "id": "c",
+          "texto": "El 31 y el 45",
+          "porque": "Falso: son de alto riesgo."
+        },
+        {
+          "id": "d",
+          "texto": "El 52 y el 58",
+          "porque": "Falso: también son de alto riesgo."
+        }
+      ],
+      "fuentes": [
+        "sp-vph",
+        "nci-vph"
+      ],
+      "seccion": "el-virus-y-sus-tipos",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer con verrugas genitales teme que \"se vuelvan cáncer\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que casi siempre las causan tipos de bajo riesgo",
+              "correcta": true,
+              "porque": "Son benignas. Aun así, sigue su tamización, porque puede tener otros tipos."
+            },
+            {
+              "id": "b",
+              "texto": "Que son el primer paso del cáncer de cuello uterino",
+              "porque": "Falso: ese camino empieza con tipos de alto riesgo, que no suelen dar verrugas."
+            },
+            {
+              "id": "c",
+              "texto": "Que con ellas ya no necesita la tamización",
+              "porque": "Falso: tener verrugas no descarta un tipo de alto riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Que toda verruga tratada deja un cáncer oculto",
+              "porque": "Falso: la verruga y el cáncer suelen venir de tipos distintos del virus."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se da tanta importancia al 16 y al 18?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Causan la mayoría de los cánceres de cuello uterino",
+              "correcta": true,
+              "porque": "Entre los dos explican del 70 al 76 %, según la fuente."
+            },
+            {
+              "id": "b",
+              "texto": "Son los únicos tipos que se transmiten por el sexo",
+              "porque": "Falso: hay más tipos que se transmiten así, como el 6 y el 11."
+            },
+            {
+              "id": "c",
+              "texto": "Son los que más verrugas genitales producen en la mujer",
+              "porque": "Falso: la mayoría de las verrugas viene del 6 y el 11."
+            },
+            {
+              "id": "d",
+              "texto": "Son los únicos tipos de alto riesgo conocidos",
+              "porque": "Falso: hay doce tipos de alto riesgo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Un informe dice \"VPH 33 detectado\". Un compañero responde: \"No es 16 ni 18, no importa\". ¿Qué le corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El 33 también es de alto riesgo",
+              "correcta": true,
+              "porque": "Es uno de los doce. Hay que seguir los pasos que siguen a una prueba positiva."
+            },
+            {
+              "id": "b",
+              "texto": "El 33 solo causa verrugas",
+              "porque": "Falso: las verrugas suelen venir del 6 y el 11."
+            },
+            {
+              "id": "c",
+              "texto": "El 33 es peor que el 16",
+              "porque": "Falso: el 16 es el que más cáncer causa."
+            },
+            {
+              "id": "d",
+              "texto": "El 33 no infecta el cuello uterino",
+              "porque": "Falso: es uno de los tipos que causan cáncer allí."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Además del cuello uterino, ¿dónde puede causar cáncer el VPH?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la garganta, el ano, la vulva y el pene",
+              "correcta": true,
+              "porque": "También en la vagina. Afecta a mujeres y a hombres."
+            },
+            {
+              "id": "b",
+              "texto": "En el ovario, el endometrio y las trompas",
+              "porque": "Falso: el VPH infecta epitelios como el del cuello, la vulva o el ano; esos cánceres tienen otras causas."
+            },
+            {
+              "id": "c",
+              "texto": "Solo en el cuello uterino, en ningún otro sitio",
+              "porque": "Falso: hay al menos cinco sitios más."
+            },
+            {
+              "id": "d",
+              "texto": "En los huesos y en la sangre",
+              "porque": "Falso: el virus infecta piel y mucosas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmision",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué el condón no protege del todo contra el VPH?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque deja sin cubrir parte de la piel genital",
+          "correcta": true,
+          "porque": "El virus pasa por contacto. Aun así, el condón baja el riesgo y se recomienda."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el virus atraviesa el látex sin ninguna dificultad",
+          "porque": "Falso: el problema es la piel que queda fuera, no el material."
+        },
+        {
+          "id": "c",
+          "texto": "Porque el VPH solo se transmite por la sangre",
+          "porque": "Falso: pasa por contacto de piel y mucosas."
+        },
+        {
+          "id": "d",
+          "texto": "Porque el lubricante activa el virus",
+          "porque": "Falso: el lubricante no tiene ese efecto."
+        }
+      ],
+      "fuentes": [
+        "cdc-vph-its",
+        "oms-vph"
+      ],
+      "seccion": "como-se-transmite",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer que solo ha tenido una pareja en su vida pregunta cómo pudo tener VPH. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que basta una pareja: es muy común",
+              "correcta": true,
+              "porque": "Casi toda persona con vida sexual lo tiene alguna vez."
+            },
+            {
+              "id": "b",
+              "texto": "Que la prueba tiene que estar equivocada",
+              "porque": "Falso: tener una sola pareja no impide la infección."
+            },
+            {
+              "id": "c",
+              "texto": "Que tuvo que contagiarse en un baño público",
+              "porque": "Falso: el VPH genital pasa sobre todo por contacto sexual."
+            },
+            {
+              "id": "d",
+              "texto": "Que su pareja tuvo otra relación hace poco",
+              "porque": "Falso: el virus puede llevar años sin notarse. No prueba una infidelidad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué contacto puede transmitir el VPH genital?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El roce de genitales, aun sin penetración",
+              "correcta": true,
+              "porque": "Pasa de piel a piel o por mucosas."
+            },
+            {
+              "id": "b",
+              "texto": "Solo la penetración vaginal con eyaculación",
+              "porque": "Falso: también pasa por sexo anal u oral, y por el roce."
+            },
+            {
+              "id": "c",
+              "texto": "Solo el contacto con semen",
+              "porque": "Falso: el virus está en la piel y las mucosas."
+            },
+            {
+              "id": "d",
+              "texto": "Compartir cubiertos o vasos",
+              "porque": "Falso: lo que transmite el VPH genital es el contacto íntimo de piel o mucosas."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Dos mujeres son pareja y no usan juguetes ni tienen penetración. Preguntan si el VPH les concierne. ¿Qué les dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sí: el contacto entre genitales puede transmitirlo",
+              "correcta": true,
+              "porque": "Por eso también siguen el esquema de tamización y pueden preguntar por la vacuna."
+            },
+            {
+              "id": "b",
+              "texto": "Que no, porque el virus necesita semen para pasar de una a otra",
+              "porque": "Falso: basta el contacto de piel o mucosas infectadas."
+            },
+            {
+              "id": "c",
+              "texto": "Que no, y por eso tampoco necesitan la tamización",
+              "porque": "Falso: pueden tener el virus, así que la tamización les corresponde igual."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo les concierne si una de las dos tiene verrugas visibles",
+              "porque": "Falso: el VPH de alto riesgo no se ve ni da verrugas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué consejo sobre el condón y el VPH es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Úsalo: baja el riesgo",
+              "correcta": true,
+              "porque": "También protege contra otras ITS, que la vacuna no cubre."
+            },
+            {
+              "id": "b",
+              "texto": "No sirve de nada contra este virus",
+              "porque": "Falso: usarlo de forma constante reduce las infecciones."
+            },
+            {
+              "id": "c",
+              "texto": "Con él ya no hace falta vacunarse",
+              "porque": "Falso: no cubre toda la piel, así que las dos medidas se suman."
+            },
+            {
+              "id": "d",
+              "texto": "Úsalo solo si hay verrugas a la vista",
+              "porque": "Falso: los tipos de alto riesgo no se ven."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oncoproteinas",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Qué pasa en la célula cuando E7 quita la proteína pRb?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se divide cuando no debería",
+          "correcta": true,
+          "porque": "pRb es el freno de la división celular."
+        },
+        {
+          "id": "b",
+          "texto": "Muere de inmediato por falta de energía",
+          "porque": "Falso: sin pRb la célula no muere: sigue dividiéndose."
+        },
+        {
+          "id": "c",
+          "texto": "Expulsa el virus hacia la sangre",
+          "porque": "Falso: el VPH se queda en el epitelio."
+        },
+        {
+          "id": "d",
+          "texto": "Repara mejor los daños de su ADN",
+          "porque": "Falso: al dividirse sin freno acumula más errores."
+        }
+      ],
+      "fuentes": [
+        "sp-vph",
+        "vph-integracion-2025"
+      ],
+      "seccion": "que-hacen-e6-y-e7",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En un laboratorio, unas células con VPH 16 tienen el ADN dañado y aun así no mueren. ¿Qué proteína les falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "p53, porque E6 la hace desaparecer",
+              "correcta": true,
+              "porque": "p53 detiene a la célula dañada o hace que muera."
+            },
+            {
+              "id": "b",
+              "texto": "E2, porque el virus la usa para salir",
+              "porque": "Falso: E2 es del virus y mantiene bajos a E6 y E7; no es la que elimina células dañadas."
+            },
+            {
+              "id": "c",
+              "texto": "E7, que protege a la célula del virus",
+              "porque": "Falso: E7 la fabrica el virus, y quita el freno pRb."
+            },
+            {
+              "id": "d",
+              "texto": "La insulina, que ordena la muerte celular",
+              "porque": "Falso: la insulina regula el azúcar, no esta función."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Al integrarse en el ADN de la célula, el virus suele perder el gen E2. ¿Qué consecuencia tiene?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Suben E6 y E7",
+              "correcta": true,
+              "porque": "E2 las mantenía bajas. Sin E2, los dos frenos de la célula se pierden más."
+            },
+            {
+              "id": "b",
+              "texto": "Bajan mucho E6 y E7",
+              "porque": "Falso: es al revés, porque E2 era su control."
+            },
+            {
+              "id": "c",
+              "texto": "El virus se detiene",
+              "porque": "Falso: la integración ayuda a que la lesión avance."
+            },
+            {
+              "id": "d",
+              "texto": "Aumenta p53",
+              "porque": "Falso: con más E6 hay menos p53."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una estudiante dice: \"El VPH mata las células del cuello, y de esa herida sale el cáncer\". ¿Qué le corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el virus les quita los frenos y las mantiene vivas",
+              "correcta": true,
+              "porque": "Al sobrevivir y dividirse de más, acumulan errores en su ADN."
+            },
+            {
+              "id": "b",
+              "texto": "Que el virus no entra en las células, solo las irrita por fuera",
+              "porque": "Falso: infecta las células basales y puede integrarse en su ADN."
+            },
+            {
+              "id": "c",
+              "texto": "Que el cáncer lo causa el tratamiento de la herida",
+              "porque": "Falso: tratar la lesión precursora evita el cáncer."
+            },
+            {
+              "id": "d",
+              "texto": "Que es cierto, pero solo con los tipos 6 y 11",
+              "porque": "Falso: el 6 y el 11 son de bajo riesgo y causan verrugas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué un tipo de alto riesgo es más peligroso que uno de bajo riesgo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sus proteínas E6 y E7 quitan p53 y pRb",
+              "correcta": true,
+              "porque": "Con esos dos frenos fuera, la célula puede volverse cancerosa con los años."
+            },
+            {
+              "id": "b",
+              "texto": "Da más síntomas al comienzo",
+              "porque": "Falso: los de alto riesgo no dan síntomas al infectar."
+            },
+            {
+              "id": "c",
+              "texto": "Produce verrugas más grandes y dolorosas",
+              "porque": "Falso: las verrugas las causan sobre todo los de bajo riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Resiste a los antibióticos comunes",
+              "porque": "Falso: ningún VPH responde a los antibióticos, porque es un virus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "membrana-basal",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cuándo una lesión del cuello uterino pasa a llamarse cáncer invasor?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cuando pasa la membrana basal",
+          "correcta": true,
+          "porque": "Esa capa separa el epitelio del tejido de abajo."
+        },
+        {
+          "id": "b",
+          "texto": "Cuando la prueba de VPH sale positiva dos veces",
+          "porque": "Falso: eso habla de una infección que persiste, no de invasión."
+        },
+        {
+          "id": "c",
+          "texto": "Cuando la lesión empieza a doler o a picar",
+          "porque": "Falso: el cáncer temprano suele no dar síntomas; lo define el microscopio."
+        },
+        {
+          "id": "d",
+          "texto": "Cuando se ve a simple vista",
+          "porque": "Falso: hay lesiones visibles benignas y cánceres que no se ven."
+        }
+      ],
+      "fuentes": [
+        "sp-nic",
+        "seer-terminos"
+      ],
+      "seccion": "de-la-infeccion-al-cancer",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una biopsia dice: \"Células muy anormales en todo el epitelio. Membrana basal intacta\". ¿Qué tiene la paciente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una lesión precursora de alto grado",
+              "correcta": true,
+              "porque": "No ha invadido, pero es más probable que avance: necesita atención sin demora."
+            },
+            {
+              "id": "b",
+              "texto": "Un cáncer invasor temprano",
+              "porque": "Falso: para llamarlo invasor, tendría que haber pasado la membrana basal."
+            },
+            {
+              "id": "c",
+              "texto": "Un cuello del todo normal",
+              "porque": "Falso: hay células muy anormales, y la lesión puede avanzar."
+            },
+            {
+              "id": "d",
+              "texto": "Una metástasis de otro órgano del cuerpo",
+              "porque": "Falso: es un cambio que nació en ese epitelio y no ha salido de él."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Dónde nace casi siempre el cáncer de cuello uterino?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la zona de transformación",
+              "correcta": true,
+              "porque": "Allí un epitelio reemplaza a otro, y las células infectadas pueden cambiar."
+            },
+            {
+              "id": "b",
+              "texto": "En la capa muscular del útero",
+              "porque": "Falso: de ahí salen los miomas, que son benignos."
+            },
+            {
+              "id": "c",
+              "texto": "En el fondo del endometrio",
+              "porque": "Falso: el cáncer de endometrio es otro, y no suele deberse al VPH."
+            },
+            {
+              "id": "d",
+              "texto": "En las trompas uterinas",
+              "porque": "Falso: están lejos del cuello, donde actúa el virus."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una paciente con NIC 1 llora: \"Tengo cáncer\". ¿Qué le aclaras?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es un cambio leve que suele desaparecer",
+              "correcta": true,
+              "porque": "No es cáncer. Necesita el control que le indiquen, para confirmar que se va."
+            },
+            {
+              "id": "b",
+              "texto": "Que es un cáncer de los menos graves",
+              "porque": "Falso: NIC 1 no ha pasado la membrana basal; no es cáncer."
+            },
+            {
+              "id": "c",
+              "texto": "Que es un cáncer que ya salió del cuello uterino",
+              "porque": "Falso: está dentro del epitelio."
+            },
+            {
+              "id": "d",
+              "texto": "Que puede olvidarse de los controles",
+              "porque": "Falso: no es cáncer, pero hay que comprobar que desaparece."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué lesión tiene más probabilidad de avanzar si no se trata?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La de alto grado, como NIC 3",
+              "correcta": true,
+              "porque": "Suele persistir o avanzar más que la de bajo grado."
+            },
+            {
+              "id": "b",
+              "texto": "La de bajo grado, como NIC 1",
+              "porque": "Falso: lo más probable es que desaparezca sola."
+            },
+            {
+              "id": "c",
+              "texto": "La verruga por VPH 6",
+              "porque": "Falso: es benigna, de un tipo de bajo riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "El flujo claro de mitad de ciclo",
+              "porque": "Falso: es un cambio normal del moco, no una lesión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tiempo",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Cuánto suele pasar entre la infección por VPH y un cáncer de cuello uterino?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De 15 a 20 años",
+          "correcta": true,
+          "porque": "Ese tiempo largo permite encontrar y tratar la lesión antes."
+        },
+        {
+          "id": "b",
+          "texto": "De 1 a 2 años",
+          "porque": "Falso: ese es el tiempo en que la mayoría de las infecciones desaparece."
+        },
+        {
+          "id": "c",
+          "texto": "De 6 a 12 semanas",
+          "porque": "Falso: los cambios en las células toman años."
+        },
+        {
+          "id": "d",
+          "texto": "De 40 a 50 años",
+          "porque": "Falso: suele ser menos, y el cáncer puede aparecer antes de los 50."
+        }
+      ],
+      "fuentes": [
+        "oms-cancer-cuello",
+        "oms-vph-2022"
+      ],
+      "seccion": "de-la-infeccion-al-cancer",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer con VIH que no recibe tratamiento tiene una lesión por VPH. ¿Qué cambia en ella?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El camino hacia el cáncer puede ser más corto",
+              "correcta": true,
+              "porque": "Puede tomar de 5 a 10 años. Por eso se controla más seguido y se le ofrece tratar el VIH."
+            },
+            {
+              "id": "b",
+              "texto": "Nada: el VIH y el VPH no se influyen entre sí",
+              "porque": "Falso: con las defensas bajas, el VPH persiste más y avanza más rápido."
+            },
+            {
+              "id": "c",
+              "texto": "Ya no se beneficia de la tamización",
+              "porque": "Falso: se beneficia más, porque su riesgo es mayor."
+            },
+            {
+              "id": "d",
+              "texto": "El VIH la protege de ese cáncer",
+              "porque": "Falso: su riesgo es unas 6 veces mayor."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué la tamización logra evitar muchos cánceres de cuello uterino?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la lesión precursora dura años antes de invadir",
+              "correcta": true,
+              "porque": "Hay tiempo para encontrarla y tratarla."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la prueba mata el virus cuando toma la muestra",
+              "porque": "Falso: solo toma células; no trata nada."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el cáncer avisa con dolor desde sus primeros meses",
+              "porque": "Falso: el cáncer temprano suele no dar síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "Porque impide que la persona se infecte con el virus",
+              "porque": "Falso: eso lo hace la vacuna, en la prevención primaria."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 45 años tiene cáncer de cuello uterino y dice: \"Me contagié el mes pasado\". ¿Qué es más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la infección empezara hace muchos años",
+              "correcta": true,
+              "porque": "Suelen pasar de 15 a 20 años, y no se puede saber con quién fue."
+            },
+            {
+              "id": "b",
+              "texto": "Que el virus tardara solo un mes",
+              "porque": "Falso: un mes no alcanza para que se acumulen los cambios."
+            },
+            {
+              "id": "c",
+              "texto": "Que la causa sea otra, porque tiene más de 40",
+              "porque": "Falso: el VPH está detrás de casi todos estos cánceres, también a esa edad."
+            },
+            {
+              "id": "d",
+              "texto": "Que lo contrajera en la última citología",
+              "porque": "Falso: la citología no transmite el virus."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué etapa del camino permite evitar el cáncer con un tratamiento?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La lesión precursora",
+              "correcta": true,
+              "porque": "Tratarla corta el camino antes de la invasión."
+            },
+            {
+              "id": "b",
+              "texto": "La infección recién adquirida",
+              "porque": "Falso: no hay medicamento contra el virus, y casi siempre se va sola."
+            },
+            {
+              "id": "c",
+              "texto": "Una metástasis ósea",
+              "porque": "Falso: ahí el cáncer ya existe y se ha extendido."
+            },
+            {
+              "id": "d",
+              "texto": "El día del contagio",
+              "porque": "Falso: no hay un tratamiento que se dé ese día contra el VPH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "factores",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué hábito aumenta la probabilidad de que una infección por VPH avance?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Fumar a diario",
+          "correcta": true,
+          "porque": "También el humo ajeno sube el riesgo, aunque menos. Dejarlo ayuda."
+        },
+        {
+          "id": "b",
+          "texto": "Hacer ejercicio",
+          "porque": "Falso: no es un factor de riesgo de este cáncer."
+        },
+        {
+          "id": "c",
+          "texto": "Usar condón",
+          "porque": "Falso: el condón reduce las infecciones."
+        },
+        {
+          "id": "d",
+          "texto": "Usar tampones",
+          "porque": "Falso: no se cuentan entre los factores de riesgo."
+        }
+      ],
+      "fuentes": [
+        "nci-pdq-cuello",
+        "oms-vph"
+      ],
+      "seccion": "que-facilita-que-avance",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer con VPH 16 que fuma pregunta qué puede hacer ella. ¿Qué tiene respaldo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dejar de fumar y no faltar a los controles",
+              "correcta": true,
+              "porque": "Sin tabaco, la infección tiene menos probabilidad de persistir. Se le ofrece ayuda para lograrlo."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerse duchas con un antiséptico",
+              "porque": "Falso: no quitan el virus y alteran la flora."
+            },
+            {
+              "id": "c",
+              "texto": "Suspender hoy mismo su píldora anticonceptiva",
+              "porque": "Falso: el riesgo se asocia a usarla 5 años o más; se conversa el balance antes de decidir."
+            },
+            {
+              "id": "d",
+              "texto": "Tomar antibióticos cada mes hasta que se vaya",
+              "porque": "Falso: los antibióticos no actúan contra un virus."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué se sabe de los anticonceptivos orales y el cáncer de cuello uterino?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El riesgo sube con 5 años o más de uso, y baja al dejarlos",
+              "correcta": true,
+              "porque": "A los 10 años de dejarlos es igual al de quien nunca los usó."
+            },
+            {
+              "id": "b",
+              "texto": "El riesgo sube desde la primera caja y se queda para siempre",
+              "porque": "Falso: el aumento claro es con el uso largo, y baja al suspenderlos."
+            },
+            {
+              "id": "c",
+              "texto": "Protegen del cáncer de cuello, y por eso no hace falta tamizarse",
+              "porque": "Falso: se asocian a más riesgo en el cuello y a menos en ovario y endometrio."
+            },
+            {
+              "id": "d",
+              "texto": "Causan cáncer aunque la mujer nunca haya tenido el virus",
+              "porque": "Falso: el factor necesario es el VPH."
+            }
+          ],
+          "fuentes": [
+            "nci-anticonceptivos",
+            "colaboracion-aco-2007"
+          ],
+          "seccion": "los-anticonceptivos-orales"
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Usa la píldora hace 7 años, está contenta con ella y su tamización está al día. Leyó que \"da cáncer\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que hay un aumento, que baja al dejarla, y que se decide con todo el balance",
+              "correcta": true,
+              "porque": "También se asocia a menos cáncer de ovario y endometrio. Mantiene su tamización."
+            },
+            {
+              "id": "b",
+              "texto": "Que la suspenda hoy, porque a los 7 años el cáncer de cuello ya es muy probable",
+              "porque": "Falso: el riesgo sube, pero la mayoría de las usuarias no tendrá este cáncer."
+            },
+            {
+              "id": "c",
+              "texto": "Que es mentira, porque la píldora no se relaciona con ningún tipo de cáncer",
+              "porque": "Falso: sí se asocia a más riesgo en el cuello uterino."
+            },
+            {
+              "id": "d",
+              "texto": "Que puede seguir y dejar la tamización, porque la píldora la protege",
+              "porque": "Falso: no protege el cuello, y la tamización se mantiene."
+            }
+          ],
+          "fuentes": [
+            "nci-anticonceptivos",
+            "colaboracion-aco-2007"
+          ],
+          "seccion": "los-anticonceptivos-orales"
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el VIH aumenta el riesgo de cáncer de cuello uterino?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Con las defensas bajas, el VPH persiste más",
+              "correcta": true,
+              "porque": "El cuerpo controla peor la infección, y el camino al cáncer puede ser más corto."
+            },
+            {
+              "id": "b",
+              "texto": "El VIH se convierte en VPH",
+              "porque": "Falso: son dos virus distintos."
+            },
+            {
+              "id": "c",
+              "texto": "Los medicamentos del VIH causan ese cáncer",
+              "porque": "Falso: el tratamiento recupera las defensas; no es la causa."
+            },
+            {
+              "id": "d",
+              "texto": "El VIH produce por sí solo la lesión del cuello",
+              "porque": "Falso: el que la causa es el VPH; el VIH facilita que persista."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benigno-maligno",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué rasgo permite decir que un tumor es maligno?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que invade los tejidos vecinos",
+          "correcta": true,
+          "porque": "Invadir y poder dar metástasis es lo que define al cáncer."
+        },
+        {
+          "id": "b",
+          "texto": "Que mide más de diez centímetros",
+          "porque": "Falso: un tumor benigno puede ser muy grande."
+        },
+        {
+          "id": "c",
+          "texto": "Que apareció después de los 50 años",
+          "porque": "Falso: a esa edad también hay tumores benignos; la edad no lo define."
+        },
+        {
+          "id": "d",
+          "texto": "Que produce dolor o sangrado",
+          "porque": "Falso: un tumor benigno también puede doler o sangrar."
+        }
+      ],
+      "fuentes": [
+        "nci-cancer",
+        "seer-terminos"
+      ],
+      "seccion": "tumor-benigno-y-tumor-maligno",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Informe del útero: \"Tumor de 9 cm, borde definido, sin invasión, células parecidas al músculo normal\". ¿Qué sugiere?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un tumor benigno, a pesar del tamaño",
+              "correcta": true,
+              "porque": "No invade, y sus células se parecen al tejido de origen: es lo propio de un mioma."
+            },
+            {
+              "id": "b",
+              "texto": "Un tumor maligno, por medir más de 5 cm",
+              "porque": "Falso: el tamaño no separa lo benigno de lo maligno."
+            },
+            {
+              "id": "c",
+              "texto": "Una metástasis que llegó desde el cuello",
+              "porque": "Falso: serían células parecidas a las del cuello, no a las del músculo."
+            },
+            {
+              "id": "d",
+              "texto": "Una infección por el VPH",
+              "porque": "Falso: el VPH infecta epitelios, no el músculo del útero."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué es una metástasis?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un tumor nuevo, con células que viajaron del primero",
+              "correcta": true,
+              "porque": "Llegan por la sangre o por la linfa."
+            },
+            {
+              "id": "b",
+              "texto": "Un segundo cáncer distinto, sin ninguna relación con el primero",
+              "porque": "Falso: la metástasis está hecha de células del primer tumor."
+            },
+            {
+              "id": "c",
+              "texto": "Un tumor benigno que creció hasta tocar el órgano de al lado",
+              "porque": "Falso: un benigno no da metástasis, y tocar no es viajar."
+            },
+            {
+              "id": "d",
+              "texto": "La inflamación que rodea al tumor después de una biopsia",
+              "porque": "Falso: la inflamación no es un tumor."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Dos informes de biopsia. Uno dice \"bien diferenciado\"; el otro, \"poco diferenciado\". ¿Cuál suele crecer más rápido, y por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El poco diferenciado, por ser más anormal",
+              "correcta": true,
+              "porque": "Sus células se parecen menos a las normales, y su grado es más alto."
+            },
+            {
+              "id": "b",
+              "texto": "El bien diferenciado, por ser maduro",
+              "porque": "Falso: sus células se parecen más a las normales y suele crecer más despacio."
+            },
+            {
+              "id": "c",
+              "texto": "Ninguno: el grado solo describe el color del tejido",
+              "porque": "Falso: el grado describe cuánto se parecen las células a las normales."
+            },
+            {
+              "id": "d",
+              "texto": "Los dos, porque diferenciado significa \"con metástasis\"",
+              "porque": "Falso: diferenciado significa parecido al tejido de origen."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo suele ser el borde de un mioma, comparado con el de un leiomiosarcoma?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Más definido: empuja sin infiltrar",
+              "correcta": true,
+              "porque": "El leiomiosarcoma suele tener un borde irregular que infiltra."
+            },
+            {
+              "id": "b",
+              "texto": "Más irregular, porque el mioma es el que infiltra",
+              "porque": "Falso: es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "Igual en los dos, así que el borde nunca orienta",
+              "porque": "Falso: orienta, aunque la confirmación es con la biopsia."
+            },
+            {
+              "id": "d",
+              "texto": "El mioma no tiene borde, porque es líquido",
+              "porque": "Falso: es un tumor sólido de músculo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nombres",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es un carcinoma?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un tumor maligno de un epitelio",
+          "correcta": true,
+          "porque": "El de células escamosas es el más frecuente del cuello uterino."
+        },
+        {
+          "id": "b",
+          "texto": "Un tumor benigno que nace de un músculo",
+          "porque": "Falso: ese es el mioma."
+        },
+        {
+          "id": "c",
+          "texto": "Un tumor maligno del hueso",
+          "porque": "Falso: ese es un sarcoma: el osteosarcoma."
+        },
+        {
+          "id": "d",
+          "texto": "Una infección del epitelio por un virus",
+          "porque": "Falso: el virus puede llevar a un cáncer, pero la infección no es un tumor."
+        }
+      ],
+      "fuentes": [
+        "seer-terminos",
+        "seer-tipos"
+      ],
+      "seccion": "como-se-nombran",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una paciente lee \"leiomioma\" en su ecografía y cree que es cáncer. ¿Qué le explicas del nombre?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es un mioma, un tumor benigno del músculo",
+              "correcta": true,
+              "porque": "La terminación -oma casi siempre nombra algo benigno."
+            },
+            {
+              "id": "b",
+              "texto": "Que todo lo que acaba en -oma es cáncer",
+              "porque": "Falso: casi siempre es benigno; el linfoma es una excepción."
+            },
+            {
+              "id": "c",
+              "texto": "Que es un cáncer de la sangre en su fase temprana",
+              "porque": "Falso: el mioma es del músculo del útero."
+            },
+            {
+              "id": "d",
+              "texto": "Que es un carcinoma sin invasión",
+              "porque": "Falso: el carcinoma nace de un epitelio, no de un músculo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estos nombres engaña, porque termina en -oma y es maligno?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Linfoma",
+              "correcta": true,
+              "porque": "Es un cáncer del sistema linfático. El mieloma es otra excepción."
+            },
+            {
+              "id": "b",
+              "texto": "Mioma",
+              "porque": "Falso: es benigno, del músculo."
+            },
+            {
+              "id": "c",
+              "texto": "Adenoma",
+              "porque": "Falso: es benigno, de una glándula."
+            },
+            {
+              "id": "d",
+              "texto": "Osteoma",
+              "porque": "Falso: es benigno, del hueso."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Un informe dice \"leiomiosarcoma\". ¿Qué te dice la terminación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es maligno y nace de tejido como el músculo",
+              "correcta": true,
+              "porque": "Sarcoma es el cáncer de músculo, hueso o grasa, entre otros tejidos."
+            },
+            {
+              "id": "b",
+              "texto": "Que es benigno, porque contiene la palabra \"mio\"",
+              "porque": "Falso: \"mio\" indica músculo, no que sea benigno. \"Sarcoma\" indica que es maligno."
+            },
+            {
+              "id": "c",
+              "texto": "Que es una lesión precursora por VPH",
+              "porque": "Falso: las precursoras por VPH son del epitelio."
+            },
+            {
+              "id": "d",
+              "texto": "Que es un cáncer que nació en el epitelio del cuello",
+              "porque": "Falso: ese sería un carcinoma."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Un tumor maligno que nace de una glándula, ¿cómo se llama?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Adenocarcinoma",
+              "correcta": true,
+              "porque": "\"Adeno\" indica glándula, y \"carcinoma\", maligno de epitelio."
+            },
+            {
+              "id": "b",
+              "texto": "Un adenoma",
+              "porque": "Falso: es el tumor benigno de una glándula."
+            },
+            {
+              "id": "c",
+              "texto": "Un osteosarcoma",
+              "porque": "Falso: es el tumor maligno del hueso."
+            },
+            {
+              "id": "d",
+              "texto": "Un leiomioma",
+              "porque": "Falso: es el tumor benigno del músculo liso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benigno-cuidado",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué un tumor benigno puede ser peligroso?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Por el sitio donde crece",
+          "correcta": true,
+          "porque": "En el cerebro, por ejemplo, puede amenazar la vida sin ser cáncer."
+        },
+        {
+          "id": "b",
+          "texto": "Porque siempre termina en metástasis",
+          "porque": "Falso: un tumor benigno no da metástasis."
+        },
+        {
+          "id": "c",
+          "texto": "Porque siempre vuelve después de quitarlo",
+          "porque": "Falso: no suele volver."
+        },
+        {
+          "id": "d",
+          "texto": "Porque se contagia de una persona a otra",
+          "porque": "Falso: un tumor no se contagia."
+        }
+      ],
+      "fuentes": [
+        "nci-cancer",
+        "medline-tumor"
+      ],
+      "seccion": "benigno-no-siempre-es-inofensivo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer con miomas tiene reglas muy abundantes, cansancio y palidez. Le dijeron: \"Es benigno, no se preocupe\". ¿Qué falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Buscar anemia y tratar el sangrado",
+              "correcta": true,
+              "porque": "Benigno quiere decir que no invade; igual puede causar anemia y afectar su vida."
+            },
+            {
+              "id": "b",
+              "texto": "Nada: si es benigno, los síntomas son nervios",
+              "porque": "Falso: un mioma puede causar sangrado abundante y anemia de verdad."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que ya es un cáncer",
+              "porque": "Falso: sangrar mucho no convierte un mioma en cáncer."
+            },
+            {
+              "id": "d",
+              "texto": "Buscar metástasis en los pulmones",
+              "porque": "Falso: un tumor benigno no da metástasis."
+            }
+          ],
+          "fuentes": [
+            "sp-mioma",
+            "msd-miomas"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué confirma si un tumor es benigno o maligno?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La biopsia, al microscopio",
+              "correcta": true,
+              "porque": "Muestra si las células son anormales y si invaden."
+            },
+            {
+              "id": "b",
+              "texto": "El tamaño que se mide en la ecografía",
+              "porque": "Falso: hay benignos grandes y malignos pequeños."
+            },
+            {
+              "id": "c",
+              "texto": "La forma en que se siente al palparlo",
+              "porque": "Falso: el tacto orienta, pero no confirma."
+            },
+            {
+              "id": "d",
+              "texto": "El tiempo que lleva en el cuerpo",
+              "porque": "Falso: el tiempo puede orientar, pero no es una prueba."
+            }
+          ],
+          "fuentes": [
+            "medline-tumor",
+            "sp-cancer-cuello"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer tiene un mioma pequeño, visto por casualidad. No sangra de más ni le duele. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que muchos miomas no dan síntomas y no son cáncer",
+              "correcta": true,
+              "porque": "Debe consultar si aparece sangrado abundante, dolor o presión."
+            },
+            {
+              "id": "b",
+              "texto": "Que todo mioma se opera apenas se encuentra",
+              "porque": "Falso: el manejo depende de los síntomas y de lo que ella quiera."
+            },
+            {
+              "id": "c",
+              "texto": "Que tiene una lesión precursora de cáncer de cuello",
+              "porque": "Falso: el mioma es del músculo, y no lo causa el VPH."
+            },
+            {
+              "id": "d",
+              "texto": "Que ya no hace falta la tamización del cuello",
+              "porque": "Falso: el mioma no cambia la tamización."
+            }
+          ],
+          "fuentes": [
+            "sp-mioma",
+            "msd-miomas"
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué afirmación sobre los tumores benignos es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Al quitarlos, no suelen volver",
+              "correcta": true,
+              "porque": "Los malignos, en cambio, a veces vuelven."
+            },
+            {
+              "id": "b",
+              "texto": "Nunca causan síntomas graves",
+              "porque": "Falso: pueden sangrar o comprimir órganos."
+            },
+            {
+              "id": "c",
+              "texto": "Se extienden a otros órganos por la linfa",
+              "porque": "Falso: eso lo hacen los malignos."
+            },
+            {
+              "id": "d",
+              "texto": "Siempre son muy pequeños",
+              "porque": "Falso: algunos son muy grandes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esquema-colombia",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según el esquema de MinSalud de 2026, ¿quiénes reciben una sola dosis contra el VPH?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Niñas y niños sanos de 9 a 17 años",
+          "correcta": true,
+          "porque": "Con las defensas bajas son dos dosis. Se confirma el esquema del día."
+        },
+        {
+          "id": "b",
+          "texto": "Solo las niñas de 11 y 12 años",
+          "porque": "Falso: Colombia incluye también a los niños, desde los 9 hasta los 17."
+        },
+        {
+          "id": "c",
+          "texto": "Solo quienes ya tienen vida sexual",
+          "porque": "Falso: protege más antes del primer contacto con el virus."
+        },
+        {
+          "id": "d",
+          "texto": "Todas las mujeres de 30 a 65 años",
+          "porque": "Falso: esa es la edad de la tamización con prueba de VPH."
+        }
+      ],
+      "fuentes": [
+        "minsalud-esquema-2026",
+        "minsalud-pai-2026",
+        "minsalud-vph"
+      ],
+      "seccion": "en-colombia",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Un niño sano de 10 años va a vacunarse en Colombia. Su papá dice: \"Esa es solo para niñas\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que a él también le corresponde una dosis",
+              "correcta": true,
+              "porque": "Previene cánceres que afectan a los hombres y baja la transmisión."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene razón, porque el VPH no afecta a los hombres",
+              "porque": "Falso: puede causar cáncer de ano, pene y garganta."
+            },
+            {
+              "id": "c",
+              "texto": "Que le toca desde los 18 años",
+              "porque": "Falso: el esquema colombiano va de los 9 a los 17."
+            },
+            {
+              "id": "d",
+              "texto": "Que los niños necesitan tres dosis, y las niñas una",
+              "porque": "Falso: niñas y niños sanos reciben el mismo esquema."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Según el esquema de MinSalud de 2026, ¿qué cambia si la niña o el niño tiene las defensas bajas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Recibe dos dosis, no una",
+              "correcta": true,
+              "porque": "Se separan por 6 meses. Una sola es para niñas y niños sanos."
+            },
+            {
+              "id": "b",
+              "texto": "Ya no se puede vacunar",
+              "porque": "Falso: no tiene virus vivo y puede usarse con las defensas bajas."
+            },
+            {
+              "id": "c",
+              "texto": "Recibe una dosis, igual que los demás",
+              "porque": "Falso: una dosis es para niñas y niños sanos."
+            },
+            {
+              "id": "d",
+              "texto": "Se vacuna después de los 17 años",
+              "porque": "Falso: se vacuna en la misma edad, de los 9 a los 17."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una niña de 12 años que vive con VIH ya recibió una dosis contra el VPH en Colombia. ¿Está completo su esquema?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No: le falta la segunda dosis",
+              "correcta": true,
+              "porque": "Con las defensas bajas, MinSalud indica dos dosis."
+            },
+            {
+              "id": "b",
+              "texto": "Sí: en Colombia siempre es una sola dosis",
+              "porque": "Falso: una dosis es para niñas y niños sanos."
+            },
+            {
+              "id": "c",
+              "texto": "Sí: el VIH ya la protege",
+              "porque": "Falso: el VIH aumenta el riesgo por VPH."
+            },
+            {
+              "id": "d",
+              "texto": "No: tiene que volver a empezar a los 18 años",
+              "porque": "Falso: la segunda dosis se aplica a los 6 meses."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "Un artículo de Estados Unidos (2024) indica tres dosis a una joven sana de 16 años. En Colombia le corresponde una. ¿Por qué?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque cada país fija su esquema, y los criterios difieren",
+              "correcta": true,
+              "porque": "Se aplica el vigente donde se atiende. La OMS acepta una dosis de los 9 a los 20 años."
+            },
+            {
+              "id": "b",
+              "texto": "Porque en Colombia la vacuna trae el triple de cantidad por dosis",
+              "porque": "Falso: la diferencia está en el criterio de cada país, no en la cantidad."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el VPH de Colombia es distinto y resulta menos peligroso",
+              "porque": "Falso: el 16 y el 18 también son los principales aquí."
+            },
+            {
+              "id": "d",
+              "texto": "Porque una de las dos guías tiene un error de imprenta evidente",
+              "porque": "Falso: las dos son oficiales; usan criterios distintos."
+            }
+          ],
+          "fuentes": [
+            "oms-vph-2022",
+            "cdc-vph-vacuna"
+          ],
+          "seccion": "otros-criterios"
+        }
+      ]
+    },
+    {
+      "id": "vacuna-limites",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué hace la vacuna contra el VPH?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Previene infecciones nuevas",
+          "correcta": true,
+          "porque": "Protege contra los tipos que incluye. No trata lo que ya está."
+        },
+        {
+          "id": "b",
+          "texto": "Cura las infecciones presentes",
+          "porque": "Falso: no actúa contra un virus que ya está en las células."
+        },
+        {
+          "id": "c",
+          "texto": "Elimina las lesiones del cuello",
+          "porque": "Falso: las lesiones necesitan su propio manejo."
+        },
+        {
+          "id": "d",
+          "texto": "Protege de todas las ITS",
+          "porque": "Falso: solo contra algunos tipos de VPH."
+        }
+      ],
+      "fuentes": [
+        "nci-vacuna-vph",
+        "oms-vph"
+      ],
+      "seccion": "lo-que-la-vacuna-no-hace",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 32 años, vacunada en el colegio, dice que no necesita la prueba de VPH. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la necesita igual que las demás",
+              "correcta": true,
+              "porque": "La vacuna no cubre todos los tipos de alto riesgo, así que sigue el mismo esquema."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene razón: la vacuna reemplaza la tamización",
+              "porque": "Falso: las vacunadas siguen el mismo esquema de tamización."
+            },
+            {
+              "id": "c",
+              "texto": "Que solo la necesita si llega a tener síntomas",
+              "porque": "Falso: la tamización se hace justo cuando no hay síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "Que debe vacunarse otra vez en lugar de la prueba",
+              "porque": "Falso: otra dosis no detecta una lesión."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Según los CDC (2024), ¿puede vacunarse una joven de 20 años que tuvo una citología anormal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí: eso no impide la vacuna",
+              "correcta": true,
+              "porque": "Los CDC la indican hasta los 26 años, y puede protegerla de tipos que no ha tenido. No trata la lesión: el control de la citología sigue."
+            },
+            {
+              "id": "b",
+              "texto": "No: la vacuna empeora la lesión",
+              "porque": "Falso: no tiene virus vivo ni ADN, y no empeora lesiones."
+            },
+            {
+              "id": "c",
+              "texto": "No: ya tuvo todos los tipos que cubre",
+              "porque": "Falso: es poco probable haber tenido todos."
+            },
+            {
+              "id": "d",
+              "texto": "Sí, y ya no necesita control",
+              "porque": "Falso: la vacuna no trata la lesión, así que el control es necesario."
+            }
+          ],
+          "fuentes": [
+            "cdc-vph-its",
+            "cdc-vph-vacuna",
+            "nci-vacuna-vph"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer con una lesión de alto grado pide \"la vacuna, en vez del tratamiento\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la vacuna no trata la lesión que ya tiene",
+              "correcta": true,
+              "porque": "Puede prevenir otras infecciones, pero la lesión puede avanzar si no se trata."
+            },
+            {
+              "id": "b",
+              "texto": "Que se vacune y espere, porque la lesión se irá",
+              "porque": "Falso: la de alto grado suele persistir o avanzar."
+            },
+            {
+              "id": "c",
+              "texto": "Que tres dosis equivalen al tratamiento",
+              "porque": "Falso: ningún número de dosis trata una lesión."
+            },
+            {
+              "id": "d",
+              "texto": "Que la vacuna está prohibida en ella",
+              "porque": "Falso: tener una lesión no lo impide, si está en la edad indicada."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué la vacuna no puede causar una infección por VPH?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque lleva partículas vacías, sin ADN",
+              "correcta": true,
+              "porque": "Se parecen a su cubierta, y con eso las defensas aprenden a reconocerlo."
+            },
+            {
+              "id": "b",
+              "texto": "Porque lleva el virus vivo, pero en muy poca cantidad",
+              "porque": "Falso: no lleva virus vivo."
+            },
+            {
+              "id": "c",
+              "texto": "Porque lleva un antibiótico que lo elimina al instante",
+              "porque": "Falso: no lleva antibióticos, y estos no actúan contra virus."
+            },
+            {
+              "id": "d",
+              "texto": "Porque se aplica en el brazo y no llega al cuello",
+              "porque": "Falso: la razón es que no tiene virus, no el sitio donde se aplica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vacuna-seguridad",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Quién no debe recibir otra dosis de la vacuna contra el VPH?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Quien tuvo alergia grave a una dosis",
+          "correcta": true,
+          "porque": "Tampoco quien es alérgico grave a un componente. Es una reacción muy rara."
+        },
+        {
+          "id": "b",
+          "texto": "Quien tuvo dolor en el brazo por dos días",
+          "porque": "Falso: es una molestia leve y corta, y no impide otra dosis."
+        },
+        {
+          "id": "c",
+          "texto": "Quien ya tuvo verrugas genitales tratadas",
+          "porque": "Falso: tenerlas no impide vacunarse."
+        },
+        {
+          "id": "d",
+          "texto": "Quien está dando de mamar a su bebé",
+          "porque": "Falso: la lactancia no impide vacunarse."
+        }
+      ],
+      "fuentes": [
+        "cdc-vph-vacuna",
+        "oms-vph-2022"
+      ],
+      "seccion": "seguridad",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer recibió la vacuna y a la semana supo que estaba embarazada. Pregunta si debe interrumpir el embarazo. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no hay razón para eso: los datos son tranquilizadores",
+              "correcta": true,
+              "porque": "Sigue su control prenatal habitual, y las dosis que falten se dejan para después."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí, porque la vacuna causa malformaciones en el bebé",
+              "porque": "Falso: los estudios no han encontrado ese efecto."
+            },
+            {
+              "id": "c",
+              "texto": "Que necesita un medicamento para limpiar la vacuna",
+              "porque": "Falso: no hace falta ningún tratamiento."
+            },
+            {
+              "id": "d",
+              "texto": "Que se ponga pronto la siguiente dosis, para no perder el efecto",
+              "porque": "Falso: las dosis que falten se aplazan hasta después del embarazo."
+            }
+          ],
+          "seccion": "en-el-embarazo"
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se deja a un adolescente sentado 15 minutos después de la vacuna?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque puede desmayarse y golpearse al caer",
+              "correcta": true,
+              "porque": "El desmayo puede ocurrir con cualquier vacuna, sobre todo a esa edad."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la vacuna tarda ese tiempo en hacer efecto",
+              "porque": "Falso: las defensas tardan más en responder."
+            },
+            {
+              "id": "c",
+              "texto": "Porque al caminar pierde su efecto",
+              "porque": "Falso: moverse no le quita efecto."
+            },
+            {
+              "id": "d",
+              "texto": "Porque puede contagiar el virus",
+              "porque": "Falso: la vacuna no tiene virus."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 24 años está embarazada y pide empezar la vacuna contra el VPH. ¿Qué se hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se deja para después del embarazo",
+              "correcta": true,
+              "porque": "No se le ha encontrado daño, pero los estudios en embarazadas son limitados."
+            },
+            {
+              "id": "b",
+              "texto": "Se aplica hoy, porque en el embarazo protege más",
+              "porque": "Falso: no hay dato de eso, y se recomienda aplazarla."
+            },
+            {
+              "id": "c",
+              "texto": "Se le niega para siempre, por haberse embarazado",
+              "porque": "Falso: puede vacunarse después, incluso mientras da de mamar."
+            },
+            {
+              "id": "d",
+              "texto": "Se aplica solo si la prueba de VPH sale positiva",
+              "porque": "Falso: no se pide una prueba antes de vacunar."
+            }
+          ],
+          "seccion": "en-el-embarazo"
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué concluyó en 2017 el comité de seguridad de vacunas de la OMS sobre la del VPH?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es extremadamente segura",
+              "correcta": true,
+              "porque": "Revisó datos con más de 270 millones de dosis distribuidas."
+            },
+            {
+              "id": "b",
+              "texto": "Que causa falla del ovario",
+              "porque": "Falso: la estudió y no encontró relación."
+            },
+            {
+              "id": "c",
+              "texto": "Que faltaban datos para opinar",
+              "porque": "Falso: tenía estudios de varios países con muchas personas."
+            },
+            {
+              "id": "d",
+              "texto": "Que nunca da ninguna reacción",
+              "porque": "Falso: reconoció el desmayo y la alergia grave, que es rara."
+            }
+          ],
+          "fuentes": [
+            "oms-gacvs-vph"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sintoma",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "concepto",
+      "enunciado": "¿Para quién es la tamización de cáncer de cuello uterino?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para quien no tiene síntomas",
+          "correcta": true,
+          "porque": "Quien sangra o tiene una lesión visible necesita un diagnóstico, no una tamización."
+        },
+        {
+          "id": "b",
+          "texto": "Para quien sangra después de las relaciones",
+          "porque": "Falso: ese síntoma se estudia, aunque la prueba sea normal."
+        },
+        {
+          "id": "c",
+          "texto": "Para quien ya tiene un cáncer confirmado",
+          "porque": "Falso: esa persona necesita tratamiento y seguimiento."
+        },
+        {
+          "id": "d",
+          "texto": "Solo para quien tiene verrugas genitales",
+          "porque": "Falso: se ofrece según la edad, con verrugas o sin ellas."
+        }
+      ],
+      "fuentes": [
+        "msd-cancer-cuello",
+        "oms-cancer-cuello"
+      ],
+      "seccion": "un-sintoma-no-espera-la-tamizacion",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Tiene 38 años, sangra tras las relaciones y su prueba de VPH de hace seis meses fue negativa. ¿Qué propones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Buscar la causa: examinar, si acepta",
+              "correcta": true,
+              "porque": "Una prueba negativa no explica el sangrado. Se cuida su privacidad y se para si ella lo pide."
+            },
+            {
+              "id": "b",
+              "texto": "Repetir la prueba de VPH en cinco años, como le toca",
+              "porque": "Falso: ese plazo es para quien no tiene síntomas."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que es normal, porque la prueba fue negativa",
+              "porque": "Falso: sangrar tras las relaciones siempre se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Vacunarla para que deje de sangrar",
+              "porque": "Falso: la vacuna no trata el sangrado ni lo que lo causa."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Al examinar a una mujer con su permiso, ves una lesión en el cuello que sangra al tocarla. Su citología reciente es normal. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Gestionar ya el estudio de la lesión",
+              "correcta": true,
+              "porque": "Si parece un cáncer invasor, en Colombia la biopsia se gestiona en máximo 1 semana."
+            },
+            {
+              "id": "b",
+              "texto": "Citarla en tres años, porque la citología reciente fue normal",
+              "porque": "Falso: la citología normal no descarta lo que se está viendo."
+            },
+            {
+              "id": "c",
+              "texto": "Pedir una prueba de VPH y decidir según lo que salga",
+              "porque": "Falso: la lesión visible se estudia sin esperar ese resultado."
+            },
+            {
+              "id": "d",
+              "texto": "Recetar óvulos y darle de alta si deja de sangrar",
+              "porque": "Falso: tratar sin saber qué es puede retrasar un diagnóstico grave."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué sangrado se estudia siempre, sin importar el resultado de la tamización?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El que aparece después de la menopausia",
+              "correcta": true,
+              "porque": "También el que ocurre entre reglas o tras las relaciones."
+            },
+            {
+              "id": "b",
+              "texto": "El de una regla que llega en su fecha habitual",
+              "porque": "Falso: es el sangrado esperado, si no es muy abundante."
+            },
+            {
+              "id": "c",
+              "texto": "El de una regla de cinco días",
+              "porque": "Falso: es parte del ciclo."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno, si la prueba fue negativa",
+              "porque": "Falso: la prueba busca el virus; no explica un sangrado."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 61 años, con cinco citologías normales, vuelve a sangrar 9 años después de su última regla. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hay que estudiarlo, aunque sus citologías sean normales",
+              "correcta": true,
+              "porque": "Puede venir del endometrio, que la citología del cuello no evalúa. Suele ser benigno, pero hay que comprobarlo."
+            },
+            {
+              "id": "b",
+              "texto": "Es su regla que volvió, y solo hay que esperar unos meses",
+              "porque": "Falso: después de la menopausia ningún sangrado se da por normal."
+            },
+            {
+              "id": "c",
+              "texto": "Es seguro un cáncer, y así hay que decírselo desde hoy",
+              "porque": "Falso: hay causas más frecuentes; se le explica que hay que buscar la causa."
+            },
+            {
+              "id": "d",
+              "texto": "Es por la edad, y le basta con otra citología en tres años",
+              "porque": "Falso: esperar puede retrasar un diagnóstico importante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resultado",
+      "tema": "vph-carcinogenesis-prevencion",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué significa una prueba de VPH positiva?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que hay un tipo de alto riesgo",
+          "correcta": true,
+          "porque": "No dice si hay una lesión. Para eso están los pasos siguientes."
+        },
+        {
+          "id": "b",
+          "texto": "Que la persona tiene un cáncer inicial",
+          "porque": "Falso: la prueba busca el virus, no el cáncer."
+        },
+        {
+          "id": "c",
+          "texto": "Que la infección es de este último mes",
+          "porque": "Falso: pudo empezar hace años."
+        },
+        {
+          "id": "d",
+          "texto": "Que hay que quitar el útero",
+          "porque": "Falso: la mayoría de las infecciones desaparece sola, y el paso siguiente depende del resultado completo."
+        }
+      ],
+      "fuentes": [
+        "nci-resultados",
+        "cdc-vph-its"
+      ],
+      "seccion": "como-explicar-una-prueba-positiva",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Entra con su esposo y te pide el resultado: VPH positivo. ¿Cómo empiezas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Le ofreces hablar primero a solas",
+              "correcta": true,
+              "porque": "El resultado es suyo, y ella decide qué comparte. Así también puede preguntar con libertad."
+            },
+            {
+              "id": "b",
+              "texto": "Se lo dices a los dos, porque son pareja",
+              "porque": "Falso: estar casada no quita su derecho a la reserva."
+            },
+            {
+              "id": "c",
+              "texto": "Se lo das a él, para que la calme",
+              "porque": "Falso: el resultado se entrega a la paciente."
+            },
+            {
+              "id": "d",
+              "texto": "Le preguntas a él por sus relaciones",
+              "porque": "Falso: la prueba no señala a nadie, y esa pregunta puede ponerla en riesgo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué una prueba de VPH positiva no demuestra una infidelidad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El virus puede llevar allí años",
+              "correcta": true,
+              "porque": "No se puede saber cuándo ni quién lo transmitió."
+            },
+            {
+              "id": "b",
+              "texto": "La prueba se equivoca mucho",
+              "porque": "Falso: el problema no es la prueba, sino que no fecha el contagio."
+            },
+            {
+              "id": "c",
+              "texto": "El VPH no se transmite por el sexo",
+              "porque": "Falso: se transmite sobre todo por contacto sexual."
+            },
+            {
+              "id": "d",
+              "texto": "El virus aparece solo, por el estrés",
+              "porque": "Falso: se adquiere por contacto con una persona que lo tiene."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Con su primera prueba positiva, una mujer dice: \"Prefiero no volver, para no oír que tengo cáncer\". ¿Qué le ayuda más?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Saber que no es cáncer y qué sigue",
+              "correcta": true,
+              "porque": "Entender el resultado baja el miedo y facilita el control."
+            },
+            {
+              "id": "b",
+              "texto": "Oír que no tiene importancia",
+              "porque": "Falso: si se le resta importancia, puede faltar al control que la protege."
+            },
+            {
+              "id": "c",
+              "texto": "Oír que, si no vuelve, morirá",
+              "porque": "Falso: no es cierto, y asustarla no ayuda. Casi siempre la infección se va sola."
+            },
+            {
+              "id": "d",
+              "texto": "Que se llame a su familia para avisarle",
+              "porque": "Falso: sin su permiso, eso rompe la reserva."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué frase es correcta al entregar una prueba de VPH positiva?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Es muy común; veamos qué sigue\"",
+              "correcta": true,
+              "porque": "Informa sin asustar y no deja a la persona sin control."
+            },
+            {
+              "id": "b",
+              "texto": "\"Alguno de los dos ha sido infiel hace poco\"",
+              "porque": "Falso: la prueba no dice cuándo ni con quién fue."
+            },
+            {
+              "id": "c",
+              "texto": "\"Es lo mismo que un cáncer\"",
+              "porque": "Falso: la mayoría de las infecciones no llega a cáncer."
+            },
+            {
+              "id": "d",
+              "texto": "\"Tranquila, esto no necesita ningún control\"",
+              "porque": "Falso: casi siempre se va sola, pero hay que comprobarlo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

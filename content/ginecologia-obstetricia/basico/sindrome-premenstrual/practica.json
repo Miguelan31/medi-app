@@ -1,0 +1,2294 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "umbral",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una estudiante nota hinchazón leve y algo de irritabilidad dos días antes de la regla. Va a clase, duerme bien y convive sin problemas. ¿Cómo lo interpretas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son molestias premenstruales, sin llegar a un síndrome",
+          "correcta": true,
+          "porque": "Hay relación con el ciclo, pero no afecta su vida diaria."
+        },
+        {
+          "id": "b",
+          "texto": "Es un síndrome premenstrual, porque se repite cada mes",
+          "porque": "Falso: repetirse no basta; además debe afectar la vida diaria."
+        },
+        {
+          "id": "c",
+          "texto": "Es un trastorno disfórico, porque incluye irritabilidad",
+          "porque": "Falso: el disfórico pide al menos 5 síntomas y un efecto importante en la vida."
+        },
+        {
+          "id": "d",
+          "texto": "Es una depresión que empieza a notarse antes de la regla",
+          "porque": "Falso: es algo leve, breve y con el resto del mes libre."
+        }
+      ],
+      "fuentes": [
+        "aafp-premenstrual-2016",
+        "sp-premenstrual"
+      ],
+      "seccion": "que-es-y-que-no-es",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Cada mes, en los días previos a la regla, una mujer falta al trabajo y discute con su pareja. Al tercer día de sangrado vuelve a sentirse bien. ¿Qué la distingue de una molestia habitual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los síntomas le alteran el trabajo y la convivencia",
+              "correcta": true,
+              "porque": "El efecto en la vida diaria marca la diferencia con una molestia leve."
+            },
+            {
+              "id": "b",
+              "texto": "Que los síntomas aparecen todos los meses, sin excepción",
+              "porque": "Falso: las molestias leves también pueden repetirse cada mes."
+            },
+            {
+              "id": "c",
+              "texto": "Que los síntomas ceden cuando ya ha empezado la regla",
+              "porque": "Falso: las molestias leves también ceden con la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Que los síntomas son del ánimo y no solo del cuerpo",
+              "porque": "Falso: una molestia leve también puede ser del ánimo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué frase describe mejor un síndrome premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Síntomas de la fase lútea que ceden con la regla y limitan la vida",
+              "correcta": true,
+              "porque": "Reúne el momento, el alivio y el efecto."
+            },
+            {
+              "id": "b",
+              "texto": "Síntomas que empiezan con el sangrado y duran lo mismo que la regla",
+              "porque": "Falso: empiezan antes, en la fase lútea, y ceden al llegar la regla."
+            },
+            {
+              "id": "c",
+              "texto": "Cualquier síntoma, aunque sea leve, que se note antes de la regla",
+              "porque": "Falso: si no afecta la vida diaria, es una molestia habitual."
+            },
+            {
+              "id": "d",
+              "texto": "Síntomas de todo el mes que se hacen más intensos antes de la regla",
+              "porque": "Falso: eso sugiere otra enfermedad que empeora."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "Un texto dice: \"Nueve de cada diez mujeres tienen síndrome premenstrual\". ¿Cuál es el error?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Confunde tener algún síntoma con tener el síndrome",
+              "correcta": true,
+              "porque": "Hasta el 90 % nota al menos un síntoma; el síndrome es mucho menos frecuente."
+            },
+            {
+              "id": "b",
+              "texto": "Olvida que el síndrome solo se ve en la adolescencia",
+              "porque": "Falso: puede aparecer en cualquier momento entre la primera regla y la menopausia."
+            },
+            {
+              "id": "c",
+              "texto": "La cifra es demasiado baja, porque lo tienen casi todas",
+              "porque": "Falso: lo que casi todas notan son síntomas, no el síndrome."
+            },
+            {
+              "id": "d",
+              "texto": "Cuenta a quienes toman anticonceptivos, y ellas no lo tienen",
+              "porque": "Falso: esa no es la confusión, y quien los toma también puede tener síntomas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer cree que su cansancio previo a la regla \"no cuenta\" porque no está triste. Ha dejado de estudiar esos días durante meses. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los síntomas del cuerpo o de la conducta también cuentan",
+              "correcta": true,
+              "porque": "El síndrome puede incluir ánimo, conducta y cuerpo; importa que le afecta la vida."
+            },
+            {
+              "id": "b",
+              "texto": "Que sin tristeza no puede tratarse de un síndrome premenstrual",
+              "porque": "Falso: la tristeza es solo uno de los síntomas posibles."
+            },
+            {
+              "id": "c",
+              "texto": "Que el cansancio antes de la regla es normal, aunque la limite",
+              "porque": "Falso: si le impide estudiar, merece consulta."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo contaría si el cansancio durara también tras la regla",
+              "porque": "Falso: si sigue todo el mes, se busca otra causa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "momento",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿En qué fase del ciclo aparecen los síntomas de un trastorno premenstrual?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En la lútea, entre la ovulación y la regla",
+          "correcta": true,
+          "porque": "Por eso ceden cuando llega el sangrado o pocos días después."
+        },
+        {
+          "id": "b",
+          "texto": "En la folicular, justo al terminar la regla",
+          "porque": "Falso: esos suelen ser los días libres."
+        },
+        {
+          "id": "c",
+          "texto": "En la menstrual, mientras dura el sangrado",
+          "porque": "Falso: con el sangrado suelen aliviarse."
+        },
+        {
+          "id": "d",
+          "texto": "En cualquiera, siempre que se repita cada mes",
+          "porque": "Falso: la relación con la fase lútea es lo que define el trastorno."
+        }
+      ],
+      "fuentes": [
+        "aafp-premenstrual-2016",
+        "sp-premenstrual",
+        "msd-premenstrual"
+      ],
+      "seccion": "que-es-y-que-no-es",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer con ciclos regulares anota irritabilidad y dolor en las mamas desde 4 días antes de la regla hasta el segundo día de sangrado. ¿Es compatible con un trastorno premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí, porque aparece en la fase lútea y cede pronto",
+              "correcta": true,
+              "porque": "El alivio puede tardar unos días después de empezar la regla."
+            },
+            {
+              "id": "b",
+              "texto": "No, porque debería terminar antes del sangrado",
+              "porque": "Falso: puede ceder en los primeros días de la regla."
+            },
+            {
+              "id": "c",
+              "texto": "No, porque tendría que durar las dos semanas completas",
+              "porque": "Falso: con frecuencia dura solo los últimos días."
+            },
+            {
+              "id": "d",
+              "texto": "Sí, pero solo si los mismos síntomas siguen todo el mes",
+              "porque": "Falso: deben dejar días libres; si siguen, se piensa en otra causa."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué semana del ciclo debería estar libre de síntomas en un trastorno premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La semana que sigue a la regla",
+              "correcta": true,
+              "porque": "Es la señal más útil para separarlo de otras enfermedades."
+            },
+            {
+              "id": "b",
+              "texto": "La semana que va antes de la regla",
+              "porque": "Falso: es cuando más se notan."
+            },
+            {
+              "id": "c",
+              "texto": "La semana en que ocurre el sangrado",
+              "porque": "Falso: al principio de la regla aún puede haber síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna, porque siempre queda algo",
+              "porque": "Falso: si no hay días libres, hay que buscar otra explicación."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una joven tiene cólicos fuertes que empiezan con el sangrado y duran dos días. Antes de la regla se siente bien. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En una dismenorrea, no en un trastorno premenstrual",
+              "correcta": true,
+              "porque": "El dolor llega con el sangrado, no en la fase lútea."
+            },
+            {
+              "id": "b",
+              "texto": "En un síndrome premenstrual que se presenta más tarde",
+              "porque": "Falso: el síndrome empieza antes de la regla."
+            },
+            {
+              "id": "c",
+              "texto": "En un trastorno disfórico, por la fuerza del dolor",
+              "porque": "Falso: el disfórico se define por el ánimo y por aparecer antes de la regla."
+            },
+            {
+              "id": "d",
+              "texto": "En un ciclo sin ovulación, por la hora del dolor",
+              "porque": "Falso: el momento del cólico no demuestra que falte la ovulación."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el alivio al empezar la regla apoya el diagnóstico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque indica que los síntomas siguen el ciclo hormonal",
+              "correcta": true,
+              "porque": "Se van cuando termina la fase lútea."
+            },
+            {
+              "id": "b",
+              "texto": "Porque demuestra que el sangrado elimina las hormonas de más",
+              "porque": "Falso: la regla no elimina hormonas; coincide con el final de la fase lútea."
+            },
+            {
+              "id": "c",
+              "texto": "Porque confirma que la progesterona estaba demasiado alta",
+              "porque": "Falso: los niveles suelen ser normales."
+            },
+            {
+              "id": "d",
+              "texto": "Porque descarta por sí solo cualquier otra enfermedad",
+              "porque": "Falso: apoya el diagnóstico, pero hay que confirmar que queden días libres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sensibilidad",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una paciente con síntomas premenstruales graves pide medir sus hormonas \"para ver el desequilibrio\". ¿Qué le explicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que suelen salir normales y no confirman el diagnóstico",
+          "correcta": true,
+          "porque": "La diferencia parece estar en la sensibilidad a los cambios normales."
+        },
+        {
+          "id": "b",
+          "texto": "Que saldrán alteradas si se miden justo antes de la regla",
+          "porque": "Falso: en esos días la progesterona baja, y sus niveles son parecidos a los de otras mujeres."
+        },
+        {
+          "id": "c",
+          "texto": "Que si salen normales, sus síntomas no son reales",
+          "porque": "Falso: los síntomas son reales aunque los niveles sean normales."
+        },
+        {
+          "id": "d",
+          "texto": "Que hacen falta varias mediciones para confirmarlo",
+          "porque": "Falso: lo que se repite es el registro diario, no el análisis."
+        }
+      ],
+      "fuentes": [
+        "sp-premenstrual",
+        "alopregnanolona-2020",
+        "msd-premenstrual"
+      ],
+      "seccion": "por-que-ocurre",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es la hipótesis principal sobre la causa de los trastornos premenstruales?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una mayor sensibilidad a cambios hormonales normales",
+              "correcta": true,
+              "porque": "Los niveles son parecidos a los de quien no tiene síntomas."
+            },
+            {
+              "id": "b",
+              "texto": "Una falta mantenida de progesterona durante la fase lútea",
+              "porque": "Falso: no se ha encontrado esa falta de forma constante."
+            },
+            {
+              "id": "c",
+              "texto": "Un exceso de estrógeno que empieza con la regla",
+              "porque": "Falso: los niveles son parecidos, y los síntomas empiezan antes de la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Una inflamación del útero que irrita el cerebro",
+              "porque": "Falso: la explicación más aceptada está en la respuesta del cerebro a las hormonas."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué relación tiene la alopregnanolona con estos síntomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Viene de la progesterona y actúa sobre el receptor de GABA",
+              "correcta": true,
+              "porque": "En el trastorno disfórico, esa respuesta parece alterada."
+            },
+            {
+              "id": "b",
+              "texto": "Viene de la serotonina y bloquea la descarga de LH a mitad de ciclo",
+              "porque": "Falso: se forma a partir de la progesterona y actúa en el cerebro."
+            },
+            {
+              "id": "c",
+              "texto": "La fabrica la hipófisis cuando el ovario deja de responder",
+              "porque": "Falso: es un producto de la progesterona."
+            },
+            {
+              "id": "d",
+              "texto": "Es una hormona que solo existe en quien tiene síntomas",
+              "porque": "Falso: existe en todas; lo distinto sería la respuesta."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Dos hermanas tienen los mismos niveles de estradiol y progesterona. Una tiene un trastorno disfórico y la otra no. ¿Qué lo explica mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Su cerebro responde de forma distinta a los mismos cambios",
+              "correcta": true,
+              "porque": "Es la hipótesis de la sensibilidad."
+            },
+            {
+              "id": "b",
+              "texto": "El análisis falló, porque los niveles tendrían que ser distintos",
+              "porque": "Falso: niveles iguales son lo habitual."
+            },
+            {
+              "id": "c",
+              "texto": "La hermana sin síntomas no ovula, aunque sus niveles sean iguales",
+              "porque": "Falso: si la progesterona sube igual, también ha ovulado."
+            },
+            {
+              "id": "d",
+              "texto": "La hermana con síntomas exagera, porque los niveles son normales",
+              "porque": "Falso: los niveles normales no quitan realidad a los síntomas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué frenar la ovulación puede aliviar los síntomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque sin ovulación no hay fase lútea ni sus cambios",
+              "correcta": true,
+              "porque": "Desaparecen las variaciones a las que el cerebro es sensible."
+            },
+            {
+              "id": "b",
+              "texto": "Porque sin ovulación la progesterona sube y calma el ánimo",
+              "porque": "Falso: sin ovulación no se forma cuerpo lúteo y la progesterona no sube."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el ovario deja de producir la serotonina del cerebro",
+              "porque": "Falso: el ovario no fabrica la serotonina del cerebro."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la regla se adelanta y acorta el tiempo de molestias",
+              "porque": "Falso: el alivio viene de evitar los cambios de la fase lútea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "criterios",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer anota durante 2 ciclos, en la semana previa a la regla: hinchazón, dolor en las mamas, cansancio, más apetito e insomnio. Su ánimo es estable. ¿Cumple los criterios del trastorno disfórico?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, porque falta un síntoma del ánimo entre los principales",
+          "correcta": true,
+          "porque": "Se piden al menos 5, y uno debe ser tristeza, ansiedad, irritabilidad o cambios bruscos."
+        },
+        {
+          "id": "b",
+          "texto": "Sí, porque ya reúne cinco síntomas en la semana indicada",
+          "porque": "Falso: el número no basta sin uno del ánimo."
+        },
+        {
+          "id": "c",
+          "texto": "No, porque los síntomas del cuerpo no cuentan en ningún caso",
+          "porque": "Falso: cuentan para llegar a cinco, pero no pueden ser los únicos."
+        },
+        {
+          "id": "d",
+          "texto": "Sí, porque lo confirmó con un registro diario de dos ciclos",
+          "porque": "Falso: el registro confirma el momento, no reemplaza al síntoma del ánimo."
+        }
+      ],
+      "fuentes": [
+        "sp-premenstrual",
+        "aafp-premenstrual-2016",
+        "msd-premenstrual"
+      ],
+      "seccion": "el-trastorno-disforico-premenstrual",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué cuatro síntomas son los principales del trastorno disfórico premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tristeza marcada, ansiedad, irritabilidad y cambios bruscos",
+              "correcta": true,
+              "porque": "Hace falta al menos uno de ellos."
+            },
+            {
+              "id": "b",
+              "texto": "Insomnio, cansancio, aumento del apetito y falta de concentración",
+              "porque": "Falso: suman para llegar a cinco, pero no son los principales."
+            },
+            {
+              "id": "c",
+              "texto": "Dolor en las mamas, hinchazón, dolor de cabeza y cansancio",
+              "porque": "Falso: son frecuentes, pero no bastan sin uno del ánimo."
+            },
+            {
+              "id": "d",
+              "texto": "Tristeza marcada, cólico, sangrado abundante e hinchazón",
+              "porque": "Falso: el cólico y el sangrado no forman parte de los principales."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una paciente tiene irritabilidad intensa, ansiedad, llanto fácil, insomnio y dificultad para concentrarse. Ocurre en 3 de los 12 ciclos del último año. ¿Qué criterio no se cumple?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que ocurra en la mayoría de los ciclos del último año",
+              "correcta": true,
+              "porque": "Tres de doce es una minoría."
+            },
+            {
+              "id": "b",
+              "texto": "Que haya al menos cinco síntomas distintos en cada ciclo",
+              "porque": "Falso: tiene cinco."
+            },
+            {
+              "id": "c",
+              "texto": "Que uno de los síntomas sea de los principales del ánimo",
+              "porque": "Falso: la irritabilidad y la ansiedad lo son."
+            },
+            {
+              "id": "d",
+              "texto": "Que haya algún síntoma del cuerpo, como dolor o hinchazón",
+              "porque": "Falso: los del cuerpo pueden contar, pero no son obligatorios."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer cumple los síntomas, pero dice que \"no le cambian nada\": trabaja, descansa y convive igual, sin malestar. ¿Qué concluyes sobre el trastorno disfórico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No se cumple, porque falta malestar o interferencia importante",
+              "correcta": true,
+              "porque": "El efecto en la vida forma parte de los criterios."
+            },
+            {
+              "id": "b",
+              "texto": "Se cumple, porque lo único que se cuenta es el número de síntomas",
+              "porque": "Falso: también se pide un efecto importante."
+            },
+            {
+              "id": "c",
+              "texto": "Se cumple, siempre que los síntomas desaparezcan tras la regla",
+              "porque": "Falso: el momento es necesario, pero no suficiente."
+            },
+            {
+              "id": "d",
+              "texto": "No se cumple, porque quien lo tiene no puede trabajar ningún día",
+              "porque": "Falso: no se exige una incapacidad total."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿En qué se diferencia el trastorno disfórico del síndrome premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es más grave, domina el ánimo y tiene criterios estrictos",
+              "correcta": true,
+              "porque": "Forma parte del mismo espectro, en su extremo más intenso."
+            },
+            {
+              "id": "b",
+              "texto": "Aparece después de la regla, y el síndrome aparece antes",
+              "porque": "Falso: los dos aparecen en la fase lútea."
+            },
+            {
+              "id": "c",
+              "texto": "Da solo síntomas del cuerpo, y el síndrome solo del ánimo",
+              "porque": "Falso: en el disfórico domina el ánimo."
+            },
+            {
+              "id": "d",
+              "texto": "Se confirma con un análisis de hormonas, y el síndrome no lo necesita",
+              "porque": "Falso: ninguno se confirma con hormonas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patron",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "El registro de una mujer muestra tristeza y desinterés todos los días del mes, con más intensidad la semana previa a la regla. ¿Qué sugiere?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una depresión que empeora antes de la regla",
+          "correcta": true,
+          "porque": "No hay días libres: es el patrón de empeoramiento premenstrual."
+        },
+        {
+          "id": "b",
+          "texto": "Un trastorno disfórico premenstrual ya confirmado",
+          "porque": "Falso: el disfórico casi desaparece la semana después de la regla."
+        },
+        {
+          "id": "c",
+          "texto": "Un síndrome premenstrual que dura más de lo habitual",
+          "porque": "Falso: el síndrome deja días libres."
+        },
+        {
+          "id": "d",
+          "texto": "Un patrón normal, porque el ciclo siempre baja el ánimo",
+          "porque": "Falso: una tristeza diaria no es normal y necesita atención."
+        }
+      ],
+      "fuentes": [
+        "exacerbacion-premenstrual-2024",
+        "aafp-acog-premenstrual",
+        "aafp-premenstrual-2016"
+      ],
+      "seccion": "tres-patrones-que-se-confunden",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué separa el empeoramiento premenstrual de un trastorno premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los síntomas siguen presentes después de la regla",
+              "correcta": true,
+              "porque": "En el trastorno premenstrual, esa semana queda libre."
+            },
+            {
+              "id": "b",
+              "texto": "Que los síntomas son más leves en los días previos a la regla",
+              "porque": "Falso: es al revés, se hacen más intensos."
+            },
+            {
+              "id": "c",
+              "texto": "Que los síntomas solo aparecen cuando no hay ovulación",
+              "porque": "Falso: lo que lo define es una enfermedad de base que no desaparece."
+            },
+            {
+              "id": "d",
+              "texto": "Que los síntomas afectan al cuerpo y no al ánimo",
+              "porque": "Falso: puede empeorar tanto una depresión como una migraña."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer con epilepsia tiene más crisis en los días previos a la regla, y algunas también en otras semanas. ¿Cómo se llama y qué implica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es un empeoramiento premenstrual, y hay que tratar la epilepsia",
+              "correcta": true,
+              "porque": "La enfermedad de base existe todo el mes."
+            },
+            {
+              "id": "b",
+              "texto": "Es un trastorno disfórico, y basta con tratar los días de la fase lútea",
+              "porque": "Falso: el disfórico es del ánimo, y aquí hay crisis en otras semanas."
+            },
+            {
+              "id": "c",
+              "texto": "Es una coincidencia, y el ciclo no puede influir en las crisis",
+              "porque": "Falso: se conoce que las crisis pueden aumentar antes de la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Es un síndrome premenstrual, y las crisis cederán al tratarlo",
+              "porque": "Falso: las crisis son de la epilepsia y necesitan su propio tratamiento."
+            }
+          ],
+          "fuentes": [
+            "msd-premenstrual",
+            "exacerbacion-premenstrual-2024"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una paciente con ansiedad ya tratada está bien casi todo el mes. La semana previa a la regla aparecen llanto, irritabilidad y desesperanza que antes no tenía, y luego se van. ¿Qué es más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que además tenga un trastorno premenstrual",
+              "correcta": true,
+              "porque": "Los síntomas son distintos y dejan días libres. Las dos cosas pueden coincidir."
+            },
+            {
+              "id": "b",
+              "texto": "Que la ansiedad explique todos sus síntomas",
+              "porque": "Falso: son síntomas nuevos que solo salen en la fase lútea."
+            },
+            {
+              "id": "c",
+              "texto": "Que el tratamiento de la ansiedad falle una semana",
+              "porque": "Falso: no explica por qué se repite con el ciclo ni que los síntomas sean otros."
+            },
+            {
+              "id": "d",
+              "texto": "Que tener ansiedad descarte lo premenstrual",
+              "porque": "Falso: un trastorno no excluye al otro."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "Unos síntomas suben y bajan sin orden, tanto antes como después de la regla. ¿Qué se hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Buscar otra causa, porque no siguen el ciclo",
+              "correcta": true,
+              "porque": "Sin relación con la fase lútea, no se sostiene un trastorno premenstrual."
+            },
+            {
+              "id": "b",
+              "texto": "Tratarlos como premenstruales, por ser frecuentes",
+              "porque": "Falso: la frecuencia no demuestra relación con el ciclo."
+            },
+            {
+              "id": "c",
+              "texto": "Repetir el registro hasta que aparezca el patrón",
+              "porque": "Falso: un registro bien hecho ya informa; insistir retrasa la búsqueda de la causa."
+            },
+            {
+              "id": "d",
+              "texto": "Medir la progesterona, para ver cuándo empiezan",
+              "porque": "Falso: la hormona no explica síntomas que no siguen el ciclo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "registro",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer describe un trastorno disfórico muy claro, pero nunca lo ha anotado. No está en peligro. ¿Qué paso confirma el diagnóstico?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un registro diario de síntomas durante dos ciclos",
+          "correcta": true,
+          "porque": "Muestra si ceden con la regla y dejan días libres."
+        },
+        {
+          "id": "b",
+          "texto": "Un cuestionario sobre cómo recuerda ella el último año",
+          "porque": "Falso: el recuerdo exagera la relación con el ciclo."
+        },
+        {
+          "id": "c",
+          "texto": "Un análisis de hormonas en la semana de la regla",
+          "porque": "Falso: los niveles suelen ser normales."
+        },
+        {
+          "id": "d",
+          "texto": "Una ecografía de los ovarios antes de la regla",
+          "porque": "Falso: el diagnóstico depende de los síntomas y su momento, no de una imagen."
+        }
+      ],
+      "fuentes": [
+        "aafp-premenstrual-2016",
+        "sp-premenstrual"
+      ],
+      "seccion": "como-se-confirma",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué no basta con preguntar \"¿le pasa antes de la regla?\"?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque al recordar se exagera la relación con el ciclo",
+              "correcta": true,
+              "porque": "El registro del día corrige ese error."
+            },
+            {
+              "id": "b",
+              "texto": "Porque las pacientes suelen ocultar lo que sienten esos días",
+              "porque": "Falso: el problema es cómo funciona el recuerdo, no la intención."
+            },
+            {
+              "id": "c",
+              "texto": "Porque los síntomas del ánimo no se pueden describir",
+              "porque": "Falso: sí se describen; lo difícil es recordar bien el momento."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo un análisis permite saber cuándo ocurre",
+              "porque": "Falso: el momento se conoce anotando los síntomas cada día."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una paciente anotó solo los días malos. Trae una hoja con seis fechas y ningún dato del resto del mes. ¿Qué le falta al registro?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Los días buenos, para ver si hay una temporada libre",
+              "correcta": true,
+              "porque": "Sin ellos no se distingue de un empeoramiento de otra enfermedad."
+            },
+            {
+              "id": "b",
+              "texto": "El peso de cada día, porque la hinchazón es obligatoria",
+              "porque": "Falso: la hinchazón no es obligatoria."
+            },
+            {
+              "id": "c",
+              "texto": "La temperatura de cada día, porque hay que probar que ovula",
+              "porque": "Falso: no se exige para el diagnóstico."
+            },
+            {
+              "id": "d",
+              "texto": "Nada, porque lo importante es contar los días malos",
+              "porque": "Falso: lo decisivo es comparar unos días con otros."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué debe incluir cada día un registro útil?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sangrado, síntomas, intensidad y efecto en la vida",
+              "correcta": true,
+              "porque": "Así se relaciona cada síntoma con el ciclo y con lo que limita."
+            },
+            {
+              "id": "b",
+              "texto": "Sangrado, peso, temperatura y horas de ejercicio",
+              "porque": "Falso: pueden interesar, pero no muestran qué síntomas hay ni cuánto afectan."
+            },
+            {
+              "id": "c",
+              "texto": "Solo los síntomas más fuertes de toda la semana",
+              "porque": "Falso: un resumen semanal depende del recuerdo y pierde los días libres."
+            },
+            {
+              "id": "d",
+              "texto": "Alimentos, medicamentos y resultados de los análisis",
+              "porque": "Falso: sin síntomas ni sangrado no se ve el patrón."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una paciente con síntomas graves pregunta si debe esperar dos meses de registro para recibir ayuda. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no: se puede apoyar ya, con un diagnóstico provisional",
+              "correcta": true,
+              "porque": "El registro confirma después, pero no obliga a esperar."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí: sin el registro completo no se puede ofrecer nada",
+              "porque": "Falso: esperar sin apoyo puede ser peligroso si los síntomas son graves."
+            },
+            {
+              "id": "c",
+              "texto": "Que no: el registro ya no aporta nada si los síntomas son graves",
+              "porque": "Falso: sigue siendo útil para confirmar y ajustar el tratamiento."
+            },
+            {
+              "id": "d",
+              "texto": "Que sí, salvo que un análisis de hormonas lo confirme antes",
+              "porque": "Falso: el análisis no lo confirma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "descartar",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer dice tener \"síndrome premenstrual\". Está cansada todo el mes, ha subido de peso, tiene frío y estreñimiento. ¿Qué haces?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estudiar la tiroides, porque no hay relación con el ciclo",
+          "correcta": true,
+          "porque": "El cansancio constante, el frío y el estreñimiento orientan a un hipotiroidismo."
+        },
+        {
+          "id": "b",
+          "texto": "Confirmar el síndrome, porque el cansancio es muy típico",
+          "porque": "Falso: el cansancio típico deja días libres, y aquí dura todo el mes."
+        },
+        {
+          "id": "c",
+          "texto": "Pedir estradiol y progesterona antes de pensar en otra cosa",
+          "porque": "Falso: esas hormonas no explican el cuadro."
+        },
+        {
+          "id": "d",
+          "texto": "Esperar a que complete un año entero de registro de síntomas",
+          "porque": "Falso: hay datos de otra enfermedad que se deben estudiar ya."
+        }
+      ],
+      "fuentes": [
+        "aafp-premenstrual-2016",
+        "sp-premenstrual",
+        "sp-premenstrual-2023"
+      ],
+      "seccion": "como-se-confirma",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cuándo se piden análisis en un posible trastorno premenstrual?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando los síntomas hacen sospechar otra causa",
+              "correcta": true,
+              "porque": "No hay un examen que confirme el trastorno; se piden para descartar."
+            },
+            {
+              "id": "b",
+              "texto": "Siempre, para confirmar que falta progesterona",
+              "porque": "Falso: los niveles suelen ser normales y no confirman nada."
+            },
+            {
+              "id": "c",
+              "texto": "Solo si los tratamientos no logran funcionar",
+              "porque": "Falso: la sospecha de otra enfermedad se estudia desde el principio."
+            },
+            {
+              "id": "d",
+              "texto": "Nunca, porque basta con el relato de la paciente",
+              "porque": "Falso: si algo sugiere otra enfermedad, se estudia."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer de 47 años con ciclos cada vez más irregulares tiene irritabilidad que a veces sigue después de la regla. ¿Qué factor conviene considerar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La cercanía de la menopausia, que cambia el patrón",
+              "correcta": true,
+              "porque": "En esa etapa los síntomas pueden durar hasta después de la regla."
+            },
+            {
+              "id": "b",
+              "texto": "Una falta de hierro, que vuelve irregulares los ciclos",
+              "porque": "Falso: la anemia da cansancio, pero no explica unos ciclos que cambian a esta edad."
+            },
+            {
+              "id": "c",
+              "texto": "El fin de la fertilidad, que descarta un embarazo",
+              "porque": "Falso: con ciclos irregulares aún puede haber embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Un trastorno disfórico seguro, por la irritabilidad",
+              "porque": "Falso: sin días libres claros no se puede afirmar."
+            }
+          ],
+          "fuentes": [
+            "msd-premenstrual",
+            "sp-premenstrual-2023"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una paciente toma alcohol casi solo los fines de semana, y su ansiedad aparece los lunes, sin importar el momento del ciclo. ¿Qué orienta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los síntomas siguen al consumo y no a la regla",
+              "correcta": true,
+              "porque": "Las sustancias son una de las causas que se descartan."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene un trastorno disfórico con días cambiantes",
+              "porque": "Falso: el disfórico sigue la fase lútea."
+            },
+            {
+              "id": "c",
+              "texto": "Que el alcohol le alivia un síndrome premenstrual",
+              "porque": "Falso: los síntomas no guardan relación con el ciclo."
+            },
+            {
+              "id": "d",
+              "texto": "Que hace falta medir sus hormonas todos los lunes",
+              "porque": "Falso: el patrón ya apunta al consumo."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se pregunta por temporadas de euforia o de energía excesiva?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque un trastorno bipolar puede confundirse con esto",
+              "correcta": true,
+              "porque": "Cambia el tratamiento, sobre todo si se piensa en un antidepresivo."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la euforia es uno de los síntomas principales",
+              "porque": "Falso: los principales son tristeza, ansiedad, irritabilidad y cambios bruscos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque demuestra que la progesterona está demasiado alta",
+              "porque": "Falso: la euforia no mide ninguna hormona."
+            },
+            {
+              "id": "d",
+              "texto": "Porque confirma que los síntomas ceden tras la regla",
+              "porque": "Falso: el alivio se comprueba con el registro."
+            }
+          ],
+          "fuentes": [
+            "rcog-gtg48",
+            "cochrane-isrs-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una paciente con trastorno disfórico dice en voz baja: \"antes de la regla pienso que sería mejor no estar\". ¿Qué haces primero?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Preguntarle directamente, en privado, si piensa en hacerse daño",
+          "correcta": true,
+          "porque": "Preguntar no da la idea, y permite saber si está a salvo."
+        },
+        {
+          "id": "b",
+          "texto": "Tranquilizarla, porque esas ideas suelen irse al empezar la regla",
+          "porque": "Falso: que cedan después no quita el riesgo de ahora."
+        },
+        {
+          "id": "c",
+          "texto": "Cambiar de tema, para no aumentar esas ideas al nombrarlas",
+          "porque": "Falso: preguntar no las aumenta, y callar la deja sola."
+        },
+        {
+          "id": "d",
+          "texto": "Pedirle que lo anote en el registro y lo revise en dos meses",
+          "porque": "Falso: el registro no puede retrasar una valoración de seguridad."
+        }
+      ],
+      "fuentes": [
+        "oms-suicidio",
+        "msd-suicidio",
+        "msd-premenstrual"
+      ],
+      "seccion": "preguntar-por-ideas-de-hacerse-dano",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "En la consulta, una mujer dice que hoy piensa en quitarse la vida y que no se siente a salvo. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No dejarla sola y buscar atención de urgencias ya",
+              "correcta": true,
+              "porque": "Hay peligro inmediato: se acompaña hasta que la atiendan."
+            },
+            {
+              "id": "b",
+              "texto": "Darle una cita prioritaria para la semana siguiente",
+              "porque": "Falso: el peligro es ahora y no puede esperar."
+            },
+            {
+              "id": "c",
+              "texto": "Pedirle que prometa no hacerlo y dejarla ir a casa",
+              "porque": "Falso: una promesa no la protege ni reemplaza la atención."
+            },
+            {
+              "id": "d",
+              "texto": "Darle el número de la línea y terminar la consulta",
+              "porque": "Falso: la línea ayuda, pero no reemplaza a urgencias en un peligro inmediato."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué dice la Organización Mundial de la Salud sobre preguntar por el suicidio?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que preguntar no lo provoca y suele aliviar",
+              "correcta": true,
+              "porque": "Ayuda a que la persona se sienta comprendida."
+            },
+            {
+              "id": "b",
+              "texto": "Que solo debe preguntarlo un especialista",
+              "porque": "Falso: cualquier persona cercana o de salud puede preguntar y acompañar."
+            },
+            {
+              "id": "c",
+              "texto": "Que conviene esperar a que sea ella quien lo diga",
+              "porque": "Falso: esperar puede hacer que nadie se entere."
+            },
+            {
+              "id": "d",
+              "texto": "Que es mejor usar rodeos para no asustar",
+              "porque": "Falso: se recomienda hablarlo abiertamente, con calma."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una paciente cuenta que tuvo ideas de hacerse daño el mes pasado. Hoy dice estar bien y a salvo. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tomarlo en serio, preguntar más y acordar apoyo y a quién llamar",
+              "correcta": true,
+              "porque": "Puede repetirse en la próxima fase lútea; conviene tener un plan antes."
+            },
+            {
+              "id": "b",
+              "texto": "Anotarlo y seguir con la consulta, porque lo que importa es cómo está hoy",
+              "porque": "Falso: el antecedente cuenta, y los síntomas vuelven con el ciclo."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que no lo repita, porque asusta a su familia",
+              "porque": "Falso: juzgarla puede hacer que no vuelva a contarlo."
+            },
+            {
+              "id": "d",
+              "texto": "Avisar a su familia sin decírselo, para que la vigilen",
+              "porque": "Falso: si no hay peligro inmediato, se acuerda con ella a quién avisar."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo encaja la línea 106 en la atención de una persona con ideas de suicidio en Colombia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Orienta a cualquier hora, pero no reemplaza a urgencias",
+              "correcta": true,
+              "porque": "Es la línea nacional de salud mental, atendida las 24 horas."
+            },
+            {
+              "id": "b",
+              "texto": "Reemplaza la consulta, y con ella ya no hace falta más",
+              "porque": "Falso: es un apoyo; se sigue necesitando atención de salud."
+            },
+            {
+              "id": "c",
+              "texto": "Atiende solo de día y a quien ya tiene un diagnóstico escrito",
+              "porque": "Falso: atiende las 24 horas y no exige un diagnóstico."
+            },
+            {
+              "id": "d",
+              "texto": "Sirve para pedir una cita con ginecología en su ciudad",
+              "porque": "Falso: es de orientación en salud mental."
+            }
+          ],
+          "fuentes": [
+            "minsalud-lineas-2026",
+            "oms-suicidio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paso-uno",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer con síndrome premenstrual moderado no quiere medicamentos por ahora y está a salvo. ¿Qué opción tiene mejor respaldo para sus síntomas del ánimo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La terapia cognitivo-conductual, además de sueño y ejercicio",
+          "correcta": true,
+          "porque": "Mejora los síntomas del ánimo y no usa fármacos."
+        },
+        {
+          "id": "b",
+          "texto": "La progesterona natural, porque no se considera un medicamento",
+          "porque": "Falso: es un medicamento, y no se ha demostrado que sirva."
+        },
+        {
+          "id": "c",
+          "texto": "El reposo en cama durante toda la semana previa a la regla",
+          "porque": "Falso: se recomienda actividad regular, no reposo."
+        },
+        {
+          "id": "d",
+          "texto": "Una dieta sin nada de grasa durante los días de la regla",
+          "porque": "Falso: no hay respaldo para eso, y los síntomas son previos a la regla."
+        }
+      ],
+      "fuentes": [
+        "aafp-premenstrual-2016",
+        "aafp-acog-premenstrual",
+        "carlini-2022"
+      ],
+      "seccion": "paso-1-para-todas",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué significa que el calcio tenga evidencia \"nivel B\" en la AAFP (2016)?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los datos son limitados o no del todo coherentes",
+              "correcta": true,
+              "porque": "Puede ayudar, pero con menos seguridad que un nivel A."
+            },
+            {
+              "id": "b",
+              "texto": "Que es la segunda opción después de los antidepresivos",
+              "porque": "Falso: la letra mide la calidad de los datos, no el orden de uso."
+            },
+            {
+              "id": "c",
+              "texto": "Que está demostrado sin dudas en estudios de calidad",
+              "porque": "Falso: eso sería un nivel A."
+            },
+            {
+              "id": "d",
+              "texto": "Que se recomienda solo por la opinión de expertos",
+              "porque": "Falso: eso sería un nivel C."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una paciente mejora con calcio y ejercicio y pregunta si \"ya está demostrado que cura\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que puede ayudar a aliviar, aunque el respaldo es limitado",
+              "correcta": true,
+              "porque": "Es honesto con la evidencia y no le quita valor a su mejoría."
+            },
+            {
+              "id": "b",
+              "texto": "Que cura el trastorno, siempre que lo tome toda la vida",
+              "porque": "Falso: alivia síntomas; no se ha demostrado una cura."
+            },
+            {
+              "id": "c",
+              "texto": "Que es solo sugestión, y debe dejarlo cuanto antes",
+              "porque": "Falso: hay estudios a favor, aunque limitados."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo sirve si además quita por completo la sal de la dieta",
+              "porque": "Falso: su posible beneficio no depende de eso."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es la limitación principal del respaldo al ejercicio en estos síntomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no viene de ensayos sólidos, aunque se recomienda",
+              "correcta": true,
+              "porque": "Tiene otros beneficios para la salud y poco riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "Que los ensayos demostraron que empeora el ánimo",
+              "porque": "Falso: se asocia a mejoría, no a empeoramiento."
+            },
+            {
+              "id": "c",
+              "texto": "Que solo ayuda a quien ya toma además un antidepresivo",
+              "porque": "Falso: se propone para todas, con o sin medicamentos."
+            },
+            {
+              "id": "d",
+              "texto": "Que ninguna guía lo ha llegado a recomendar aún",
+              "porque": "Falso: ACOG lo recomienda, según StatPearls."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer con síntomas graves recibe solo el consejo de \"dormir mejor\" durante un año, sin mejoría. ¿Qué faltó?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ofrecerle el paso siguiente, sin quedarse en los hábitos",
+              "correcta": true,
+              "porque": "Los hábitos acompañan, pero no reemplazan un tratamiento eficaz si es grave."
+            },
+            {
+              "id": "b",
+              "texto": "Repetir el mismo consejo otro año más, para darle más tiempo",
+              "porque": "Falso: sin mejoría y con síntomas graves, hay que avanzar."
+            },
+            {
+              "id": "c",
+              "texto": "Pasar directamente a la cirugía de ovarios sin más pasos",
+              "porque": "Falso: es el último recurso, después de otras opciones."
+            },
+            {
+              "id": "d",
+              "texto": "Decirle que los síntomas graves no tienen tratamiento",
+              "porque": "Falso: hay opciones con buen respaldo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isrs",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según Cochrane (2024), ¿qué se sabe de tomar un ISRS solo en la fase lútea?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que ayuda, aunque quizá menos que tomarlo a diario",
+          "correcta": true,
+          "porque": "Las dos formas superan al placebo, con certeza moderada."
+        },
+        {
+          "id": "b",
+          "texto": "Que no ayuda, porque necesita semanas para actuar",
+          "porque": "Falso: aquí actúa rápido, en días."
+        },
+        {
+          "id": "c",
+          "texto": "Que ayuda más que tomarlo todos los días del mes",
+          "porque": "Falso: la forma continua probablemente ayuda más."
+        },
+        {
+          "id": "d",
+          "texto": "Que solo ayuda a quien también tiene una depresión previa",
+          "porque": "Falso: se estudió en trastornos premenstruales, sin depresión previa."
+        }
+      ],
+      "fuentes": [
+        "cochrane-isrs-2024",
+        "aafp-isrs-2026",
+        "aafp-acog-premenstrual"
+      ],
+      "seccion": "paso-2-medicamentos",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una paciente con trastorno disfórico prefiere no tomar un antidepresivo todo el mes. No hay contraindicaciones. ¿Qué puede saber?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tomarlo solo en la fase lútea también es una opción",
+              "correcta": true,
+              "porque": "Si no basta o se le olvida, se puede pasar a la forma continua."
+            },
+            {
+              "id": "b",
+              "texto": "Que si no lo toma todos los días no tendrá ningún efecto",
+              "porque": "Falso: la forma intermitente también superó al placebo."
+            },
+            {
+              "id": "c",
+              "texto": "Que debe empezarlo con la regla y suspenderlo al ovular",
+              "porque": "Falso: es al revés; se toma en la fase lútea."
+            },
+            {
+              "id": "d",
+              "texto": "Que basta con una sola toma el día que se sienta peor",
+              "porque": "Falso: las formas estudiadas cubren la fase lútea o todo el ciclo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Un colega dice que un ISRS \"tardará semanas, como en la depresión\". ¿Cómo lo corriges para los trastornos premenstruales?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aquí el alivio puede llegar en pocos días",
+              "correcta": true,
+              "porque": "Por eso puede usarse solo en la fase lútea."
+            },
+            {
+              "id": "b",
+              "texto": "Aquí tarda aún más, cerca de medio año",
+              "porque": "Falso: el efecto es más rápido que en la depresión."
+            },
+            {
+              "id": "c",
+              "texto": "Aquí no alivia el ánimo, solo la hinchazón",
+              "porque": "Falso: el ánimo es lo que más justifica su uso."
+            },
+            {
+              "id": "d",
+              "texto": "Aquí solo actúa si se deja de ovular",
+              "porque": "Falso: no funciona frenando la ovulación."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se habla de certeza \"moderada\" y no \"alta\" para los ISRS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque los estudios tienen fallos y mucho dinero de la industria",
+              "correcta": true,
+              "porque": "Cochrane pide leer los resultados con cautela, aunque son favorables."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la mitad de los estudios no encontró ninguna mejoría en las pacientes",
+              "porque": "Falso: el conjunto fue favorable; el problema es la calidad de los datos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque nunca se han comparado los ISRS con un placebo",
+              "porque": "Falso: la revisión reunió ensayos contra placebo."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo se probaron en mujeres después de la menopausia",
+              "porque": "Falso: se estudiaron mujeres en edad reproductiva."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer empieza un ISRS y a los dos días tiene náuseas leves. Está a salvo y su ánimo no ha empeorado. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es una molestia frecuente, que se vigila y se conversa",
+              "correcta": true,
+              "porque": "Las náuseas son de los efectos más comunes. Si persisten o empeoran, se ajusta."
+            },
+            {
+              "id": "b",
+              "texto": "Es una señal segura de embarazo, porque los ISRS no dan náuseas",
+              "porque": "Falso: los ISRS sí dan náuseas; el embarazo se pregunta antes de empezar."
+            },
+            {
+              "id": "c",
+              "texto": "Es una alergia, y no podrá volver a tomar ningún antidepresivo",
+              "porque": "Falso: las náuseas aisladas no indican una alergia."
+            },
+            {
+              "id": "d",
+              "texto": "Es la prueba de que el medicamento no le va a hacer ningún efecto",
+              "porque": "Falso: una molestia inicial no predice que falle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anticonceptivos",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer sin contraindicaciones tiene hinchazón y dolor en las mamas antes de la regla, y quiere anticoncepción. ¿Qué opción encaja con las dos necesidades?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un anticonceptivo combinado, si lo prefiere",
+          "correcta": true,
+          "porque": "Ayuda más con los síntomas físicos y evita el embarazo."
+        },
+        {
+          "id": "b",
+          "texto": "Un ISRS, que también evita el embarazo",
+          "porque": "Falso: los ISRS no son anticonceptivos."
+        },
+        {
+          "id": "c",
+          "texto": "Un sauzgatillo, que frena la ovulación",
+          "porque": "Falso: no es un anticonceptivo y su respaldo es débil."
+        },
+        {
+          "id": "d",
+          "texto": "Un antiinflamatorio, tomado a diario todo el mes",
+          "porque": "Falso: puede aliviar el dolor, pero no evita el embarazo."
+        }
+      ],
+      "fuentes": [
+        "aafp-acog-premenstrual",
+        "sp-premenstrual",
+        "cochrane-drospirenona-2023",
+        "msd-premenstrual"
+      ],
+      "seccion": "paso-2-medicamentos",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué síntoma mejora menos con los anticonceptivos combinados?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La tristeza",
+              "correcta": true,
+              "porque": "Si domina el ánimo, suele elegirse primero un ISRS."
+            },
+            {
+              "id": "b",
+              "texto": "El dolor",
+              "porque": "Falso: ayudan con el dolor en las mamas y los cólicos."
+            },
+            {
+              "id": "c",
+              "texto": "La hinchazón",
+              "porque": "Falso: es uno de los síntomas físicos que alivian."
+            },
+            {
+              "id": "d",
+              "texto": "El sangrado",
+              "porque": "Falso: también pueden reducir un sangrado abundante."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué dejó sin responder la revisión Cochrane de 2023 sobre la drospirenona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si sirve después de tres ciclos o supera a otras píldoras",
+              "correcta": true,
+              "porque": "Encontró una posible mejoría, con certeza baja."
+            },
+            {
+              "id": "b",
+              "texto": "Si produce más molestias que el placebo durante su uso",
+              "porque": "Falso: sí lo estudió, y encontró más efectos adversos."
+            },
+            {
+              "id": "c",
+              "texto": "Si mejora los síntomas cuando se compara con el placebo",
+              "porque": "Falso: lo estudió, y puede mejorarlos."
+            },
+            {
+              "id": "d",
+              "texto": "Si las mujeres que participaron tenían un trastorno disfórico",
+              "porque": "Falso: se sabe que la mayoría lo tenía."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una paciente con trastorno disfórico, sobre todo con tristeza y ansiedad, toma un anticonceptivo combinado desde hace 4 meses. El cuerpo mejoró; el ánimo, no. Está a salvo. ¿Qué lo explica?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que estos anticonceptivos ayudan más con el cuerpo que con el ánimo",
+              "correcta": true,
+              "porque": "Conviene revisar opciones con mejor respaldo para el ánimo."
+            },
+            {
+              "id": "b",
+              "texto": "Que el trastorno estaba mal diagnosticado, porque no mejoró del todo",
+              "porque": "Falso: una respuesta parcial no descarta el diagnóstico."
+            },
+            {
+              "id": "c",
+              "texto": "Que el ánimo siempre tarda por lo menos un año en responder a la píldora",
+              "porque": "Falso: no hay respaldo para ese plazo."
+            },
+            {
+              "id": "d",
+              "texto": "Que le faltaba progesterona, y debe añadirla aparte cada mes",
+              "porque": "Falso: no se ha demostrado que añadir progesterona sirva."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer que busca un embarazo pregunta por un anticonceptivo para sus síntomas premenstruales. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que evitaría el embarazo, y hay otras opciones que revisar",
+              "correcta": true,
+              "porque": "La elección depende también de sus planes; primero se pregunta por un embarazo actual."
+            },
+            {
+              "id": "b",
+              "texto": "Que lo tome, porque a esa dosis no impide quedar embarazada",
+              "porque": "Falso: su función es evitar el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Que ya no puede recibir ningún tratamiento hasta dar a luz",
+              "porque": "Falso: hay medidas y terapias posibles mientras lo busca."
+            },
+            {
+              "id": "d",
+              "texto": "Que lo use solo en la fase lútea, y así no afecta a la fertilidad",
+              "porque": "Falso: no se usa así, y no serviría para ninguna de las dos cosas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escalon-tres",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer con trastorno disfórico grave no mejoró con terapia, dos ISRS ni un anticonceptivo. El especialista propone un análogo de GnRH. ¿Qué precio tiene ese alivio?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Molestias de menopausia y, con el tiempo, daño en el hueso",
+          "correcta": true,
+          "porque": "Por eso suele acompañarse de hormonas y se vigila."
+        },
+        {
+          "id": "b",
+          "texto": "Más ovulaciones cada mes, con síntomas más intensos al final",
+          "porque": "Falso: frena el ovario, no lo estimula."
+        },
+        {
+          "id": "c",
+          "texto": "Pérdida definitiva de la ovulación desde la primera dosis",
+          "porque": "Falso: frena el ovario mientras se usa; lo definitivo es la cirugía."
+        },
+        {
+          "id": "d",
+          "texto": "Ninguno, porque es la primera opción en casos leves y graves",
+          "porque": "Falso: se reserva para casos graves que no responden a lo demás."
+        }
+      ],
+      "fuentes": [
+        "cochrane-gnrh-2025",
+        "sp-premenstrual",
+        "msd-premenstrual"
+      ],
+      "seccion": "paso-3-con-especialista",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué los análogos de GnRH alivian los trastornos premenstruales?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque frenan el ovario y con él los cambios del ciclo",
+              "correcta": true,
+              "porque": "Sin fase lútea, el cerebro no recibe esas variaciones."
+            },
+            {
+              "id": "b",
+              "texto": "Porque aumentan la serotonina que hay entre las neuronas",
+              "porque": "Falso: eso lo hacen los ISRS."
+            },
+            {
+              "id": "c",
+              "texto": "Porque reponen la progesterona que falta antes de la regla",
+              "porque": "Falso: no la reponen, y no se ha demostrado que falte."
+            },
+            {
+              "id": "d",
+              "texto": "Porque adelantan la regla y acortan la fase lútea",
+              "porque": "Falso: no la acortan; suprimen el ciclo del ovario."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué lugar ocupa la cirugía de ovarios en estos trastornos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El último, para casos graves que no mejoran con lo demás",
+              "correcta": true,
+              "porque": "Es definitiva y provoca una menopausia inmediata."
+            },
+            {
+              "id": "b",
+              "texto": "El primero, cuando la paciente ya no desea tener hijos",
+              "porque": "Falso: no desear hijos no basta; hay opciones menos agresivas."
+            },
+            {
+              "id": "c",
+              "texto": "El segundo, justo después de probar con calcio y ejercicio",
+              "porque": "Falso: antes están los medicamentos y los análogos de GnRH."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno, porque quitar los ovarios no cambia los síntomas",
+              "porque": "Falso: puede aliviarlos, porque termina el ciclo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una paciente con síntomas leves leyó que los análogos de GnRH \"son los que mejor funcionan\" y los pide. ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que alivian, pero sus efectos no se justifican en un caso leve",
+              "correcta": true,
+              "porque": "Se elige según la gravedad, los riesgos y lo que ella prefiere."
+            },
+            {
+              "id": "b",
+              "texto": "Que no alivian más que el placebo, y por eso ya no se usan",
+              "porque": "Falso: superan al placebo; el problema son sus efectos."
+            },
+            {
+              "id": "c",
+              "texto": "Que los puede tomar sin control, porque imitan una hormona natural",
+              "porque": "Falso: provocan una menopausia temporal y exigen seguimiento."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo sirven después de haber quitado los dos ovarios",
+              "porque": "Falso: sin ovarios no tendría sentido frenarlos."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer recibe un análogo de GnRH por un trastorno disfórico grave y le añaden estrógeno y progesterona. Pregunta por qué, si \"las hormonas eran el problema\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la protegen de los efectos de una menopausia provocada",
+              "correcta": true,
+              "porque": "Cuidan el hueso y alivian los sofocos. Si vuelven los síntomas, debe avisar."
+            },
+            {
+              "id": "b",
+              "texto": "Que sirven para que vuelva a ovular mientras dura el tratamiento",
+              "porque": "Falso: el objetivo es que el ovario siga frenado."
+            },
+            {
+              "id": "c",
+              "texto": "Que son un error, porque nunca se combinan con ese medicamento",
+              "porque": "Falso: la combinación es habitual."
+            },
+            {
+              "id": "d",
+              "texto": "Que las necesita porque sus niveles eran bajos antes de tratarla",
+              "porque": "Falso: sus niveles eran normales; bajaron por el tratamiento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antes",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer de 30 años pide un anticonceptivo combinado para sus síntomas. Tiene migraña con aura. ¿Qué corresponde?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No usarlo y buscar con ella otra opción segura",
+          "correcta": true,
+          "porque": "Con migraña con aura no se usan anticonceptivos combinados, según los CDC (2024)."
+        },
+        {
+          "id": "b",
+          "texto": "Usarlo, porque el problema es solo el tabaco",
+          "porque": "Falso: la migraña con aura basta para no usarlo, aunque no fume."
+        },
+        {
+          "id": "c",
+          "texto": "Usarlo solo en la fase lútea, para bajar el riesgo",
+          "porque": "Falso: no se usa así, y el riesgo no desaparece."
+        },
+        {
+          "id": "d",
+          "texto": "Usarlo si tiene drospirenona, que es más segura",
+          "porque": "Falso: también lleva estrógeno, y se asocia a más coágulos que otros."
+        }
+      ],
+      "fuentes": [
+        "cdc-mec-2024",
+        "sp-isrs",
+        "cochrane-drospirenona-2023"
+      ],
+      "seccion": "antes-de-cualquier-medicamento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué cuatro cosas se preguntan antes de un anticonceptivo combinado?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Coágulos, migraña con aura, presión alta y tabaco",
+              "correcta": true,
+              "porque": "Además del embarazo y los medicamentos que toma."
+            },
+            {
+              "id": "b",
+              "texto": "Cólicos, acné, hinchazón y edad de la primera regla",
+              "porque": "Falso: ayudan a conocerla, pero no deciden si es seguro."
+            },
+            {
+              "id": "c",
+              "texto": "Tiroides, asma, anemia y número de embarazos previos",
+              "porque": "Falso: importan en la historia, pero no son los datos que deciden este riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Coágulos, estreñimiento, insomnio y tipo de dieta",
+              "porque": "Falso: solo los coágulos son un dato de seguridad en esa lista."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una paciente toma otro medicamento que aumenta la serotonina y alguien quiere añadirle un ISRS. ¿Cuál es el riesgo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un exceso peligroso de serotonina al sumar los dos",
+              "correcta": true,
+              "porque": "Por eso se revisa todo lo que toma, incluidas las plantas."
+            },
+            {
+              "id": "b",
+              "texto": "Que los dos se anulen y vuelvan los síntomas previos",
+              "porque": "Falso: el problema es que sus efectos se suman."
+            },
+            {
+              "id": "c",
+              "texto": "Que se adelante la regla y cambie el registro diario",
+              "porque": "Falso: el riesgo principal no es ese, sino el exceso de serotonina."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno, si los dos los recetó un profesional",
+              "porque": "Falso: hay que avisar siempre de lo que ya toma y revisarlo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer fuma 20 cigarrillos al día, tiene 38 años y quiere un anticonceptivo combinado para la hinchazón. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que en su caso no es seguro, y que revisarán otras opciones",
+              "correcta": true,
+              "porque": "Desde los 35 años, con 15 o más cigarrillos al día, no se usa, según los CDC (2024)."
+            },
+            {
+              "id": "b",
+              "texto": "Que puede usarlo si se compromete a hacer ejercicio todos los días",
+              "porque": "Falso: el ejercicio no quita ese riesgo."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede usarlo, porque el límite empieza a los 45 años",
+              "porque": "Falso: el criterio de los CDC es desde los 35."
+            },
+            {
+              "id": "d",
+              "texto": "Que no es seguro, y que por eso ya no tiene tratamiento",
+              "porque": "Falso: hay otras opciones, como la terapia o un ISRS si no hay contraindicación."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se pregunta por embarazo antes de elegir un ISRS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque algunos, como la paroxetina, pueden dañar al feto",
+              "correcta": true,
+              "porque": "La paroxetina se evita en el embarazo: al comienzo se asocia a más malformaciones del corazón."
+            },
+            {
+              "id": "b",
+              "texto": "Porque los ISRS impiden quedar embarazada mientras se usan",
+              "porque": "Falso: no son anticonceptivos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el embarazo es la causa del trastorno premenstrual",
+              "porque": "Falso: en el embarazo no hay fase lútea que se repita."
+            },
+            {
+              "id": "d",
+              "texto": "Porque los ISRS cambian el resultado de la prueba de embarazo",
+              "porque": "Falso: el motivo es la seguridad del feto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jovenes",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una joven de 17 años con trastorno disfórico empieza un ISRS. ¿Qué vigilancia es prioritaria?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Las ideas de hacerse daño y los cambios de conducta",
+          "correcta": true,
+          "porque": "En adolescentes y jóvenes, los antidepresivos pueden aumentar esas ideas."
+        },
+        {
+          "id": "b",
+          "texto": "La talla y el peso, para saber si dejó de crecer bien",
+          "porque": "Falso: el control del crecimiento es útil, pero la prioridad es su seguridad."
+        },
+        {
+          "id": "c",
+          "texto": "La progesterona, para saber si ya le hizo efecto",
+          "porque": "Falso: el efecto se ve en los síntomas, no en la hormona."
+        },
+        {
+          "id": "d",
+          "texto": "El sangrado, porque suele retirarse la regla",
+          "porque": "Falso: no es un efecto habitual, y no es lo más urgente."
+        }
+      ],
+      "fuentes": [
+        "sp-isrs",
+        "aafp-acog-premenstrual"
+      ],
+      "seccion": "antes-de-cualquier-medicamento",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Hasta qué edad se vigilan de forma especial las ideas de suicidio con un ISRS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hasta los 25 años",
+              "correcta": true,
+              "porque": "Es el grupo que señala la advertencia oficial de Estados Unidos."
+            },
+            {
+              "id": "b",
+              "texto": "Hasta los 18 años",
+              "porque": "Falso: el aviso incluye también a adultos jóvenes."
+            },
+            {
+              "id": "c",
+              "texto": "Hasta los 35 años",
+              "porque": "Falso: esa edad se usa para el tabaco y los anticonceptivos combinados."
+            },
+            {
+              "id": "d",
+              "texto": "Hasta la menopausia",
+              "porque": "Falso: a cualquier edad se pregunta, pero el aviso especial es para jóvenes."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Los padres de una adolescente preguntan si el aviso sobre el suicidio significa que \"nunca debe tomar un ISRS\". ¿Qué explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que se puede usar si hace falta, con vigilancia cercana",
+              "correcta": true,
+              "porque": "Se pesan beneficios y riesgos, y se acuerda qué hacer si aparecen esas ideas."
+            },
+            {
+              "id": "b",
+              "texto": "Que está prohibido, y solo quedan los productos naturales",
+              "porque": "Falso: no está prohibido, y esos productos tienen peor respaldo."
+            },
+            {
+              "id": "c",
+              "texto": "Que no hay riesgo, porque la dosis es solo en fase lútea",
+              "porque": "Falso: la vigilancia hace falta con cualquier forma de tomarlo."
+            },
+            {
+              "id": "d",
+              "texto": "Que se usa sin contárselo, para que ella no se preocupe",
+              "porque": "Falso: ella debe estar informada y participar en la decisión."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Dos semanas después de empezar un ISRS, una joven de 19 años dice que tiene ideas de hacerse daño que antes no tenía. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Valorar su seguridad ese mismo día y no dejarla sola",
+              "correcta": true,
+              "porque": "Puede ser efecto del medicamento o de su enfermedad; en ambos casos es urgente."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar a la siguiente regla, por si las ideas se van",
+              "porque": "Falso: la seguridad no espera al ciclo."
+            },
+            {
+              "id": "c",
+              "texto": "Pedirle que lo suspenda por su cuenta y llame en un mes",
+              "porque": "Falso: necesita una valoración inmediata, y el cambio se decide con quien la trata."
+            },
+            {
+              "id": "d",
+              "texto": "Subirle la dosis por teléfono, porque aún no hace efecto",
+              "porque": "Falso: unas ideas nuevas obligan a valorarla antes de cualquier cambio."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Qué se acuerda con una joven antes de empezar un ISRS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Qué señales vigilar y a quién acudir si aparecen",
+              "correcta": true,
+              "porque": "Así sabe cómo pedir ayuda desde el primer día."
+            },
+            {
+              "id": "b",
+              "texto": "Que no lo cuente en casa, para no preocupar a nadie",
+              "porque": "Falso: contar con alguien de confianza la protege."
+            },
+            {
+              "id": "c",
+              "texto": "Que lo deje en cuanto se sienta un poco mejor",
+              "porque": "Falso: los cambios se deciden con quien la trata."
+            },
+            {
+              "id": "d",
+              "texto": "Que mida sus hormonas antes de cada nueva caja",
+              "porque": "Falso: no aporta nada a su seguridad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sin-prueba",
+      "tema": "sindrome-premenstrual",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué concluyó Cochrane (2012) sobre la progesterona sola?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que los ensayos no aclaran si sirve o no",
+          "correcta": true,
+          "porque": "Eran pocos y con defectos; no demostrado no quiere decir imposible."
+        },
+        {
+          "id": "b",
+          "texto": "Que sirve, porque repone la hormona que falta",
+          "porque": "Falso: no se demostró que sirva, ni que falte."
+        },
+        {
+          "id": "c",
+          "texto": "Que quedó demostrado que no tiene efecto",
+          "porque": "Falso: tampoco se demostró que no sirva."
+        },
+        {
+          "id": "d",
+          "texto": "Que solo sirve con dosis especialmente altas",
+          "porque": "Falso: los ensayos no llegaron a estudiar esas dosis."
+        }
+      ],
+      "fuentes": [
+        "cochrane-progesterona-2012",
+        "sp-premenstrual",
+        "carlini-2022",
+        "msd-premenstrual"
+      ],
+      "seccion": "lo-que-no-ha-demostrado-servir",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una paciente trae un frasco de sauzgatillo y dice que \"los estudios lo prueban\". ¿Qué respuesta es más justa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que hay estudios favorables, pero con sesgos importantes",
+              "correcta": true,
+              "porque": "No permiten asegurar cuánto ayuda; conviene saber qué más toma."
+            },
+            {
+              "id": "b",
+              "texto": "Que ningún estudio ha encontrado ventajas frente al placebo",
+              "porque": "Falso: muchos las encontraron, pero son de baja calidad."
+            },
+            {
+              "id": "c",
+              "texto": "Que está tan demostrado como los ISRS para el ánimo",
+              "porque": "Falso: su respaldo es bastante más débil."
+            },
+            {
+              "id": "d",
+              "texto": "Que es natural, y puede tomarlo sin contárselo a nadie",
+              "porque": "Falso: \"natural\" no quiere decir seguro."
+            }
+          ],
+          "fuentes": [
+            "verkaik-2017",
+            "sp-premenstrual"
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer toma vitamina B6 en cantidades muy altas \"porque es una vitamina\" y ahora siente hormigueo en los pies. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el exceso puede estar dañando sus nervios",
+              "correcta": true,
+              "porque": "Hay que revisar cuánto toma y estudiarla, sin esperar."
+            },
+            {
+              "id": "b",
+              "texto": "Que es un síntoma premenstrual, y pasará con la regla",
+              "porque": "Falso: el hormigueo constante no se debe atribuir al ciclo."
+            },
+            {
+              "id": "c",
+              "texto": "Que le falta B6, y debe aumentar un poco la cantidad",
+              "porque": "Falso: ya toma demasiada, y aumentarla puede empeorar el daño."
+            },
+            {
+              "id": "d",
+              "texto": "Que no tiene relación, porque las vitaminas no hacen daño",
+              "porque": "Falso: en exceso, la B6 daña los nervios."
+            }
+          ],
+          "fuentes": [
+            "sp-vitamina-b6",
+            "carlini-2022"
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "\"No ha demostrado servir\" ¿qué quiere decir en este tema?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los estudios no alcanzan para recomendarlo",
+              "correcta": true,
+              "porque": "Faltan estudios buenos; podría servir o no."
+            },
+            {
+              "id": "b",
+              "texto": "Que está prohibido usarlo en cualquier paciente",
+              "porque": "Falso: habla de falta de pruebas, no de una prohibición."
+            },
+            {
+              "id": "c",
+              "texto": "Que se demostró que empeora los síntomas",
+              "porque": "Falso: eso sería haber demostrado un daño."
+            },
+            {
+              "id": "d",
+              "texto": "Que sirve, pero menos que un antidepresivo",
+              "porque": "Falso: ni siquiera se sabe con seguridad si sirve."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una paciente gasta mucho en magnesio y vitamina D para sus síntomas, y aplaza la consulta porque \"eso ya es tratamiento\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que los datos son insuficientes, y que hay opciones mejores",
+              "correcta": true,
+              "porque": "Los productos no deben retrasar una ayuda con más respaldo."
+            },
+            {
+              "id": "b",
+              "texto": "Que siga así, porque son las dos opciones con mejor respaldo",
+              "porque": "Falso: los ISRS y la terapia tienen mejor respaldo para el ánimo."
+            },
+            {
+              "id": "c",
+              "texto": "Que aumente las cantidades hasta que note una mejoría clara",
+              "porque": "Falso: subirlas sin control puede hacer daño."
+            },
+            {
+              "id": "d",
+              "texto": "Que hizo mal, y que por eso ahora sus síntomas son graves",
+              "porque": "Falso: no hay relación demostrada, y culparla no la ayuda."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2260 @@
+{
+  "estado": "verificado",
+  "preguntas": [
+    {
+      "id": "actua",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cómo evita el embarazo, sobre todo, la píldora combinada?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Frena la ovulación y cambia el moco del cuello uterino",
+          "correcta": true,
+          "porque": "Sin óvulo disponible no puede haber fecundación."
+        },
+        {
+          "id": "b",
+          "texto": "Daña a los espermatozoides que ya entraron en la vagina",
+          "porque": "Falso: eso lo hace un espermicida."
+        },
+        {
+          "id": "c",
+          "texto": "Cierra las trompas mientras se toma y las abre al dejarla",
+          "porque": "Falso: las trompas se cierran solo con la ligadura."
+        },
+        {
+          "id": "d",
+          "texto": "Señala los días en que conviene no tener relaciones sexuales",
+          "porque": "Falso: eso lo hacen los métodos naturales."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "cdc-metodos-2024"
+      ],
+      "seccion": "como-evitan-el-embarazo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer quiere un método que no lleve hormonas y que no dependa de recordar nada. ¿Cuál cumple las dos condiciones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El DIU de cobre, que actúa dentro del útero",
+              "correcta": true,
+              "porque": "El cobre daña a los espermatozoides y al óvulo, y no hay que hacer nada cada día."
+            },
+            {
+              "id": "b",
+              "texto": "El implante, que se pone debajo de la piel",
+              "porque": "No depende de recordar nada, pero sí libera una hormona."
+            },
+            {
+              "id": "c",
+              "texto": "El diafragma, que cubre el cuello del útero",
+              "porque": "No lleva hormonas, pero hay que ponerlo en cada relación."
+            },
+            {
+              "id": "d",
+              "texto": "El anillo, que se coloca dentro de la vagina",
+              "porque": "Lleva hormonas y hay que acordarse de cambiarlo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Qué tienen en común la ligadura de trompas y la vasectomía?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Impiden que el óvulo y los espermatozoides se junten",
+              "correcta": true,
+              "porque": "Las dos cierran el camino, cada una en un cuerpo distinto."
+            },
+            {
+              "id": "b",
+              "texto": "Frenan las hormonas que hacen madurar el óvulo cada mes",
+              "porque": "Falso: el ovario sigue funcionando después de la ligadura."
+            },
+            {
+              "id": "c",
+              "texto": "Se consideran temporales, como el DIU o el implante",
+              "porque": "Falso: son métodos permanentes."
+            },
+            {
+              "id": "d",
+              "texto": "Protegen del embarazo y también de las infecciones",
+              "porque": "Falso: ninguna de las dos protege de infecciones."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Un hombre se hizo la vasectomía hace dos semanas y pregunta si ya puede dejar el condón. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que espere hasta que un examen confirme que no hay riesgo",
+              "correcta": true,
+              "porque": "El examen de semen se hace entre 8 y 16 semanas después; mientras tanto se usa otro método."
+            },
+            {
+              "id": "b",
+              "texto": "Que ya puede, porque la vasectomía protege desde el primer día",
+              "porque": "Falso: aún pueden quedar espermatozoides; hace falta el examen de semen."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede dejarlo cuando ya no sienta ninguna molestia",
+              "porque": "Falso: sentirse bien no dice si quedan espermatozoides."
+            },
+            {
+              "id": "d",
+              "texto": "Que debe usar condón siempre, porque la vasectomía falla mucho",
+              "porque": "Falso: falla muy poco. El condón seguiría siendo útil para prevenir infecciones."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer cree que el DIU de cobre \"funciona porque suelta hormonas\". ¿Cómo la corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El cobre daña a los espermatozoides y al óvulo, sin hormonas",
+              "correcta": true,
+              "porque": "Existe otro DIU que sí libera una hormona, pero no es el de cobre."
+            },
+            {
+              "id": "b",
+              "texto": "El cobre tapa las trompas, y por eso no pasa el espermatozoide",
+              "porque": "Falso: no cierra las trompas; actúa sobre todo dentro del útero."
+            },
+            {
+              "id": "c",
+              "texto": "El cobre detiene la ovulación, aunque lo hace sin hormonas",
+              "porque": "Falso: con el DIU de cobre se sigue ovulando."
+            },
+            {
+              "id": "d",
+              "texto": "Tiene razón: los dos tipos de DIU liberan una hormona en el útero",
+              "porque": "Falso: solo lo hace el DIU hormonal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uso-tipico",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "El condón externo falla 2 de cada 100 con uso perfecto y 13 con uso típico. ¿Qué explica esa diferencia?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que mucha gente no lo usa en cada relación o lo pone mal",
+          "correcta": true,
+          "porque": "El uso típico cuenta los errores de la vida real."
+        },
+        {
+          "id": "b",
+          "texto": "Que el látex se rompe con frecuencia aunque se use bien",
+          "porque": "Falso: la mayoría de las fallas no viene de roturas."
+        },
+        {
+          "id": "c",
+          "texto": "Que las dos cifras se midieron en periodos distintos",
+          "porque": "Falso: las dos cuentan el primer año de uso."
+        },
+        {
+          "id": "d",
+          "texto": "Que el uso perfecto solo cuenta las relaciones en días fértiles",
+          "porque": "Falso: cuenta todo el año, con el método bien usado siempre."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "msd-anticoncepcion",
+        "attini-2020"
+      ],
+      "seccion": "que-significa-la-eficacia",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "Se lee: \"Este método tiene un uso típico de 7\". ¿Qué quiere decir?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "7 de cada 100 mujeres se embarazan en el primer año",
+              "correcta": true,
+              "porque": "Es la forma habitual de expresar la eficacia."
+            },
+            {
+              "id": "b",
+              "texto": "7 de cada 100 relaciones terminan en un embarazo",
+              "porque": "Falso: se cuentan mujeres en un año, no relaciones."
+            },
+            {
+              "id": "c",
+              "texto": "7 de cada 100 mujeres lo dejan antes de cumplir un año",
+              "porque": "Falso: eso sería el abandono, no la eficacia."
+            },
+            {
+              "id": "d",
+              "texto": "7 de cada 100 mujeres lo usan mal al menos una vez",
+              "porque": "Falso: mide embarazos, no errores de uso."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una estudiante compara dos métodos. El A tiene 0,1 en uso perfecto y 0,1 en típico; el B, 4 y 20. ¿Qué concluye bien?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el resultado del B depende mucho más de quien lo usa",
+              "correcta": true,
+              "porque": "La distancia entre las dos cifras mide cuánto pesa el uso."
+            },
+            {
+              "id": "b",
+              "texto": "Que el B es más eficaz, porque tiene los números más altos",
+              "porque": "Falso: son embarazos, así que un número más alto es peor."
+            },
+            {
+              "id": "c",
+              "texto": "Que el A solo funciona si se usa sin ningún error",
+              "porque": "Falso: con uso típico da el mismo resultado."
+            },
+            {
+              "id": "d",
+              "texto": "Que los dos protegen igual cuando la persona se esfuerza",
+              "porque": "Falso: aun con uso perfecto, el B falla 4 y el A 0,1."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una pareja usó condón todo el año y una vez lo olvidó. Ella quedó embarazada de esa relación. ¿En qué cifra se cuenta ese embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la de uso típico, que incluye los olvidos",
+              "correcta": true,
+              "porque": "El uso típico cuenta a quien usa el método, con todo y errores."
+            },
+            {
+              "id": "b",
+              "texto": "En la de uso perfecto, porque fue un solo olvido",
+              "porque": "Falso: el uso perfecto no admite ningún olvido."
+            },
+            {
+              "id": "c",
+              "texto": "En ninguna, porque ese día no usaban el método",
+              "porque": "Falso: el uso típico cuenta también esos días."
+            },
+            {
+              "id": "d",
+              "texto": "En la de no usar método, porque ese día no había",
+              "porque": "Falso: esa cifra es de quienes no usan ninguno durante el año."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el implante tiene casi la misma cifra en uso perfecto y en uso típico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque, una vez puesto, no hay nada que recordar",
+              "correcta": true,
+              "porque": "Sin tareas diarias, casi no hay errores de uso."
+            },
+            {
+              "id": "b",
+              "texto": "Porque solo lo usan personas que siguen bien las indicaciones",
+              "porque": "Falso: la cifra no depende de elegir a personas más cuidadosas."
+            },
+            {
+              "id": "c",
+              "texto": "Porque su dosis de hormona es mayor que la de la píldora",
+              "porque": "Falso: lo que iguala las cifras es que no depende de quien lo usa."
+            },
+            {
+              "id": "d",
+              "texto": "Porque sus estudios solo midieron el uso perfecto",
+              "porque": "Falso: hay cifra de uso típico, y es muy baja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparar",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Con uso típico, ¿cuál de estos métodos falla menos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El DIU de cobre",
+          "correcta": true,
+          "porque": "Falla cerca de 0,8 de cada 100 en el primer año, porque no depende de recordar nada."
+        },
+        {
+          "id": "b",
+          "texto": "La píldora diaria",
+          "porque": "Falla unas 7 de cada 100 en el primer año, por los olvidos."
+        },
+        {
+          "id": "c",
+          "texto": "El condón externo",
+          "porque": "Falla unas 13 de cada 100, aunque es el que protege de las ITS."
+        },
+        {
+          "id": "d",
+          "texto": "El método de días fijos",
+          "porque": "Falla unas 13 de cada 100 en el primer año."
+        }
+      ],
+      "fuentes": [
+        "cdc-metodos-2024",
+        "msd-anticoncepcion"
+      ],
+      "seccion": "que-significa-la-eficacia",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una mujer dice: \"Lo más importante para mí es que casi no falle, y soy muy olvidadiza\". ¿Qué opciones encajan mejor con lo que pide?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El implante o un DIU, si puede y quiere usarlos",
+              "correcta": true,
+              "porque": "No dependen de la memoria. La decisión sigue siendo suya."
+            },
+            {
+              "id": "b",
+              "texto": "La píldora, con una alarma en el teléfono cada noche",
+              "porque": "Puede servir, pero sigue dependiendo de recordarla."
+            },
+            {
+              "id": "c",
+              "texto": "El diafragma, porque solo se usa cuando hay relaciones",
+              "porque": "Depende de ponerlo bien cada vez, y falla más."
+            },
+            {
+              "id": "d",
+              "texto": "Los días fijos, porque solo hay que mirar el calendario",
+              "porque": "Pide atención constante al calendario, y falla más."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una tabla da 13 fallas para el condón externo y otra da 18, las dos con uso típico. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Decir de qué fuente y año sale la cifra que uses",
+              "correcta": true,
+              "porque": "Las dos son reales: vienen de ediciones y estudios distintos."
+            },
+            {
+              "id": "b",
+              "texto": "Usar siempre la más alta, para que nadie se confíe",
+              "porque": "Asustar no es informar; se dice la fuente y se explica."
+            },
+            {
+              "id": "c",
+              "texto": "Promediar las dos cifras y dar un valor intermedio",
+              "porque": "Falso: un promedio de tablas distintas no sale de ningún estudio."
+            },
+            {
+              "id": "d",
+              "texto": "Descartar las dos, porque una de ellas debe ser falsa",
+              "porque": "Falso: pueden diferir porque se basan en datos distintos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué orden va del que menos falla al que más falla, con uso típico?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Implante, píldora, condón externo, espermicida solo",
+              "correcta": true,
+              "porque": "Cerca de 0,1; 7; 13 y 21 de cada 100 en el primer año."
+            },
+            {
+              "id": "b",
+              "texto": "Píldora, implante, espermicida solo, condón externo",
+              "porque": "Falso: el implante falla menos que la píldora, y el condón menos que el espermicida."
+            },
+            {
+              "id": "c",
+              "texto": "Condón externo, implante, píldora, espermicida solo",
+              "porque": "Falso: el condón falla más que el implante y que la píldora."
+            },
+            {
+              "id": "d",
+              "texto": "Implante, condón externo, espermicida solo, píldora",
+              "porque": "Falso: la píldora falla menos que el condón y que el espermicida."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una pareja usa el retiro y pregunta: \"¿Sirve de algo?\". ¿Qué respuesta es correcta y respetuosa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ayuda algo, pero 20 o más de cada 100 se embarazan al año",
+              "correcta": true,
+              "porque": "Es mejor que nada, y falla más que otros métodos."
+            },
+            {
+              "id": "b",
+              "texto": "No sirve de nada: es exactamente igual que no usar un método",
+              "porque": "Falso: sin método serían unas 85 de cada 100 en un año."
+            },
+            {
+              "id": "c",
+              "texto": "Sirve igual que el condón si él tiene experiencia y control",
+              "porque": "Falso: falla más, y además no protege de infecciones."
+            },
+            {
+              "id": "d",
+              "texto": "Sirve bien, porque el líquido previo no lleva espermatozoides",
+              "porque": "Falso: puede llevarlos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "condon-pasos",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Un joven se pone el condón a mitad de la relación, \"justo antes de terminar\". ¿Cuál es el problema?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que hubo contacto sin protección desde el comienzo",
+          "correcta": true,
+          "porque": "Se pone antes de cualquier contacto genital, oral o anal."
+        },
+        {
+          "id": "b",
+          "texto": "Que así el condón queda más apretado y se rompe",
+          "porque": "Falso: lo que falla es el momento, no la presión."
+        },
+        {
+          "id": "c",
+          "texto": "Que así solo protege de infecciones y no del embarazo",
+          "porque": "Falso: pierde protección frente a las dos cosas."
+        },
+        {
+          "id": "d",
+          "texto": "Ninguno, si se lo pone antes de la eyaculación",
+          "porque": "Falso: antes ya puede haber infección, y el líquido previo puede llevar espermatozoides."
+        }
+      ],
+      "fuentes": [
+        "cdc-its-prevencion",
+        "cdc-condon-externo"
+      ],
+      "seccion": "el-condon-externo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "Después de eyacular, ¿cómo se retira bien el condón externo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sujetándolo por la base, antes de perder la erección",
+              "correcta": true,
+              "porque": "Así no se resbala ni se derrama el semen."
+            },
+            {
+              "id": "b",
+              "texto": "Sujetándolo por la punta, cuando ya se perdió la erección",
+              "porque": "Falso: sin erección el condón se afloja y puede quedarse dentro."
+            },
+            {
+              "id": "c",
+              "texto": "Soltándolo primero, para que salga después del pene",
+              "porque": "Falso: puede quedar dentro de la vagina y derramarse."
+            },
+            {
+              "id": "d",
+              "texto": "Esperando dentro unos minutos, hasta que se enfríe",
+              "porque": "Falso: al perder la erección se resbala con más facilidad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una pareja cuenta que el condón \"se quedó dentro\" al terminar. ¿Qué paso explica mejor lo que pasó?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No lo sujetaron por la base al momento de retirar el pene",
+              "correcta": true,
+              "porque": "Hay que sujetarlo y salir antes de perder la erección."
+            },
+            {
+              "id": "b",
+              "texto": "No apretaron la punta para sacar el aire al ponerlo",
+              "porque": "Ese error favorece la rotura, no que se quede dentro."
+            },
+            {
+              "id": "c",
+              "texto": "Lo abrieron con los dientes, en vez de hacerlo con los dedos",
+              "porque": "Eso puede romperlo, pero no hace que se quede dentro."
+            },
+            {
+              "id": "d",
+              "texto": "Lo usaron con un lubricante hecho a base de agua",
+              "porque": "Ese lubricante es adecuado para el látex."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Para qué se aprieta la punta del condón al desenrollarlo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para sacar el aire y dejarle espacio al semen",
+              "correcta": true,
+              "porque": "Es uno de los pasos de la colocación correcta."
+            },
+            {
+              "id": "b",
+              "texto": "Para comprobar que el condón no está vencido",
+              "porque": "Falso: eso se mira en la fecha del empaque."
+            },
+            {
+              "id": "c",
+              "texto": "Para que quede más ajustado cerca de la base",
+              "porque": "Falso: a la base se llega desenrollándolo del todo."
+            },
+            {
+              "id": "d",
+              "texto": "Para repartir el lubricante por todo el látex",
+              "porque": "Falso: el objetivo es que no quede aire en la punta."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Antes de una relación, alguien encuentra un condón en un empaque abierto, con fecha vigente. ¿Qué hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Usa otro, porque el empaque dañado ya no lo protege",
+              "correcta": true,
+              "porque": "Se revisan las dos cosas: la fecha y que el empaque esté entero."
+            },
+            {
+              "id": "b",
+              "texto": "Lo usa, porque la fecha es lo único que hay que mirar",
+              "porque": "Falso: también hay que revisar que el empaque no esté roto."
+            },
+            {
+              "id": "c",
+              "texto": "Lo usa si al estirarlo con los dedos no ve agujeros",
+              "porque": "Falso: un daño pequeño puede no verse, y estirarlo lo maltrata."
+            },
+            {
+              "id": "d",
+              "texto": "Lo usa con otro encima, para compensar el posible daño",
+              "porque": "Falso: dos condones rozan entre sí y pueden romperse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "condon-errores",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "A una pareja se le rompe a menudo el condón de látex. Usan crema corporal como lubricante. ¿Qué les recomiendas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cambiar la crema por un lubricante de agua o de silicona",
+          "correcta": true,
+          "porque": "La crema tiene aceite, que debilita el látex."
+        },
+        {
+          "id": "b",
+          "texto": "Seguir con la crema, pero ponerla solo por fuera del condón",
+          "porque": "Falso: por fuera también debilita el látex."
+        },
+        {
+          "id": "c",
+          "texto": "Usar dos condones, para que uno cubra la rotura del otro",
+          "porque": "Falso: el roce entre los dos favorece que se rompan."
+        },
+        {
+          "id": "d",
+          "texto": "Dejar el lubricante, porque cualquiera daña el látex",
+          "porque": "Falso: los de agua o silicona no lo dañan y reducen el roce."
+        }
+      ],
+      "fuentes": [
+        "cdc-its-prevencion",
+        "cdc-condon-externo",
+        "sp-condones"
+      ],
+      "seccion": "el-condon-externo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estos productos se puede usar con un condón de látex?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un gel lubricante a base de agua",
+              "correcta": true,
+              "porque": "No debilita el látex."
+            },
+            {
+              "id": "b",
+              "texto": "Vaselina, si se pone en poca cantidad",
+              "porque": "Falso: es aceite, y poca cantidad también daña."
+            },
+            {
+              "id": "c",
+              "texto": "Aceite de coco, por ser natural",
+              "porque": "Falso: que sea natural no evita que debilite el látex."
+            },
+            {
+              "id": "d",
+              "texto": "Aceite de bebé, por ser suave",
+              "porque": "Falso: es suave con la piel, pero daña el látex."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Un joven lleva desde hace meses un condón en la billetera \"por si acaso\". ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el calor y el roce lo dañan, y debe llevar uno nuevo",
+              "correcta": true,
+              "porque": "Conviene guardarlo en un sitio fresco y sin roce."
+            },
+            {
+              "id": "b",
+              "texto": "Que sirve mientras no haya pasado la fecha de vencimiento",
+              "porque": "Falso: la fecha supone que se guardó bien."
+            },
+            {
+              "id": "c",
+              "texto": "Que lo use con vaselina, porque puede haberse resecado",
+              "porque": "Falso: la vaselina debilita todavía más el látex."
+            },
+            {
+              "id": "d",
+              "texto": "Que llevar condones encima no es buena idea a su edad",
+              "porque": "Falso, y es un juicio: llevarlos es una forma de cuidarse."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una persona tiene ronchas y picazón cada vez que usa condones de látex. Quiere seguir protegida de infecciones. ¿Qué opción tiene?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Condones de poliuretano, que no llevan nada de látex",
+              "correcta": true,
+              "porque": "Protegen del embarazo y de infecciones sin exponerla al látex."
+            },
+            {
+              "id": "b",
+              "texto": "Condones de membrana natural, que son más suaves",
+              "porque": "Evitan el embarazo, pero dejan pasar virus como el VIH."
+            },
+            {
+              "id": "c",
+              "texto": "Condones de látex con un lubricante a base de silicona",
+              "porque": "Falso: sigue habiendo contacto con el látex."
+            },
+            {
+              "id": "d",
+              "texto": "Un espermicida, que sustituye al condón en estos casos",
+              "porque": "Falso: el espermicida no protege de infecciones."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es la causa más común de que el condón externo falle?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No usarlo en todas las relaciones, o usarlo mal",
+              "correcta": true,
+              "porque": "Pesa más que las roturas, y se puede corregir."
+            },
+            {
+              "id": "b",
+              "texto": "Que se rompa aunque se haya colocado bien",
+              "porque": "Falso: con buen uso, las roturas son poco frecuentes."
+            },
+            {
+              "id": "c",
+              "texto": "Que los espermatozoides atraviesen el látex",
+              "porque": "Falso: el látex entero no los deja pasar."
+            },
+            {
+              "id": "d",
+              "texto": "Que la talla que se consigue no sea la más adecuada",
+              "porque": "Puede influir, pero no es la causa principal de las fallas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otras-barreras",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer usa el mismo diafragma desde antes de su parto, hace 3 meses. ¿Qué necesita?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que le revisen la talla antes de volver a usarlo",
+          "correcta": true,
+          "porque": "Un parto o un cambio grande de peso obligan a revisarla."
+        },
+        {
+          "id": "b",
+          "texto": "Que lo use con el doble de espermicida desde ahora",
+          "porque": "Falso: más espermicida no corrige una talla que ya no ajusta."
+        },
+        {
+          "id": "c",
+          "texto": "Que lo deje puesto varios días para que se adapte",
+          "porque": "Falso: no se adapta, y no debe quedar puesto tanto tiempo."
+        },
+        {
+          "id": "d",
+          "texto": "Nada: la talla no cambia si es un diafragma de látex",
+          "porque": "Falso: el diafragma clásico viene en tallas, y pueden cambiar."
+        }
+      ],
+      "fuentes": [
+        "msd-barrera",
+        "cdc-its-prevencion"
+      ],
+      "seccion": "otros-metodos-de-barrera",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "La pareja de una mujer se niega a usar condón. Ella quiere protegerse de infecciones y del embarazo. ¿Qué método puede controlar ella?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El condón interno, que se pone antes de la relación",
+              "correcta": true,
+              "porque": "Lo lleva ella y ayuda frente a las dos cosas. También conviene preguntarle si se siente segura con su pareja."
+            },
+            {
+              "id": "b",
+              "texto": "El diafragma, que cubre por completo el cuello del útero",
+              "porque": "Lo controla ella, pero no basta para prevenir infecciones."
+            },
+            {
+              "id": "c",
+              "texto": "El espermicida, que daña a virus y espermatozoides",
+              "porque": "Falso: no protege de infecciones, y usado mucho puede aumentar el riesgo de VIH."
+            },
+            {
+              "id": "d",
+              "texto": "La inyección, que él no tiene por qué notar",
+              "porque": "Evita el embarazo, pero no protege de infecciones."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué no se combinan un condón externo y uno interno en la misma relación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el roce entre los dos puede romperlos",
+              "correcta": true,
+              "porque": "Se usa uno u otro."
+            },
+            {
+              "id": "b",
+              "texto": "Porque los dos juntos bloquean el efecto del lubricante",
+              "porque": "Falso: el problema es el roce entre ellos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el interno es solo para relaciones sin penetración",
+              "porque": "Falso: se usa en relaciones con penetración."
+            },
+            {
+              "id": "d",
+              "texto": "Porque juntos protegen del embarazo pero no de las ITS",
+              "porque": "Falso: si se rompen, se pierde protección frente a las dos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Cómo se usa el diafragma?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Con espermicida, y sin sacarlo justo después de la relación",
+              "correcta": true,
+              "porque": "Se deja varias horas, según su instructivo, para que el espermicida actúe."
+            },
+            {
+              "id": "b",
+              "texto": "Sin espermicida, y se saca apenas termina la relación",
+              "porque": "Falso: se usa con espermicida y se deja puesto varias horas."
+            },
+            {
+              "id": "c",
+              "texto": "Con espermicida, y se queda puesto hasta la siguiente regla",
+              "porque": "Falso: dejarlo tanto tiempo no es seguro."
+            },
+            {
+              "id": "d",
+              "texto": "Sin espermicida, y se cambia por uno nuevo cada vez",
+              "porque": "Falso: es reutilizable y se usa con espermicida."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer se puso el condón interno dos horas antes de la relación y teme que ya no sirva. ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que sirve, porque puede ponerse hasta 8 horas antes",
+              "correcta": true,
+              "porque": "Ponerlo con tiempo es una de sus ventajas."
+            },
+            {
+              "id": "b",
+              "texto": "Que no sirve, porque se pone justo antes de la penetración",
+              "porque": "Falso: esa limitación es del externo, que necesita erección."
+            },
+            {
+              "id": "c",
+              "texto": "Que sirve si añade un condón externo en el momento",
+              "porque": "Falso: juntos rozan y pueden romperse."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo sirve para el embarazo si pasó más de una hora",
+              "porque": "Falso: el límite de una hora es de los espermicidas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "espermicida",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer con alto riesgo de VIH usa espermicida con nonoxinol-9 en cada relación, \"para matar los virus\". ¿Qué le explicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que puede irritar la mucosa y facilitar la infección",
+          "correcta": true,
+          "porque": "Con alto riesgo de VIH no debe usarlo. Sí corresponde usar condón y hablar de la PrEP."
+        },
+        {
+          "id": "b",
+          "texto": "Que hace bien, pero debe ponerse el doble de cantidad",
+          "porque": "Falso: más cantidad irrita más y no protege del VIH."
+        },
+        {
+          "id": "c",
+          "texto": "Que protege del VIH, aunque no de las demás infecciones",
+          "porque": "Falso: no protege del VIH ni de otras ITS."
+        },
+        {
+          "id": "d",
+          "texto": "Que es seguro si lo usa junto con un diafragma",
+          "porque": "Falso: con diafragma también se desaconseja si hay alto riesgo de VIH."
+        }
+      ],
+      "fuentes": [
+        "cdc-mec-barrera-2024",
+        "cdc-its-prevencion"
+      ],
+      "seccion": "otros-metodos-de-barrera",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué se sabe de los condones con nonoxinol-9?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no protegen más que un condón sin él",
+              "correcta": true,
+              "porque": "Además, el nonoxinol-9 puede irritar."
+            },
+            {
+              "id": "b",
+              "texto": "Que protegen del VIH mejor que los demás",
+              "porque": "Falso: no añaden protección frente al VIH."
+            },
+            {
+              "id": "c",
+              "texto": "Que son los indicados si hay alergia al látex",
+              "porque": "Falso: el nonoxinol-9 no quita el látex."
+            },
+            {
+              "id": "d",
+              "texto": "Que permiten reutilizar el condón una vez",
+              "porque": "Falso: ningún condón externo se reutiliza."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer sin riesgo de VIH se pone espermicida, y la relación ocurre tres horas después. ¿Qué falló?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pasó demasiado tiempo desde que se lo puso",
+              "correcta": true,
+              "porque": "Se pone como máximo una hora antes."
+            },
+            {
+              "id": "b",
+              "texto": "Lo usó sin pastillas, y solo no tiene ningún efecto",
+              "porque": "Falso: tiene efecto, aunque falla más que otros métodos."
+            },
+            {
+              "id": "c",
+              "texto": "Debió ponérselo el día anterior, para que actuara",
+              "porque": "Falso: su efecto dura poco; se pone cerca de la relación."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: protege durante todo el día en que se aplica",
+              "porque": "Falso: hay que ponerlo poco antes y repetirlo cada vez."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una pareja usa solo espermicida y tiene dos relaciones seguidas. ¿Qué deben hacer antes de la segunda?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aplicar más, porque cada relación necesita su dosis",
+              "correcta": true,
+              "porque": "Se repite cada vez."
+            },
+            {
+              "id": "b",
+              "texto": "Nada más, porque la primera dosis cubre toda la noche",
+              "porque": "Falso: una dosis no cubre varias relaciones."
+            },
+            {
+              "id": "c",
+              "texto": "Un lavado vaginal, para retirar los restos de la primera",
+              "porque": "Falso: un lavado retira el producto y no evita el embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar una hora, para que la primera dosis se renueve",
+              "porque": "Falso: el producto no se renueva solo; hay que aplicar más."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el espermicida suele acompañar a otro método, como el diafragma?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque solo falla más que casi todos los demás",
+              "correcta": true,
+              "porque": "Con uso típico, unas 21 de cada 100 en el primer año, según los CDC."
+            },
+            {
+              "id": "b",
+              "texto": "Porque solo irrita, y acompañado deja de irritar",
+              "porque": "Falso: puede irritar en los dos casos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque necesita el látex para poder activarse",
+              "porque": "Falso: actúa por sí mismo sobre los espermatozoides."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el diafragma previene las ITS y él no",
+              "porque": "Falso: el diafragma tampoco basta para prevenir las ITS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dias-fertiles",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer ovula el día 14. Tuvo una relación sin protección el día 11. ¿Puede quedar embarazada?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, porque los espermatozoides pueden vivir hasta 5 días",
+          "correcta": true,
+          "porque": "Los del día 11 pueden seguir vivos el día 14."
+        },
+        {
+          "id": "b",
+          "texto": "No, porque el óvulo todavía no había salido del ovario",
+          "porque": "Falso: no hace falta que ya esté; los espermatozoides pueden esperarlo."
+        },
+        {
+          "id": "c",
+          "texto": "No, porque los espermatozoides mueren en unas pocas horas",
+          "porque": "Falso: dentro del cuerpo pueden durar hasta unos 5 días."
+        },
+        {
+          "id": "d",
+          "texto": "Sí, porque el óvulo sigue disponible durante una semana",
+          "porque": "Falso: el óvulo dura un día como mucho. La razón son los espermatozoides."
+        }
+      ],
+      "fuentes": [
+        "msd-fertilidad",
+        "sp-planificacion-natural"
+      ],
+      "seccion": "reconocer-los-dias-fertiles",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué cambio del moco anuncia que se acerca la ovulación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se vuelve claro, abundante y elástico",
+              "correcta": true,
+              "porque": "Deja pasar mejor a los espermatozoides."
+            },
+            {
+              "id": "b",
+              "texto": "Se vuelve espeso, escaso y pegajoso",
+              "porque": "Falso: así es después de ovular."
+            },
+            {
+              "id": "c",
+              "texto": "Desaparece del todo durante varios días",
+              "porque": "Falso: aumenta al acercarse la ovulación."
+            },
+            {
+              "id": "d",
+              "texto": "Se vuelve verdoso y con mal olor",
+              "porque": "Falso: eso sugiere una infección y merece consulta."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer solo se mide la temperatura y decide evitar relaciones \"desde que suba\". ¿Qué problema tiene su plan?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando la temperatura sube, los días fértiles ya casi pasaron",
+              "correcta": true,
+              "porque": "Sube después de ovular; señala el final, no el comienzo."
+            },
+            {
+              "id": "b",
+              "texto": "La temperatura sube unos días antes, y evitaría días de más",
+              "porque": "Falso: sube después de la ovulación, no antes."
+            },
+            {
+              "id": "c",
+              "texto": "La temperatura solo cambia si hay fiebre, no con el ciclo",
+              "porque": "Falso: sube un poco después de ovular, aunque la fiebre confunde."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguno: la subida marca el primer día en que puede embarazarse",
+              "porque": "Falso: los días de más riesgo son los anteriores a la subida."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una adolescente tuvo su primera regla hace un año. Sus ciclos duran entre 24 y 50 días. Quiere un método natural. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que con ciclos tan variables es difícil saber cuándo ovula",
+              "correcta": true,
+              "porque": "Se le explican otras opciones, y la elección es suya."
+            },
+            {
+              "id": "b",
+              "texto": "Que puede usar los días fijos si anota tres ciclos seguidos",
+              "porque": "Falso: los días fijos piden ciclos de 26 a 32 días."
+            },
+            {
+              "id": "c",
+              "texto": "Que a su edad todavía no ovula y no necesita un método",
+              "porque": "Falso: puede ovular, aunque sus ciclos sean irregulares."
+            },
+            {
+              "id": "d",
+              "texto": "Que a su edad no debe usar ninguno sin permiso de sus padres",
+              "porque": "Falso: tiene derecho a una asesoría confidencial, sola o acompañada."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué el método sintotérmico combina el moco y la temperatura?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el moco avisa el comienzo y la temperatura, el final",
+              "correcta": true,
+              "porque": "Juntos marcan mejor los dos extremos de los días fértiles."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la temperatura avisa el comienzo y el moco, el final",
+              "porque": "Es al revés: la temperatura sube después de ovular."
+            },
+            {
+              "id": "c",
+              "texto": "Porque así bastan unos pocos días de observación al año",
+              "porque": "Falso: hay que observar cada día, en todos los ciclos."
+            },
+            {
+              "id": "d",
+              "texto": "Porque juntos también permiten detectar una infección",
+              "porque": "Falso: buscan los días fértiles; una infección confunde el moco."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dias-fijos",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer con ciclos de 27 a 30 días usa el método de días fijos. ¿Qué días evita las relaciones sin protección?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Del día 8 al 19 del ciclo",
+          "correcta": true,
+          "porque": "El margen es amplio porque la ovulación se mueve."
+        },
+        {
+          "id": "b",
+          "texto": "Del día 12 al 16 del ciclo",
+          "porque": "Falso: es un margen demasiado corto para cubrir la ventana fértil."
+        },
+        {
+          "id": "c",
+          "texto": "Del día 1 al 7 del ciclo",
+          "porque": "Falso: deja sin cubrir los días cercanos a la ovulación."
+        },
+        {
+          "id": "d",
+          "texto": "Solo el día 14 del ciclo",
+          "porque": "Falso: la ovulación varía, y los espermatozoides viven varios días."
+        }
+      ],
+      "fuentes": [
+        "cdc-dias-fijos-2024",
+        "res-3280-2018"
+      ],
+      "seccion": "reconocer-los-dias-fertiles",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Usa días fijos. En el último año, tres de sus ciclos duraron 35 días o más. ¿Qué le recomiendas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cambiar de método, porque sus ciclos se salen del margen",
+              "correcta": true,
+              "porque": "Con dos o más ciclos fuera de 26 a 32 días en un año, deja de ser adecuado."
+            },
+            {
+              "id": "b",
+              "texto": "Seguir igual, porque la mayoría de los ciclos fue normal",
+              "porque": "Falso: basta con dos ciclos fuera del margen en un año."
+            },
+            {
+              "id": "c",
+              "texto": "Contar los días desde el final de la regla, no desde el inicio",
+              "porque": "Falso: siempre se cuenta desde el primer día de la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Evitar solo el día 14, que es el que nunca cambia de un ciclo a otro",
+              "porque": "Falso: la ovulación cambia de fecha, más aún en ciclos largos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Una mujer usa días fijos y tuvo una relación sin protección el día 13, hace dos días. No desea un embarazo. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ofrecerle anticoncepción de emergencia ahora",
+              "correcta": true,
+              "porque": "Fue en días fértiles y está dentro de los 5 días."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar la regla y hacer una prueba si no llega",
+              "porque": "Falso: esperar hace perder la oportunidad de evitarlo."
+            },
+            {
+              "id": "c",
+              "texto": "Tranquilizarla, porque el riesgo empieza el día 14",
+              "porque": "Falso: los días 8 a 19 se consideran de riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle una prueba de embarazo hoy, y decidir después",
+              "porque": "Falso: a los dos días aún no puede detectarlo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Qué condición hace falta para usar el método de días fijos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ciclos de entre 26 y 32 días",
+              "correcta": true,
+              "porque": "Fuera de ese margen, los días calculados pueden no servir."
+            },
+            {
+              "id": "b",
+              "texto": "Ciclos de exactamente 28 días",
+              "porque": "Falso: admite variación, siempre dentro del margen."
+            },
+            {
+              "id": "c",
+              "texto": "Haber tenido al menos un parto",
+              "porque": "Falso: no es un requisito."
+            },
+            {
+              "id": "d",
+              "texto": "Tomarse la temperatura cada día",
+              "porque": "Falso: este método solo usa el calendario."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una mujer con ciclos de 28 días usa días fijos, pero no quiere dejar de tener relaciones del 8 al 19. ¿Qué puede hacer esos días?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Usar una barrera, como el condón, en cada relación",
+              "correcta": true,
+              "porque": "El método permite relaciones protegidas en los días fértiles."
+            },
+            {
+              "id": "b",
+              "texto": "Usar un método de lactancia, aunque no tenga hijos",
+              "porque": "Falso: solo sirve después de un parto y con sus tres condiciones."
+            },
+            {
+              "id": "c",
+              "texto": "Tener relaciones solo de noche, cuando hay menos riesgo",
+              "porque": "Falso: la hora no cambia el riesgo."
+            },
+            {
+              "id": "d",
+              "texto": "Hacerse un lavado vaginal después de cada relación",
+              "porque": "Falso: un lavado no evita el embarazo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mela",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Su bebé tiene 3 meses, toma solo pecho de día y de noche, y no le ha vuelto la regla. Pregunta si necesita otro método ya. ¿Qué le dices?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que ahora está protegida, mientras se cumplan las tres condiciones",
+          "correcta": true,
+          "porque": "Menos de 2 de cada 100 se embarazan así. Conviene elegir ya el método que seguirá."
+        },
+        {
+          "id": "b",
+          "texto": "Que ya no está protegida, porque la lactancia solo sirve el primer mes",
+          "porque": "Falso: puede servir hasta los 6 meses si se cumple todo."
+        },
+        {
+          "id": "c",
+          "texto": "Que está protegida hasta que deje el pecho, sea cuando sea",
+          "porque": "Falso: a los 6 meses deja de ser confiable, aunque siga amamantando."
+        },
+        {
+          "id": "d",
+          "texto": "Que la lactancia no evita el embarazo en ningún caso",
+          "porque": "Falso: con las tres condiciones protege bien durante un tiempo."
+        }
+      ],
+      "fuentes": [
+        "cdc-mela-2024",
+        "cdc-metodos-2024",
+        "msd-fertilidad"
+      ],
+      "seccion": "lactancia-y-retiro",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Un bebé de 4 meses toma pecho y tres biberones de fórmula al día. A su madre no le ha vuelto la regla. ¿Está protegida por la lactancia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No, porque ya no es lactancia exclusiva o casi exclusiva",
+              "correcta": true,
+              "porque": "Falla una de las tres condiciones. Necesita otro método."
+            },
+            {
+              "id": "b",
+              "texto": "No, porque la protección se pierde a los 3 meses del parto",
+              "porque": "Falso: el límite es de 6 meses. Lo que falla es la alimentación."
+            },
+            {
+              "id": "c",
+              "texto": "Sí, porque todavía no le ha vuelto la regla",
+              "porque": "Falso: puede ovular antes de que vuelva la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Sí, porque el bebé tiene menos de 6 meses",
+              "porque": "Falso: la edad es solo una de las tres condiciones."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "¿Cuáles son las tres condiciones para que la lactancia evite el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sin regla, pecho casi exclusivo y menos de 6 meses",
+              "correcta": true,
+              "porque": "Tienen que cumplirse las tres a la vez."
+            },
+            {
+              "id": "b",
+              "texto": "Sin regla, pecho una vez al día y menos de 12 meses",
+              "porque": "Falso: hace falta pecho casi exclusivo, y el límite es de 6 meses."
+            },
+            {
+              "id": "c",
+              "texto": "Con regla, pecho casi exclusivo y más de 6 meses",
+              "porque": "Falso: si vuelve la regla o pasan 6 meses, deja de servir."
+            },
+            {
+              "id": "d",
+              "texto": "Sin regla, parto por vía vaginal y menos de 6 meses",
+              "porque": "Falso: el tipo de parto no cuenta; sí la lactancia exclusiva."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer que solo da pecho cumple hoy 6 meses desde el parto. Sigue sin regla y no quiere otro embarazo. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pasar a otro método ahora, aunque siga sin regla",
+              "correcta": true,
+              "porque": "Se cumplió el plazo. Puede seguir amamantando con un método compatible."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar a la primera regla para elegir el método",
+              "porque": "Falso: puede ovular antes de esa primera regla."
+            },
+            {
+              "id": "c",
+              "texto": "Dejar el pecho para poder usar otro anticonceptivo",
+              "porque": "Falso: hay métodos que se pueden usar mientras se amamanta."
+            },
+            {
+              "id": "d",
+              "texto": "Seguir igual hasta que el bebé coma otros alimentos",
+              "porque": "Falso: el plazo de 6 meses ya terminó."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué amamantar puede evitar el embarazo durante un tiempo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque frena las hormonas que hacen que se ovule",
+              "correcta": true,
+              "porque": "El efecto se pierde al espaciar las tomas o con el tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la leche vuelve más espeso el moco del cuello",
+              "porque": "Falso: el efecto principal es sobre la ovulación."
+            },
+            {
+              "id": "c",
+              "texto": "Porque el útero tarda 6 meses en recuperarse",
+              "porque": "Falso: lo que cuenta es que no haya ovulación."
+            },
+            {
+              "id": "d",
+              "texto": "Porque baja el deseo y hay menos relaciones",
+              "porque": "Falso: la protección no depende de cuántas relaciones haya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proteccion-its",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "Una mujer con implante empieza una relación nueva y dice: \"Ya no necesito condón\". ¿Qué le explicas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el implante evita el embarazo, pero no las infecciones",
+          "correcta": true,
+          "porque": "Usar los dos se llama doble protección."
+        },
+        {
+          "id": "b",
+          "texto": "Que tiene razón, porque el implante también evita las ITS",
+          "porque": "Falso: solo los condones previenen las ITS."
+        },
+        {
+          "id": "c",
+          "texto": "Que necesita condón porque el implante evita mal el embarazo",
+          "porque": "Falso: es de los más eficaces. El condón se suma por las ITS."
+        },
+        {
+          "id": "d",
+          "texto": "Que es mejor retirar el implante y usar solo condón",
+          "porque": "Falso: no hay que elegir; se pueden usar los dos."
+        }
+      ],
+      "fuentes": [
+        "oms-planificacion",
+        "cdc-spr-2024",
+        "res-3280-2018"
+      ],
+      "seccion": "que-protege-de-las-infecciones",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Qué es la doble protección?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Usar condón además de otro método anticonceptivo",
+              "correcta": true,
+              "porque": "Un método evita mejor el embarazo y el condón suma la protección contra ITS."
+            },
+            {
+              "id": "b",
+              "texto": "Usar dos condones a la vez en una misma relación",
+              "porque": "Falso: eso favorece que se rompan."
+            },
+            {
+              "id": "c",
+              "texto": "Usar un condón externo y otro interno a la vez",
+              "porque": "Falso: no se combinan, porque el roce los rompe."
+            },
+            {
+              "id": "d",
+              "texto": "Usar dos métodos hormonales al mismo tiempo",
+              "porque": "Falso: no previene ITS, y no es lo que significa."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Después de una ligadura de trompas, una mujer pregunta de qué sigue sin estar protegida. ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De las ITS, incluido el VIH, cuando no usa condón",
+              "correcta": true,
+              "porque": "La ligadura solo evita el embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Del embarazo, hasta que pasen tres meses completos",
+              "porque": "Falso: la ligadura protege de inmediato. La que necesita esperar es la vasectomía."
+            },
+            {
+              "id": "c",
+              "texto": "De nada: evita tanto el embarazo como las ITS",
+              "porque": "Falso: no protege de infecciones."
+            },
+            {
+              "id": "d",
+              "texto": "De las ITS solo si su pareja no tiene vasectomía",
+              "porque": "Falso: la vasectomía tampoco protege de infecciones."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿De qué infecciones protege menos el condón, aunque se use bien?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De las que se contagian por piel que él no cubre",
+              "correcta": true,
+              "porque": "Es el caso del herpes, la sífilis y el virus del papiloma. Aun así, reduce el riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "De las que viajan en el semen, como el VIH",
+              "porque": "Falso: para esas funciona mejor, porque retiene el semen."
+            },
+            {
+              "id": "c",
+              "texto": "De las que ya se han tenido alguna vez en la vida",
+              "porque": "Falso: haberlas tenido no cambia cómo protege el condón."
+            },
+            {
+              "id": "d",
+              "texto": "De ninguna: usado bien, las evita por completo",
+              "porque": "Falso: reduce el riesgo, pero no lo elimina."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una pareja usa condones de membrana natural porque \"son iguales, pero más suaves\". ¿Qué les aclaras?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que evitan el embarazo, pero dejan pasar virus",
+              "correcta": true,
+              "porque": "Sus poros frenan a los espermatozoides, no al VIH ni a la hepatitis B."
+            },
+            {
+              "id": "b",
+              "texto": "Que evitan las infecciones, pero no el embarazo",
+              "porque": "Es al revés: sirven para el embarazo y no para las ITS."
+            },
+            {
+              "id": "c",
+              "texto": "Que protegen igual que los de látex si son nuevos",
+              "porque": "Falso: el problema son sus poros, no el tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "Que sirven solo con espermicida",
+              "porque": "Falso: el espermicida no evita que pasen los virus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consejeria",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer de 22 años sin hijos pide información sobre métodos. ¿Cómo empiezas la asesoría?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Preguntando qué es importante para ella en un método",
+          "correcta": true,
+          "porque": "Desde ahí se le informa sobre todos los que puede usar."
+        },
+        {
+          "id": "b",
+          "texto": "Recomendando el más eficaz, y luego oyendo sus dudas",
+          "porque": "Falso: la eficacia importa, pero primero va lo que ella busca."
+        },
+        {
+          "id": "c",
+          "texto": "Explicando solo los temporales, porque aún no tiene hijos",
+          "porque": "Falso: hay que informar sobre todos los métodos que puede usar, sin omitir ninguno."
+        },
+        {
+          "id": "d",
+          "texto": "Preguntando qué opina su pareja, para decidir juntos",
+          "porque": "Puede invitarla si ella quiere, pero la decisión es de ella."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "cdc-spr-2024",
+        "acog-cs1"
+      ],
+      "seccion": "acompanar-la-decision",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Tras la asesoría, una mujer elige el condón. Tú preferirías el implante, porque falla menos. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Respetar su elección y repasar con ella cómo se usa",
+              "correcta": true,
+              "porque": "Ya está informada. Lo útil es que lo use bien y sepa qué hacer si falla."
+            },
+            {
+              "id": "b",
+              "texto": "Insistir una vez más, porque el implante es más eficaz",
+              "porque": "Insistir es presionar, y ella ya conoce esa información."
+            },
+            {
+              "id": "c",
+              "texto": "Darle condones solo si acepta pensar en el implante",
+              "porque": "Falso: condicionar la entrega es una forma de presión."
+            },
+            {
+              "id": "d",
+              "texto": "Anotar que rechazó el tratamiento que se le indicó",
+              "porque": "Falso: no rechazó un tratamiento; eligió un método."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "concepto",
+          "enunciado": "Según la Resolución 3280 de 2018, ¿sobre qué métodos se informa en la asesoría?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sobre todos los que la persona puede usar",
+              "correcta": true,
+              "porque": "La norma pide no omitir ninguno."
+            },
+            {
+              "id": "b",
+              "texto": "Sobre los que están disponibles ese día",
+              "porque": "Falso: la norma no limita la información a los disponibles."
+            },
+            {
+              "id": "c",
+              "texto": "Sobre los tres más eficaces, según su edad",
+              "porque": "Falso: pide todos los que puede usar, sin omitir ninguno."
+            },
+            {
+              "id": "d",
+              "texto": "Sobre el que recomiende el profesional",
+              "porque": "Falso: la elección es de la persona, no del profesional."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Una mujer dice: \"Quiero quitarme el implante\". Lo tolera bien y le queda un año. ¿Qué actitud es la correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Escuchar su motivo, informarla y retirarlo si así lo decide",
+              "correcta": true,
+              "porque": "Dejar un método también es su derecho."
+            },
+            {
+              "id": "b",
+              "texto": "Pedirle que espere el año que falta, porque le funciona muy bien",
+              "porque": "Falso: que funcione no obliga a seguir usándolo."
+            },
+            {
+              "id": "c",
+              "texto": "Retirarlo solo si antes acepta empezar otro método",
+              "porque": "Falso: puede decidir no usar ninguno."
+            },
+            {
+              "id": "d",
+              "texto": "Retirarlo solo si le causa un efecto adverso que sea importante",
+              "porque": "Falso: basta con que ella no quiera seguir."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una persona cuenta que usa el retiro. ¿Qué respuesta facilita que siga hablando contigo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"¿Cómo les ha funcionado? ¿Te gustaría conocer otras opciones?\"",
+              "correcta": true,
+              "porque": "Reconoce lo que hace y abre la conversación sin juzgar."
+            },
+            {
+              "id": "b",
+              "texto": "\"Eso no es un método. Hay que cambiarlo hoy mismo por otro\"",
+              "porque": "Falso: sí es un método, aunque falle más. Además cierra la conversación."
+            },
+            {
+              "id": "c",
+              "texto": "\"Está bien, si nunca les ha fallado puede seguir con eso\"",
+              "porque": "Es amable, pero no informa de que falla más que otros ni de las ITS."
+            },
+            {
+              "id": "d",
+              "texto": "\"¿Y no te da miedo quedar en embarazo por no cuidarte como se debe?\"",
+              "porque": "Juzga y asusta. No ayuda a decidir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adolescente",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una joven de 16 años llega sola y pide un método. ¿Qué dice la Resolución 3280 de 2018 sobre venir sin acompañante?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que puede asistir sola o acompañada, como prefiera",
+          "correcta": true,
+          "porque": "Se atiende en privado y con confianza."
+        },
+        {
+          "id": "b",
+          "texto": "Que se le informa, pero el método exige un acompañante",
+          "porque": "Falso: la norma no pide acompañante para la asesoría ni para el método."
+        },
+        {
+          "id": "c",
+          "texto": "Que debe volver con su madre, su padre o un tutor",
+          "porque": "Falso: pedirlo es una barrera que la norma no pone."
+        },
+        {
+          "id": "d",
+          "texto": "Que se atiende sola si ya tuvo relaciones sexuales",
+          "porque": "Falso: puede asistir sola sin esa condición."
+        }
+      ],
+      "fuentes": [
+        "res-3280-2018",
+        "acog-554"
+      ],
+      "seccion": "acompanar-la-decision",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Una niña de 13 años pide un método. Cuenta que ya tuvo relaciones con penetración. ¿Qué ordena la norma colombiana?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dar asesoría y método, y activar la ruta de violencia sexual",
+              "correcta": true,
+              "porque": "Se hacen las dos cosas; la ruta y el aviso no limitan la atención."
+            },
+            {
+              "id": "b",
+              "texto": "Activar la ruta de violencia, y aplazar el método hasta que termine",
+              "porque": "Falso: el aviso nunca limita ni retrasa la atención en salud."
+            },
+            {
+              "id": "c",
+              "texto": "Dar asesoría y método, sin avisar si ella dice que consintió",
+              "porque": "Falso: en menores de 14 años siempre se activa la ruta."
+            },
+            {
+              "id": "d",
+              "texto": "Negar el método y avisar a la familia para que decida",
+              "porque": "Falso: se atiende a la niña, y el aviso es a las autoridades."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "A solas, una mujer cuenta que su pareja le esconde las pastillas \"porque quiere un hijo\". ¿Cómo se llama esto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Coerción reproductiva, y es una forma de violencia",
+              "correcta": true,
+              "porque": "Sí corresponde preguntar si está a salvo, ofrecer apoyo y un método discreto si lo desea."
+            },
+            {
+              "id": "b",
+              "texto": "Desacuerdo de pareja, y lo mejor es citarlos juntos",
+              "porque": "Falso: es control. Citarlos juntos puede ponerla en riesgo."
+            },
+            {
+              "id": "c",
+              "texto": "Falta de constancia, y conviene una alarma diaria",
+              "porque": "Falso: el problema no es un olvido de ella."
+            },
+            {
+              "id": "d",
+              "texto": "Efecto del método, y habría que cambiar la marca",
+              "porque": "Falso: cambiar de marca no resuelve que se las escondan."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se pregunta a solas si alguien la presiona para embarazarse?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque quien la presiona podría estar en la sala",
+              "correcta": true,
+              "porque": "A solas puede responder sin temor."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la ley prohíbe que alguien la acompañe",
+              "porque": "Falso: puede tener acompañante, si ella lo quiere."
+            },
+            {
+              "id": "c",
+              "texto": "Porque así la respuesta no se anota en la historia",
+              "porque": "Falso: se registra con cuidado y confidencialidad."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo se pregunta si ya se ven lesiones",
+              "porque": "Falso: puede haber presión sin lesiones visibles."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Una madre pide que le pongan un implante a su hija de 15 años. La joven, a solas, dice que no lo quiere. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No ponerlo, y ofrecerle a ella información y tiempo",
+              "correcta": true,
+              "porque": "La decisión es de la joven, sin presiones."
+            },
+            {
+              "id": "b",
+              "texto": "Ponerlo, porque la madre responde por su salud",
+              "porque": "Falso: hacerlo contra su voluntad es una imposición."
+            },
+            {
+              "id": "c",
+              "texto": "Ponerlo, porque a los 15 años el embarazo es de riesgo",
+              "porque": "Falso: ese riesgo no justifica pasar por encima de su decisión."
+            },
+            {
+              "id": "d",
+              "texto": "No ponerlo, y pedir que vuelvan cuando estén de acuerdo",
+              "porque": "Aplazar la deja sin asesoría. Ella puede recibirla hoy, aunque no coincidan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "descartar-embarazo",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer quiere empezar un método. Su regla, normal, comenzó hace 4 días y no tiene síntomas de embarazo. ¿Hace falta una prueba antes?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, porque está en los primeros 7 días de una regla normal",
+          "correcta": true,
+          "porque": "Cumple un criterio y no hay síntomas: se puede estar razonablemente segura."
+        },
+        {
+          "id": "b",
+          "texto": "No, porque nadie necesita descartar el embarazo si va sangrando",
+          "porque": "Falso: no todo sangrado es una regla normal; importan el momento y las características."
+        },
+        {
+          "id": "c",
+          "texto": "Sí, porque sin una prueba negativa no se puede empezar",
+          "porque": "Falso: la historia clínica suele bastar."
+        },
+        {
+          "id": "d",
+          "texto": "Sí, porque deben pasar al menos 7 días desde la regla",
+          "porque": "Es al revés: el criterio es que hayan pasado 7 días o menos."
+        }
+      ],
+      "fuentes": [
+        "cdc-no-embarazo-2024"
+      ],
+      "seccion": "antes-de-empezar-puede-haber-embarazo",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estas situaciones permite estar razonablemente segura de que no hay embarazo, si no hay síntomas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No ha tenido relaciones desde su última regla normal",
+              "correcta": true,
+              "porque": "Es uno de los criterios de los CDC."
+            },
+            {
+              "id": "b",
+              "texto": "Tuvo una sola relación sin protección este ciclo",
+              "porque": "Falso: una sola relación puede bastar para un embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Se hizo una prueba dos días después de tener la relación",
+              "porque": "Falso: es demasiado pronto para que salga positiva."
+            },
+            {
+              "id": "d",
+              "texto": "Usa condón, pero lo ha olvidado un par de veces",
+              "porque": "Falso: el criterio pide uso correcto y constante."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Tuvo una relación sin protección hace 3 días, en la mitad del ciclo. Su prueba de hoy es negativa. No desea un embarazo. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ofrecer anticoncepción de emergencia, porque está a tiempo",
+              "correcta": true,
+              "porque": "La prueba negativa no descarta un embarazo tan reciente. Aún está dentro de los 5 días."
+            },
+            {
+              "id": "b",
+              "texto": "Descartar el embarazo, porque la prueba salió negativa",
+              "porque": "Falso: a los 3 días todavía no puede detectarlo."
+            },
+            {
+              "id": "c",
+              "texto": "Citarla en 3 semanas para repetir la prueba, y nada más por hoy",
+              "porque": "Falso: la prueba se hará, pero esperar pierde la oportunidad de evitarlo."
+            },
+            {
+              "id": "d",
+              "texto": "Pedir una ecografía, que lo detecta antes que la orina",
+              "porque": "Falso: a los 3 días una ecografía no muestra nada."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "caso",
+          "enunciado": "Dio a luz hace 3 semanas, no amamanta y quiere empezar un método. No tiene síntomas de embarazo. ¿Se puede descartar un embarazo nuevo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí, porque está en las primeras 4 semanas tras el parto",
+              "correcta": true,
+              "porque": "Es uno de los criterios, y no exige amamantar."
+            },
+            {
+              "id": "b",
+              "texto": "Sí, porque después de un parto no se ovula en 6 meses",
+              "porque": "Falso: sin lactancia exclusiva se puede ovular mucho antes."
+            },
+            {
+              "id": "c",
+              "texto": "No, porque ese criterio solo vale si da pecho exclusivo",
+              "porque": "Falso: el de las 4 semanas vale también sin lactancia."
+            },
+            {
+              "id": "d",
+              "texto": "No, porque primero debe volver una regla normal",
+              "porque": "Falso: basta con cumplir uno de los criterios."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "concepto",
+          "enunciado": "No cumple ningún criterio y su prueba es negativa. Quiere un método distinto del DIU. ¿Qué proponen los CDC?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Considerar empezarlo hoy y repetir la prueba en 2 a 4 semanas",
+              "correcta": true,
+              "porque": "Así no se queda sin protección por la duda."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar sin método a que llegue la regla, y empezar entonces",
+              "porque": "Falso: no hace falta dejarla sin protección."
+            },
+            {
+              "id": "c",
+              "texto": "Empezarlo hoy y no hacer más pruebas, porque la de hoy fue negativa",
+              "porque": "Falso: puede ser demasiado pronto, y por eso se repite."
+            },
+            {
+              "id": "d",
+              "texto": "Cambiar de plan y poner un DIU, que no pide descartarlo",
+              "porque": "Es al revés: para el DIU sí hay que estar razonablemente segura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-falla",
+      "tema": "metodos-anticonceptivos",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Se rompió el condón hace 12 horas con una pareja ocasional que vive con VIH y no toma tratamiento. No desea un embarazo. ¿Qué corresponde hoy?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Anticoncepción de emergencia y profilaxis del VIH, las dos ya",
+          "correcta": true,
+          "porque": "Las dos funcionan mejor cuanto antes. Se planean además las pruebas de otras ITS."
+        },
+        {
+          "id": "b",
+          "texto": "Anticoncepción de emergencia ya, y profilaxis si la prueba da positiva",
+          "porque": "Falso: la profilaxis sirve antes de que haya infección; no se espera a un resultado."
+        },
+        {
+          "id": "c",
+          "texto": "Profilaxis del VIH ya, y anticoncepción solo si no llega la regla",
+          "porque": "Falso: si se espera a la regla, la anticoncepción de emergencia ya no sirve."
+        },
+        {
+          "id": "d",
+          "texto": "Prueba de VIH y de embarazo hoy, y decidir con los resultados",
+          "porque": "Falso: a las 12 horas ninguna puede mostrar lo que pasó anoche."
+        }
+      ],
+      "fuentes": [
+        "cdc-emergencia-2024",
+        "oms-emergencia",
+        "cdc-vih-pep-2025"
+      ],
+      "seccion": "si-un-metodo-falla",
+      "variantes": [
+        {
+          "id": "v1",
+          "tipo": "caso",
+          "enunciado": "Tuvo una relación sin protección hace 4 días y cree que \"ya pasó el tiempo de la pastilla\". No desea un embarazo. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que aún puede usar anticoncepción de emergencia hoy mismo",
+              "correcta": true,
+              "porque": "El límite es de 5 días. Se le habla de las pastillas y del DIU de cobre."
+            },
+            {
+              "id": "b",
+              "texto": "Que el límite es de 24 horas y solo queda esperar la regla",
+              "porque": "Falso: son hasta 5 días, aunque cuanto antes, mejor."
+            },
+            {
+              "id": "c",
+              "texto": "Que a los 4 días sirve el DIU de cobre, pero ya no las pastillas",
+              "porque": "Falso: las pastillas también se pueden usar hasta los 5 días."
+            },
+            {
+              "id": "d",
+              "texto": "Que espere al día 5, para tomarla con una prueba negativa",
+              "porque": "Falso: cada hora cuenta, y la prueba aún no serviría."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "tipo": "caso",
+          "enunciado": "Han pasado 6 días desde una relación con riesgo de VIH. Pide \"la pastilla para no infectarse\". ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Explicar que pasó el plazo de 72 horas y planear las pruebas",
+              "correcta": true,
+              "porque": "Sí corresponden las pruebas de VIH y otras ITS, su control y hablar de prevención."
+            },
+            {
+              "id": "b",
+              "texto": "Empezar la profilaxis, porque el plazo es de 7 días",
+              "porque": "Falso: se empieza a más tardar a las 72 horas."
+            },
+            {
+              "id": "c",
+              "texto": "Explicar que pasó el plazo y que ya no hay nada que hacer",
+              "porque": "Falso: sí corresponden las pruebas, el control y la prevención futura."
+            },
+            {
+              "id": "d",
+              "texto": "Darle anticoncepción de emergencia, que también cubre el VIH",
+              "porque": "Falso: no protege del VIH ni de otras infecciones."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "tipo": "concepto",
+          "enunciado": "Tomó anticoncepción de emergencia. ¿Cuándo debe hacerse una prueba de embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si no le llega la regla en las 3 semanas",
+              "correcta": true,
+              "porque": "Para entonces la prueba ya es útil."
+            },
+            {
+              "id": "b",
+              "texto": "Al día siguiente, para saber si funcionó",
+              "porque": "Falso: es demasiado pronto para detectar un embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Solo si tiene náuseas durante varios días",
+              "porque": "Falso: lo que orienta es la falta de la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Nunca, porque las pastillas no fallan",
+              "porque": "Falso: reducen el riesgo, pero pueden fallar."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "tipo": "caso",
+          "enunciado": "Pide anticoncepción de emergencia. A solas, cuenta que la relación no fue consentida. No tiene heridas. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Atenderla como una urgencia y ofrecerle toda la ruta",
+              "correcta": true,
+              "porque": "Incluye anticoncepción de emergencia, prevención de ITS y apoyo, siempre con su permiso."
+            },
+            {
+              "id": "b",
+              "texto": "Darle la pastilla y pedirle que vuelva si ve heridas",
+              "porque": "Falso: es una urgencia aunque no haya heridas."
+            },
+            {
+              "id": "c",
+              "texto": "Pedirle que denuncie primero, para poder atenderla",
+              "porque": "Falso: la atención en salud no depende de una denuncia."
+            },
+            {
+              "id": "d",
+              "texto": "Examinarla de inmediato, para no perder las pruebas",
+              "porque": "Falso: nada se hace sin explicarle antes y sin su permiso."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

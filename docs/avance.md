@@ -1,7 +1,55 @@
 # Avance
 
-**Fase actual:** variantes de Práctica, lote 4 (historia clínica), el último, aprobado, en un pull request sin fusionar. "Sigue donde estabas" (pull request 24) ya está fusionado.
-**Después:** el grupo 2 de contenido. No empezar sin aviso.
+**Fase actual:** contenido, tanda 1: cinco temas básicos aprobados, en un solo pull request sin fusionar.
+**Después:** fusionar la tanda 1 y hacer sus ilustraciones pendientes. No empezar otra sin aviso.
+
+## Tanda 1, tema por tema
+Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
+
+| Tema | Estado |
+| --- | --- |
+| 1. `pubertad-desarrollo` | Aprobado, `verificado` |
+| 2. `sindrome-premenstrual` | Aprobado, `verificado` |
+| 3. `metodos-anticonceptivos` | Aprobado, `verificado` |
+| 4. `flora-vaginal-conceptos-its` | Aprobado, `verificado` |
+| 5. `vph-carcinogenesis-prevencion` | Aprobado, `verificado` |
+
+### Ilustraciones pendientes de la tanda 1
+Cada una lleva hoy un esquema limpio.
+
+**Pubertad y desarrollo.** Ninguna muestra el cuerpo: los estadios de Tanner van solo en tabla.
+- `dos-relojes`, en "Qué enciende la pubertad": los dos caminos, uno al lado del otro y sin flechas entre ellos. Nombres: Hipotálamo (zona de la base del
+  cerebro, "GnRH en pulsos"), Hipófisis (glándula bajo el hipotálamo, "LH y FSH"), Ovario ("estradiol"), Suprarrenal (glándula sobre el riñón) y Andrógenos ("como la
+  DHEA"). Solo órganos sueltos. Fuente: `endotext-pubertad`, "Clinical features of normal pubertal development".
+- `linea-tiempo` y `edades-limite` son gráficas de edades: se quedan como esquema.
+
+**Síndrome premenstrual.** Ninguna muestra el cuerpo completo.
+- `sensibilidad`, en "Por qué ocurre": el mismo cambio hormonal llega a dos cerebros. Nombres: Cambios de la fase lútea (origen común, "estrógeno y progesterona
+  normales"), Respuesta habitual (cerebro que se adapta), Más sensibilidad (cerebro que reacciona, "GABA y serotonina"), Nada o poco y Síntomas (resultado de cada uno).
+  Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
+- `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
+
+**Métodos anticonceptivos.** Los cuatro dibujos actuales (`donde-actuan`, `eficacia`, `ventana-fertil` y `si-falla`) se quedan como esquema. Faltan dos ilustraciones,
+que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
+- `condon-partes`, en "El condón externo": un condón sin desenrollar, visto de lado. Nombres: Punta ("se aprieta para sacar el aire"), Aro enrollado ("se desenrolla
+  hasta la base") y Empaque ("fecha y sin roturas"). Fuentes: `cdc-condon-externo` y `cdc-its-prevencion`.
+- `barreras-internas`, en "Otros métodos de barrera": tres objetos en fila, a la misma escala. Nombres: Condón interno (bolsa con dos aros), Aro interno (el del extremo
+  cerrado, "va dentro"), Aro externo (el del extremo abierto, "queda fuera"), Diafragma (copa ancha de borde flexible) y Capuchón cervical (copa más pequeña).
+  Fuentes: `cdc-condon-interno` y `msd-barrera`.
+
+**Flora vaginal y conceptos de ITS.** No muestra genitales ni el cuerpo completo.
+- `flora-acidez`, en "La flora vaginal": un corte ampliado de la pared vaginal. Nombres: Estrógeno (llega por la sangre), Glucógeno (gránulos dentro de las
+  células de la pared), Lactobacilos (bastones sobre la superficie), Ácido láctico (capa que los rodea) y Otras bacterias (pocas, frenadas). Fuentes: `microbiota-2018` y
+  `sp-vaginitis`.
+- `ph-etapas`, `incubacion-ventana` y `reinfeccion` se quedan como esquema.
+
+**VPH, carcinogénesis y prevención.** Solo tejidos ampliados: ninguna muestra genitales ni el cuerpo.
+- `camino-cancer`, en "De la infección al cáncer": un corte ampliado del epitelio del cuello uterino, en cuatro tramos. Nombres: Virus (entra por una pequeña rotura),
+  Células basales (la capa más profunda), Persistencia (células infectadas en la capa baja), Lesión precursora (células anormales, sin pasar la línea de abajo), Membrana
+  basal (línea que separa el epitelio del tejido de abajo) y Cáncer invasor (células que la atraviesan). Fuentes: `sp-vph`, `sp-nic` y `seer-terminos`.
+- `benigno-maligno`, en "Tumor benigno y tumor maligno": dos cortes de la pared muscular del útero. Nombres: Mioma (masa redonda, "empuja"), Borde definido, Leiomiosarcoma
+  (masa irregular, "invade") y Borde irregular. Fuentes: `sp-mioma` y `sp-leiomiosarcoma`.
+- `aclaramiento` y `e6-e7` se quedan como esquema.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
@@ -78,9 +126,7 @@
 - Tres reglas nuevas en [contenido](contenido.md): cita suficiente por sí sola, paso de seguridad y opciones creíbles.
 
 ## Grupos siguientes, en orden
-Uno por pull request, sin empezar hasta tener aprobado el anterior.
-2. Módulo 4: Pubertad y desarrollo; Síndrome premenstrual.
-3. Módulos 7 a 9: Métodos anticonceptivos; Flora vaginal y conceptos de ITS; VPH, carcinogénesis y prevención.
+Los grupos 2 y 3 van juntos en la tanda 1. Los demás, uno por pull request, sin empezar hasta tener aprobado el anterior.
 4. Módulo 10, primera mitad: Semiología y terminología obstétrica; Diagnóstico de embarazo y edad gestacional.
 5. Módulo 10, segunda mitad: Cambios maternos en el embarazo; Desarrollo y fisiología fetal.
 6. Módulos 11, 13 y 15: Nutrición y medicamentos en el embarazo; Etapas y mecanismos del parto; Signos de alarma.
