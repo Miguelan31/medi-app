@@ -226,3 +226,5 @@ Retira los guantes, ofrece con qué limpiarse y deja que se vista a solas. Despu
 3. Ante un retraso menstrual o un dolor pélvico, primero se descarta un embarazo [^aafp-amenorrea][^sp-epi].
 4. La mama se inspecciona, se palpa entera con un mismo recorrido y se completa con los ganglios [^sp-examen-mama].
 5. El examen pélvico va de fuera hacia dentro: inspección, espéculo y tacto bimanual [^sp-examen-pelvico].
+
+![Reto: qué hacer si pide parar](grafica:reto)

@@ -22,7 +22,7 @@ La **pubertad** es la etapa en la que el cuerpo madura hasta poder reproducirse 
 
 ## Qué enciende la pubertad
 
-![Los dos relojes. A la izquierda, el eje y el ovario; a la derecha, la suprarrenal. Sin escala.](dos-relojes.svg)
+![La pubertad tiene dos relojes independientes](grafica:dos-relojes)
 
 ### El primer reloj: el ovario
 
@@ -53,7 +53,7 @@ En Colombia, la mediana de edad de la primera menstruación fue de 12,6 años en
 
 ## El orden de los cambios
 
-![Edades habituales de tres cambios. Cada barra es un margen normal, no una fecha.](linea-tiempo.svg)
+![Primero cambia la mama; la primera menstruación llega después](grafica:linea-tiempo)
 
 | Cambio {en-fila} | Qué es | Cuándo suele aparecer |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ La mama y el vello **se puntúan por separado**, porque no siempre avanzan junto
 
 ## Cuándo hay que estudiar
 
-![Tres edades que obligan a estudiar, y qué señal se mira en cada una.](edades-limite.svg)
+![Las tres edades que obligan a estudiar](grafica:edades-limite)
 
 | Situación {en-fila} | Desde cuándo se estudia |
 | --- | --- |
@@ -136,7 +136,7 @@ Las causas y su tratamiento están en [Pubertad precoz y retrasada](leccion:pube
 
 En los primeros ciclos es frecuente que no haya ovulación. El eje aún no domina la descarga de LH que la dispara, así que la duración varía [^endotext-pubertad][^sp-menarquia]. Pero irregular no quiere decir que todo sea normal: la mayoría de los ciclos cae dentro de un margen, incluso en el primer año [^rosenfield-2013][^hillard-2008].
 
-| Qué se mira {en-fila} | Esperable en la adolescencia | Se estudia |
+| Qué se mira {contraste} | Esperable en la adolescencia | Se estudia |
 | --- | --- | --- |
 | Cada cuánto | Cada 21 a 45 días [^rosenfield-2013][^sp-menarquia] {critico} | Ciclos que se quedan fuera de ese margen [^rosenfield-2013][^hillard-2008] |
 | Pausa entre dos reglas | Alguna pausa algo más larga al principio [^sp-menarquia] | Más de 90 días sin sangrar [^hillard-2008][^rosenfield-2013] {critico} |
@@ -182,3 +182,5 @@ Desarrollarse antes o después que los demás puede causar burlas y angustia [^a
 3. Tanner puntúa mama y vello por separado; el estadio 2 de la mama marca el inicio [^sp-tanner][^endotext-pubertad].
 4. Se estudian los signos antes de los 8 años, la falta de desarrollo de la mama a los 13 y la falta de menarquia a los 15 o tras 3 años de la telarquia [^aafp-pubertad-2025][^msd-pubertad-retrasada][^sp-tanner]. {critico}
 5. Los primeros ciclos varían, pero lo esperable es de 21 a 45 días, con reglas de hasta 7 días y no muy abundantes [^rosenfield-2013][^hillard-2008]. {critico}
+
+![Reto: qué se espera y qué se estudia](grafica:reto)

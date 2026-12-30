@@ -129,7 +129,7 @@ Esta es la idea clave: **la señal que inicia la leche es la salida de la placen
 
 Cuando el bebé succiona, los nervios del pezón avisan al hipotálamo. La respuesta tiene dos ramas [^openstax-28-6][^sp-prolactina]:
 
-| Rasgo | Prolactina | Oxitocina |
+| Rasgo {frente} | Prolactina | Oxitocina |
 | --- | --- | --- |
 | Sale de | Hipófisis **anterior** [^sp-prolactina] | Hipófisis **posterior** [^openstax-28-6] |
 | Actúa sobre | Lactocitos [^sp-prolactina] | Células mioepiteliales [^openstax-28-6] |
@@ -171,3 +171,5 @@ Que en los primeros días salga poco es lo esperado, no una señal de fracaso. L
 3. La linfa va sobre todo a la axila y, en menor parte, a los ganglios junto al esternón [^sp-glandula-mamaria].
 4. La placenta frena la leche; cuando sale, la prolactina la produce y la oxitocina la expulsa [^openstax-28-6].
 5. Se consulta por un cambio nuevo: bulto, hoyuelo, piel de naranja, secreción o pezón que se hunde [^sp-examen-mama][^sp-glandula-mamaria].
+
+![Reto: qué cambio de la mama se estudia](grafica:reto)

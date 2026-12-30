@@ -1358,5 +1358,91 @@
    }
   ],
   "nota": "El ancho de cada zona no es una medida. No se consultó el artículo original de FIGO, sino la revisión de Jain y el Manual MSD."
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Está dentro de lo normal o se sale?",
+  "leer": "Todas son mujeres adultas. Usa los rangos de FIGO.",
+  "practica": "Cuenta desde el primer día de una regla hasta el primer día de la siguiente.",
+  "practicaRespaldo": [
+   {
+    "fuente": "jain-2023-figo"
+   },
+   {
+    "fuente": "endotext-ciclo"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Dentro de lo normal",
+    "Se sale"
+   ],
+   "cartas": [
+    {
+     "nombre": "Regla cada 35 días",
+     "grupo": 0,
+     "porque": "FIGO acepta de 24 a 38 días. No tiene que ser cada 28.",
+     "respaldo": [
+      {
+       "fuente": "jain-2023-figo"
+      }
+     ]
+    },
+    {
+     "nombre": "Regla cada 20 días",
+     "grupo": 1,
+     "porque": "El mínimo es de 24 días entre dos comienzos.",
+     "respaldo": [
+      {
+       "fuente": "jain-2023-figo"
+      }
+     ]
+    },
+    {
+     "nombre": "Sangra 6 días",
+     "grupo": 0,
+     "porque": "Hasta 8 días es normal.",
+     "respaldo": [
+      {
+       "fuente": "jain-2023-figo"
+      }
+     ]
+    },
+    {
+     "nombre": "Sangra 10 días",
+     "grupo": 1,
+     "porque": "Pasa de los 8 días.",
+     "respaldo": [
+      {
+       "fuente": "jain-2023-figo"
+      }
+     ]
+    },
+    {
+     "nombre": "Sangra entre dos reglas regulares",
+     "grupo": 1,
+     "porque": "Ese sangrado se considera anormal, aunque sea poco.",
+     "respaldo": [
+      {
+       "fuente": "jain-2023-figo"
+      }
+     ]
+    },
+    {
+     "nombre": "Ovula después del día 14",
+     "grupo": 0,
+     "porque": "El día 14 es una aproximación. La fase folicular varía mucho entre ciclos.",
+     "respaldo": [
+      {
+       "fuente": "bull-2019"
+      },
+      {
+       "fuente": "henry-2024"
+      }
+     ]
+    }
+   ]
+  }
  }
 }

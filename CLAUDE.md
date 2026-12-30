@@ -62,7 +62,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Portada o dorado | `src/ui/Portada.tsx`, `src/ui/portada.css`, `src/ui/Dibujo.tsx` |
 | Trazos del dibujo, su encuadre o su versión pequeña | `src/ui/dibujos.ts` (se mide con `scripts/centrado.js`) |
 | Cómo funciona una gráfica interactiva | `src/ui/lectura/graficas/` y `src/data/grafica.ts` |
-| Gráficas para explorar y retos | `src/ui/lectura/graficas/explorar/`, `src/data/explorar.ts` y `scripts/reglas-explorar.ts`; se prueban con `scripts/navegador/explorar.js` |
+| Gráficas para explorar, esquemas y retos | `src/ui/lectura/graficas/explorar/` y `esquemas/`, `src/data/explorar.ts` y `esquemas.ts`, `scripts/reglas-explorar.ts` y `reglas-esquemas.ts`. Qué modelo usar: `docs/contenido.md`; se prueban con `scripts/navegador/explorar.js` |
 | Menú flotante, su indicador o una sección nueva | `src/ui/Navegacion.tsx` |
 | Animación al cambiar de pantalla | `src/styles/transiciones.css` y `src/ui/transicion.ts` |
 | Prueba cuadro a cuadro de las animaciones | `scripts/cuadros/` y `docs/errores.md` |

@@ -10,7 +10,7 @@ import { servir } from '../cuadros/servidor.js';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const { servidor, direccion } = await servir(process.argv[2] ?? 'dist');
 const BASE = new URL('../../content/ginecologia-obstetricia/', import.meta.url);
-const TIPOS = ['etapas', 'decidir', 'proporcion', 'plazos', 'reto'];
+const TIPOS = ['etapas', 'decidir', 'proporcion', 'plazos', 'reto', 'alternar', 'escala', 'patrones', 'reparto', 'combinar'];
 /** Lecciones publicadas con alguna de estas gráficas. */
 const lecciones = readdirSync(BASE, { recursive: true }).filter((a) => a.endsWith('graficas.json')).filter((a) => {
   const publicada = readFileSync(new URL(a.replace('graficas.json', 'leccion.md'), BASE), 'utf8').includes('estado: verificado');
@@ -24,7 +24,7 @@ const falla = (lugar, que) => { fallos++; console.log('FALLA', lugar, que); };
 const mirar = (figura) => {
   const mal = [];
   const caja = figura.getBoundingClientRect();
-  for (const e of figura.querySelectorAll('button:not(.cita), input, p, h4, strong, .pin > span')) {
+  for (const e of figura.querySelectorAll('button:not(.cita), input, p, h4, strong, .pin > span, .alcance > span, .escena-rotulo')) {
     const c = e.getBoundingClientRect();
     if (!c.width || e.closest('.solo-lector') || getComputedStyle(e).visibility === 'hidden') continue;
     const nombre = (e.textContent || e.className).trim().slice(0, 30);
@@ -56,7 +56,7 @@ async function tocarTodos(p, figura, botones, lugar) {
 
 async function probar(p, figura, lugar) {
   await revisar(p, figura, lugar);
-  for (const grupo of ['.escena-pasos button', '.caso-muestras button', '.caso-signos button', '.fichas-objeto button', '.escena-dos button']) {
+  for (const grupo of ['.escena-pasos button', '.caso-muestras button', '.caso-signos button', '.fichas-objeto button', '.escena-dos button', '.escala-filas button', '.combinar-elegir button']) {
     const altos = await tocarTodos(p, figura, figura.locator(grupo), `${lugar} ${grupo}`);
     if (altos.size > 1 && !lugar.includes('%')) falla(`${lugar} ${grupo}`, `lo de abajo salta: ${[...altos].join(', ')}`);
   }

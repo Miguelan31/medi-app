@@ -129,6 +129,397 @@
    "texto": "Hacen falta historia, examen y pruebas."
   }
  },
+ "flora-acidez": {
+  "tipo": "etapas",
+  "titulo": "Los lactobacilos mantienen ácida la vagina",
+  "leer": "Toca los números del 1 al 4. Cada paso hace posible el siguiente. Arriba, la luz de la vagina; abajo, su pared.",
+  "practica": "Un pH algo alto, sin síntomas, no es un diagnóstico. Se interpreta junto con la historia y el examen.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-flujo"
+   },
+   {
+    "fuente": "ravel-2011"
+   }
+  ],
+  "nota": "Es un esquema de la edad fértil. Los tamaños y las cantidades no están a escala.",
+  "imagen": "flora-acidez",
+  "descripcion": "Pared de la vagina, ampliada.",
+  "etapas": [
+   {
+    "nombre": "Estrógeno",
+    "texto": "Engrosa la pared y la carga de glucógeno, un azúcar de reserva.",
+    "corto": "Carga la pared de azúcar.",
+    "respaldo": [
+     {
+      "fuente": "microbiota-2022"
+     },
+     {
+      "fuente": "microbiota-2018"
+     }
+    ],
+    "pines": [
+     {
+      "x": 45,
+      "y": 93,
+      "nombre": "Estrógeno",
+      "hacia": "derecha"
+     },
+     {
+      "x": 22,
+      "y": 65,
+      "nombre": "Glucógeno",
+      "hacia": "derecha"
+     }
+    ]
+   },
+   {
+    "nombre": "Lactobacilos",
+    "texto": "Son las bacterias que cuidan la vagina. Se alimentan de ese azúcar.",
+    "corto": "Se alimentan de ese azúcar.",
+    "respaldo": [
+     {
+      "fuente": "microbiota-2018"
+     },
+     {
+      "fuente": "sp-vaginitis"
+     }
+    ],
+    "pines": [
+     {
+      "x": 50,
+      "y": 47,
+      "nombre": "Lactobacilos",
+      "hacia": "arriba"
+     }
+    ]
+   },
+   {
+    "nombre": "Ácido láctico",
+    "texto": "Lo producen los lactobacilos y baja el pH: la vagina queda más ácida.",
+    "corto": "Baja el pH.",
+    "respaldo": [
+     {
+      "fuente": "microbiota-2018"
+     },
+     {
+      "fuente": "sp-vaginitis"
+     },
+     {
+      "fuente": "msd-vaginitis"
+     }
+    ],
+    "pines": [
+     {
+      "x": 46,
+      "y": 41,
+      "nombre": "Ácido láctico",
+      "hacia": "derecha"
+     }
+    ]
+   },
+   {
+    "nombre": "Otras bacterias, frenadas",
+    "texto": "El ácido las frena, y la vagina queda más protegida.",
+    "corto": "El ácido las frena.",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis"
+     },
+     {
+      "fuente": "sp-vaginitis"
+     }
+    ],
+    "pines": [
+     {
+      "x": 37,
+      "y": 12,
+      "nombre": "Otras bacterias"
+     }
+    ]
+   }
+  ]
+ },
+ "ph-etapas": {
+  "titulo": "Con más lactobacilos, el pH es más ácido",
+  "leer": "Toca una etapa. El recuadro marca su pH sobre la tira.",
+  "practica": "El límite de 4,5 solo sirve en la edad fértil. En una niña o después de la menopausia, un pH más alto es lo esperado.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-vaginitis"
+   },
+   {
+    "fuente": "sp-atrofica"
+   }
+  ],
+  "nota": "Los colores son de ejemplo: cada tira de pH trae su propia escala. Después de la menopausia, una fuente da de 5 a 7,5 y otra, de 6 a 7,5.",
+  "elige": "Elige una etapa",
+  "tipo": "escala",
+  "imagen": "ph-etapas",
+  "cuadros": 2,
+  "ph": true,
+  "eje": {
+   "desde": 3,
+   "hasta": 8,
+   "nombre": "pH",
+   "marcas": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "extremos": [
+    "más ácido",
+    "menos ácido"
+   ]
+  },
+  "linea": {
+   "en": 4.5,
+   "nombre": "4,5, el límite en la edad fértil"
+  },
+  "inicio": "Edad fértil",
+  "tramos": [
+   {
+    "nombre": "Niñez",
+    "desde": 6,
+    "hasta": 7.5,
+    "valor": "De 6 a 7,5",
+    "texto": "Hay poco estrógeno, poco glucógeno y pocos lactobacilos.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "sp-vaginitis"
+     },
+     {
+      "fuente": "microbiota-2022"
+     }
+    ],
+    "en": 0,
+    "rotulo": "Pocos lactobacilos"
+   },
+   {
+    "nombre": "Edad fértil",
+    "desde": 3.8,
+    "hasta": 4.5,
+    "valor": "De 3,8 a 4,5",
+    "texto": "El estrógeno está alto y, casi siempre, hay lactobacilos. Lo habitual es de 3,8 a 4,2.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis"
+     },
+     {
+      "fuente": "sp-vaginitis"
+     }
+    ],
+    "en": 1,
+    "rotulo": "Muchos lactobacilos"
+   },
+   {
+    "nombre": "Después de la menopausia",
+    "desde": 5,
+    "hasta": 7.5,
+    "valor": "De 5 a 7,5",
+    "texto": "Baja el estrógeno y bajan los lactobacilos.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "sp-atrofica"
+     },
+     {
+      "fuente": "sp-vaginitis"
+     },
+     {
+      "fuente": "microbiota-2022"
+     }
+    ],
+    "en": 0,
+    "rotulo": "Pocos lactobacilos"
+   }
+  ]
+ },
+ "incubacion-ventana": {
+  "titulo": "Los síntomas y las pruebas tienen calendarios distintos",
+  "leer": "Toca una fila. La barra dice entre qué días, contados desde la exposición.",
+  "practica": "Una prueba negativa dentro de la ventana no descarta la infección. Se repite al terminar la ventana de esa prueba.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-vih-pruebas"
+   },
+   {
+    "fuente": "sp-vih-pruebas"
+   }
+  ],
+  "nota": "En verde, cuándo empiezan los síntomas, si aparecen. En azul, cuándo la prueba ya puede detectar. De la ventana de la sífilis no se da un número: las fuentes no coinciden.",
+  "elige": "Elige una infección",
+  "tipo": "escala",
+  "eje": {
+   "desde": 0,
+   "hasta": 90,
+   "nombre": "Días desde la exposición",
+   "marcas": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90
+   ]
+  },
+  "inicio": "VIH: prueba de antígeno y anticuerpos",
+  "tramos": [
+   {
+    "nombre": "VIH: síntomas",
+    "desde": 14,
+    "hasta": 28,
+    "valor": "De 2 a 4 semanas",
+    "texto": "Malestar parecido a una gripe, si aparece.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "cdc-vih"
+     },
+     {
+      "fuente": "sp-vih-pruebas"
+     }
+    ]
+   },
+   {
+    "nombre": "VIH: prueba de antígeno y anticuerpos",
+    "desde": 18,
+    "hasta": 45,
+    "valor": "De 18 a 45 días",
+    "texto": "Con sangre de vena.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "cdc-vih-pruebas"
+     }
+    ]
+   },
+   {
+    "nombre": "VIH: prueba solo de anticuerpos",
+    "desde": 23,
+    "hasta": 90,
+    "valor": "De 23 a 90 días",
+    "texto": "Como la mayoría de las pruebas rápidas.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "cdc-vih-pruebas"
+     }
+    ]
+   },
+   {
+    "nombre": "Sífilis: sale la úlcera",
+    "desde": 10,
+    "hasta": 90,
+    "valor": "De 10 a 90 días",
+    "texto": "A menudo, hacia las 3 semanas. La prueba puede ser negativa al comienzo.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "cdc-sifilis-lab"
+     },
+     {
+      "fuente": "sp-sifilis"
+     }
+    ]
+   }
+  ]
+ },
+ "reinfeccion": {
+  "titulo": "Si solo se trata una persona, la infección puede volver",
+  "leer": "Cambia entre las dos situaciones.",
+  "practica": "Pregunta por la pareja con calma: puede no tener síntomas y aun así necesita atención.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-epi"
+   },
+   {
+    "fuente": "cdc-tricomoniasis"
+   }
+  ],
+  "nota": "Es un ejemplo con una pareja. No todas las infecciones obligan a tratar a la pareja: está explicado más abajo.",
+  "elige": "Elige una situación",
+  "tipo": "alternar",
+  "imagen": "reinfeccion",
+  "cuadros": 4,
+  "situaciones": [
+   {
+    "boton": "Se trata una",
+    "llego": true,
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Ella",
+      "estado": "Tratada",
+      "texto": "Vuelve a exponerse"
+     },
+     {
+      "en": 1,
+      "nombre": "Su pareja",
+      "estado": "Sin tratar",
+      "mal": true,
+      "texto": "Puede no tener síntomas"
+     }
+    ],
+    "final": {
+     "titulo": "Puede infectarse otra vez",
+     "texto": "La infección sigue en la pareja."
+    },
+    "respaldo": [
+     {
+      "fuente": "cdc-parejas"
+     },
+     {
+      "fuente": "acog-737"
+     },
+     {
+      "fuente": "cdc-epi"
+     }
+    ]
+   },
+   {
+    "boton": "Se tratan las dos",
+    "cuadros": [
+     {
+      "en": 2,
+      "nombre": "Ella",
+      "estado": "Tratada",
+      "texto": "Protegida de esa vuelta"
+     },
+     {
+      "en": 3,
+      "nombre": "Su pareja",
+      "estado": "Tratada",
+      "texto": "Cuida también su salud"
+     }
+    ],
+    "final": {
+     "titulo": "Se corta la transmisión",
+     "texto": "Sin relaciones hasta que las dos terminen y no haya síntomas."
+    },
+    "respaldo": [
+     {
+      "fuente": "cdc-parejas"
+     },
+     {
+      "fuente": "cdc-tricomoniasis"
+     },
+     {
+      "fuente": "cdc-clamidia"
+     },
+     {
+      "fuente": "oms-its-hoja"
+     }
+    ]
+   }
+  ]
+ },
  "reto": {
   "tipo": "reto",
   "titulo": "Clasifica cada caso y arma tu propia tabla",

@@ -19,7 +19,7 @@ export function Barras({ grafica: { eje, rangos, unidad }, valor, cita, alLado }
   const en = (v: number): string => `${parte(v)}%`;
   return (
     <div class="rangos">
-      {rangos.map((r) => (
+      {rangos.map((r, i) => (
         <div key={r.id} class="rango">
           <p class="rango-nombre">
             <span><strong>{r.nombre}</strong>{'\u2060'}{cita?.(r)}</span>
@@ -27,7 +27,7 @@ export function Barras({ grafica: { eje, rangos, unidad }, valor, cita, alLado }
             {r.promedio !== undefined && <span>promedio {coma(r.promedio)} {unidad}</span>}
           </p>
           <span class="rango-pista" aria-hidden="true">
-            <span class="rango-barra" style={{ left: en(r.desde), right: `calc(100% - ${en(r.hasta)})` }} />
+            <span class="rango-barra" data-cinta={i % 2 ? 'verde' : 'rosa'} style={{ left: en(r.desde), right: `calc(100% - ${en(r.hasta)})` }} />
             {r.promedio !== undefined && <span class="rango-promedio" style={{ left: en(r.promedio) }} />}
             {valor !== undefined && <span class="rango-ejemplo" style={{ '--en': parte(valor) }}><b>{valor}</b></span>}
             {[r.desde, r.hasta].map((v) => <span key={v} class="rango-extremo" style={{ left: en(v) }}>{v}</span>)}

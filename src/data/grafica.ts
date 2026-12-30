@@ -4,8 +4,8 @@ import type { GraficaExplorar } from './explorar.ts';
 export interface Respaldo {
   /** Id del registro de fuentes. */
   fuente: string;
-  /** Apartado exacto de la fuente, con su título original. */
-  seccion: string;
+  /** Apartado exacto de la fuente, con su título original. En las gráficas para explorar puede faltar si esa misma parte del texto ya cita la fuente. */
+  seccion?: string;
 }
 
 export interface Comun {

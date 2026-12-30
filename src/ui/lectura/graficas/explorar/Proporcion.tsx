@@ -23,7 +23,7 @@ function Lamina({ grafica: { metodos, grupos, usos, que, referencia } }: { grafi
           <h4>{g}</h4>
           <ul>
             {metodos.filter((m) => m.grupo === i).map((m) => (
-              <li key={m.nombre}><Objeto nombre={m.objeto} /><p>{m.nombre}<span><i style={{ '--largo': m.valores[0] / mayor }} /><strong>{conComa(m.valores[0])}</strong></span></p></li>
+              <li key={m.nombre}><Objeto nombre={m.objeto} /><p>{m.nombre}<span><i data-cinta={(['verde', 'oro', 'rosa'] as const)[i]} style={{ '--largo': m.valores[0] / mayor }} /><strong>{conComa(m.valores[0])}</strong></span></p></li>
             ))}
           </ul>
         </section>

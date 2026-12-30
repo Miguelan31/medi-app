@@ -1,0 +1,69 @@
+/* Cintas pintadas: con ellas se rellena toda barra, para que ninguna sea un color plano. */
+[data-cinta='verde'] { background-image: url('../cintas/verde.webp'); }
+[data-cinta='rosa'] { background-image: url('../cintas/rosa.webp'); }
+[data-cinta='oro'] { background-image: url('../cintas/oro.webp'); }
+[data-cinta='azul'] { background-image: url('../cintas/azul.webp'); }
+[data-cinta='ph'] { background-image: url('../cintas/ph.webp'); background-size: 100% 100%; }
+
+/* Alternar */
+.escena-alternar { gap: var(--e4); padding: 14px; }
+.alternar { display: grid; gap: var(--e4); }
+.alternar-cuadros { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--e3); margin: 0; padding: 0; list-style: none; text-align: center; }
+.alternar-cuadros li { display: grid; align-content: start; justify-items: center; gap: 2px; }
+.alternar-cuadros .cuadro { width: 100%; max-width: 14rem; margin-bottom: var(--e2); background: none; }
+.alternar-cuadros strong { font-size: 1.1875rem; font-weight: var(--peso-marca); letter-spacing: -0.02em; line-height: 1.2; }
+.alternar-estado { color: var(--escena-si); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.alternar-texto { color: var(--escena-texto-2); font-size: 0.9375rem; line-height: 1.3; }
+.alternar-final { display: grid; gap: 2px; padding: 14px var(--e1) 0; border-top: 1px solid var(--escena-borde); }
+.alternar-final strong { color: var(--escena-si); font-size: 1.1875rem; line-height: 1.2; }
+.alternar [data-mal] .alternar-estado, .alternar[data-llego] .alternar-final strong { color: var(--escena-no); }
+
+/* Escala y patrones: todas las filas a la vista y la elegida, encendida. */
+.escena-escala .cuadro { aspect-ratio: 16 / 11; }
+.escena-escala .cuadro img { height: auto; }
+.escena-rotulo { position: absolute; left: var(--e3); bottom: var(--e3); padding: 3px var(--e3); border-radius: 14px; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-size: 0.8125rem; font-weight: var(--peso-fuerte); }
+.escena-escala .escena-nombre strong { color: var(--escena-acento); font-size: 1.75rem; }
+.escala-filas { display: grid; gap: 2px; margin-inline: calc(-1 * var(--e2)); }
+.escala-filas button { display: grid; gap: 6px; min-height: var(--tactil); padding: var(--e2); border: 0; border-radius: var(--r-control); background: none; color: var(--escena-texto); font-size: 0.9375rem; line-height: 1.25; text-align: left; }
+.escala-filas button[aria-pressed='true'] { background: var(--escena-alta); text-shadow: 0.4px 0 currentColor; }
+.tramo-pista { position: relative; display: block; height: 22px; border-radius: 7px; }
+.tramo-pista::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: var(--escena); opacity: 0.82; }
+.tramo-pista:not([data-cinta])::before { background: var(--escena-punto); opacity: 0.4; }
+.tramo-barra { position: absolute; inset-block: 0; border-radius: 7px; background-size: auto 100%; opacity: 0.75; transition: opacity var(--normal) var(--curva); }
+[aria-pressed='true'] .tramo-barra { opacity: 1; box-shadow: 0 0 0 2px var(--escena), 0 0 0 4px var(--escena-texto); }
+.tramo-pista i { position: absolute; inset-block: -5px; border-left: 2px dashed var(--escena-texto); }
+.tramo-eje { padding-inline: var(--e2); color: var(--escena-texto-2); font-size: 0.8125rem; }
+.tramo-eje p { display: flex; justify-content: space-between; }
+.tramo-eje p:first-child { position: relative; height: 1.5em; }
+.tramo-eje p:first-child span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.tramo-linea::before { content: ''; align-self: center; width: 18px; margin-right: var(--e2); border-top: 2px dashed; }
+.tramo-eje .tramo-linea { justify-content: start; margin-top: var(--e1); }
+.patron { display: block; width: 100%; height: auto; overflow: visible; }
+.patron-franja { fill: var(--escena-no); opacity: 0.28; }
+.patron-linea { fill: none; stroke: var(--escena-texto); stroke-width: 2.5; stroke-linecap: round; }
+.patron-leyenda { display: flex; align-items: center; gap: var(--e2); padding-inline: var(--e2); color: var(--escena-texto-2); font-size: 0.8125rem; }
+.patron-leyenda i { width: 16px; height: 16px; border-radius: 4px; background: var(--escena-no); opacity: 0.45; }
+
+/* Reparto */
+.escena-reparto .escena-cifra strong { min-width: 0; }
+.diez { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--e1); padding: var(--e4) var(--e4) 0; }
+.diez span { transition: opacity var(--normal) var(--curva); }
+.diez [data-fuera] { opacity: 0.22; }
+
+/* Combinar: va sobre claro, porque el color es de la palabra. */
+.combinar { display: grid; gap: var(--e4); overflow: hidden; padding-bottom: var(--e4); border: 1px solid var(--borde); border-radius: var(--r-panel); background: var(--superficie); }
+.combinar-palabra { --final: var(--serie-2); padding: var(--e5) var(--e4) var(--e4); background: color-mix(in srgb, var(--final) 16%, var(--superficie)); }
+.combinar-palabra[data-llego] { --final: var(--serie-1); }
+.combinar-palabra p:first-child { font-size: min(3rem, 13cqi); font-weight: var(--peso-marca); letter-spacing: -0.045em; line-height: 1.1; white-space: nowrap; }
+.combinar-palabra p[data-largo]:first-child { font-size: min(2.75rem, 10.2cqi); }
+.combinar-palabra b { color: var(--final); font-weight: inherit; }
+.combinar-elegir { display: grid; grid-template-columns: repeat(var(--partes), minmax(0, 1fr)); gap: 6px var(--e2); padding-inline: var(--e4); }
+.combinar-elegir p { grid-column: 1 / -1; color: var(--texto-2); font-size: var(--t-etiqueta); }
+.combinar-elegir button { min-height: var(--e12); padding: var(--e1); border: 2px solid var(--borde-control); border-radius: var(--r-control); background: none; font-size: 0.9375rem; font-weight: var(--peso-fuerte); line-height: 1.15; }
+.combinar-elegir button[aria-pressed='true'] { border-color: var(--accion); background: var(--accion); color: var(--sobre-accion); }
+@container (min-width: 34em) {
+  .escena-escala[data-dibujo], .escena-reparto { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .escena-escala[data-dibujo] .cuadro { height: 100%; aspect-ratio: auto; }
+  .escena-escala[data-dibujo] .cuadro img { width: auto; height: 100%; }
+  .diez { align-content: center; padding: var(--e4) 0 var(--e4) var(--e4); }
+}

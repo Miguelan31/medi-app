@@ -1,0 +1,88 @@
+{
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Es una variante normal o se estudia?",
+  "leer": "Lee cada hallazgo y decide.",
+  "practica": "Pregunta siempre desde cuándo está así. Lo que manda es el cambio nuevo.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-glandula-mamaria"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Variante normal",
+    "Se estudia"
+   ],
+   "cartas": [
+    {
+     "nombre": "Pezón hundido desde siempre",
+     "grupo": 0,
+     "porque": "Puede ser de siempre y normal. Lo que alarma es que aparezca de nuevo.",
+     "respaldo": [
+      {
+       "fuente": "sp-glandula-mamaria"
+      }
+     ]
+    },
+    {
+     "nombre": "Bulto nuevo en la axila",
+     "grupo": 1,
+     "porque": "Puede ser tejido mamario o un ganglio aumentado, también por un cáncer.",
+     "respaldo": [
+      {
+       "fuente": "sp-adenopatias"
+      }
+     ]
+    },
+    {
+     "nombre": "Elevaciones pequeñas en la areola",
+     "grupo": 0,
+     "porque": "Son las glándulas de Montgomery, que lubrican y protegen la piel.",
+     "respaldo": [
+      {
+       "fuente": "sp-glandula-mamaria"
+      },
+      {
+       "fuente": "openstax-28-6"
+      }
+     ]
+    },
+    {
+     "nombre": "Un hoyuelo que antes no estaba",
+     "grupo": 1,
+     "porque": "Un cáncer puede retraer los ligamentos de Cooper y tirar de la piel.",
+     "respaldo": [
+      {
+       "fuente": "sp-glandula-mamaria"
+      }
+     ]
+    },
+    {
+     "nombre": "Una mama algo más grande que la otra",
+     "grupo": 0,
+     "porque": "Es habitual cierto grado de diferencia.",
+     "respaldo": [
+      {
+       "fuente": "sp-mama"
+      },
+      {
+       "fuente": "sp-glandula-mamaria"
+      }
+     ]
+    },
+    {
+     "nombre": "Pezón que se hundió hace poco",
+     "grupo": 1,
+     "porque": "En un pezón que antes salía, puede ser señal de enfermedad.",
+     "respaldo": [
+      {
+       "fuente": "sp-glandula-mamaria"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

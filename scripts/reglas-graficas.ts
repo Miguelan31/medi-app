@@ -75,6 +75,8 @@ export function revisarGraficas({ campos, cuerpo, graficas, imagenes }: Leccion)
   const todas = graficas as Record<string, Grafica>;
   const declaradas = new Set(lista(campos.fuentes));
   const usadas = new Set([...cuerpo.matchAll(/\]\(grafica:([^)]+)\)/g)].map((m) => m[1] ?? ''));
+  /** Fuentes que cita la parte del texto donde está cada gráfica. Un reto repasa el tema entero. */
+  const cerca = (id: string, g: Grafica): string => (g.tipo === 'reto' ? cuerpo : cuerpo.split(/^## /m).find((x) => x.includes(`](grafica:${id})`)) ?? '');
   const p = [...usadas].filter((id) => !todas[id]).map((id) => `falta la gráfica "${id}" en graficas.json`);
   for (const [id, g] of Object.entries(todas)) {
     const conId = (x: string): string => `gráfica "${id}": ${x}`;
@@ -85,7 +87,8 @@ export function revisarGraficas({ campos, cuerpo, graficas, imagenes }: Leccion)
       else if (imagen && (imagenes[`${imagen}.webp`]?.peso ?? 0) > PESO_MAXIMO) p.push(conId(`"${imagen}.webp" pasa de 300 KB`));
       p.push(...revisarForma(g).map(conId));
       for (const [nombre, respaldo] of datosDe(g)) {
-        if (!respaldo?.length || respaldo.some((r) => !r.seccion)) p.push(conId(`${nombre} necesita fuente y apartado`));
+        const suelta = (r: Respaldo): boolean => !r.seccion && !(esExplorar(g) && cerca(id, g).includes(`[^${r.fuente}]`));
+        if (!respaldo?.length || respaldo.some(suelta)) p.push(conId(`${nombre} necesita fuente y apartado, o citar esa fuente en la misma parte`));
         for (const r of respaldo ?? []) if (!declaradas.has(r.fuente)) p.push(conId(`${nombre} cita "${r.fuente}", que no está en "fuentes"`));
       }
     } catch {

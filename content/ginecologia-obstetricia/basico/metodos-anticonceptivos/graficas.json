@@ -300,6 +300,174 @@
    }
   ]
  },
+ "donde-actuan": {
+  "tipo": "etapas",
+  "titulo": "Para que haya embarazo tienen que ocurrir cuatro cosas",
+  "leer": "Toca los números del 1 al 4. En cada paso verás qué métodos lo impiden.",
+  "practica": "Para explicar un método, di en qué paso actúa. Se entiende y se recuerda mejor.",
+  "practicaRespaldo": [
+   {
+    "fuente": "res-3280-2018"
+   },
+   {
+    "fuente": "cdc-metodos-2024"
+   }
+  ],
+  "nota": "Es un resumen: algunos métodos actúan en más de un paso. Los dibujos no están a escala.",
+  "imagen": "donde-actuan",
+  "descripcion": "Paso hacia un embarazo.",
+  "etapas": [
+   {
+    "nombre": "Sale un óvulo",
+    "texto": "Es la ovulación.",
+    "corto": "La frenan los hormonales combinados.",
+    "respaldo": [
+     {
+      "fuente": "res-3280-2018"
+     }
+    ],
+    "clave": "Los hormonales combinados la frenan y cambian el moco del cuello uterino."
+   },
+   {
+    "nombre": "Llegan los espermatozoides",
+    "texto": "Entran por el cuello del útero.",
+    "corto": "Lo impiden las barreras y el retiro.",
+    "respaldo": [
+     {
+      "fuente": "msd-barrera"
+     },
+     {
+      "fuente": "res-3280-2018"
+     }
+    ],
+    "clave": "Las barreras no los dejan pasar o los dañan. Con el retiro, el semen queda fuera."
+   },
+   {
+    "nombre": "Coinciden a tiempo",
+    "texto": "Solo algunos días del ciclo son fértiles.",
+    "corto": "Los naturales evitan esos días.",
+    "respaldo": [
+     {
+      "fuente": "msd-fertilidad"
+     },
+     {
+      "fuente": "sp-planificacion-natural"
+     }
+    ],
+    "clave": "Los métodos naturales evitan esos días."
+   },
+   {
+    "nombre": "Se juntan",
+    "texto": "Es la fecundación.",
+    "corto": "La impiden el DIU de cobre y los permanentes.",
+    "respaldo": [
+     {
+      "fuente": "res-3280-2018"
+     },
+     {
+      "fuente": "cdc-metodos-2024"
+     }
+    ],
+    "clave": "El cobre del DIU daña a los dos. La ligadura y la vasectomía no los dejan encontrarse."
+   }
+  ]
+ },
+ "ventana-fertil": {
+  "titulo": "Los días fértiles son pocos, pero se mueven",
+  "leer": "Toca una señal. La línea marca la ovulación, en este ejemplo el día 14.",
+  "practica": "La temperatura avisa tarde: cuando sube, la ovulación ya pasó. Por eso se combina con el moco.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-planificacion-natural"
+   },
+   {
+    "fuente": "msd-fertilidad"
+   }
+  ],
+  "nota": "Es un ejemplo de un ciclo de 28 días. El margen de \"días fijos\" es más ancho porque la ovulación cambia de un ciclo a otro.",
+  "elige": "Elige una señal",
+  "tipo": "escala",
+  "eje": {
+   "desde": 1,
+   "hasta": 28,
+   "nombre": "Día del ciclo",
+   "marcas": [
+    1,
+    7,
+    14,
+    21,
+    28
+   ]
+  },
+  "linea": {
+   "en": 14,
+   "nombre": "Ovulación"
+  },
+  "inicio": "Puede haber embarazo",
+  "tramos": [
+   {
+    "nombre": "Puede haber embarazo",
+    "desde": 9,
+    "hasta": 15,
+    "valor": "Días 9 a 15",
+    "texto": "Desde unos 5 días antes de ovular hasta alrededor de 1 día después.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "msd-fertilidad"
+     },
+     {
+      "fuente": "sp-planificacion-natural"
+     }
+    ]
+   },
+   {
+    "nombre": "Moco fértil",
+    "desde": 10,
+    "hasta": 15,
+    "valor": "Días 10 a 15",
+    "texto": "Se vuelve claro, abundante y elástico antes de ovular.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "msd-fertilidad"
+     },
+     {
+      "fuente": "sp-planificacion-natural"
+     }
+    ]
+   },
+   {
+    "nombre": "Temperatura alta",
+    "desde": 15,
+    "hasta": 28,
+    "valor": "Desde el día 15",
+    "texto": "Sube un poco después de ovular: señala el final de los días fértiles.",
+    "cinta": "oro",
+    "respaldo": [
+     {
+      "fuente": "sp-planificacion-natural"
+     }
+    ]
+   },
+   {
+    "nombre": "Días fijos",
+    "desde": 8,
+    "hasta": 19,
+    "valor": "Días 8 a 19",
+    "texto": "Se evitan siempre los mismos días. Solo si los ciclos duran de 26 a 32 días.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "cdc-dias-fijos-2024"
+     },
+     {
+      "fuente": "res-3280-2018"
+     }
+    ]
+   }
+  ]
+ },
  "reto": {
   "tipo": "reto",
   "titulo": "Se rompió el condón hace 4 días. ¿Qué le ofreces?",

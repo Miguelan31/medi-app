@@ -1,0 +1,355 @@
+{
+ "dos-relojes": {
+  "titulo": "La pubertad tiene dos relojes independientes",
+  "leer": "Cambia de un reloj al otro. Cada uno se nota en un lugar distinto.",
+  "practica": "El vello solo no dice que el ovario se haya encendido: puede venir del otro reloj.",
+  "practicaRespaldo": [
+   {
+    "fuente": "endotext-pubertad"
+   },
+   {
+    "fuente": "sp-pubertad"
+   }
+  ],
+  "nota": "Los órganos no están a escala entre sí.",
+  "elige": "Elige un reloj",
+  "tipo": "alternar",
+  "imagen": "dos-relojes",
+  "cuadros": 4,
+  "situaciones": [
+   {
+    "boton": "El ovario",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Hipotálamo e hipófisis",
+      "texto": "Vuelven los pulsos de GnRH, y suben LH y FSH"
+     },
+     {
+      "en": 1,
+      "nombre": "Ovario",
+      "texto": "Fabrica estradiol"
+     }
+    ],
+    "final": {
+     "titulo": "Se nota en la mama",
+     "texto": "Se llama gonadarquia."
+    },
+    "respaldo": [
+     {
+      "fuente": "endotext-pubertad"
+     },
+     {
+      "fuente": "sp-tanner"
+     }
+    ]
+   },
+   {
+    "boton": "La suprarrenal",
+    "cuadros": [
+     {
+      "en": 2,
+      "nombre": "Suprarrenal",
+      "texto": "Está sobre el riñón y madura por su cuenta"
+     },
+     {
+      "en": 3,
+      "nombre": "Piel",
+      "texto": "Sus andrógenos dan vello, olor corporal y acné"
+     }
+    ],
+    "final": {
+     "titulo": "Se nota en el vello",
+     "texto": "Se llama adrenarquia. Suele ocurrir entre los 6 y los 8 años."
+    },
+    "respaldo": [
+     {
+      "fuente": "endotext-pubertad"
+     },
+     {
+      "fuente": "sp-pubertad"
+     },
+     {
+      "fuente": "aafp-pubertad-2017"
+     }
+    ]
+   }
+  ]
+ },
+ "linea-tiempo": {
+  "titulo": "Primero cambia la mama; la primera menstruación llega después",
+  "leer": "Toca un cambio. Cada barra es un margen normal, no una fecha.",
+  "practica": "Entre la telarquia y la menarquia suelen pasar de 2 a 3 años.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-pubertad-precoz"
+   },
+   {
+    "fuente": "sp-menarquia"
+   }
+  ],
+  "nota": "Entre una y otra aparecen el vello y el estirón.",
+  "elige": "Elige un cambio",
+  "tipo": "escala",
+  "eje": {
+   "desde": 5,
+   "hasta": 16,
+   "nombre": "Edad en años",
+   "marcas": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ]
+  },
+  "inicio": "Telarquia",
+  "tramos": [
+   {
+    "nombre": "Adrenarquia",
+    "desde": 6,
+    "hasta": 8,
+    "valor": "De 6 a 8 años",
+    "texto": "Madura la suprarrenal. Todavía no es el ovario.",
+    "cinta": "oro",
+    "respaldo": [
+     {
+      "fuente": "endotext-pubertad"
+     },
+     {
+      "fuente": "sp-pubertad"
+     }
+    ]
+   },
+   {
+    "nombre": "Telarquia",
+    "desde": 8,
+    "hasta": 13,
+    "valor": "De 8 a 13 años",
+    "texto": "Empieza a desarrollarse la mama. Suele ser el primer signo.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "sp-tanner"
+     },
+     {
+      "fuente": "farello-2019"
+     }
+    ]
+   },
+   {
+    "nombre": "Menarquia",
+    "desde": 9,
+    "hasta": 15,
+    "valor": "De 9 a 15 años",
+    "texto": "Llega la primera menstruación, cuando el estirón ya pasó su punto más rápido.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "aafp-pubertad-2017"
+     },
+     {
+      "fuente": "hillard-2008"
+     }
+    ]
+   }
+  ]
+ },
+ "edades-limite": {
+  "titulo": "Tres edades obligan a estudiar: 8, 13 y 15 años",
+  "leer": "Toca una situación. En rosa, lo que se estudia.",
+  "practica": "También se estudia si pasan más de 3 años desde la telarquia sin menarquia, o si el desarrollo se detiene.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-pubertad-retrasada"
+   },
+   {
+    "fuente": "sp-tanner"
+   }
+  ],
+  "nota": "Estudiar no significa que haya una enfermedad: muchas veces es una variante normal.",
+  "elige": "Elige una situación",
+  "tipo": "escala",
+  "eje": {
+   "desde": 5,
+   "hasta": 18,
+   "nombre": "Edad en años",
+   "marcas": [
+    5,
+    8,
+    13,
+    15,
+    18
+   ]
+  },
+  "inicio": "Comienzo esperable",
+  "tramos": [
+   {
+    "nombre": "Comienzo muy temprano",
+    "desde": 5,
+    "hasta": 8,
+    "valor": "Antes de los 8",
+    "texto": "Hay signos de pubertad. Se estudia.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "aafp-pubertad-2025"
+     },
+     {
+      "fuente": "sp-pubertad-precoz"
+     }
+    ]
+   },
+   {
+    "nombre": "Comienzo esperable",
+    "desde": 8,
+    "hasta": 13,
+    "valor": "De los 8 a los 13",
+    "texto": "La mama empieza a desarrollarse en este tiempo.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "aafp-pubertad-2025"
+     },
+     {
+      "fuente": "msd-pubertad-retrasada"
+     }
+    ]
+   },
+   {
+    "nombre": "Comienzo tardío",
+    "desde": 13,
+    "hasta": 18,
+    "valor": "Desde los 13",
+    "texto": "No hay ningún desarrollo de la mama. Se estudia.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "aafp-pubertad-2025"
+     },
+     {
+      "fuente": "msd-pubertad-retrasada"
+     }
+    ]
+   },
+   {
+    "nombre": "Falta de menarquia",
+    "desde": 15,
+    "hasta": 18,
+    "valor": "Desde los 15",
+    "texto": "No ha llegado, aunque el resto del desarrollo sea normal. Se estudia.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "aafp-pubertad-2025"
+     },
+     {
+      "fuente": "msd-pubertad-retrasada"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Se espera o se estudia?",
+  "leer": "Lee cada caso y decide.",
+  "practica": "Mira la mama para saber si la pubertad empezó, y la fecha en que empezó para saber si la regla tarda.",
+  "practicaRespaldo": [
+   {
+    "fuente": "abreu-2016"
+   },
+   {
+    "fuente": "sp-tanner"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Se espera",
+    "Se estudia"
+   ],
+   "cartas": [
+    {
+     "nombre": "7 años, con botón mamario",
+     "grupo": 1,
+     "porque": "Hay signos de pubertad antes de los 8 años.",
+     "respaldo": [
+      {
+       "fuente": "aafp-pubertad-2025"
+      },
+      {
+       "fuente": "sp-pubertad-precoz"
+      }
+     ]
+    },
+    {
+     "nombre": "12 años, sin regla. La mama empezó hace un año",
+     "grupo": 0,
+     "porque": "La menarquia llega unos 2 a 3 años después de la telarquia.",
+     "respaldo": [
+      {
+       "fuente": "msd-pubertad-precoz"
+      },
+      {
+       "fuente": "sp-menarquia"
+      }
+     ]
+    },
+    {
+     "nombre": "13 años, sin desarrollo de la mama",
+     "grupo": 1,
+     "porque": "Desde los 13 se estudia, aunque la familia haya madurado tarde.",
+     "respaldo": [
+      {
+       "fuente": "aafp-pubertad-2025"
+      },
+      {
+       "fuente": "msd-pubertad-retrasada"
+      }
+     ]
+    },
+    {
+     "nombre": "15 años, sin regla y con desarrollo normal",
+     "grupo": 1,
+     "porque": "A los 15 se estudia aunque lo demás sea normal.",
+     "respaldo": [
+      {
+       "fuente": "aafp-pubertad-2025"
+      },
+      {
+       "fuente": "msd-pubertad-retrasada"
+      }
+     ]
+    },
+    {
+     "nombre": "Primer año de reglas, cada 40 días",
+     "grupo": 0,
+     "porque": "En la adolescencia se espera entre 21 y 45 días.",
+     "respaldo": [
+      {
+       "fuente": "rosenfield-2013"
+      },
+      {
+       "fuente": "sp-menarquia"
+      }
+     ]
+    },
+    {
+     "nombre": "Lleva 100 días sin regla",
+     "grupo": 1,
+     "porque": "Más de 90 días sin sangrar se estudia.",
+     "respaldo": [
+      {
+       "fuente": "hillard-2008"
+      },
+      {
+       "fuente": "rosenfield-2013"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

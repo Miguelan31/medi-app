@@ -102,10 +102,9 @@ test('las cifras de las respuestas también exigen dos fuentes', () => {
   assert.match(errores({ ...leccion(), preguntas: [{ ...q, respuesta: 'Dura 5 días' }] }), /dato crítico/);
 });
 
-test('avisa si falta un gráfico', () => {
+test('no admite esquemas planos en SVG', () => {
   const l = leccion({}, 'Texto [^guia-a].\n\n![Pie](curvas.svg)');
-  assert.match(errores(l), /falta el gráfico/);
-  assert.equal(errores({ ...l, graficos: { 'curvas.svg': '<svg/>' } }), '');
+  assert.match(errores({ ...l, graficos: { 'curvas.svg': '<svg/>' } }), /esquema plano/);
 });
 
 test('una ilustración necesita sus dos archivos y pesar 300 KB o menos', () => {

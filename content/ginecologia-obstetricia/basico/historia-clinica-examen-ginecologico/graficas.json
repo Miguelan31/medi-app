@@ -1,0 +1,69 @@
+{
+ "reto": {
+  "tipo": "reto",
+  "titulo": "Firmó el consentimiento y, a mitad del espéculo, pide parar. ¿Qué haces?",
+  "leer": "Marca todo lo que corresponde.",
+  "practica": "Dilo antes de empezar: \"Si me pide parar, paro\".",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-examen-pelvico"
+   }
+  ],
+  "reto": {
+   "forma": "marcar",
+   "opciones": [
+    {
+     "nombre": "Parar en ese momento",
+     "correcta": true,
+     "porque": "Puede retirar el permiso cuando quiera, aunque haya firmado.",
+     "respaldo": [
+      {
+       "fuente": "sp-consentimiento"
+      },
+      {
+       "fuente": "msd-examen-pelvico"
+      }
+     ]
+    },
+    {
+     "nombre": "Terminar rápido, porque ya firmó",
+     "porque": "La firma no quita el derecho a cambiar de opinión.",
+     "respaldo": [
+      {
+       "fuente": "sp-consentimiento"
+      }
+     ]
+    },
+    {
+     "nombre": "Retirar el espéculo despacio, sin pellizcar",
+     "correcta": true,
+     "porque": "Se sueltan las hojas despacio y sale cerrado.",
+     "respaldo": [
+      {
+       "fuente": "sp-examen-pelvico"
+      }
+     ]
+    },
+    {
+     "nombre": "Pasar al tacto, que es otra parte",
+     "porque": "El permiso se pide para cada parte. Pidió parar.",
+     "respaldo": [
+      {
+       "fuente": "msd-examen-pelvico"
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntarle qué le ayudaría si quiere seguir",
+     "correcta": true,
+     "porque": "Puede ayudar que alguien la acompañe o que ella misma introduzca el espéculo.",
+     "respaldo": [
+      {
+       "fuente": "sp-examen-pelvico"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

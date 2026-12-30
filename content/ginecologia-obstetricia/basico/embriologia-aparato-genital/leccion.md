@@ -49,7 +49,7 @@ Al nacer quedan entre 1 y 2 millones de ovocitos, y en la pubertad unos 400.000 
 
 En el testículo, las células germinales no entran en meiosis hasta la pubertad [^endotext-diferenciacion]. Desde entonces, las **espermatogonias** se dividen por mitosis y renuevan la reserva, de modo que la producción puede seguir toda la vida adulta [^openstax-27-1]. Cada espermatocito primario da cuatro células iguales, que luego se transforman en espermatozoides [^openstax-27-1].
 
-| | Ovogénesis | Espermatogénesis |
+| {frente} | Ovogénesis | Espermatogénesis |
 | --- | --- | --- |
 | Empieza la meiosis | Antes de nacer [^openstax-27-2] | En la pubertad [^openstax-27-1] |
 | Gametos por cada célula que entra en meiosis | Uno, más cuerpos polares [^openstax-27-2] | Cuatro [^openstax-27-1] |
@@ -81,7 +81,7 @@ Hasta la semana 8, todos los embriones tienen dos pares de conductos [^endotext-
 
 ![Qué queda de cada par según las hormonas. Sin escala.](ilustracion:conductos-destino)
 
-| Señal | Müller | Wolff |
+| Señal {frente} | Müller | Wolff |
 | --- | --- | --- |
 | Hay testículo | La AMH los hace desaparecer [^endotext-diferenciacion] | La testosterona los conserva: epidídimo, conducto deferente y vesícula seminal [^sp-embriologia-gu] |
 | No hay testículo | Forman trompas, útero, cuello y parte de la vagina [^sp-muller] | Desaparecen, salvo pequeños restos [^endotext-diferenciacion] |
@@ -106,7 +106,7 @@ Son iguales en los dos sexos hasta cerca de la semana 9 [^sp-desarrollo-sexual][
 
 ![Los genitales externos antes de diferenciarse y en su forma femenina. El mismo color indica el mismo origen. Sin escala.](ilustracion:genitales-externos numerada compara)
 
-| Esbozo | Con poca o ninguna DHT | Con DHT |
+| Esbozo {frente} | Con poca o ninguna DHT | Con DHT |
 | --- | --- | --- |
 | **Tubérculo genital** [^sp-embriologia-gu] | Clítoris | Pene |
 | **Pliegues urogenitales** [^sp-embriologia-gu] | Labios menores: no se fusionan | Cuerpo del pene: se fusionan |
@@ -121,7 +121,7 @@ Las estructuras de una misma fila son **homólogas**: tienen el mismo origen.
 
 ![Formas del útero según el paso que falló. Sin escala.](ilustracion:formas-del-utero)
 
-| Paso | Falla completa | Falla parcial |
+| Paso {frente} | Falla completa | Falla parcial |
 | --- | --- | --- |
 | Formación | Falta el útero, o queda solo un resto [^sp-muller] | **Unicorne**: se desarrolla un solo lado [^sp-muller] |
 | Fusión | **Didelfo**: dos cuernos completos y separados [^sp-muller] | **Bicorne**: dos cuernos unidos por abajo [^sp-muller] |
@@ -161,3 +161,5 @@ Que una adolescente nunca haya menstruado no descarta un embarazo. La prueba de 
 3. La AMH elimina los conductos de Müller y la testosterona conserva los de Wolff [^endotext-diferenciacion].
 4. El útero se arma en tres pasos: formación, fusión y reabsorción. Cada malformación señala el paso que falló [^sp-muller].
 5. La DHT masculiniza los genitales externos; sin ella, los mismos esbozos forman clítoris y labios [^sp-embriologia-gu][^endotext-diferenciacion].
+
+![Reto: qué viene de los conductos de Müller](grafica:reto)

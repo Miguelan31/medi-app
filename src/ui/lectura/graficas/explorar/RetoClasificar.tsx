@@ -5,6 +5,9 @@ import { Objeto } from './Objeto.tsx';
 
 type Clasificar = Extract<GraficaReto['reto'], { forma: 'clasificar' }>;
 
+/** Solo la inicial: "Viene de Müller" conserva el nombre propio. */
+const minuscula = (t: string): string => t.charAt(0).toLowerCase() + t.slice(1);
+
 /** Una carta a la vez. Al final queda armada la tabla. */
 export function RetoClasificar({ reto: { grupos, cartas }, alTerminar }: { reto: Clasificar; alTerminar: () => void }) {
   const [respuestas, setRespuestas] = useState<(0 | 1)[]>([]);
@@ -28,7 +31,7 @@ export function RetoClasificar({ reto: { grupos, cartas }, alTerminar }: { reto:
       )}
       <div class="reto-respuesta" aria-live="polite">
         {ultima
-          ? <p><Marca bien={bien} /><strong data-bien={bien || undefined}>{`${ultima.nombre}: ${grupos[ultima.grupo].toLowerCase()}.`}</strong> {ultima.porque}</p>
+          ? <p><Marca bien={bien} /><strong data-bien={bien || undefined}>{`${ultima.nombre}: ${minuscula(grupos[ultima.grupo])}.`}</strong> {ultima.porque}</p>
           : <p class="secundario">{`${cartas.length} cartas. Tu tabla se va llenando abajo.`}</p>}
         {!carta && <p><strong>{`Acertaste ${aciertos} de ${cartas.length}.`}</strong> Esta es tu tabla:</p>}
       </div>

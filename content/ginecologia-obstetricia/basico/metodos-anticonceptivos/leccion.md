@@ -22,7 +22,7 @@ No existe "el mejor método" para todas las personas. El mejor es el que alguien
 
 ## Cómo evitan el embarazo
 
-![Cuatro cosas que tienen que ocurrir, y quién impide cada una. Esquema simplificado.](donde-actuan.svg)
+![Para que haya embarazo tienen que ocurrir cuatro cosas](grafica:donde-actuan)
 
 | Grupo {en-fila} | Cuáles son | Cómo actúan |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ Cada método tiene dos cifras:
 
 ![Cuántas de cada 100 se embarazan con cada método](grafica:eficacia)
 
-| Método {en-fila} | Uso típico (CDC, 2024) | Uso perfecto |
+| Método {frente} | Uso típico (CDC, 2024) | Uso perfecto |
 | --- | --- | --- |
 | Implante | 0,1 [^cdc-metodos-2024] | 0,1 o menos [^attini-2020][^msd-anticoncepcion] |
 | DIU de cobre | 0,8 [^cdc-metodos-2024] | 0,6 [^attini-2020][^msd-anticoncepcion] |
@@ -115,7 +115,7 @@ Los espermatozoides viven hasta unos 5 días; el óvulo, 1 día como mucho. Por 
 
 Estos métodos buscan esos días para no tener relaciones, o para usar una barrera en ellos [^cdc-metodos-2024][^sp-planificacion-natural].
 
-![Las señales de los días fértiles en un ciclo. El margen de "días fijos" es más ancho porque la ovulación se mueve.](ventana-fertil.svg)
+![Los días fértiles son pocos, pero se mueven](grafica:ventana-fertil)
 
 | Método {en-fila} | Qué se mira | Cuándo se evitan las relaciones sin protección |
 | --- | --- | --- |

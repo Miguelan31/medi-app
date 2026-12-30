@@ -5,7 +5,7 @@ import type { Fuente } from '../src/data/leccion.ts';
 import { revisarNumeros } from './reglas-numeros.ts';
 import { PESO_MAXIMO, revisarGraficas } from './reglas-graficas.ts';
 import { revisarPractica } from './reglas-practica.ts';
-import { ENLACE } from './markdown.ts';
+import { DIBUJO_TABLA, ENLACE } from './markdown.ts';
 import { revisarCobertura, type Punto } from './cobertura.ts';
 import { fechaValida, revisarFuentes, revisarTemario } from './reglas-registro.ts';
 import { lista, type Leccion, type Prevista } from './lecciones.ts';
@@ -41,7 +41,7 @@ function revisarIlustracion(id: string, { graficos, imagenes }: Leccion): string
 }
 
 function revisarTexto(leccion: Leccion, fuentes: Map<string, Fuente>): string[] {
-  const { campos, cuerpo, graficos } = leccion;
+  const { campos, cuerpo } = leccion;
   const p: string[] = [];
   const declaradas = new Set(lista(campos.fuentes));
   const usadas = new Set<string>();
@@ -51,8 +51,10 @@ function revisarTexto(leccion: Leccion, fuentes: Map<string, Fuente>): string[] 
   if (!bloques.some((b) => b && !b.startsWith('#'))) p.push('la lección no tiene texto');
   for (const [, nombre = ''] of cuerpo.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
     if (nombre.startsWith('ilustracion:')) p.push(...revisarIlustracion(nombre.slice(12).split(' ')[0] ?? '', leccion));
-    else if (!nombre.startsWith('grafica:') && !graficos[nombre]) p.push(`falta el gráfico "${nombre}"`);
+    else if (!nombre.startsWith('grafica:')) p.push(`"${nombre}" es un esquema plano: usa un modelo de graficas.json, una tabla o una ilustración (docs/contenido.md)`);
   }
+  const dibujo = DIBUJO_TABLA.exec(cuerpo)?.[1];
+  if (dibujo && !leccion.imagenes[`${dibujo}.webp`]) p.push(`falta "${dibujo}.webp" de una tabla`);
   for (const bloque of bloques) {
     const citas = new Set([...bloque.matchAll(/\[\^([^\]]+)\]/g)].map((m) => m[1] ?? ''));
     for (const id of citas) {

@@ -13,6 +13,8 @@
 .lamina-etapas li p span { color: var(--texto-2); }
 .lamina-etapas [data-llego] strong { color: var(--serie-1); }
 .lamina-etapas > p { margin-top: var(--e4); padding-top: var(--e3); border-top: 3px solid var(--dorado-barra); }
+.lamina-etapas[data-objetos] ol { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.lamina-etapas[data-objetos] li { grid-template-columns: 4.5rem minmax(0, 1fr); align-items: center; gap: var(--e3); padding-block: var(--e2); }
 .lamina-dato { font-size: 1.25rem; letter-spacing: -0.02em; }
 
 .lamina-decidir { display: grid; gap: var(--e6); }
@@ -34,7 +36,7 @@
 .lamina-barras li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); align-items: center; gap: var(--e3); }
 .lamina-barras li p { display: grid; gap: var(--e1); line-height: 1.2; }
 .lamina-barras li span { display: flex; align-items: center; gap: var(--e2); }
-.lamina-barras i { width: calc(var(--largo) * (100% - 3.5rem)); min-width: 4px; height: 16px; border-radius: 0 4px 4px 0; background: var(--grupo); }
+.lamina-barras i { width: calc(var(--largo) * (100% - 3.5rem)); min-width: 4px; height: 16px; border-radius: 0 5px 5px 0; background-size: auto 100%; }
 .lamina-barras li strong { font-size: 1.25rem; line-height: 1; }
 .lamina-barras > p { color: var(--texto-2); font-size: var(--t-etiqueta); }
 
@@ -45,6 +47,6 @@
 .lamina-dias i { display: grid; place-items: center; min-height: 24px; border: 1px solid var(--borde-control); border-radius: 5px; color: var(--texto-2); font-size: 0.8125rem; font-style: normal; line-height: 1; }
 .lamina-dias [data-sirve] { border-color: var(--serie-2); background: var(--serie-2); color: var(--superficie); font-weight: var(--peso-fuerte); }
 @container (min-width: 34em) {
-  .lamina-etapas ol { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .lamina-etapas ol { grid-template-columns: repeat(var(--etapas), minmax(0, 1fr)); }
   .lamina-decidir { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

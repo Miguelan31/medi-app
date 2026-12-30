@@ -1,12 +1,14 @@
 import type { GraficaExplorar, GraficaReto } from '../src/data/explorar.ts';
 import type { Respaldo } from '../src/data/grafica.ts';
+import { datosDeEsquema, esEsquema, revisarEsquema } from './reglas-esquemas.ts';
 import { OBJETOS, objetosDe } from './dibujos-graficas.ts';
 
-type Dato = [nombre: string, respaldo: Respaldo[] | undefined];
+export type Dato = [nombre: string, respaldo: Respaldo[] | undefined];
 
 /** Todo lo que se afirma en una gráfica para explorar, con su respaldo. */
 export function datosDeExplorar(g: GraficaExplorar): Dato[] {
   const con = (lista: { nombre: string; respaldo: Respaldo[] }[]): Dato[] => lista.map((x) => [`"${x.nombre}"`, x.respaldo]);
+  if (esEsquema(g)) return datosDeEsquema(g);
   switch (g.tipo) {
     case 'etapas': return [...con(g.etapas), ...(g.tiempo ? [['el tiempo', g.tiempo.respaldo] satisfies Dato] : [])];
     case 'decidir': return con([...g.muestras, ...g.signos]);
@@ -30,11 +32,13 @@ function revisarReto({ reto }: GraficaReto): string[] {
 
 export function revisarExplorar(g: GraficaExplorar): string[] {
   const p = [...new Set(objetosDe(g))].filter((o) => !OBJETOS.has(o)).map((o) => `falta el dibujo "${o}" en graficas/objetos`);
+  if (esEsquema(g)) return [...p, ...revisarEsquema(g)];
   switch (g.tipo) {
     case 'reto': return [...p, ...revisarReto(g)];
     case 'etapas':
       if (g.etapas.length < 2 || g.etapas.length > 5) p.push('lleva de 2 a 5 etapas');
-      for (const e of g.etapas) for (const n of e.pines) if (Math.min(n.x, n.y) < 0 || Math.max(n.x, n.y) > 100) p.push(`"${n.nombre}" queda fuera del dibujo`);
+      if (!g.imagen && g.etapas.some((e) => !e.objeto)) p.push('sin "imagen", cada etapa necesita "objeto"');
+      for (const e of g.etapas) for (const n of e.pines ?? []) if (Math.min(n.x, n.y) < 0 || Math.max(n.x, n.y) > 100) p.push(`"${n.nombre}" queda fuera del dibujo`);
       return p;
     case 'decidir':
       if (!g.muestras.some((m) => m.estudia) || g.muestras.every((m) => m.estudia)) p.push('necesita muestras de las dos clases');

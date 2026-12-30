@@ -24,7 +24,7 @@ La vagina tiene bacterias que la cuidan. **Tener flujo no es estar enferma, y te
 
 La **flora vaginal**, o microbiota, es el conjunto de microbios que viven en la vagina sin causar enfermedad. En la edad fértil suelen dominar los **lactobacilos**, unas bacterias que producen ácido láctico [^msd-vaginitis][^sp-vaginitis].
 
-![Cómo se mantiene ácida la vagina en la edad fértil. Esquema simplificado.](flora-acidez.svg)
+![Los lactobacilos mantienen ácida la vagina](grafica:flora-acidez)
 
 1. El **estrógeno** engrosa la pared vaginal y la carga de glucógeno, un azúcar de reserva [^microbiota-2022][^microbiota-2018].
 2. Ese azúcar alimenta a los lactobacilos, que producen **ácido láctico** [^microbiota-2018][^sp-vaginitis].
@@ -42,7 +42,7 @@ Ese quinto tipo fue más frecuente en mujeres que se identificaron como negras o
 
 ## El pH cambia con la vida
 
-![pH vaginal habitual por etapa. La línea marca 4,5, el límite usado en la edad fértil.](ph-etapas.svg)
+![Con más lactobacilos, el pH es más ácido](grafica:ph-etapas)
 
 | Etapa {en-fila} | pH habitual | Por qué |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ El flujo normal arrastra células, moco y bacterias. Cambia durante el ciclo: ce
 
 ![Qué flujo suele ser normal y cuál se estudia](grafica:flujo)
 
-| Qué se mira {en-fila} | Suele ser normal | Se estudia |
+| Qué se mira {contraste} | Suele ser normal | Se estudia |
 | --- | --- | --- |
 | Color | Transparente o blanco [^sp-vaginitis][^msd-vaginitis] | Gris, verde, amarillo o con sangre fuera de la regla [^msd-vaginitis][^owh-duchas] |
 | Olor | Ninguno o leve [^msd-vaginitis][^sp-vaginitis] | Fuerte o a pescado [^msd-vaginitis][^oms-vaginosis] |
@@ -138,9 +138,9 @@ Se prefiere decir ITS porque incluye a quien no siente nada, algo muy frecuente 
 
 Más de 30 microbios se transmiten por el sexo vaginal, anal u oral. Algunos pasan también en el embarazo, el parto o la lactancia [^oms-its-hoja].
 
-| Se curan con medicamentos {en-fila} | Virales: hay control y, para algunas, vacuna |
-| --- | --- |
-| Sífilis, gonorrea, clamidia y tricomoniasis [^oms-its-hoja] | Hepatitis B, herpes, VIH y virus del papiloma [^oms-its-hoja] |
+| {frente} | Se curan con medicamentos | Virales: hay control y, para algunas, vacuna |
+| --- | --- | --- |
+| Cuáles son | Sífilis, gonorrea, clamidia y tricomoniasis [^oms-its-hoja] | Hepatitis B, herpes, VIH y virus del papiloma [^oms-its-hoja] |
 
 Cada una se explica en [Infecciones de transmisión sexual](leccion:infecciones-transmision-sexual). El virus del papiloma tiene su propia lección: [VPH y prevención](leccion:vph-carcinogenesis-prevencion).
 
@@ -157,9 +157,9 @@ Las dos empiezan el día de la exposición, pero miden cosas distintas.
 - **Período de incubación:** desde la exposición hasta los **síntomas**, si aparecen.
 - **Período de ventana:** desde la exposición hasta que una **prueba** puede detectar la infección [^cdc-vih-pruebas][^sp-vih-pruebas].
 
-![Ejemplos de incubación y de ventana, en días desde la exposición.](incubacion-ventana.svg)
+![Los síntomas y las pruebas tienen calendarios distintos](grafica:incubacion-ventana)
 
-| Infección {en-fila} | Incubación | Ventana |
+| Infección {frente} | Incubación | Ventana |
 | --- | --- | --- |
 | VIH | De 2 a 4 semanas, con malestar parecido a una gripe [^cdc-vih][^sp-vih-pruebas] {critico} | Sangre de vena con prueba de antígeno y anticuerpos: de 18 a 45 días. Pruebas de anticuerpos, como la mayoría de las rápidas: de 23 a 90 días [^cdc-vih-pruebas] {critico} |
 | Sífilis | La úlcera sale entre 10 y 90 días; a menudo, hacia las 3 semanas [^cdc-sifilis-lab][^sp-sifilis] {critico} | La prueba puede ser negativa al comienzo, incluso con la úlcera presente [^cdc-sifilis-lab] |
@@ -191,7 +191,7 @@ Se **ofrecen**, no se imponen. Cómo decirlo: "Se las ofrecemos a muchas persona
 
 ## Por qué se trata también a la pareja
 
-![Si solo se trata a una persona, la infección puede volver.](reinfeccion.svg)
+![Si solo se trata una persona, la infección puede volver](grafica:reinfeccion)
 
 Hay tres razones: evita que ella se infecte otra vez, cuida la salud de la pareja y corta la transmisión a otras personas [^cdc-parejas][^acog-737][^oms-its-hoja]. La pareja puede no tener síntomas, y aun así necesita atención [^cdc-epi][^cdc-tricomoniasis].
 
