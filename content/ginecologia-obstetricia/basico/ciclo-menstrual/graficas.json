@@ -1316,6 +1316,10 @@
      {
       "fuente": "jain-2023-figo",
       "seccion": "FIGO System 1: Regularity"
+     },
+     {
+      "fuente": "msd-parametros",
+      "seccion": "Tabla, fila Regularity"
      }
     ]
    },
