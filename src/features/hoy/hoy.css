@@ -18,6 +18,7 @@
 @media (hover: hover) { .lomo:hover { transform: translateY(-6px); } }
 .hoy-texto h2 { font-size: min(1.75rem, 12vw); font-weight: var(--peso-marca); }
 .hoy-texto .boton { margin-top: var(--e2); }
+.hoy-regreso { color: var(--dorado-texto); font-weight: var(--peso-fuerte); font-size: var(--t-etiqueta); }
 
 @media (max-width: 44.9em) { .hoy-texto .boton { width: 100%; } }
 @media (max-width: 18em) { .estante { flex-wrap: wrap; } .estante-tomo { flex-basis: 100%; } .lomo { height: 13rem !important; } }

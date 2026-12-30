@@ -58,6 +58,7 @@ historial y la quita al cerrarse; la ventana sigue activa hasta que esa entrada 
 - `materia` se conserva en `recuerdos` para no migrar. Lo de las materias retiradas (`RETIRADAS`) se ignora al importar.
 - Si cambia un almacén, `leerCopia` debe seguir aceptando las copias anteriores, con una prueba por versión.
 - Importar revisa el archivo, ofrece descargar lo actual y reemplaza todo en una sola transacción.
+- El último sitio (`medi-app-regreso`) va en `localStorage`, como la copia rápida de la apariencia: es de cada dispositivo y no viaja en la copia.
 
 ## Repaso espaciado
 - `src/data/repaso.ts` es el único archivo que usa `ts-fsrs`. Sin pasos de minutos ni azar, plazo máximo de 180 días y "Otra vez" siempre mañana.

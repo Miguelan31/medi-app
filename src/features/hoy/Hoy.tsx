@@ -1,6 +1,7 @@
 import { parte, textoTemas } from '../../data/avance.ts';
 import { NIVELES, nombreNivel } from '../../data/materias.ts';
 import { useEstudio, type Estudio } from '../../data/progreso.ts';
+import { sitioPendiente } from '../../data/regreso.ts';
 import { AvanceNivel } from '../../ui/AvanceNivel.tsx';
 import { Dibujo } from '../../ui/Dibujo.tsx';
 import { enlaces } from '../../ui/enlaces.ts';
@@ -8,6 +9,7 @@ import { useTinte } from '../../ui/flotante.ts';
 import { Portada } from '../../ui/Portada.tsx';
 import { TituloPagina } from '../../ui/TituloPagina.tsx';
 import { Propuesta } from './Propuesta.tsx';
+import { Regreso } from './Regreso.tsx';
 import './hoy.css';
 
 const fechaDeHoy = (): string => {
@@ -20,6 +22,7 @@ function Contenido({ estudio }: { estudio: Estudio }) {
   const leccion = 'leccion' in estudio.hoy ? estudio.hoy.leccion : undefined;
   const nivel = leccion?.nivel ?? estudio.nivel;
   const completadas = estudio.completadas(nivel);
+  const sitio = sitioPendiente();
   useTinte('materia');
   return (
     <>
@@ -40,8 +43,9 @@ function Contenido({ estudio }: { estudio: Estudio }) {
         })}
       </div>
       <div class="hoy-texto pila-corta">
-        <AvanceNivel completadas={completadas} nivel={nombreNivel(nivel)} />
-        <Propuesta hoy={estudio.hoy} />
+        {sitio
+          ? <Regreso sitio={sitio} hoy={estudio.hoy} />
+          : <><AvanceNivel completadas={completadas} nivel={nombreNivel(nivel)} /><Propuesta hoy={estudio.hoy} /></>}
       </div>
     </>
   );

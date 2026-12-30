@@ -67,6 +67,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Prueba cuadro a cuadro de las animaciones | `scripts/cuadros/` y `docs/errores.md` |
 | Estado presionado al tocar | `src/styles/base.css` y `--presionado` en tokens |
 | Posición y foco al ir y volver | `src/navegacion.ts` |
+| Volver a Hoy tras un rato fuera, y "Sigue donde estabas" | `src/data/regreso.ts` (tiempo y guardado), `src/sitio.ts` (cómo se nombra) y `src/features/hoy/Regreso.tsx`; se prueba con `scripts/navegador/regreso.js` |
 | Hojas y ventanas, y Atrás con una abierta | `src/ui/Dialogo.tsx` y `src/ui/atras.ts` |
 | Secciones desplegables | `src/ui/Desplegable.tsx` |
 | Cuándo se esconde el menú, espacio inferior, tinte del fondo | `src/ui/flotante.ts` |
