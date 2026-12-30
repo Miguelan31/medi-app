@@ -18,7 +18,7 @@ fuentes: soma-pillay-2016, msd-fisiologia-embarazo, socn-corazon-2026, sp-fisiol
 
 ## Idea central
 
-El cuerpo de la embarazada se adapta para sostener dos vidas y para proteger la de ella en el parto. Casi todos los cambios nacen de tres causas: **las hormonas** de la placenta, **más líquido** en la circulación y **un útero que crece** y ocupa espacio [^soma-pillay-2016][^msd-fisiologia-embarazo].
+El cuerpo de la embarazada se adapta para sostener el embarazo y para protegerla en el parto. Casi todos los cambios nacen de tres causas: **las hormonas** de la placenta, **más líquido** en la circulación y **un útero que crece** y ocupa espacio [^soma-pillay-2016][^msd-fisiologia-embarazo].
 
 Conocerlos evita dos errores opuestos: tratar como enfermedad algo normal, y llamar "cosas del embarazo" a una enfermedad. El segundo es el más peligroso [^socn-corazon-2026].
 
