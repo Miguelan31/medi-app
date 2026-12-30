@@ -94,7 +94,7 @@ Depende del **índice de masa corporal (IMC) antes del embarazo**: el peso en ki
 | Peso alto | IMC de 25 a 29,9: de 7 a 10 kg | IMC de 25 a 29,9: de 7 a 11,5 kg [^res-2465-2016][^res-3280-2018][^barbour-2012] {critico} |
 | Peso muy alto | IMC de 30 o más: de 6 a 7 kg | IMC de 30 o más: de 5 a 9 kg [^res-2465-2016][^res-3280-2018][^barbour-2012] {critico} |
 
-En Colombia se usan las cifras de la primera columna de datos. **Los cortes no son iguales:** no mezcles el IMC de una tabla con los kilos de la otra.
+En Colombia se usan las cifras de "Colombia, 2016 y 2018". **Los cortes no son iguales:** no mezcles el IMC de una tabla con los kilos de la otra.
 
 Son una orientación, no una meta que se aprueba o se pierde. Ni siquiera se conoce con certeza la ganancia ideal [^nice-ng247]. Una subida de golpe con hinchazón de cara y manos no es comida: puede ser preeclampsia y se revisa el mismo día. Está en [Cambios maternos](leccion:cambios-maternos-embarazo).
 
@@ -157,7 +157,7 @@ Estos se evitan en el embarazo, salvo casos muy especiales. Si alguien los toma 
 | Medicamento {en-fila} | Qué puede causar | Mientras la atienden |
 | --- | --- | --- |
 | **Isotretinoína**, para el acné | Malformaciones graves de la cara, el corazón y el cerebro, y pérdida del embarazo | Se deja de inmediato y consulta hoy [^sp-isotretinoina][^sp-medicamentos-embarazo] {critico} |
-| **Ácido valproico**, para epilepsia o ánimo | Defectos al nacer en 1 de cada 9, y problemas del desarrollo en 3 o 4 de cada 10 | **No lo suspende sola** y habla hoy con especialista [^mhra-valproato] {critico} |
+| **Ácido valproico**, para epilepsia o ánimo | Defectos al nacer en 1 de cada 9, y problemas del desarrollo en 3 o 4 de cada 10 | **No lo suspende sola** y habla hoy con un especialista [^mhra-valproato] {critico} |
 | **Metotrexato**, para artritis o psoriasis | Pérdida del embarazo y malformaciones | Llama hoy, antes de la siguiente dosis [^bumps-metotrexato][^sp-metotrexato] {critico} |
 | **Enalapril, losartán** y similares, para la presión | Daño del riñón del feto y poco líquido, sobre todo en la segunda mitad | Se cambian por otro, de preferencia en 2 días hábiles. No queda sin tratamiento [^nice-ng133][^bumps-ieca][^sp-ara2] {critico} |
 | **Warfarina**, para evitar coágulos | Daño de los huesos y la cara, y sangrado | **No la suspende sola** y consulta de urgencia: puede tener una válvula [^bumps-warfarina][^sp-warfarina] {critico} |
@@ -166,7 +166,7 @@ Estos se evitan en el embarazo, salvo casos muy especiales. Si alguien los toma 
 
 No están todos. Ante cualquier medicamento, la pregunta se hace igual.
 
-**Paso de seguridad:** el valproato protege de convulsiones, y dejarlo de golpe puede provocarlas [^sp-valproico]. Por eso la agencia británica pide no suspenderlo sin especialista [^mhra-valproato]. Una convulsión pone en peligro la vida de la embarazada. El cambio es rápido, pero acompañado.
+**Paso de seguridad:** el valproato protege de convulsiones, y dejarlo de golpe puede provocarlas [^sp-valproico]. Por eso la agencia británica pide no suspenderlo sin un especialista [^mhra-valproato]. Una convulsión pone en peligro la vida de la embarazada. El cambio es rápido, pero acompañado.
 
 Lo ideal es revisar todo esto **antes** de buscar el embarazo, y ofrecer [métodos anticonceptivos](leccion:metodos-anticonceptivos) a quien los toma y no quiere embarazarse ahora.
 
@@ -195,14 +195,14 @@ Una enfermedad controlada es parte de un embarazo sano. Esto es lo que se arries
 
 | Enfermedad {en-fila} | Si se deja el tratamiento | Qué se hace |
 | --- | --- | --- |
-| **Epilepsia** | Pueden volver las convulsiones | Consejo urgente con especialista, sin dejarlo [^nhs-epilepsia-embarazo][^sp-valproico] |
+| **Epilepsia** | Pueden volver las convulsiones | Consejo urgente con un especialista, sin dejarlo [^nhs-epilepsia-embarazo][^sp-valproico] |
 | **Asma** | Crisis, y menos peso al nacer | Sigue con sus inhaladores [^nhs-asma-embarazo] |
 | **Depresión o ansiedad** | Recaída, y síntomas por dejarlo de golpe | Se conversa y casi siempre hay cómo tratarla [^acog-depresion][^bumps-isrs] |
 | **Tiroides** | Riesgos para ella y para el embarazo | Sigue y pide control pronto: suele subir la dosis [^acog-tiroides][^sp-levotiroxina] |
 | **Presión alta** | Puede subir a cifras peligrosas | Pide revisión hoy: quizá haya que cambiarlo [^nhs-hipertension-embarazo][^nice-ng133] |
 | **VIH** | Sube el virus en ella y puede pasar al bebé | Sigue sin saltarse dosis [^hivinfo-embarazo] |
 
-**Paso de seguridad:** mientras consigue la cita, sigue tomándolo como se lo formularon y llama ese mismo día a quien la controla, o va a su servicio de salud. Lleva los empaques. Hay excepciones, como la isotretinoína, que se deja de inmediato. Si vomita y no logra retener las pastillas, no espera: el medicamento deja de protegerla y necesita atención hoy.
+**Paso de seguridad:** mientras consigue la cita, sigue tomándolo como se lo formularon y llama ese mismo día a quien la controla, o va a su servicio de salud. Lleva los empaques. Hay tres excepciones: con la **isotretinoína**, el **metotrexato** y el **misoprostol** no toma más dosis mientras consulta ese mismo día. Si vomita y no logra retener las pastillas, no espera: el medicamento deja de protegerla y necesita atención hoy.
 
 Va a **urgencias** si tiene una convulsión, no puede respirar bien o la presión está en 160/110 o más [^nice-ng133]. {critico} Si piensa en hacerse daño, la línea 106 orienta en muchas ciudades [^minsalud-lineas-2026]; con peligro inmediato, urgencias.
 

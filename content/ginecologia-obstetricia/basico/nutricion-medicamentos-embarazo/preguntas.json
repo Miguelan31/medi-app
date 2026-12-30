@@ -64,7 +64,7 @@
     "tipo": "aplicacion",
     "seccion": "medicamentos-que-obligan-a-consultar-hoy",
     "pregunta": "Noelia toma ácido valproico por epilepsia y acaba de saber que está embarazada. Su control es en tres semanas. ¿Qué le dices?",
-    "respuesta": "Que no lo suspenda sola y que hable hoy mismo con especialista.",
+    "respuesta": "Que no lo suspenda sola y que hable hoy mismo con un especialista.",
     "explicacion": "El valproato causa malformaciones y problemas del desarrollo, así que el cambio no espera. Pero dejarlo de golpe puede provocar convulsiones.",
     "fuentes": [
       "mhra-valproato",

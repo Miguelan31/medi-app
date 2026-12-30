@@ -1409,7 +1409,7 @@
           "id": "b",
           "texto": "Porque dejarlo de golpe puede causar convulsiones",
           "correcta": true,
-          "porque": "Correcto. Se cambia rápido, pero con especialista."
+          "porque": "Correcto. Se cambia rápido, pero con un especialista."
         },
         {
           "id": "c",
@@ -1419,7 +1419,7 @@
         {
           "id": "d",
           "texto": "Porque no existe ningún otro tratamiento para la epilepsia",
-          "porque": "Falso. Hay otros. El cambio lo dirige especialista."
+          "porque": "Falso. Hay otros. El cambio lo dirige un especialista."
         }
       ],
       "fuentes": [
@@ -1511,13 +1511,13 @@
             {
               "id": "b",
               "texto": "Cambiarla por ácido acetilsalicílico hasta la cita",
-              "porque": "Falso. No protege igual una válvula mecánica. El cambio lo decide especialista."
+              "porque": "Falso. No protege igual una válvula mecánica. El cambio lo decide un especialista."
             },
             {
               "id": "c",
               "texto": "Seguir tomándola y consultar de urgencia",
               "correcta": true,
-              "porque": "Correcto. Especialista decide cómo cambiarla, sin dejar la válvula desprotegida."
+              "porque": "Correcto. Un especialista decide cómo cambiarla, sin dejar la válvula desprotegida."
             },
             {
               "id": "d",
