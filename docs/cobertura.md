@@ -181,7 +181,7 @@ lección ya escrita o si el estado no es el real.
 | Signos vitales | control-prenatal-resolucion-3280 |  | En preparación |
 | Exámenes y su interpretación conjunta | control-prenatal-resolucion-3280 |  | En preparación |
 | Alto riesgo | control-prenatal-resolucion-3280 |  | En preparación |
-| Suplementos | nutricion-medicamentos-embarazo |  | En preparación |
+| Suplementos | nutricion-medicamentos-embarazo | hierro-y-calcio-a-horas-distintas | Borrador |
 | Ecografía obstétrica | ecografia-obstetrica |  | En preparación |
 | Perfil biofísico | pruebas-bienestar-fetal |  | En preparación |
 | Vacunación en el embarazo | vacunacion-embarazo |  | En preparación |
@@ -277,7 +277,7 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Farmacología: seguridad en el embarazo | nutricion-medicamentos-embarazo |  | En preparación |
+| Farmacología: seguridad en el embarazo | nutricion-medicamentos-embarazo | como-se-valora-un-medicamento | Borrador |
 | Farmacología: seguridad en la lactancia | lactancia-materna |  | En preparación |
 | Farmacología: anticonceptivos | anticoncepcion-hormonal-diu-emergencia |  | En preparación |
 | Farmacología: terapia hormonal de la menopausia | climaterio-menopausia |  | En preparación |

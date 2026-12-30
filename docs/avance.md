@@ -12,7 +12,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | 2. `diagnostico-embarazo-edad-gestacional` | Escrito, en borrador |
 | 3. `cambios-maternos-embarazo` | Escrito, en borrador |
 | 4. `desarrollo-fisiologia-fetal` | Escrito, en borrador |
-| 5. `nutricion-medicamentos-embarazo` | Pendiente |
+| 5. `nutricion-medicamentos-embarazo` | Escrito, en borrador |
 | 6. `etapas-mecanismos-parto` | Pendiente |
 | 7. `signos-alarma-ginecologicos-obstetricos` | Pendiente |
 
@@ -45,6 +45,12 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 - `recorrido-sangre-fetal` ("El camino de la sangre antes de nacer"). Idea: tres atajos evitan el hígado y el pulmón, y la sangre con más oxígeno va al corazón y al cerebro. Evita confundir los atajos o su orden. Nombres: placenta, vena umbilical, conducto venoso, vena cava inferior, aurícula derecha, foramen oval, aurícula izquierda, ventrículo izquierdo, aorta, vena cava superior, ventrículo derecho, arteria pulmonar, conducto arterioso, arterias umbilicales. Fuentes: `sp-circulacion-fetal`, `sp-embriologia-circulacion`, `openstax-28-3`. Conviene tocarla: seguir la gota en ocho pasos, con los números del texto.
 - `antes-y-despues-de-nacer` ("Qué cambia al nacer"). Idea: baja la resistencia del pulmón, sube la del cuerpo y los atajos dejan de funcionar. Evita creer que se sellan de inmediato. Nombres: los tres atajos, cierre funcional, cierre anatómico y lo que queda de cada uno. Datos: los plazos de la tabla. Fuentes: `sp-conducto-arterioso`, `neonatal-essentials`, `chakkarapani-2023`. Conviene moverla: pasar de antes a después.
 - `menos-movimientos-que-hacer` ("Si se mueve menos"). Idea: ante un cambio, se va ese mismo día, y otra vez si se repite. Evita esperar, tomar algo dulce o confiar en el latido. Nombres: noto un cambio, voy a urgencias, me revisan, vuelve a pasar. Fuentes: `rcog-movimientos`, `nhs-movimientos`, `nice-ng201`, `res-3280-2018`. Basta fija.
+
+**Tema 5, `nutricion-medicamentos-embarazo`.** Líneas de tiempo, balanzas y objetos sueltos; ninguno necesita mostrar un cuerpo.
+- `suplementos-por-semana` ("Hierro y calcio, a horas distintas"). Idea: cada suplemento tiene su momento. Evita empezar tarde el ácido fólico o tomar juntos el hierro y el calcio. Nombres: ácido fólico (desde antes de concebir hasta la 12), hierro (de rutina), calcio (desde la 14) y un reloj con una hora de separación. Fuentes: `res-3280-2018`, `gpc-embarazo-2013`. Conviene moverla: deslizar la semana y ver qué toca.
+- `alimentos-cambiar` ("Alimentos que conviene evitar"). Idea: casi todo se resuelve cocinando, lavando o eligiendo pasteurizado. Evita prohibir de más. Nombres: queso campesino (calentar), leche (pasteurizada), carne y huevo (bien cocidos), verduras (lavar), pez espada (cambiar por sardina). Fuentes: `cdc-alimentos-embarazo`, `cdc-toxoplasmosis`, `nhs-alimentos-evitar`, `fda-pescado`. Conviene tocarla: cada alimento muestra su cambio.
+- `balanza-medicamento` ("Cómo se valora un medicamento"). Idea: hay dos riesgos, tomarlo y no tratar la enfermedad. Evita el "suspéndalo todo". Nombres: riesgo del medicamento, riesgo de no tratar, semana, dosis y datos. Fuente: `cdc-medicamentos-embarazo`. Conviene moverla: cambiar un peso y ver la balanza.
+- `que-hago-con-mi-medicamento` ("Nunca suspender sola un tratamiento"). Idea: casi siempre se sigue tomando y se llama hoy; la isotretinoína se deja ya. Evita esperar al control. Nombres: ¿es de todos los días?, sigo y llamo hoy, ¿era ocasional?, no lo repito y pregunto, ¿tomé de más?, urgencias. Fuentes: `nhs-medicamentos-embarazo`, `sp-isotretinoina`, `minsalud-toxicologia`. Conviene tocarla: tres preguntas.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
