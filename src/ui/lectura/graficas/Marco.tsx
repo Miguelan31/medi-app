@@ -31,8 +31,8 @@ interface Props {
   alCitar: AlCitar;
   /** El dibujo y sus controles. */
   children: ComponentChildren;
-  /** Explica lo que se ve ahora mismo. */
-  frase: { texto: string; respaldo: Respaldo[] };
+  /** Explica lo que se ve ahora mismo. Sin ella, el dibujo ya lo dice todo. */
+  frase?: { texto: string; respaldo: Respaldo[] };
   /** Los mismos datos en texto, con su fuente y apartado. */
   datos: ComponentChildren;
 }
@@ -42,7 +42,7 @@ export const Marco = ({ textos, nota, fuentes, alCitar, children, frase, datos }
   <figure class="figura panel-solido">
     <figcaption>{textos.titulo}</figcaption>
     {children}
-    <p class="figura-frase"><Texto texto={conCitas(frase.texto, frase.respaldo)} fuentes={fuentes} alCitar={alCitar} /></p>
+    {frase && <p class="figura-frase" aria-live="polite"><Texto texto={conCitas(frase.texto, frase.respaldo)} fuentes={fuentes} alCitar={alCitar} /></p>}
     <p class="figura-practica">
       <strong>En la práctica</strong>
       <span><Texto texto={conCitas(textos.practica, textos.practicaRespaldo)} fuentes={fuentes} alCitar={alCitar} /></span>

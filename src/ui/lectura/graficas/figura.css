@@ -49,32 +49,57 @@
 .lienzo-quieto { cursor: auto; touch-action: auto; }
 
 /* Rangos */
-.rangos { display: grid; gap: var(--e4); padding-inline: var(--e2); }
-.rango { display: grid; gap: var(--e2); }
-.rango-nombre { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--e2); margin-inline: calc(-1 * var(--e2)); font-size: var(--t-etiqueta); }
-.rango-pista { position: relative; display: block; height: calc(22px + 1.4rem); container-type: inline-size; }
-.rango-pista::before { content: ''; position: absolute; inset: 10px 0 auto; height: 2px; background: var(--borde); }
-.rango-barra { position: absolute; top: 0; height: 22px; border-radius: 6px; background: var(--marca); }
+.rangos { display: grid; gap: var(--e5); padding-inline: var(--e2); }
+.rango { display: grid; gap: var(--e3); }
+.rango-nombre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e1) var(--e2); margin-inline: calc(-1 * var(--e2)); font-size: var(--t-etiqueta); }
+.rango-pista { position: relative; display: block; height: calc(28px + 1.4rem); container-type: inline-size; }
+.rango-pista::before { content: ''; position: absolute; inset: 0 0 auto; height: 28px; border-radius: 8px; background: var(--banda); }
+.rango-barra { position: absolute; top: 0; height: 28px; border-radius: 8px; background: var(--grafica-fuerte); }
 .rango:nth-child(even) .rango-barra { background: var(--serie-2); }
-.rango-promedio { position: absolute; top: 4px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--superficie); border: 3px solid var(--texto); }
-.rango-extremo { position: absolute; top: 23px; transform: translateX(-50%); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); white-space: nowrap; }
+.rango-promedio { position: absolute; top: 6px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--superficie); border: 3px solid var(--texto); }
+.rango-extremo { position: absolute; top: 30px; transform: translateX(-50%); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); white-space: nowrap; }
 .rango-ejemplo {
-  position: absolute; z-index: 1; top: -5px; left: 0; width: 4px; height: 32px; margin-left: -2px; border-radius: 2px; background: var(--texto);
-  box-shadow: 0 0 0 2px var(--superficie); transform: translateX(calc(var(--en) * 1cqi)); transition: transform var(--normal) var(--curva);
+  position: absolute; z-index: 1; top: -4px; left: 0; display: grid; place-items: center; width: 36px; height: 36px; margin-left: -18px; border: 3px solid var(--superficie); border-radius: 50%;
+  background: var(--dorado); color: var(--sobre-dorado); font-size: var(--t-etiqueta); line-height: 1; transform: translateX(calc(var(--en) * 1cqi)); transition: transform var(--normal) var(--curva);
 }
 .rango-eje { position: relative; height: 1.4rem; border-top: 1px solid var(--borde-control); font-size: var(--t-pie); color: var(--texto-2); }
 .rango-eje span { position: absolute; top: 4px; transform: translateX(-50%); white-space: nowrap; }
-.rango-unidad { margin-top: calc(-1 * var(--e4)); font-size: var(--t-pie); text-align: center; color: var(--texto-2); }
+.rango-unidad { margin-top: calc(-1 * var(--e5)); font-size: var(--t-pie); text-align: center; color: var(--texto-2); }
+.rango-nombre:has(.veredicto) { flex-direction: column; align-items: start; }
+.veredicto { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 2px var(--e3); border: 1px solid var(--borde-control); border-radius: 14px; font-weight: var(--peso-fuerte); }
+.veredicto[data-dentro] { border-color: transparent; background: var(--exito-fondo); color: var(--exito); }
 
-.ejemplos { display: grid; grid-template-columns: repeat(auto-fit, minmax(3.7rem, 1fr)); gap: var(--e2); margin: 0; padding: 0; border: 0; }
-.ejemplos legend { padding: 0 0 var(--e1); font-size: var(--t-etiqueta); color: var(--texto-2); }
-.ejemplos label { position: relative; }
-.ejemplos input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.ejemplos span { display: grid; place-items: center; min-height: var(--tactil); padding: 0 2px; border: 1px solid var(--borde-control); border-radius: 22px; font-size: 0.9375rem; font-weight: var(--peso-medio); }
-.ejemplos input:checked + span { background: var(--accion); border-color: var(--accion); color: var(--sobre-accion); }
-.ejemplos input:focus-visible + span { outline: 3px solid var(--texto); outline-offset: 3px; }
-.veredicto { display: inline-flex; align-items: center; gap: var(--e1); font-weight: var(--peso-fuerte); }
-.veredicto-dentro { color: var(--exito); }
+/* Alto de tres renglones: al deslizar, lo de abajo no se mueve. */
+.elegir-valor ~ .figura-frase { min-height: 4.35em; }
+.elegir-valor { display: grid; gap: var(--e2); }
+.elegir-valor > p { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--e3); }
+.elegir-numero strong { font-size: 2rem; font-weight: var(--peso-marca); line-height: 1.1; letter-spacing: var(--compacto); font-variant-numeric: tabular-nums; }
+.elegir-valor input { width: 100%; height: var(--tactil); margin: 0; accent-color: var(--accion); cursor: pointer; }
+.elegir-atajos { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e2); font-size: var(--t-etiqueta); }
+.elegir-atajos > span { flex-basis: 100%; }
+.elegir-atajos button { flex: 1 1 var(--tactil); min-height: var(--tactil); padding: 0; border: 1px solid var(--borde-control); border-radius: 22px; background: none; font-size: 0.9375rem; font-weight: var(--peso-medio); }
+.elegir-atajos button[aria-pressed='true'] { background: var(--accion); border-color: var(--accion); color: var(--sobre-accion); }
+
+/* Parámetros: una pregunta por fila y, debajo, su tira de zonas. */
+.parametros { container-type: inline-size; margin: 0; padding: 0; list-style: none; }
+.parametros > li { display: grid; gap: var(--e3); padding-block: var(--e4); }
+.parametros > li + li { border-top: 1px solid var(--borde); }
+.parametros > li:first-child { padding-top: var(--e1); }
+.parametro-nombre { display: flex; gap: var(--e3); }
+.parametro-nombre small { display: block; color: var(--texto-2); font-size: var(--t-etiqueta); }
+.parametro-orden { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--suave); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.parametro-escala > p { margin-bottom: 6px; font-size: var(--t-etiqueta); font-weight: var(--peso-medio); }
+.zonas { display: flex; gap: 2px; }
+.zonas li { flex: 1 1 0; display: grid; align-content: center; min-width: 0; min-height: 3.5rem; padding: var(--e2) 3px; background: var(--banda); font-size: 0.8125rem; line-height: 1.25; text-align: center; text-wrap: balance; overflow-wrap: anywhere; }
+.zonas li:first-child { border-radius: 10px 0 0 10px; }
+.zonas li:last-child { border-radius: 0 10px 10px 0; }
+.zonas [data-normal] { flex-grow: 1.35; background: var(--grafica-fuerte); color: var(--sobre-accion); }
+
+/* Sin ancho para las tres palabras, las zonas van una bajo otra. */
+@container (max-width: 17em) {
+  .zonas.zonas { display: grid; }
+  .zonas.zonas li { display: flex; justify-content: space-between; gap: var(--e2); min-height: 0; padding: var(--e2) var(--e3); border-radius: 8px; text-align: left; }
+}
 
 /* Con el texto muy ampliado, el nombre del momento ocupa su propia fila. */
 @media (max-width: 20em) {

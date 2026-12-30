@@ -1,6 +1,9 @@
 /** Hacia dónde se mueve la pantalla. `quieto` solo funde: sirve para cambios dentro de una misma pantalla. */
 export type Sentido = 'adelante' | 'atras' | 'siguiente' | 'anterior' | 'quieto';
 
+/** Un tiempo de CSS en milisegundos. Al compilar, `240ms` pasa a ser `.24s`. */
+export const milisegundos = (tiempo: string): number => Number.parseFloat(tiempo) * (/\dms\s*$/.test(tiempo) ? 1 : 1000);
+
 const { dataset } = document.documentElement;
 const admitidas = 'startViewTransition' in document;
 // Sin View Transitions, las animaciones de entrada de CSS hacen un fundido simple.
@@ -65,7 +68,7 @@ export function fundirTema(cambiar: () => void): void {
     cambiar();
     // El mismo fundido simple de las demás pantallas cuando no hay View Transitions.
     const pagina = document.querySelector('.pagina');
-    const duracion = pagina && Number.parseFloat(getComputedStyle(pagina).getPropertyValue('--normal'));
+    const duracion = pagina && milisegundos(getComputedStyle(pagina).getPropertyValue('--normal'));
     if (duracion) pagina.animate([{ opacity: 0 }, { opacity: 1 }], duracion);
     return;
   }

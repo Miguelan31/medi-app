@@ -14,6 +14,9 @@
   .trozo, .puntos, .fuentes, .numeradas, .consulta { display: block; }
   .trozo + .trozo { margin-top: var(--e6); }
   .puntos > * + *, .fuentes > * + *, .numeradas > * + *, .consulta > * + * { margin-top: var(--e3); }
+  .lectura-papel .zonas [data-normal] { border: 2px solid; background: none; color: var(--accion); }
+  .elegir-valor.elegir-valor :is(input, .elegir-atajos) { display: none; }
+  .tabla { padding: 0; border: 0; background: none; }
   .trozo > * + * { margin-top: var(--e4); }
   .fila-numero { border: 1px solid; background: none; color: var(--accion); }
   .ilustracion, .grafico, .figura, .filas > li, .numeradas > li { break-inside: avoid; }

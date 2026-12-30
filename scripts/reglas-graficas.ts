@@ -16,7 +16,9 @@ function datosDeCaso(caso: Caso): Dato[] {
 
 export const datosDe = (g: Grafica): Dato[] => [
   ['"En la práctica"', g.practicaRespaldo],
-  ...(g.tipo === 'curvas' ? g.casos.flatMap(datosDeCaso) : g.rangos.map((r): Dato => [`rango "${r.nombre}"`, r.respaldo])),
+  ...(g.tipo === 'curvas' ? g.casos.flatMap(datosDeCaso) : []),
+  ...(g.tipo === 'parametros' ? g.parametros.map((x): Dato => [`parámetro "${x.nombre}"`, x.respaldo]) : []),
+  ...(g.tipo === 'rangos' ? g.rangos.map((r): Dato => [`rango "${r.nombre}"`, r.respaldo]) : []),
   ...(g.tipo === 'rangos' && g.frase ? [['la frase', g.fraseRespaldo] satisfies Dato] : []),
 ];
 
@@ -29,7 +31,19 @@ function revisarForma(g: Grafica): string[] {
       if (r.promedio !== undefined && (r.promedio < r.desde || r.promedio > r.hasta)) p.push(`el promedio de "${r.nombre}" está fuera de su rango`);
     }
     if (!g.frase && !g.ejemplos?.valores.length) p.push('falta "frase" o "ejemplos"');
-    for (const e of g.ejemplos?.valores ?? []) if (!e.frase) p.push(`al ejemplo ${e.valor} le falta "frase"`);
+    if (g.ejemplos) {
+      for (const r of g.rangos) if (!r.quien || r.fuera?.length !== 2) p.push(`con "ejemplos", el rango "${r.nombre}" necesita "quien" y "fuera"`);
+      for (const v of g.ejemplos.valores) if (v < g.eje.desde || v > g.eje.hasta) p.push(`el ejemplo ${v} no cabe en el eje`);
+      if (!g.ejemplos.pregunta || !g.ejemplos.que) p.push('a "ejemplos" le falta "pregunta" o "que"');
+    }
+    return p;
+  }
+  if (g.tipo === 'parametros') {
+    for (const x of g.parametros) {
+      if (!x.mira) p.push(`"${x.nombre}" no dice qué se mira`);
+      if (!x.escalas.length || x.escalas.some((s) => s.zonas.filter((z) => z.normal).length !== 1)) p.push(`"${x.nombre}" necesita una sola zona normal en cada escala`);
+      if (x.escalas.length > 1 && x.escalas.some((s) => !s.para)) p.push(`"${x.nombre}" tiene varias escalas y alguna no dice para quién es`);
+    }
     return p;
   }
   const series = new Set(g.series.map((s) => s.id));

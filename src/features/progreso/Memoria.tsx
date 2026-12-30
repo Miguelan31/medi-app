@@ -25,10 +25,10 @@ export function Memoria({ repasos: { memoria, temas } }: { repasos: Agenda }) {
     <div class="progreso-vista">
       <div>
         <h2>{memoria.dominadas ? `Dominas ${memoria.dominadas} de ${de}` : `Ya respondiste ${de}`}</h2>
-        <div class="tramos" aria-hidden="true">
+        <div class="progreso-tramos" aria-hidden="true">
           {TRAMOS.filter((t) => memoria[t.id]).map((t) => <i key={t.id} data-tramo={t.id} style={{ flexGrow: memoria[t.id] }} />)}
         </div>
-        <dl class="tramos-leyenda">
+        <dl class="progreso-leyenda">
           {TRAMOS.map((t) => (
             <div key={t.id}><dt><i data-tramo={t.id} aria-hidden="true" /><span>{t.nombre} <span class="secundario">{t.detalle}</span></span></dt><dd>{memoria[t.id]}</dd></div>
           ))}

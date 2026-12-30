@@ -1,3 +1,6 @@
+import { useLayoutEffect, useRef } from 'preact/hooks';
+import { milisegundos } from '../transicion.ts';
+
 export interface FilaParte { id: string; titulo: string; href: string; leida: boolean }
 
 interface Props {
@@ -23,9 +26,27 @@ export const ListaPartes = ({ partes, actual, alElegir }: Props) => (
   </ol>
 );
 
-/** Un tramo por parte. El texto que lo acompaña dice lo mismo. */
-export const Tramos = ({ partes, actual }: Pick<Props, 'partes' | 'actual'>) => (
-  <div class="tramos" role="img" aria-label={`${partes.filter((p) => p.leida).length} de ${partes.length} partes leídas`}>
-    {partes.map((p) => <span key={p.id} data-estado={p.leida ? 'leida' : p.id === actual ? 'actual' : undefined} />)}
+/** Dónde quedó la marca. La página se vuelve a crear en cada parte, y así puede salir desde ahí. */
+let ultima: { tema: string; lugar: number } | undefined;
+
+/** Un tramo por parte y una marca que se desliza hasta la que se está leyendo. El texto que lo acompaña dice lo mismo. */
+export const Tramos = ({ partes, actual }: Pick<Props, 'partes' | 'actual'>) => {
+  const lugar = partes.findIndex((p) => p.id === actual);
+  const marca = useRef<HTMLElement>(null);
+  const tema = partes[0]?.href ?? '';
+  useLayoutEffect(() => {
+    const el = marca.current;
+    if (el && ultima?.tema === tema && ultima.lugar !== lugar && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const estilo = getComputedStyle(el);
+      const desde = `translateX(calc(${ultima.lugar} * (100% + ${estilo.getPropertyValue('--e1')})))`;
+      el.animate({ transform: [desde, estilo.transform] }, { duration: milisegundos(estilo.getPropertyValue('--normal')), easing: estilo.getPropertyValue('--curva') });
+    }
+    ultima = { tema, lugar };
+  }, [tema, lugar]);
+  return (
+  <div class="tramos" style={{ '--partes': partes.length }} role="img" aria-label={`${partes.filter((p) => p.leida).length} de ${partes.length} partes leídas`}>
+    {partes.map((p) => <span key={p.id} data-leido={p.leida || undefined} />)}
+    {lugar >= 0 && <i ref={marca} style={{ '--lugar': lugar }} />}
   </div>
-);
+  );
+};

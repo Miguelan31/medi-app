@@ -6,7 +6,7 @@
 .progreso-vista figcaption { margin-top: var(--e3); font-size: var(--t-etiqueta); }
 .progreso-datos > div { display: flex; justify-content: space-between; gap: var(--e4); padding-block: var(--e3); }
 .progreso-datos > div + div { border-top: 1px solid var(--borde); }
-.progreso-datos dd, .tramos-leyenda dd { flex: none; font-weight: var(--peso-fuerte); font-variant-numeric: tabular-nums; }
+.progreso-datos dd, .progreso-leyenda dd { flex: none; font-weight: var(--peso-fuerte); font-variant-numeric: tabular-nums; }
 
 .barras { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; margin: var(--e6) 0 0; padding: 0; list-style: none; text-align: center; }
 .barras li { display: grid; gap: var(--e1); }
@@ -19,12 +19,12 @@
 .barras [aria-current] .barras-dia { color: var(--texto); font-weight: var(--peso-fuerte); }
 @keyframes crecer { from { transform: scaleY(0); } }
 
-.tramos { display: flex; gap: 2px; height: 18px; margin: var(--e6) 0 var(--e3); overflow: hidden; border-radius: 9px; transform-origin: left; animation: llenar 450ms var(--curva) both; }
-.tramos i { flex: 1 1 0; min-width: 4px; border-radius: 3px; }
-.tramos-leyenda > div { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); min-height: 2.5rem; }
-.tramos-leyenda dt { display: flex; align-items: center; gap: var(--e3); }
-.tramos-leyenda dt i { flex: none; width: 12px; height: 12px; border-radius: 4px; }
-.tramos-leyenda .secundario { font-size: var(--t-etiqueta); }
+.progreso-tramos { display: flex; gap: 2px; height: 18px; margin: var(--e6) 0 var(--e3); overflow: hidden; border-radius: 9px; transform-origin: left; animation: llenar 450ms var(--curva) both; }
+.progreso-tramos i { flex: 1 1 0; min-width: 4px; border-radius: 3px; }
+.progreso-leyenda > div { display: flex; align-items: center; justify-content: space-between; gap: var(--e3); min-height: 2.5rem; }
+.progreso-leyenda dt { display: flex; align-items: center; gap: var(--e3); }
+.progreso-leyenda dt i { flex: none; width: 12px; height: 12px; border-radius: 4px; }
+.progreso-leyenda .secundario { font-size: var(--t-etiqueta); }
 [data-tramo='dominadas'] { background: var(--grafica-fuerte); }
 [data-tramo='bien'] { background: var(--grafica-media); }
 [data-tramo='reforzar'] { background: var(--dorado-barra); }

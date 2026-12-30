@@ -91,14 +91,9 @@ Este cambio de freno a acelerador es el punto clave del ciclo. Permite que el pr
 
 ## Parámetros normales según FIGO
 
-La **Federación Internacional de Ginecología y Obstetricia** (FIGO) describe el sangrado con cuatro parámetros. Esta tabla muestra sus valores, recogidos en la revisión de Jain y colaboradores y en el Manual MSD; no se consultó el artículo original de FIGO.
+La **Federación Internacional de Ginecología y Obstetricia** (FIGO) describe el sangrado con cuatro parámetros. Los valores se tomaron de la revisión de Jain y colaboradores y del Manual MSD; no se consultó el artículo original de FIGO [^jain-2023-figo][^msd-parametros].
 
-| Parámetro | Normal según FIGO | Fuera de lo normal |
-| --- | --- | --- |
-| Frecuencia | Un ciclo cada 24 a 38 días [^jain-2023-figo][^msd-parametros] | Frecuente: menos de 24. Infrecuente: más de 38 [^jain-2023-figo][^statpearls-ciclo] {critico} |
-| Duración del sangrado | Hasta 8 días [^jain-2023-figo][^msd-parametros] | Prolongado: más de 8 días [^jain-2023-figo][^statpearls-ciclo] {critico} |
-| Regularidad: diferencia entre el ciclo más corto y el más largo | De 26 a 41 años, hasta 7 días. De 18 a 25 y de 42 a 45 años, hasta 9 días [^jain-2023-figo][^statpearls-ciclo] | Irregular: una diferencia mayor [^jain-2023-figo][^statpearls-ciclo] {critico} |
-| Volumen | El que la persona describe como normal [^jain-2023-figo][^msd-parametros] | Leve o abundante, según su percepción [^jain-2023-figo][^msd-parametros] |
+![Los cuatro parámetros](grafica:figo)
 
 En la adolescencia y cerca de la menopausia, las normas de regularidad no están bien definidas, porque es frecuente que la ovulación falle [^jain-2023-figo][^endotext-ciclo].
 
@@ -106,7 +101,7 @@ El sangrado entre menstruaciones regulares se considera anormal [^jain-2023-figo
 
 ### Dos rangos que vas a encontrar
 
-- **24 a 38 días:** es el rango de FIGO, recogido en las fuentes de la tabla. Es el que usa esta app [^jain-2023-figo][^msd-parametros]. {critico}
+- **24 a 38 días:** es el rango de FIGO, recogido en esas dos fuentes. Es el que usa esta app [^jain-2023-figo][^msd-parametros]. {critico}
 - **21 a 35 días:** aparece en otros textos. Endotext llama poco frecuentes a los ciclos de más de 35 días y muy frecuentes a los de menos de 21, y un estudio de 2019 trató como normales los de 21 a 35 [^endotext-ciclo][^bull-2019]. {critico}
 
 Un ciclo de 37 días es normal con el primer criterio y largo con el segundo [^jain-2023-figo][^endotext-ciclo]. Por eso, al dar un valor, conviene decir de dónde sale. {critico}

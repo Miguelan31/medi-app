@@ -50,9 +50,25 @@ test('cada gráfica explica lo que se ve', () => {
   const con = (cambio: object): string => revisar({ ...rangos(), ...cambio });
   assert.match(con({ frase: undefined }), /falta "frase"/);
   assert.match(con({ fraseRespaldo: undefined }), /la frase necesita fuente/);
-  assert.match(con({ ejemplos: { pregunta: '', valores: [{ valor: 3 }] } }), /al ejemplo 3 le falta/);
+  const ejemplos = { pregunta: '¿?', que: 'x', valores: [3] };
+  assert.match(con({ ejemplos }), /necesita "quien" y "fuera"/);
+  const completo = { ...rangos({ quien: 'R', fuera: ['a', 'b'] }), ejemplos };
+  assert.equal(revisar(completo), '');
+  assert.match(revisar({ ...completo, ejemplos: { ...ejemplos, valores: [30] } }), /no cabe en el eje/);
   assert.match(revisar({ ...curvas({}), visibles: ['z'] }), /no es una serie/);
   assert.match(revisar(curvas({}, {}, { comparar: true })), /banda de referencia/);
+});
+
+test('un parámetro tiene una sola zona normal por escala y dice para quién es', () => {
+  const zonas = [{ nombre: 'Normal', valor: 'hasta 8', normal: true }, { nombre: 'Más', valor: 'más de 8' }];
+  const con = (cambio: object): string => {
+    const { eje: _, rangos: __, frase: ___, fraseRespaldo: ____, ...comun } = rangos();
+    return revisar({ ...comun, tipo: 'parametros', parametros: [{ nombre: 'P', mira: 'M', escalas: [{ zonas }], respaldo, ...cambio }] });
+  };
+  assert.equal(con({}), '');
+  assert.match(con({ respaldo: [] }), /necesita fuente y apartado/);
+  assert.match(con({ escalas: [{ zonas: zonas.slice(1) }] }), /una sola zona normal/);
+  assert.match(con({ escalas: [{ zonas }, { zonas }] }), /para quién es/);
 });
 
 test('la gráfica llega a la lección como bloque', () => {

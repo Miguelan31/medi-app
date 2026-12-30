@@ -1,6 +1,6 @@
 import type { ComponentChildren } from 'preact';
 import type { Bloque, Fragmento } from '../../data/leccion.ts';
-import { conDosPuntos, conPunto, plano } from '../../data/trozos.ts';
+import { plano } from '../../data/trozos.ts';
 import './filas.css';
 
 type Escribir = (t: Fragmento[]) => ComponentChildren;
@@ -12,17 +12,41 @@ export const Numeradas = ({ numeros, etiqueta, children }: { numeros: (number | 
   </ol>
 );
 
-const Rotulo = ({ de }: { de: Fragmento[] | undefined }) => (de && plano(de) ? <small>{conDosPuntos(plano(de))} </small> : null);
+const vacio = (dato: Fragmento[]): boolean => /^—?$/.test(plano(dato));
 
-/** Una tabla como filas que se leen: el nombre con su primer dato y, debajo, los demás con su encabezado. */
-export function Tabla({ tabla: { cabecera, filas, numeros, compara, enFila }, escribir }: { tabla: Extract<Bloque, { tipo: 'tabla' }>; escribir: Escribir }) {
-  const etiqueta = plano(cabecera[0] ?? []) || undefined;
-  const contenido = filas.map(([nombre = [], primero = [], ...resto]) => (
-    <>
-      <p>{enFila && <Rotulo de={cabecera[0]} />}<strong>{escribir(conPunto(nombre))}</strong> {(!numeros || compara) && <Rotulo de={cabecera[1]} />}{escribir(conPunto(primero))}</p>
-      {resto.map((dato, i) => <p key={i}><Rotulo de={cabecera[i + 2]} />{escribir(conPunto(dato))}</p>)}
-    </>
-  ));
-  if (numeros) return <Numeradas numeros={numeros} etiqueta={etiqueta}>{contenido}</Numeradas>;
-  return <ul class="filas" aria-label={etiqueta}>{contenido.map((c, i) => <li key={i}>{c}</li>)}</ul>;
+/** Letras que caben bien en media tarjeta de un celular. */
+const CORTO = 80;
+
+/**
+ * Una tabla como tarjeta. Cada fila lleva su nombre arriba y sus datos debajo, cada uno con el encabezado de su columna.
+ * Con dos datos cortos quedan enfrentados, para comparar sin buscar; los largos van a todo el ancho.
+ */
+export function Tabla({ tabla: { cabecera, filas, numeros, enFila }, escribir }: { tabla: Extract<Bloque, { tipo: 'tabla' }>; escribir: Escribir }) {
+  const [nombres = [], ...columnas] = cabecera;
+  const unica = columnas.length === 1;
+  const enfrentados = columnas.length === 2 && filas.every(([, ...datos]) => datos.every((d) => plano(d).length <= CORTO));
+  return (
+    <div class="tabla">
+      {/* Con un solo dato por fila, el encabezado se dice una vez, arriba. */}
+      {unica && !enFila && plano(nombres) && <p class="tabla-cabecera" aria-hidden="true"><span>{plano(nombres)}</span><span>{plano(columnas[0] ?? [])}</span></p>}
+      <ul class="filas" aria-label={plano(nombres) || undefined}>
+        {filas.map(([nombre = [], ...datos], i) => (
+          <li key={i}>
+            <p class="fila-nombre">
+              {numeros?.[i] && <span class="fila-numero">{numeros[i]}</span>}
+              <span>{enFila && <small>{plano(nombres)} </small>}<strong>{escribir(nombre)}</strong></span>
+            </p>
+            <dl class="fila-datos" data-pares={enfrentados || undefined}>
+              {datos.map((dato, j) => (
+                <div key={j} data-columna={j + 1}>
+                  <dt class={unica ? 'solo-lector' : undefined}>{plano(columnas[j] ?? [])}</dt>
+                  <dd>{vacio(dato) ? <span class="secundario" aria-label="Sin dato en la lección">—</span> : escribir(dato)}</dd>
+                </div>
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
 }
