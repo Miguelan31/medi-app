@@ -1,27 +1,25 @@
 # Avance
 
-**Fase actual:** contenido, tanda 2: los siete temas que cierran el Básico, escritos y en borrador, en un solo pull request sin fusionar. La tanda 1 ya está fusionada.
-**Después:** aprobar la tanda 2 y rediseñar juntos todos los elementos gráficos. No empezar otra sin aviso.
+**Fase actual:** contenido, tanda 2: los siete temas que cierran el Básico, revisados y con el estándar de gráficas, tablas y retos.
+**Después:** los dibujos pendientes de la tanda 2 y, con aviso, el nivel intermedio.
 
 ## Tanda 2, tema por tema
 Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
 
 | Tema | Estado |
 | --- | --- |
-| 1. `semiologia-terminologia-obstetrica` | Escrito, en borrador |
-| 2. `diagnostico-embarazo-edad-gestacional` | Escrito, en borrador |
-| 3. `cambios-maternos-embarazo` | Escrito, en borrador |
-| 4. `desarrollo-fisiologia-fetal` | Escrito, en borrador |
-| 5. `nutricion-medicamentos-embarazo` | Escrito, en borrador |
-| 6. `etapas-mecanismos-parto` | Escrito, en borrador |
-| 7. `signos-alarma-ginecologicos-obstetricos` | Escrito, en borrador |
+| 1. `semiologia-terminologia-obstetrica` | Revisado, en borrador |
+| 2. `diagnostico-embarazo-edad-gestacional` | Revisado, en borrador |
+| 3. `cambios-maternos-embarazo` | Revisado, en borrador |
+| 4. `desarrollo-fisiologia-fetal` | Revisado, en borrador |
+| 5. `nutricion-medicamentos-embarazo` | Revisado, en borrador |
+| 6. `etapas-mecanismos-parto` | Revisado, en borrador |
+| 7. `signos-alarma-ginecologicos-obstetricos` | Revisado, en borrador |
 
 ### Gráficos pendientes de la tanda 2
-Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se entiende sin ellos.
+Las gráficas principales ya están. Estas son para una segunda vuelta: la lección se entiende sin ellas. Los dibujos nuevos se pintan con `docs/ilustraciones/lote6.py`.
 
 **Tema 1, `semiologia-terminologia-obstetrica`.** Todos en esquema: contorno del abdomen y feto simplificado, con ropa o manta, sin cuerpos desnudos.
-- `linea-semanas` ("Pretérmino, a término y postérmino" y "Aborto"). Idea: el nombre depende de la semana y de quién lo define. Evita creer que el límite es igual en todas partes. Nombres: aborto espontáneo (22 OMS, 20 Estados Unidos, 24 Reino Unido), pretérmino (menos de 37+0), a término (37+0 a 41+6), postérmino (desde 42+0); y de ACOG, temprano (37+0 a 38+6), completo (39+0 a 40+6) y tardío (41+0 a 41+6). Fuentes: `cie11-guia`, `cdc-mortinato`, `nhs-aborto`, `acog-579`. Conviene tocarla: cambiar de criterio y ver cómo cambia el nombre.
-- `situacion-presentacion-posicion-actitud` ("Cómo está colocado el bebé"). Idea: cada palabra responde una pregunta distinta. Evita confundir presentación con posición. Nombres: situación (las dos columnas), presentación (la parte cercana a la pelvis), posición (el occipucio frente al pubis de la madre), actitud (mentón al pecho). Fuentes: `msd-presentacion`, `medline-presentacion`. Conviene tocarla: elegir una palabra y ver qué se resalta.
 - `altura-uterina-referencias` ("Altura uterina"). Idea: dónde está el fondo a las 12, 16 y 20 semanas, y entre qué puntos va la cinta. Evita medir desde el ombligo. Nombres: borde de arriba del pubis, ombligo, fondo uterino, cinta por la curva. Datos: 12, apenas sobre el pubis; 16, a mitad de camino; 20, en el ombligo. Fuentes: `msd-obstetrica`, `sp-leopold`, `glowm-crecimiento`. Conviene moverla: deslizar las semanas.
 - `leopold-cuatro` ("Las maniobras de Leopold"). Idea: dónde van las manos y qué busca cada maniobra. Evita aprenderlas de memoria sin saber para qué sirven. Nombres: primera (fondo), segunda (lados: espalda, y brazos y piernas), tercera (sobre el pubis), cuarta (hacia la pelvis, mirando a los pies). Fuentes: `sp-leopold`, `msd-presentacion`. Conviene tocarla: pasar de una a otra.
 - `decubito-lateral` ("Antes de tocar: permiso y postura"). Idea: de lado, el útero deja de apretar la vena cava. Evita dejarla boca arriba cuando se marea. Nombres: útero, vena cava, columna, lado izquierdo. Fuente: `sp-hipotension-supina`. Basta fija, con dos posturas lado a lado.
@@ -29,41 +27,25 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 **Tema 2, `diagnostico-embarazo-edad-gestacional`.** Líneas, calendarios y esquemas simples; ninguno necesita mostrar un cuerpo.
 - `dos-relojes-semanas` ("Cómo se cuentan las semanas"). Idea: la edad gestacional empieza a contar unas 2 semanas antes de la fecundación. Evita restar o sumar 2 semanas al revés. Nombres: primer día de la última regla (semana 0), fecundación (día 14 de un ciclo de 28), fecha probable de parto (280 días desde la regla, 266 desde la fecundación). Fuentes: `acog-700`, `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: deslizar el día y leer las dos cuentas.
 - `rueda-fecha-parto` ("La fecha probable de parto"). Idea: la fecha sale de la última regla y se corre si los ciclos regulares no son de 28 días. Evita sumar 280 días a todas por igual. Nombres: última regla, duración del ciclo, fecha probable. Datos: 280 días más la diferencia con 28; ejemplo del 1 de junio de 2026 con ciclos de 21, 28 y 35 (1, 8 y 15 de marzo de 2027). Fuentes: `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: cambiar la fecha y el ciclo.
-- `margen-datacion` ("Si la ecografía no coincide con la regla"). Idea: el margen para cambiar la fecha crece con las semanas, y la misma diferencia puede cambiarla o no. Evita aplicar un solo margen. Nombres y datos: hasta 8+6, más de 5 días; 9+0 a 15+6, más de 7; 16+0 a 21+6, más de 10; 22+0 a 27+6, más de 14; desde 28+0, más de 21. Fuente: `acog-700`. Conviene tocarla: elegir semana y diferencia, y ver qué fecha se usa.
-- `hcg-no-ubica` ("Qué no dice un número de hCG"). Idea: el mismo valor de hCG puede venir de un embarazo en el útero o de un ectópico. Evita descartar un ectópico por una hCG baja o que sube bien. Nombres: útero, trompa, saco en el útero, saco en la trompa, y el mismo número en los dos. Solo útero y trompas, sin cuerpo. Fuentes: `nice-ng126`, `msd-ectopico`. Basta fija.
 
 **Tema 3, `cambios-maternos-embarazo`.** Curvas y esquemas de órganos sueltos; ninguno necesita mostrar un cuerpo.
-- `sangre-se-diluye` ("La sangre se diluye"). Idea: hay más glóbulos rojos, pero en mucho más líquido. Evita creer que ella perdió glóbulos rojos, y excusar una hemoglobina por debajo del corte. Nombres: plasma, glóbulos rojos, antes y en el embarazo. Datos: plasma, cerca de 50 % más; glóbulos rojos, de 20 a 30 % más. Fuentes: `msd-fisiologia-embarazo`, `glowm-hematologia`. Conviene moverla: pasar de antes a durante.
 - `presion-embarazo` ("La presión baja un poco y luego vuelve"). Idea: la bajada es pequeña y la línea nunca se acerca a 140/90. Evita llamar normal a una presión alta. Nombres: sistólica, diastólica, semanas, límite de 140/90. Datos (valores centrales): 114/70 en la semana 12, 113/69 cerca de la 19, 121/78 en la 40. Fuente: `green-2020`; el límite, `nice-ng133` y `res-3280-2018`. Conviene tocarla: elegir la semana y ver los dos números.
-- `respirar-hondo` ("Respira más hondo, no más rápido"). Idea: cada respiración trae más aire, y el número por minuto casi no cambia. Evita atribuir al embarazo una respiración rápida. Nombres: aire por respiración, respiraciones por minuto, pCO₂. Datos: 15 por minuto como valor central; alarma desde más de 20; pCO₂ de 27 a 32 mmHg. Fuentes: `green-2020`, `soma-pillay-2016`, `socn-disnea-2026`. Conviene moverla: dos ondas en paralelo.
-- `esperable-o-alarma` ("Esperable o alarma"). Idea: la misma molestia puede ser normal o grave según cómo es. Evita decidir solo por el nombre del síntoma. Nombres: falta de aire, hinchazón, mareo, palpitaciones, dolor de cabeza, picazón, y para cada una sus dos columnas. Fuentes: las de la tabla. Conviene tocarla: abrir una molestia y comparar.
 
 **Tema 4, `desarrollo-fisiologia-fetal`.** Esquemas de vasos, órganos sueltos y líneas de tiempo; ninguno necesita mostrar un cuerpo.
-- `dos-cuentas-desarrollo` ("Dos formas de contar las semanas"). Idea: el mismo hecho tiene dos números, y la última regla va 2 semanas por delante. Evita mezclar la semana del libro con la de la consulta. Nombres: última regla, fecundación, embrión, feto. Datos: tubo neural, 6 y 4; fin de la etapa de embrión, 10 y 8; etapa más sensible, de 5 a 10 y de 3 a 8. Fuentes: `acog-crecimiento`, `msd-etapas-feto`, `sadler-2000`. Conviene moverla: deslizar una regla sobre la otra.
-- `cordon-tres-vasos` ("El cordón umbilical"). Idea: una vena trae el oxígeno y dos arterias devuelven la sangre usada. Evita creer que la vena lleva poco oxígeno. Nombres: vena umbilical, dos arterias umbilicales, gelatina de Wharton, y una flecha de dirección en cada vaso. Fuentes: `openstax-28-3`, `sp-cordon`. Basta fija: un corte del cordón.
 - `ciclo-liquido-amniotico` ("El líquido amniótico"). Idea: el feto orina, traga y vuelve a orinar. Evita memorizar causas sueltas de mucho o poco líquido. Nombres: orina, pulmón, deglución, bolsa. Fuentes: `sp-liquido-amniotico`, `sp-oligohidramnios`, `sp-polihidramnios`. Conviene tocarla: frenar un paso y ver si el líquido sube o baja.
-- `recorrido-sangre-fetal` ("El camino de la sangre antes de nacer"). Idea: tres atajos evitan el hígado y el pulmón, y la sangre con más oxígeno va al corazón y al cerebro. Evita confundir los atajos o su orden. Nombres: placenta, vena umbilical, conducto venoso, vena cava inferior, aurícula derecha, foramen oval, aurícula izquierda, ventrículo izquierdo, aorta, vena cava superior, ventrículo derecho, arteria pulmonar, conducto arterioso, arterias umbilicales. Fuentes: `sp-circulacion-fetal`, `sp-embriologia-circulacion`, `openstax-28-3`. Conviene tocarla: seguir la gota en ocho pasos, con los números del texto.
 - `antes-y-despues-de-nacer` ("Qué cambia al nacer"). Idea: baja la resistencia del pulmón, sube la del cuerpo y los atajos dejan de funcionar. Evita creer que se sellan de inmediato. Nombres: los tres atajos, cierre funcional, cierre anatómico y lo que queda de cada uno. Datos: los plazos de la tabla. Fuentes: `sp-conducto-arterioso`, `neonatal-essentials`, `chakkarapani-2023`. Conviene moverla: pasar de antes a después.
 - `menos-movimientos-que-hacer` ("Si se mueve menos"). Idea: ante un cambio, se va ese mismo día, y otra vez si se repite. Evita esperar, tomar algo dulce o confiar en el latido. Nombres: noto un cambio, voy a urgencias, me revisan, vuelve a pasar. Fuentes: `rcog-movimientos`, `nhs-movimientos`, `nice-ng201`, `res-3280-2018`. Basta fija.
 
 **Tema 5, `nutricion-medicamentos-embarazo`.** Líneas de tiempo, balanzas y objetos sueltos; ninguno necesita mostrar un cuerpo.
-- `suplementos-por-semana` ("Hierro y calcio, a horas distintas"). Idea: cada suplemento tiene su momento. Evita empezar tarde el ácido fólico o tomar juntos el hierro y el calcio. Nombres: ácido fólico (desde antes de concebir hasta la 12), hierro (de rutina), calcio (desde la 14) y un reloj con una hora de separación. Fuentes: `res-3280-2018`, `gpc-embarazo-2013`. Conviene moverla: deslizar la semana y ver qué toca.
 - `alimentos-cambiar` ("Alimentos que conviene evitar"). Idea: casi todo se resuelve cocinando, lavando o eligiendo pasteurizado. Evita prohibir de más. Nombres: queso campesino (calentar), leche (pasteurizada), carne y huevo (bien cocidos), verduras (lavar), pez espada (cambiar por sardina). Fuentes: `cdc-alimentos-embarazo`, `cdc-toxoplasmosis`, `nhs-alimentos-evitar`, `fda-pescado`. Conviene tocarla: cada alimento muestra su cambio.
 - `balanza-medicamento` ("Cómo se valora un medicamento"). Idea: hay dos riesgos, tomarlo y no tratar la enfermedad. Evita el "suspéndalo todo". Nombres: riesgo del medicamento, riesgo de no tratar, semana, dosis y datos. Fuente: `cdc-medicamentos-embarazo`. Conviene moverla: cambiar un peso y ver la balanza.
-- `que-hago-con-mi-medicamento` ("Nunca suspender sola un tratamiento"). Idea: casi siempre se sigue tomando y se llama hoy; la isotretinoína se deja ya. Evita esperar al control. Nombres: ¿es de todos los días?, sigo y llamo hoy, ¿era ocasional?, no lo repito y pregunto, ¿tomé de más?, urgencias. Fuentes: `nhs-medicamentos-embarazo`, `sp-isotretinoina`, `minsalud-toxicologia`. Conviene tocarla: tres preguntas.
 
 **Tema 6, `etapas-mecanismos-parto`.** Pelvis ósea, útero y feto simplificados; ninguno necesita mostrar un cuerpo desnudo.
-- `borramiento-y-dilatacion` ("Borramiento y dilatación"). Idea: borrarse es adelgazarse, dilatarse es abrirse, y cada uno tiene su medida. Evita anotar solo los centímetros. Nombres: cuello largo, cuello borrado (en %), abertura (en cm), cabeza del bebé. Datos: de 0 a 100 %; de 0 a 10 cm. Fuentes: `msd-parto-normal`, `openstax-parto-factores`. Conviene moverla: dos controles separados, porcentaje y centímetros.
-- `etapas-del-parto-linea` ("Las etapas del parto" y "Desde cuándo es activo"). Idea: las etapas van en orden, y el inicio de la fase activa depende de la guía. Evita creer que 4 cm vale en todas partes. Nombres: latente, activa, expulsivo, alumbramiento, primeras horas. Datos: 5 cm OMS 2018; 6 ACOG 2024; más de 6 Resolución 3280; más de 4 guía de 2013; 4 NICE 2023. Fuentes: `oms-guia-parto-2020`, `acog-parto-2024`, `res-3280-2018`, `gpc-embarazo-2013`, `nice-ng235`. Conviene tocarla: elegir la guía y ver cómo se corre el corte.
-- `movimientos-cardinales` ("Los movimientos del bebé"). Idea: la cabeza gira porque la entrada es ancha de lado a lado y la salida, de adelante hacia atrás. Evita confundir la rotación interna con la externa y hacia dónde mira la cara. Nombres: encajamiento, descenso, flexión, rotación interna, extensión, rotación externa, expulsión; pubis, espalda de la madre, nuca, mentón, hombros. Datos: mira a un costado, luego a la espalda y al final a un muslo. Fuentes: `glowm-mecanismo-parto`, `medline-presentacion`, `sp-parto-normal`. Conviene moverla: pasar de un paso al siguiente, con la cabeza y los hombros en colores distintos.
 - `signos-desprendimiento-placenta` ("El alumbramiento"). Idea: tres señales avisan que la placenta se soltó. Evita tirar del cordón antes de tiempo. Nombres: chorro de sangre, cordón más largo, útero redondo y firme, placenta. Fuentes: `sp-parto-normal`, `nice-ng235`. Basta fija: antes y después.
 - `cordon-visible-postura` ("Si se ve el cordón"). Idea: con la cadera en alto, el bebé pesa menos sobre el cordón. Evita sentarla, dejarla de pie o tocar el cordón. Nombres: codos y pecho en el suelo, cadera en alto; de lado, almohadas bajo la cadera. Silueta con ropa. Fuentes: `rcog-prolapso-cordon`, `sp-prolapso-cordon`. Basta fija, con las dos posturas.
 
 **Tema 7, `signos-alarma-ginecologicos-obstetricos`.** Figuras sencillas y vestidas; ninguno necesita mostrar un cuerpo desnudo.
 - `cinco-preguntas-urgencia` ("Cinco preguntas, siempre en el mismo orden"). Idea: primero se mira cómo está ella y después se busca la causa. Evita empezar por el síntoma más llamativo. Nombres: cómo se ve; signos vitales; ¿embarazo?; cuánto sangra; cómo es el dolor. Datos: los de la lección. Fuentes: `msd-dolor-pelvico`, `msd-sangrado-vaginal`. Conviene tocarla: cada paso abre qué se pregunta.
-- `presion-cae-tarde` ("Los números que alertan"). Idea: al perder sangre, el pulso sube primero y la presión cae de golpe al final. Evita creer que una presión normal descarta una hemorragia. Nombres: pulso (línea que sube pronto); presión sistólica (línea que se sostiene y cae); piel fría y pálida; punto donde el pulso supera la presión. Datos: índice de choque mayor de 1; líneas sin cifras de tiempo, como idea general. Fuentes: `sp-choque-hemorragico`, `oms-hemorragia-2025`. Conviene moverla: arrastrar la pérdida de sangre.
-- `ya-hoy-en-dias` ("Ya, hoy o en días"). Idea: la pregunta es cuánto puede esperar. Evita mandar todo a urgencias o dejar lo grave para mañana. Nombres: ya; hoy; en días; esperable; flecha "se suma otra señal" de hoy a ya. Datos: ejemplos de las tablas de la lección. Fuentes: `cdc-alarma-materna`, `gpc-embarazo-2013`. Conviene tocarla: repartir señales en su grupo.
-- `sangrado-segunda-mitad-comparar` ("Sangrado en la segunda mitad"). Idea: dónde está el problema explica si duele y si la sangre se ve. Evita el tacto vaginal y confiar en un sangrado escaso. Nombres: placenta previa (sobre el cuello); desprendimiento (sangre detrás de la placenta); ruptura (pared abierta); vasa previa (vaso del bebé sobre el cuello). Datos: con dolor o sin dolor. Fuentes: `msd-sangrado-tardio`, `sp-desprendimiento-placenta`. Conviene tocarla: pasar de una a otra.
 - `convulsion-de-lado` ("Presión alta y convulsión"). Idea: de lado, algo blando bajo la cabeza y nada en la boca. Evita sujetarla o meterle algo entre los dientes. Nombres: de lado; boca hacia el suelo; algo blando bajo la cabeza; objetos apartados; reloj; 123. Datos: ninguno numérico. Fuentes: `cdc-convulsiones`, `sp-eclampsia`. Basta fija.
 
 ## Tanda 1, tema por tema
@@ -78,41 +60,18 @@ Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. S
 | 5. `vph-carcinogenesis-prevencion` | Aprobado, `verificado` |
 
 ### Ilustraciones pendientes de la tanda 1
-Cada una lleva hoy un esquema limpio.
-
-**Pubertad y desarrollo.** Ninguna muestra el cuerpo: los estadios de Tanner van solo en tabla.
-- `dos-relojes`, en "Qué enciende la pubertad": los dos caminos, uno al lado del otro y sin flechas entre ellos. Nombres: Hipotálamo (zona de la base del
-  cerebro, "GnRH en pulsos"), Hipófisis (glándula bajo el hipotálamo, "LH y FSH"), Ovario ("estradiol"), Suprarrenal (glándula sobre el riñón) y Andrógenos ("como la
-  DHEA"). Solo órganos sueltos. Fuente: `endotext-pubertad`, "Clinical features of normal pubertal development".
-- `linea-tiempo` y `edades-limite` son gráficas de edades: se quedan como esquema.
-
-**Síndrome premenstrual.** Ninguna muestra el cuerpo completo.
-- `sensibilidad`, en "Por qué ocurre": el mismo cambio hormonal llega a dos cerebros. Nombres: Cambios de la fase lútea (origen común, "estrógeno y progesterona
-  normales"), Respuesta habitual (cerebro que se adapta), Más sensibilidad (cerebro que reacciona, "GABA y serotonina"), Nada o poco y Síntomas (resultado de cada uno).
-  Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
-- `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
-
-**Métodos anticonceptivos.** Los cuatro dibujos actuales (`donde-actuan`, `eficacia`, `ventana-fertil` y `si-falla`) se quedan como esquema. Faltan dos ilustraciones,
-que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
+Solo dos, en Métodos anticonceptivos, que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
 - `condon-partes`, en "El condón externo": un condón sin desenrollar, visto de lado. Nombres: Punta ("se aprieta para sacar el aire"), Aro enrollado ("se desenrolla
   hasta la base") y Empaque ("fecha y sin roturas"). Fuentes: `cdc-condon-externo` y `cdc-its-prevencion`.
 - `barreras-internas`, en "Otros métodos de barrera": tres objetos en fila, a la misma escala. Nombres: Condón interno (bolsa con dos aros), Aro interno (el del extremo
   cerrado, "va dentro"), Aro externo (el del extremo abierto, "queda fuera"), Diafragma (copa ancha de borde flexible) y Capuchón cervical (copa más pequeña).
   Fuentes: `cdc-condon-interno` y `msd-barrera`.
 
-**Flora vaginal y conceptos de ITS.** No muestra genitales ni el cuerpo completo.
-- `flora-acidez`, en "La flora vaginal": un corte ampliado de la pared vaginal. Nombres: Estrógeno (llega por la sangre), Glucógeno (gránulos dentro de las
-  células de la pared), Lactobacilos (bastones sobre la superficie), Ácido láctico (capa que los rodea) y Otras bacterias (pocas, frenadas). Fuentes: `microbiota-2018` y
-  `sp-vaginitis`.
-- `ph-etapas`, `incubacion-ventana` y `reinfeccion` se quedan como esquema.
-
-**VPH, carcinogénesis y prevención.** Solo tejidos ampliados: ninguna muestra genitales ni el cuerpo.
-- `camino-cancer`, en "De la infección al cáncer": un corte ampliado del epitelio del cuello uterino, en cuatro tramos. Nombres: Virus (entra por una pequeña rotura),
-  Células basales (la capa más profunda), Persistencia (células infectadas en la capa baja), Lesión precursora (células anormales, sin pasar la línea de abajo), Membrana
-  basal (línea que separa el epitelio del tejido de abajo) y Cáncer invasor (células que la atraviesan). Fuentes: `sp-vph`, `sp-nic` y `seer-terminos`.
-- `benigno-maligno`, en "Tumor benigno y tumor maligno": dos cortes de la pared muscular del útero. Nombres: Mioma (masa redonda, "empuja"), Borde definido, Leiomiosarcoma
-  (masa irregular, "invade") y Borde irregular. Fuentes: `sp-mioma` y `sp-leiomiosarcoma`.
-- `aclaramiento` y `e6-e7` se quedan como esquema.
+## Hecho en el estándar de gráficas y tablas
+- Un modelo para cada tipo de contenido y tres formatos de tabla. Cómo elegir: "Qué modelo usar" y "Estándar de tablas", en `docs/contenido.md`.
+- Aplicado a los 12 temas publicados: ya no queda ningún esquema plano y el validador no admite nuevos.
+- Los 12 temas terminan con un reto.
+- **Falta probar en un celular real.**
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.

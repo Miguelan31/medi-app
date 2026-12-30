@@ -57,10 +57,12 @@ Las guías no coinciden del todo. El Reino Unido (NICE, 2025) usa 5 mg si el rie
 
 El hierro previene la anemia. El calcio baja el riesgo de preeclampsia. Los dos se toman a diario, pero no juntos.
 
-| Suplemento {en-fila} | Colombia | Organización Mundial de la Salud (OMS) |
+| Suplemento {frente} | Colombia | Organización Mundial de la Salud (OMS) |
 | --- | --- | --- |
 | **Hierro** | A todas, de rutina. Si la hemoglobina pasa de 14 g/dL, no hace falta de rutina [^res-3280-2018][^gpc-embarazo-2013] {critico} | De 30 a 60 mg al día de hierro elemental [^oms-hierro-folico] {critico} |
 | **Calcio** | 1.200 mg al día desde la semana 14, para bajar el riesgo de preeclampsia [^res-3280-2018][^gpc-embarazo-2013] {critico} | De 1,5 a 2 g al día de calcio elemental, solo donde se consume poco [^koivu-2023] {critico} |
+
+![Cuándo se toma cada suplemento](grafica:suplementos)
 
 La Resolución 3280 no dice cuántos miligramos de hierro dar: lo define quien la controla [^res-3280-2018]. {critico}
 
@@ -87,7 +89,7 @@ El peso es un dato clínico, **no una nota de conducta**. Muchas personas dejan 
 
 Depende del **índice de masa corporal (IMC) antes del embarazo**: el peso en kilos dividido dos veces por la talla en metros. Las tablas son para adultas con un solo feto.
 
-| Punto de partida {en-fila} | Colombia, 2016 y 2018 | Estados Unidos, 2009 |
+| Punto de partida {frente} | Colombia, 2016 y 2018 | Estados Unidos, 2009 |
 | --- | --- | --- |
 | Peso bajo | IMC menor de 20: de 12 a 18 kg | IMC menor de 18,5: de 12,5 a 18 kg [^res-2465-2016][^res-3280-2018][^barbour-2012] {critico} |
 | Peso intermedio | IMC de 20 a 24,9: de 10 a 13 kg | IMC de 18,5 a 24,9: de 11,5 a 16 kg [^res-2465-2016][^res-3280-2018][^barbour-2012] {critico} |
@@ -255,6 +257,8 @@ Protegen a la embarazada, y parte de esas defensas pasa al bebé [^nhs-vacunas-e
 | Tdap (tétanos, difteria y tosferina) | Desde la semana 20, una por embarazo [^minsalud-vacunas-2026] {critico} |
 | Virus sincitial respiratorio | De la semana 28 a la 36, una por embarazo [^minsalud-vacunas-2026][^minsalud-pai-2026] {critico} |
 
+![Desde qué semana se aplica cada vacuna](grafica:vacunas)
+
 La Resolución 3280 decía semana 26 para la Tdap: **el esquema vigente la adelantó a la 20** [^res-3280-2018][^minsalud-vacunas-2026]. {critico} La de tétanos y difteria (Td) se completa según las dosis que ya tenga.
 
 **Las de virus vivos no se aplican** en el embarazo, como la triple viral (sarampión, rubéola y paperas) y la de varicela [^cdc-vacunas-embarazo]. Se ponen antes del embarazo o después del parto. La de fiebre amarilla solo se valora, caso por caso, si el riesgo de contagio es alto [^cdc-vacunas-embarazo]. El detalle está en [Vacunación en el embarazo](leccion:vacunacion-embarazo).
@@ -275,3 +279,5 @@ La Resolución 3280 decía semana 26 para la Tdap: **el esquema vigente la adela
 3. Lácteos pasteurizados, carnes y huevos bien cocidos, verduras lavadas y hasta 200 mg de cafeína al día [^nhs-alimentos-evitar][^acog-cafeina]. {critico}
 4. **Nadie suspende sola su tratamiento.** Si es uno de los que se evitan, se consulta el mismo día [^cdc-medicamentos-embarazo][^mhra-valproato].
 5. No hay una cantidad segura conocida de alcohol. Se pregunta a todas sin culpar, y quien bebe mucho lo deja con ayuda médica [^cdc-alcohol-embarazo][^nhs-abstinencia-alcohol].
+
+![Reto: qué medicamento no se toma más](grafica:reto)

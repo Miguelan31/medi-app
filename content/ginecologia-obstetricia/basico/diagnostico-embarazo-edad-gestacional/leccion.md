@@ -81,6 +81,8 @@ En sangre se puede medir **cuánta** hormona hay. Es útil, pero se le pide más
 - **No dice dónde está el embarazo.** NICE (Reino Unido, 2019) pide no usarla para eso [^nice-ng126].
 - **No sube siempre.** Llega a su máximo hacia la semana 10 y después baja [^sp-hcg][^aafp-ectopico-2020]. {critico}
 
+![El mismo valor de hCG en dos lugares](grafica:mismo-numero)
+
 ### Cuánto debería subir
 
 Al comienzo sube rápido, y a veces se mide dos veces para ver el cambio. La frase "debe duplicarse cada dos días" es una simplificación.
@@ -123,7 +125,7 @@ En cualquiera de esos casos, la ecografía temprana pesa más.
 
 Son tres tramos para organizar los controles. **Los límites cambian según la fuente:**
 
-| Trimestre {en-fila} | ACOG (Estados Unidos) | OMS |
+| Trimestre {frente} | ACOG (Estados Unidos) | OMS |
 | --- | --- | --- |
 | **Primero** | Hasta 13+6 [^acog-crecimiento] {critico} | Semanas 0 a 12 [^oms-trimestres] {critico} |
 | **Segundo** | De 14+0 a 27+6 [^acog-crecimiento] {critico} | Semanas 13 a 27 [^oms-trimestres] {critico} |
@@ -142,7 +144,7 @@ Es el día en que se cumplen **40 semanas** desde la última regla [^acog-700][^
 1. **Sumar 280 días** al primer día de la última regla [^acog-700][^msd-obstetrica]. {critico}
 2. **Regla de Naegele:** a esa fecha se le suman 7 días y se le restan 3 meses [^sp-fecha-parto][^msd-obstetrica]. {critico}
 
-| Última regla {en-fila} | Regla de Naegele | Contando los días en el calendario |
+| Última regla {frente} | Regla de Naegele | Contando los días en el calendario |
 | --- | --- | --- |
 | **10 de enero de 2026** | 17 de octubre de 2026 | 17 de octubre de 2026 |
 | **10 de marzo de 2026** | 17 de diciembre de 2026 | 15 de diciembre de 2026 |
@@ -201,6 +203,8 @@ Una diferencia pequeña es normal: se deja la fecha de la regla. Si la diferenci
 | 16+0 a 21+6 | Más de 10 días [^acog-700] {critico} |
 | 22+0 a 27+6 | Más de 14 días [^acog-700] {critico} |
 | Desde 28+0 | Más de 21 días [^acog-700] {critico} |
+
+![Cuánta diferencia se acepta según la semana](grafica:margen)
 
 En la norma colombiana de control prenatal y en la guía de 2013 no encontramos una tabla equivalente. Usa la que siga tu institución y anota cuál es.
 
@@ -327,3 +331,5 @@ Su consentimiento y la consulta a solas están en [Historia clínica y examen gi
 3. La fecha probable son 280 días desde la última regla, corregidos si los ciclos regulares no son de 28 [^acog-700][^msd-obstetrica]. {critico}
 4. Si la primera ecografía difiere más de lo permitido (más de 5 días hasta 8+6; más de 7 entre 9+0 y 15+6), manda la ecografía. Una vez fijada, la fecha no se mueve [^acog-700][^msd-obstetrica]. {critico}
 5. Dolor, desmayo, dolor en el hombro o sangrado no esperan. La noticia se da a solas, sin suponer, y con todas sus opciones [^nice-ng126][^gpc-embarazo-2013][^res-1575-2026].
+
+![Reto: dolor con una hCG baja](grafica:reto)

@@ -65,7 +65,7 @@ Antes de empezar, lee [docs/avance.md](docs/avance.md) y haz solo la fase actual
 | Gráficas para explorar, esquemas y retos | `src/ui/lectura/graficas/explorar/` y `esquemas/`, `src/data/explorar.ts` y `esquemas.ts`, `scripts/reglas-explorar.ts` y `reglas-esquemas.ts`. Qué modelo usar: `docs/contenido.md`; se prueban con `scripts/navegador/explorar.js` |
 | Menú flotante, su indicador o una sección nueva | `src/ui/Navegacion.tsx` |
 | Animación al cambiar de pantalla | `src/styles/transiciones.css` y `src/ui/transicion.ts` |
-| Prueba cuadro a cuadro de las animaciones | `scripts/cuadros/` y `docs/errores.md` |
+| Prueba cuadro a cuadro de las animaciones | `scripts/cuadros/`, `scripts/navegador/tamano.js` y `docs/errores.md` |
 | Estado presionado al tocar | `src/styles/base.css` y `--presionado` en tokens |
 | Posición y foco al ir y volver | `src/navegacion.ts` |
 | Volver a Hoy tras un rato fuera, y "Sigue donde estabas" | `src/data/regreso.ts` (tiempo y guardado), `src/sitio.ts` (cómo se nombra) y `src/features/hoy/Regreso.tsx`; se prueba con `scripts/navegador/regreso.js` |

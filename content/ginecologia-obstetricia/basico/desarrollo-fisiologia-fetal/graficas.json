@@ -5,38 +5,462 @@
   "leer": "Cada fila es una forma de medir. La zona oscura es lo esperado y las claras, cómo se llama lo que queda fuera.",
   "practica": "Un valor fuera de la zona esperada es una pista: se busca la causa antes de concluir nada.",
   "practicaRespaldo": [
-   { "fuente": "msd-oligohidramnios", "seccion": "Diagnosis" },
-   { "fuente": "msd-polihidramnios", "seccion": "Diagnosis" }
+   {
+    "fuente": "msd-oligohidramnios",
+    "seccion": "Diagnosis"
+   },
+   {
+    "fuente": "msd-polihidramnios",
+    "seccion": "Diagnosis"
+   }
   ],
   "parametros": [
    {
     "nombre": "Índice de líquido",
     "mira": "La suma de cuatro zonas del útero",
-    "escalas": [{ "zonas": [
-     { "nombre": "Poco", "valor": "5 cm o menos" },
-     { "nombre": "Esperado", "valor": "entre 5 y 24 cm", "normal": true },
-     { "nombre": "Mucho", "valor": "24 cm o más" }
-    ] }],
+    "escalas": [
+     {
+      "zonas": [
+       {
+        "nombre": "Poco",
+        "valor": "5 cm o menos"
+       },
+       {
+        "nombre": "Esperado",
+        "valor": "entre 5 y 24 cm",
+        "normal": true
+       },
+       {
+        "nombre": "Mucho",
+        "valor": "24 cm o más"
+       }
+      ]
+     }
+    ],
     "respaldo": [
-     { "fuente": "msd-oligohidramnios", "seccion": "Diagnosis" },
-     { "fuente": "msd-polihidramnios", "seccion": "Diagnosis" },
-     { "fuente": "sp-liquido-amniotico", "seccion": "Testing" }
+     {
+      "fuente": "msd-oligohidramnios",
+      "seccion": "Diagnosis"
+     },
+     {
+      "fuente": "msd-polihidramnios",
+      "seccion": "Diagnosis"
+     },
+     {
+      "fuente": "sp-liquido-amniotico",
+      "seccion": "Testing"
+     }
     ]
    },
    {
     "nombre": "Bolsillo mayor",
     "mira": "La zona más profunda",
-    "escalas": [{ "zonas": [
-     { "nombre": "Poco", "valor": "menos de 2 cm" },
-     { "nombre": "Esperado", "valor": "de 2 a menos de 8 cm", "normal": true },
-     { "nombre": "Mucho", "valor": "8 cm o más" }
-    ] }],
+    "escalas": [
+     {
+      "zonas": [
+       {
+        "nombre": "Poco",
+        "valor": "menos de 2 cm"
+       },
+       {
+        "nombre": "Esperado",
+        "valor": "de 2 a menos de 8 cm",
+        "normal": true
+       },
+       {
+        "nombre": "Mucho",
+        "valor": "8 cm o más"
+       }
+      ]
+     }
+    ],
     "respaldo": [
-     { "fuente": "msd-oligohidramnios", "seccion": "Diagnosis" },
-     { "fuente": "sp-polihidramnios", "seccion": "Evaluation" }
+     {
+      "fuente": "msd-oligohidramnios",
+      "seccion": "Diagnosis"
+     },
+     {
+      "fuente": "sp-polihidramnios",
+      "seccion": "Evaluation"
+     }
     ]
    }
   ],
   "nota": "El ancho de cada zona no es una medida. Algunas fuentes ponen el límite alto del índice en 25 cm."
+ },
+ "organos": {
+  "tipo": "escala",
+  "titulo": "Casi todo se forma entre las semanas 5 y 10",
+  "leer": "Toca un órgano. Las semanas se cuentan desde la última regla.",
+  "practica": "Si tomó algo en esas semanas, anoten juntos qué, cuánto y cuándo. No significa que haya daño.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-etapas-feto"
+   }
+  ],
+  "nota": "El cerebro es la excepción: sigue desarrollándose todo el embarazo. Para pasar a semanas desde la fecundación, resta 2.",
+  "elige": "Elige un órgano",
+  "eje": {
+   "desde": 4,
+   "hasta": 12,
+   "nombre": "Semanas desde la última regla",
+   "marcas": [
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  },
+  "inicio": "Tabiques del corazón",
+  "tramos": [
+   {
+    "nombre": "Etapa más sensible",
+    "desde": 5,
+    "hasta": 10,
+    "valor": "De la 5 a la 10",
+    "texto": "Muchas personas aún no saben del embarazo.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "sadler-2000"
+     },
+     {
+      "fuente": "medline-desarrollo"
+     }
+    ]
+   },
+   {
+    "nombre": "Tabiques del corazón",
+    "desde": 6,
+    "hasta": 8,
+    "valor": "De la 6 a la 8",
+    "texto": "Separan las cámaras del corazón.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "sp-embriologia-corazon"
+     },
+     {
+      "fuente": "sp-embriologia-semanas-6-8"
+     }
+    ]
+   },
+   {
+    "nombre": "Brazos, piernas y dedos",
+    "desde": 6,
+    "hasta": 9,
+    "valor": "De la 6 a la 9",
+    "texto": "Primero asoman y después se separan los dedos.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "openstax-28-2"
+     },
+     {
+      "fuente": "msd-etapas-feto"
+     }
+    ]
+   },
+   {
+    "nombre": "Paladar",
+    "desde": 8,
+    "hasta": 10,
+    "valor": "De la 8 a la 10",
+    "texto": "Es de los últimos en cerrarse.",
+    "cinta": "oro",
+    "respaldo": [
+     {
+      "fuente": "sp-embriologia-cara"
+     },
+     {
+      "fuente": "sp-embriologia-semanas-6-8"
+     }
+    ]
+   }
+  ],
+  "linea": {
+   "en": 6,
+   "nombre": "Se cierra el tubo neural"
+  }
+ },
+ "vasos": {
+  "tipo": "alternar",
+  "titulo": "Una vena trae el oxígeno; dos arterias se llevan los desechos",
+  "leer": "Cambia entre los dos cordones, vistos en un corte.",
+  "practica": "Después del parto se cuentan los vasos: lo normal son tres.",
+  "practicaRespaldo": [
+   {
+    "fuente": "res-3280-2018"
+   }
+  ],
+  "nota": "En rojo, la sangre con más oxígeno. En azul, la que tiene menos. Al revés que en el adulto: aquí la que trae oxígeno es la vena.",
+  "elige": "Elige un cordón",
+  "imagen": "cordon",
+  "cuadros": 2,
+  "situaciones": [
+   {
+    "boton": "Tres vasos",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "Lo habitual",
+      "texto": "Una vena grande y dos arterias, dentro de la gelatina de Wharton"
+     }
+    ],
+    "final": {
+     "titulo": "Dos arterias y una vena",
+     "texto": "La gelatina evita que los vasos se aplasten."
+    },
+    "respaldo": [
+     {
+      "fuente": "sp-cordon"
+     },
+     {
+      "fuente": "openstax-28-3"
+     }
+    ]
+   },
+   {
+    "boton": "Dos vasos",
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "Arteria umbilical única",
+      "texto": "Falta una arteria"
+     }
+    ],
+    "final": {
+     "titulo": "A menudo no hay nada más",
+     "texto": "Se busca con una ecografía detallada y se sigue cómo crece."
+    },
+    "respaldo": [
+     {
+      "fuente": "sp-cordon-embriologia"
+     },
+     {
+      "fuente": "smfm-57"
+     }
+    ]
+   }
+  ]
+ },
+ "recorrido": {
+  "tipo": "etapas",
+  "titulo": "Tres atajos evitan el hígado y el pulmón",
+  "leer": "Sigue la sangre, un paso a la vez.",
+  "practica": "Para recordarlos en orden: venoso, oval, arterioso.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-circulacion-fetal"
+   },
+   {
+    "fuente": "openstax-28-3"
+   }
+  ],
+  "nota": "Esquema: los órganos no están a escala ni en su sitio exacto. En rojo, la sangre con más oxígeno; en azul, la que tiene menos.",
+  "imagen": "circulacion",
+  "descripcion": "El camino de la sangre del feto, en cinco pasos",
+  "etapas": [
+   {
+    "nombre": "Sale de la placenta",
+    "texto": "La sangre recoge oxígeno y entra por la vena umbilical, hacia el hígado.",
+    "corto": "Por la vena umbilical.",
+    "pines": [
+     {
+      "x": 79,
+      "y": 87,
+      "nombre": "Placenta",
+      "hacia": "izquierda"
+     },
+     {
+      "x": 24,
+      "y": 75,
+      "nombre": "Hígado",
+      "hacia": "arriba"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "openstax-28-3"
+     }
+    ]
+   },
+   {
+    "nombre": "Conducto venoso",
+    "estado": "Atajo 1",
+    "texto": "Una parte riega el hígado. El resto lo evita y sube al corazón.",
+    "corto": "Evita el hígado.",
+    "pines": [
+     {
+      "x": 35,
+      "y": 64,
+      "nombre": "Atajo 1",
+      "hacia": "izquierda"
+     },
+     {
+      "x": 43,
+      "y": 40,
+      "nombre": "Aurícula derecha",
+      "hacia": "arriba"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-circulacion-fetal"
+     },
+     {
+      "fuente": "sp-embriologia-circulacion"
+     }
+    ]
+   },
+   {
+    "nombre": "Foramen oval",
+    "estado": "Atajo 2",
+    "texto": "La mejor sangre cruza de la aurícula derecha a la izquierda.",
+    "corto": "Evita el pulmón, dentro del corazón.",
+    "pines": [
+     {
+      "x": 52,
+      "y": 42,
+      "nombre": "Atajo 2",
+      "hacia": "arriba"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-circulacion-fetal"
+     },
+     {
+      "fuente": "openstax-28-3"
+     }
+    ]
+   },
+   {
+    "nombre": "Al cerebro primero",
+    "texto": "Sale por la aorta y llega primero al corazón y al cerebro.",
+    "corto": "Por la aorta.",
+    "pines": [
+     {
+      "x": 50,
+      "y": 12,
+      "nombre": "Cerebro",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-circulacion-fetal"
+     },
+     {
+      "fuente": "openstax-28-3"
+     }
+    ]
+   },
+   {
+    "nombre": "Conducto arterioso",
+    "estado": "Atajo 3",
+    "texto": "La sangre que ya dio su oxígeno pasa de la arteria pulmonar a la aorta y vuelve a la placenta.",
+    "corto": "Evita el pulmón, fuera del corazón.",
+    "pines": [
+     {
+      "x": 72,
+      "y": 30,
+      "nombre": "Atajo 3",
+      "hacia": "derecha"
+     },
+     {
+      "x": 84,
+      "y": 48,
+      "nombre": "Pulmón",
+      "hacia": "arriba"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-circulacion-fetal"
+     },
+     {
+      "fuente": "sp-conducto-arterioso"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "10 de la noche, 34 semanas: \"se mueve menos\". ¿Qué corresponde?",
+  "leer": "No tiene dolor ni sangrado. Marca todo lo que corresponde.",
+  "practica": "Créele y dile que hizo bien en llamar. También si se repite.",
+  "practicaRespaldo": [
+   {
+    "fuente": "rcog-movimientos"
+   }
+  ],
+  "reto": {
+   "forma": "marcar",
+   "opciones": [
+    {
+     "nombre": "Que vaya ahora a un hospital que atienda partos",
+     "correcta": true,
+     "porque": "Se consulta el mismo día, también de noche.",
+     "respaldo": [
+      {
+       "fuente": "nhs-movimientos"
+      },
+      {
+       "fuente": "nice-ng201"
+      }
+     ]
+    },
+    {
+     "nombre": "Que tome algo dulce y espere una hora",
+     "porque": "No sirve como prueba y retrasa la consulta.",
+     "respaldo": [
+      {
+       "fuente": "north-tees-movimientos"
+      }
+     ]
+    },
+    {
+     "nombre": "Que oiga el corazón en casa con un aparato",
+     "porque": "Que lata no significa que esté bien, y se confunde con el pulso de ella.",
+     "respaldo": [
+      {
+       "fuente": "nhs-movimientos"
+      },
+      {
+       "fuente": "north-tees-movimientos"
+      }
+     ]
+    },
+    {
+     "nombre": "Al llegar, un monitoreo del corazón del bebé",
+     "correcta": true,
+     "porque": "Se hace desde la semana 26. Un latido suelto no basta.",
+     "respaldo": [
+      {
+       "fuente": "rcog-57-resumen"
+      },
+      {
+       "fuente": "rcog-movimientos"
+      }
+     ]
+    },
+    {
+     "nombre": "Decirle que vuelva si lo nota otra vez",
+     "correcta": true,
+     "porque": "Que hoy salga bien no cubre la próxima vez.",
+     "respaldo": [
+      {
+       "fuente": "rcog-movimientos"
+      },
+      {
+       "fuente": "rcog-57-resumen"
+      }
+     ]
+    }
+   ]
+  }
  }
 }

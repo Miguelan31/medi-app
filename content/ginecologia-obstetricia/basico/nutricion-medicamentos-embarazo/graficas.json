@@ -1,0 +1,274 @@
+{
+ "suplementos": {
+  "tipo": "escala",
+  "titulo": "Cada suplemento tiene su momento",
+  "leer": "Toca un suplemento. La barra dice en qué semanas se toma en Colombia.",
+  "practica": "Hierro y calcio, con al menos una hora entre los dos. El hierro, sin leche.",
+  "practicaRespaldo": [
+   {
+    "fuente": "gpc-embarazo-2013"
+   }
+  ],
+  "nota": "Semanas desde la última regla. El ácido fólico empieza antes de concebir, fuera de este eje.",
+  "elige": "Elige un suplemento",
+  "eje": {
+   "desde": 0,
+   "hasta": 40,
+   "nombre": "Semanas de embarazo",
+   "marcas": [
+    0,
+    14,
+    28,
+    40
+   ]
+  },
+  "inicio": "Calcio",
+  "tramos": [
+   {
+    "nombre": "Ácido fólico",
+    "desde": 0,
+    "hasta": 12,
+    "valor": "Hasta la semana 12",
+    "texto": "0,4 mg al día, y se empieza antes de concebir.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "res-3280-2018"
+     },
+     {
+      "fuente": "gpc-embarazo-2013"
+     }
+    ]
+   },
+   {
+    "nombre": "Hierro",
+    "desde": 0,
+    "hasta": 40,
+    "valor": "De rutina",
+    "texto": "A todas. No hace falta de rutina si la hemoglobina pasa de 14.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "res-3280-2018"
+     },
+     {
+      "fuente": "gpc-embarazo-2013"
+     }
+    ]
+   },
+   {
+    "nombre": "Calcio",
+    "desde": 14,
+    "hasta": 40,
+    "valor": "Desde la semana 14",
+    "texto": "1.200 mg al día, para bajar el riesgo de preeclampsia.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "res-3280-2018"
+     },
+     {
+      "fuente": "gpc-embarazo-2013"
+     }
+    ]
+   }
+  ]
+ },
+ "vacunas": {
+  "tipo": "escala",
+  "titulo": "Cuatro vacunas, cada una desde su semana",
+  "leer": "Toca una vacuna. La barra dice desde cuándo se aplica en Colombia.",
+  "practica": "Pregunta en cada control cuál toca. Las de virus vivos esperan hasta después del parto.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-vacunas-embarazo"
+   }
+  ],
+  "nota": "Esquema colombiano de 2026. La de COVID-19 pide además 6 meses desde la última dosis.",
+  "elige": "Elige una vacuna",
+  "eje": {
+   "desde": 0,
+   "hasta": 40,
+   "nombre": "Semanas de embarazo",
+   "marcas": [
+    0,
+    12,
+    20,
+    28,
+    36
+   ]
+  },
+  "inicio": "Tdap",
+  "tramos": [
+   {
+    "nombre": "COVID-19",
+    "desde": 12,
+    "hasta": 40,
+    "valor": "Desde la 12",
+    "texto": "Una por embarazo.",
+    "cinta": "verde",
+    "respaldo": [
+     {
+      "fuente": "minsalud-vacunas-2026"
+     },
+     {
+      "fuente": "res-118-2026"
+     }
+    ]
+   },
+   {
+    "nombre": "Influenza",
+    "desde": 14,
+    "hasta": 40,
+    "valor": "Desde la 14",
+    "texto": "La gripe estacional.",
+    "cinta": "azul",
+    "respaldo": [
+     {
+      "fuente": "minsalud-vacunas-2026"
+     },
+     {
+      "fuente": "res-3280-2018"
+     }
+    ]
+   },
+   {
+    "nombre": "Tdap",
+    "desde": 20,
+    "hasta": 40,
+    "valor": "Desde la 20",
+    "texto": "Tétanos, difteria y tosferina. Una por embarazo.",
+    "cinta": "rosa",
+    "respaldo": [
+     {
+      "fuente": "minsalud-vacunas-2026"
+     }
+    ]
+   },
+   {
+    "nombre": "Virus sincitial",
+    "desde": 28,
+    "hasta": 36,
+    "valor": "De la 28 a la 36",
+    "texto": "Es la única con fecha de cierre.",
+    "cinta": "oro",
+    "respaldo": [
+     {
+      "fuente": "minsalud-vacunas-2026"
+     },
+     {
+      "fuente": "minsalud-pai-2026"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "La prueba salió positiva. ¿Toma la próxima dosis?",
+  "leer": "En todos los casos consulta hoy mismo. Decide qué hace mientras la atienden.",
+  "practica": "Nadie suspende sola su tratamiento, y nadie espera al próximo control.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-medicamentos-embarazo"
+   },
+   {
+    "fuente": "nhs-medicamentos-embarazo"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Sigue mientras consulta",
+    "No toma más"
+   ],
+   "cartas": [
+    {
+     "nombre": "Isotretinoína para el acné",
+     "grupo": 1,
+     "porque": "Se deja de inmediato: puede causar malformaciones graves.",
+     "respaldo": [
+      {
+       "fuente": "sp-isotretinoina"
+      }
+     ]
+    },
+    {
+     "nombre": "Ácido valproico para la epilepsia",
+     "grupo": 0,
+     "porque": "Dejarlo de golpe puede provocar convulsiones. Habla hoy con un especialista.",
+     "respaldo": [
+      {
+       "fuente": "mhra-valproato"
+      },
+      {
+       "fuente": "sp-valproico"
+      }
+     ]
+    },
+    {
+     "nombre": "Warfarina por una válvula del corazón",
+     "grupo": 0,
+     "porque": "Sin ella se puede formar un coágulo. Consulta de urgencia.",
+     "respaldo": [
+      {
+       "fuente": "bumps-warfarina"
+      },
+      {
+       "fuente": "sp-warfarina"
+      }
+     ]
+    },
+    {
+     "nombre": "Metotrexato para la artritis",
+     "grupo": 1,
+     "porque": "Llama hoy, antes de la siguiente dosis.",
+     "respaldo": [
+      {
+       "fuente": "bumps-metotrexato"
+      },
+      {
+       "fuente": "sp-metotrexato"
+      }
+     ]
+    },
+    {
+     "nombre": "Levotiroxina para la tiroides",
+     "grupo": 0,
+     "porque": "Sigue y pide control pronto: la dosis suele subir.",
+     "respaldo": [
+      {
+       "fuente": "acog-tiroides"
+      },
+      {
+       "fuente": "sp-levotiroxina"
+      }
+     ]
+    },
+    {
+     "nombre": "Misoprostol para la úlcera, y quiere seguir el embarazo",
+     "grupo": 1,
+     "porque": "Causa contracciones. No toma otra dosis.",
+     "respaldo": [
+      {
+       "fuente": "bumps-misoprostol"
+      },
+      {
+       "fuente": "sp-misoprostol"
+      }
+     ]
+    },
+    {
+     "nombre": "Inhalador para el asma",
+     "grupo": 0,
+     "porque": "Dejarlo puede causar una crisis.",
+     "respaldo": [
+      {
+       "fuente": "nhs-asma-embarazo"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

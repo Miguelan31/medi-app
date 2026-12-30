@@ -65,6 +65,8 @@ La etapa más sensible va de la semana 3 a la 8 desde la fecundación, es decir,
 | **Brazos, piernas y dedos** | De la 6 a la 9 | De la 4 a la 7 [^openstax-28-2][^msd-etapas-feto] {critico} |
 | **Paladar** | De la 8 a la 10 | De la 6 a la 8 [^sp-embriologia-cara][^sp-embriologia-semanas-6-8] {critico} |
 
+![Cuándo se forma cada órgano](grafica:organos)
+
 **El cerebro es la excepción:** sigue desarrollándose durante todo el embarazo [^msd-etapas-feto]. No hay un momento en que deje de importar.
 
 **Utilidad clínica:** muchas personas pasan parte de esas semanas sin saber que hay un embarazo. Si alguien tomó algo entonces, no la asustes ni la regañes: anota qué fue, cuánto y en qué semana, y revísalo con ella. Una exposición no significa que haya daño. Que tampoco suspenda sola un tratamiento. El detalle está en [Nutrición y medicamentos](leccion:nutricion-medicamentos-embarazo).
@@ -75,6 +77,8 @@ Une al feto con la placenta y tiene **tres vasos** [^sp-cordon][^sp-circulacion-
 
 - **Una vena.** Trae de la placenta la sangre **con más oxígeno** y con nutrientes [^openstax-28-3][^sp-circulacion-fetal].
 - **Dos arterias.** Llevan a la placenta la sangre con poco oxígeno y con desechos [^openstax-28-3][^sp-circulacion-fetal].
+
+![El cordón cortado, con tres y con dos vasos](grafica:vasos)
 
 Parece al revés, pero los nombres no hablan del oxígeno: una **vena** va hacia el corazón y una **arteria** sale de él [^openstax-28-3].
 
@@ -125,6 +129,8 @@ El pulmón del feto está lleno de líquido, no de aire, y sus vasos están cerr
 La sangre va por donde encuentra menos resistencia. Por eso rodea el pulmón, y necesita atajos para hacerlo.
 
 ### El recorrido, paso a paso
+
+![El camino de la sangre antes de nacer](grafica:recorrido)
 
 Sigue a una gota de sangre que acaba de recoger oxígeno en la placenta:
 
@@ -296,3 +302,5 @@ Antes de la 24 también se oye el corazón. Entre la 24 y la 26 se añaden el ex
 3. Tres atajos rodean el hígado y el pulmón: conducto venoso, foramen oval y conducto arterioso. Al respirar y quedar sin placenta, dejan de funcionar, y después se sellan [^sp-circulacion-fetal][^neonatal-essentials].
 4. El surfactante suficiente llega hacia las semanas 34 a 36 desde la última regla. Pequeño no es sinónimo de enfermo [^msd-dificultad-respiratoria][^sp-surfactante][^figo-crecimiento-2021]. {critico}
 5. No hay un número normal de movimientos, y no disminuyen al final. Si cambian, se consulta de inmediato, y otra vez si se repite [^rcog-movimientos][^nhs-movimientos].
+
+![Reto: qué hacer si el bebé se mueve menos](grafica:reto)

@@ -13,6 +13,8 @@ export const Numeradas = ({ numeros, etiqueta, children }: { numeros: (number | 
   </ol>
 );
 
+/** Un nombre corto con número, como "12" o "3 a 8", se lee en grande. Uno largo se partiría. */
+const NUMERO = /^\d.{0,4}$/;
 /** Un dato que es solo un número se lee en grande. */
 const CIFRA = /^\d[\d,.]*\s?%?$/;
 
@@ -46,7 +48,7 @@ export function Tabla({ tabla: { cabecera, filas, numeros, modo, claves = [], di
       )}
       <ul class="filas" aria-label={plano(nombres) || undefined}>
         {filas.map(([nombre = [], ...datos], i) => (
-          <li key={i} data-clave={claves.includes(i) || undefined} data-numero={/^\d/.test(plano(nombre)) || undefined}>
+          <li key={i} data-clave={claves.includes(i) || undefined} data-numero={NUMERO.test(plano(nombre)) || undefined}>
             <p class="fila-nombre">
               {numeros?.[i] && <span class="fila-numero">{numeros[i]}</span>}
               <span><strong>{escribir(nombre)}</strong>{claves.includes(i) && <span class="fila-clave"> · lo que decide</span>}</span>

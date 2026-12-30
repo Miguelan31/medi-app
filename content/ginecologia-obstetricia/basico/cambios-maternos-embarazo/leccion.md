@@ -67,6 +67,8 @@ La sangre tiene una parte líquida, el **plasma**, y células. En el embarazo au
 
 Hay más glóbulos rojos que antes, pero repartidos en mucho más líquido. Por eso la **hemoglobina**, la proteína que lleva el oxígeno, baja en el examen. Se llama **anemia dilucional** o fisiológica [^msd-fisiologia-embarazo][^sp-fisiologia-embarazo].
 
+![La sangre antes y durante el embarazo](grafica:sangre)
+
 **Para qué sirve.** Una sangre menos espesa circula con más facilidad [^msd-fisiologia-embarazo]. Y el volumen extra le ayuda a tolerar el sangrado del parto. Esa reserva también engaña: puede perder mucha sangre y verse bien, hasta que se descompensa de golpe [^socn-disnea-2026].
 
 ### Las otras células
@@ -99,6 +101,8 @@ Con menos oxígeno en el aire, el cuerpo fabrica más hemoglobina. Un valor que 
 | 2 000 a 2 499 | 1,4 g/dL [^oms-hemoglobina-2024] {critico} |
 | 2 500 a 2 999 | 1,8 g/dL [^oms-hemoglobina-2024] {critico} |
 
+![El corte de anemia según la altura](grafica:corte-altura)
+
 **Ejemplo.** Tiene 11,9 g/dL en el segundo trimestre y vive a 2 600 metros. Su corte es 10,5 + 1,8 = **12,3**. Tiene anemia, aunque a nivel del mar no la tendría [^oms-hemoglobina-2024]. {critico}
 
 **Utilidad clínica:** decir "es la anemia normal del embarazo" no es un diagnóstico. Por debajo del corte se busca la causa, casi siempre falta de hierro [^glowm-hematologia], y se trata: ver [Anemia en el embarazo](leccion:anemia-embarazo).
@@ -124,6 +128,8 @@ El dímero D, un examen que ayuda a descartar trombosis en otras personas, sube 
 **Por qué.** La **progesterona** estimula el cerebro para respirar más hondo [^sp-fisiologia-embarazo]. Así elimina más dióxido de carbono (CO₂) y al bebé le resulta más fácil entregar el suyo [^sp-fisiologia-embarazo].
 
 **Lo que casi no cambia es la frecuencia.** El Manual MSD dice que sube [^msd-fisiologia-embarazo]. Pero al medir a más de mil mujeres, el valor central fue de 15 respiraciones por minuto en la semana 12 y siguió igual hasta el final [^green-2020][^soma-pillay-2016]. {critico}
+
+![Tres formas de respirar](grafica:respirar)
 
 **Qué nota ella.** Más de la mitad siente "falta de aire" en algún momento, sobre todo al final [^sp-fisiologia-embarazo]. Es leve, no le impide hablar ni caminar, y el oxígeno sigue normal [^soma-pillay-2016][^rcp-disnea-2019]. A veces la nota sentada y mejora al moverse un poco [^soma-pillay-2016][^rcp-disnea-2019]. También es común la nariz tapada [^msd-fisiologia-embarazo][^owh-cambios-embarazo].
 
@@ -216,7 +222,7 @@ La piel que se estira puede picar, sobre todo en el abdomen. Alivian los baños 
 
 Esta tabla resume los exámenes. **Manda siempre el rango de tu laboratorio**, mejor si lo tiene por trimestre [^glowm-hematologia][^lee-2022-tiroides]. El laboratorio suele comparar con mujeres que no están embarazadas: anota las semanas en la orden.
 
-| Examen {en-fila} | Fuera del embarazo | En el embarazo |
+| Examen {frente} | Fuera del embarazo | En el embarazo |
 | --- | --- | --- |
 | **Hemoglobina**, corte de anemia a nivel del mar | 12,0 g/dL [^oms-hemoglobina-2024] {critico} | 11,0 en el primer y el tercer trimestre; 10,5 en el segundo [^oms-hemoglobina-2024] {critico} |
 | **Leucocitos** por microlitro | 4 000 a 10 000 [^glowm-hematologia] | 6 000 a 16 000, en los tres trimestres [^glowm-hematologia][^sp-fisiologia-embarazo] {critico} |
@@ -236,7 +242,7 @@ Esta tabla resume los exámenes. **Manda siempre el rango de tu laboratorio**, m
 
 La misma palabra puede nombrar algo normal o algo grave. Lo que cambia es **cómo** es: la fuerza, la rapidez, si es de un solo lado y con qué viene.
 
-| Molestia {en-fila} | Esperable | No se atribuye al embarazo |
+| Molestia {contraste} | Esperable | No se atribuye al embarazo |
 | --- | --- | --- |
 | **Falta de aire** | Leve y poco a poco; habla y duerme acostada [^soma-pillay-2016][^rcp-disnea-2019] | Intensa, de golpe o al acostarse [^socn-disnea-2026] |
 | **Hinchazón** | Los dos pies, al final del día [^nhs-hinchazon-embarazo] | De golpe en cara y manos, o una sola pierna [^nhs-hinchazon-embarazo][^cdc-alarma-materna] |
@@ -294,3 +300,5 @@ El cuerpo no vuelve atrás en un día. El volumen de sangre se normaliza en unas
 3. Hay anemia por debajo de 11,0 g/dL en el primer y el tercer trimestre, y de 10,5 en el segundo. El corte sube con la altura [^oms-hemoglobina-2024]. {critico}
 4. La creatinina baja: más de 0,87 mg/dL puede ser alta, aunque el laboratorio no la marque [^wiles-2019][^skinner-2024]. {critico}
 5. Lo intenso, lo que llega de golpe, lo de un solo lado y la tristeza que no cede no se atribuyen al embarazo. Estos riesgos siguen después del parto [^cdc-alarma-materna].
+
+![Reto: qué es esperable y qué se estudia](grafica:reto)

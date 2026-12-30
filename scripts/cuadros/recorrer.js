@@ -188,6 +188,10 @@ async function recorrer({ ancho, cpu, vidrio }) {
       await p.evaluate(() => { history.back(); });
       await p.waitForSelector('.temario:not([data-modulo])');
     });
+  }
+  // El Básico ya está completo: lo que falta por escribir se ve en el Intermedio.
+  await llegar('#/temario/intermedio', '.adelante');
+  for (let i = 0; i < TOTAL.fuentes; i++) {
     await probar('Más adelante', async () => {
       await pulsar('.adelante summary');
       if (i % 3 === 2) { await espera(i * 9); await tocar('.adelante summary'); }

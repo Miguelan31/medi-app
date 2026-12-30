@@ -14,8 +14,8 @@
     border-radius: var(--r-flotante); -webkit-backdrop-filter: var(--vidrio-desenfoque); backdrop-filter: var(--vidrio-desenfoque);
   }
 }
-/* En la lectura, el índice ocupa el sitio del menú lateral. */
-@media (min-width: 56.25em) { .cabecera, .lectura-indice { view-transition-name: menu; } }
+/* En la lectura, el índice ocupa el sitio del menú lateral. Va con otro nombre: no miden lo mismo y uno se estiraría hasta el otro. */
+@media (min-width: 56.25em) { .cabecera { view-transition-name: menu; } .lectura-indice { view-transition-name: indice; } }
 
 /* Cambio entre claro y oscuro: nada va aparte y la pantalla entera se funde de una vez, a ritmo constante. */
 :root[data-fundido] :is(.pagina, .zona-aviso, .cabecera, .cabecera-fila, .secciones, .lectura-barra, .lectura-indice, .lectura-pie, .barra-accion) { view-transition-name: none; }
@@ -28,13 +28,17 @@
 ::view-transition-old(*), ::view-transition-new(*) {
   animation-duration: var(--normal); animation-timing-function: var(--curva); animation-fill-mode: both;
 }
-::view-transition-old(pagina), ::view-transition-new(pagina) { height: auto; }
-::view-transition-old(pagina) { translate: 0 var(--desfase, 0px); }
+/* Cada captura conserva su tamaño: el navegador estiraría la que sale hasta el ancho de la que entra (docs/errores.md). */
+::view-transition-old(pagina), ::view-transition-new(pagina) { width: auto; height: auto; }
+::view-transition-old(pagina) { translate: var(--desfase-x, 0px) var(--desfase, 0px); }
 /* La barra puede cambiar de alto, de un botón a cuatro: lo que sale y lo que entra se apoyan abajo. */
 ::view-transition-old(abajo), ::view-transition-new(abajo) { inset-block: auto 0; }
 /* El menú es siempre el mismo: se ve en vivo, y con él su indicador. */
-::view-transition-old(menu) { display: none; }
-::view-transition-new(menu) { animation: none; }
+::view-transition-old(menu), ::view-transition-old(indice) { display: none; }
+::view-transition-new(menu), ::view-transition-new(indice) { animation: none; }
+/* Entre el menú y el índice de un tema, al mismo ritmo que la página: se va uno y después entra el otro, sin montarse. */
+::view-transition-old(menu):only-child, ::view-transition-old(indice):only-child { --viaje: 0px; display: block; animation: irse var(--normal) both; }
+::view-transition-new(menu):only-child, ::view-transition-new(indice):only-child { --viaje: 0px; animation: llegar var(--normal) var(--curva) both; }
 /* Entre dos partes, la barra de arriba es la misma: se ve en vivo y solo se desliza su marca. */
 [data-sentido]:not([data-arriba])::view-transition-old(arriba) { display: none; }
 [data-sentido]:not([data-arriba])::view-transition-new(arriba) { animation: none; }
@@ -61,3 +65,10 @@
 [data-arriba]::view-transition-image-pair(arriba), [data-abajo]::view-transition-image-pair(abajo) { isolation: auto; }
 [data-arriba]::view-transition-old(arriba), [data-arriba]::view-transition-new(arriba),
 [data-abajo]::view-transition-old(abajo), [data-abajo]::view-transition-new(abajo) { animation: none; }
+
+/* En computador, las barras de un tema se funden con su página: deslizarse las dejaba encima del título de la otra. */
+@media (min-width: 56.25em) {
+  [data-arriba]::view-transition-group(arriba), [data-abajo]::view-transition-group(abajo) { animation: none; }
+  [data-arriba='sale']::view-transition-old(arriba), [data-abajo='sale']::view-transition-old(abajo) { animation: irse var(--normal) both; --viaje: 0px; }
+  [data-arriba='entra']::view-transition-new(arriba), [data-abajo='entra']::view-transition-new(abajo) { animation: llegar var(--normal) var(--curva) both; --viaje: 0px; }
+}

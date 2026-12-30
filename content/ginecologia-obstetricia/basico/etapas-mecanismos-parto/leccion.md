@@ -50,6 +50,8 @@ El **cuello uterino** es la puerta de salida del útero. Para que el bebé pase,
 - **Borramiento:** se **adelgaza y se acorta**. Se mide en porcentaje: 0 % es un cuello largo; 100 %, uno adelgazado del todo [^msd-parto-normal][^openstax-parto-factores]. {critico}
 - **Dilatación:** se **abre**. Se mide en centímetros, de 0 a 10. Con 10 cm está completa [^msd-parto-normal][^sp-cuello-dilatacion]. {critico}
 
+![El cuello se borra y se dilata](grafica:cuello)
+
 Piensa en el cuello alto de un buzo cuando metes la cabeza. Primero la tela se recoge y pierde altura: eso es borrarse. Después el hueco se ensancha: eso es dilatarse.
 
 ### Cuál va primero
@@ -64,13 +66,13 @@ Se puede tener uno o dos centímetros antes de que empiece el parto [^openstax-p
 
 El **trabajo de parto** son contracciones regulares que **cambian el cuello** [^msd-parto-normal][^sp-parto-normal]. Las contracciones de **Braxton Hicks**, o falso trabajo de parto, aprietan el útero sin cambiarlo [^openstax-parto-factores][^sp-braxton-hicks]. No son inventadas: algunas duelen mucho [^acog-inicio-parto].
 
-| Qué se mira {en-fila} | Verdadero | Falso |
+| Qué se mira {frente} | Verdadero | Falso |
 | --- | --- | --- |
 | **Ritmo** | Regular y cada vez más seguido [^acog-inicio-parto][^sp-braxton-hicks] | Sin patrón; no se acercan [^acog-inicio-parto][^sp-braxton-hicks] |
 | **Fuerza** | Aumenta [^acog-inicio-parto] | Sigue igual o se debilita [^sp-braxton-hicks] |
 | **Al descansar o moverse** | Siguen [^acog-inicio-parto] | Pueden parar [^acog-inicio-parto] |
 | **Dónde se siente** | Suele empezar en la espalda y pasar adelante [^acog-inicio-parto] | Suele quedarse adelante [^acog-inicio-parto] |
-| **El cuello** | Se borra y se abre [^sp-parto-normal] | No cambia [^sp-braxton-hicks] |
+| **El cuello** {clave} | Se borra y se abre [^sp-parto-normal] | No cambia [^sp-braxton-hicks] |
 
 La última fila es la que decide. Las demás orientan, pero también hay contracciones falsas regulares y dolorosas [^openstax-parto-factores]. A veces solo se sabe examinando el cuello [^acog-inicio-parto].
 
@@ -109,6 +111,8 @@ Las guías no usan el mismo número. Ninguna está "mal": eligen distinto el pun
 | Colombia, guía de 2013 | Más de 4 cm, con contracciones regulares [^gpc-embarazo-2013] {critico} |
 | NICE, Reino Unido, 2023 | 4 cm; la llama fase establecida [^nice-ng235] {critico} |
 
+![Desde cuántos centímetros es activa](grafica:fase-activa)
+
 En Colombia manda la Resolución 3280, en el texto que cambió la Resolución 276 de 2019 [^res-3280-2018]. {critico}
 
 ### Dos preguntas distintas
@@ -121,7 +125,7 @@ La misma Resolución pide considerar **el ingreso** al hospital con contraccione
 
 Nadie puede prometer una hora. Estos son los tiempos que da la OMS, que cuenta la fase activa desde los 5 cm [^oms-guia-parto-2020]. El del alumbramiento sale de otras fuentes. {critico}
 
-| Tramo {en-fila} | Primer parto | Partos siguientes |
+| Tramo {frente} | Primer parto | Partos siguientes |
 | --- | --- | --- |
 | **Fase latente** | Sin duración fija; varía mucho [^oms-guia-parto-2020] | Sin duración fija; varía mucho [^oms-guia-parto-2020] |
 | **Fase activa** | No suele pasar de 12 horas [^oms-guia-parto-2020] | No suele pasar de 10 horas [^oms-guia-parto-2020] {critico} |
@@ -151,6 +155,8 @@ Aquí el bebé viene de cabeza y con la nuca hacia delante, lo más favorable. *
 | **5. Extensión** | Levanta el mentón y sale la cabeza [^glowm-mecanismo-parto] | El canal se curva hacia arriba, y la nuca gira bajo el pubis [^medline-presentacion] | A la espalda de la madre |
 | **6. Rotación externa** | La cabeza, ya afuera, gira hacia un lado [^medline-presentacion][^glowm-mecanismo-parto] | Se alinea con los hombros, que aún están adentro [^glowm-mecanismo-parto] | A un muslo de la madre [^glowm-mecanismo-parto] |
 | **7. Expulsión** | Sale un hombro bajo el pubis, luego el otro y el resto [^medline-presentacion][^glowm-mecanismo-parto] | Lo más ancho ya pasó | A un muslo |
+
+![Los giros de la cabeza, vistos desde abajo](grafica:giros)
 
 ### El orden no es una escalera
 
@@ -318,3 +324,5 @@ El resto está en [Parto respetado y violencia obstétrica](leccion:parto-respet
 3. El bebé se encaja, desciende, se flexiona, rota adentro, se extiende, rota afuera y sale. Gira porque la pelvis cambia de forma [^medline-presentacion][^glowm-mecanismo-parto].
 4. Tras nacer, se vigila a ella: útero firme, sangrado y signos vitales. Nadie jala el cordón [^res-3280-2018][^sp-hemorragia-posparto].
 5. Sangrado, líquido, menos movimientos, cordón visible, dolor sin pausa o menos de 37 semanas: no se cuentan contracciones, se busca ayuda ya [^acog-inicio-parto][^nhs-inicio-parto][^rcog-prolapso-cordon]. {critico}
+
+![Reto: qué hacer si se ve el cordón](grafica:reto)

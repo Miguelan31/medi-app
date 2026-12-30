@@ -122,7 +122,7 @@ Es el estándar de todos los temas. Se elige por lo que se quiere mostrar, y el 
 | Pasos en orden, sin una escena que los una | `etapas` con un `objeto` por paso | `pasos-tratamiento`, en Síndrome premenstrual |
 | Dos situaciones y en qué termina cada una | `alternar` | `e6-e7`, en VPH |
 | Plazos, edades, días o valores que ocupan un tramo del mismo eje | `escala` | `incubacion-ventana`, en Flora vaginal |
-| Cómo sube y baja algo en el tiempo, por su forma | `patrones` | `tres-patrones`, en Síndrome premenstrual |
+| Cómo sube y baja algo en el tiempo, por su forma | `patrones`; con `extremos`, qué hay a cada lado | `tres-patrones`, en Síndrome premenstrual |
 | Qué les pasa a 10 de cada 10 | `reparto` | `aclaramiento`, en VPH |
 | Un nombre o un resultado que se arma con dos partes | `combinar` | `nombres`, en VPH |
 | Si algo es normal o se estudia, según lo que se ve y lo que se cuenta | `decidir` | `flujo`, en Flora vaginal |

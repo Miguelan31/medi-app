@@ -41,6 +41,7 @@
 .patron { display: block; width: 100%; height: auto; overflow: visible; }
 .patron-franja { fill: var(--escena-no); opacity: 0.28; }
 .patron-linea { fill: none; stroke: var(--escena-texto); stroke-width: 2.5; stroke-linecap: round; }
+.patron-extremos { display: flex; justify-content: space-between; gap: var(--e2); padding-inline: var(--e2); font-size: 0.8125rem; }
 .patron-leyenda { display: flex; align-items: center; gap: var(--e2); padding-inline: var(--e2); color: var(--escena-texto-2); font-size: 0.8125rem; }
 .patron-leyenda i { width: 16px; height: 16px; border-radius: 4px; background: var(--escena-no); opacity: 0.45; }
 

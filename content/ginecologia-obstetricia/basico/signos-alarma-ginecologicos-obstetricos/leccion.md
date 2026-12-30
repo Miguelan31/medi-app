@@ -40,7 +40,7 @@ El orden evita quedarse con el síntoma más llamativo y perder el más grave.
 
 Un número solo no diagnostica, pero **uno anormal obliga a buscar la causa**.
 
-| Signo {en-fila} | Alerta | Muy grave |
+| Signo {frente} | Alerta | Muy grave |
 | --- | --- | --- |
 | **Pulso** por minuto | 100 o más [^nice-ng255] {critico} | Más de 130 [^nice-ng255] {critico} |
 | **Presión sistólica**, si es baja | De 91 a 100 [^nice-ng255] {critico} | 90 o menos [^nice-ng255] {critico} |
@@ -65,6 +65,8 @@ Es una ayuda, no una sentencia: los estudios no usan todos el mismo límite, y s
 ### Una presión normal no descarta
 
 El cuerpo responde a la hemorragia acelerando el corazón y cerrando los vasos de la piel. La presión se sostiene hasta que ya no puede, y entonces cae de golpe [^sp-choque-hemorragico]. Por eso primero cambian **el pulso, la respiración y la piel**, que se pone fría y pálida.
+
+![Qué cambia primero cuando se pierde sangre](grafica:pulso-presion)
 
 En el embarazo hay más sangre de reserva: puede perder **más de 1000 mL antes de que se note** en los signos vitales [^sp-hemorragia-posparto][^sp-choque-hemorragico]. Verse bien no es estar bien. {critico}
 
@@ -208,6 +210,8 @@ Desde la semana 20, el dolor orienta: **sin dolor** hace pensar en la placenta o
 | **Ruptura uterina** | Dolor intenso y las contracciones se detienen; casi siempre con una cesárea o cirugía previa [^msd-sangrado-tardio][^sp-ruptura-uterina] | Se abre la pared del útero |
 | **Vasa previa** | Sangrado sin dolor, ella está bien y **el corazón del bebé cambia** [^msd-sangrado-tardio] | Se rompe un vaso del bebé que pasa sobre el cuello |
 
+![Dónde está la placenta en cada causa](grafica:segunda-mitad)
+
 Todas son **ya**. Un poco de moco con sangre al final puede ser solo el comienzo del parto, pero eso se decide después de valorarla.
 
 **Paso de seguridad:** ante este sangrado, **no se hace tacto vaginal** hasta que la ecografía muestre dónde están la placenta y sus vasos. Tocar una placenta previa puede causar una hemorragia grave [^msd-sangrado-tardio][^sp-placenta-previa]. Tampoco se le dice que esté tranquila porque sangra poco: en el desprendimiento y en la ruptura, la sangre puede quedar **por dentro** [^msd-sangrado-tardio].
@@ -318,3 +322,5 @@ Las dos últimas no dependen de ella, y la primera tampoco del todo. Preguntar "
 3. **Ya, hoy o en días.** Lo que es "ya" u "hoy" no se resuelve por teléfono ni se cita para después.
 4. En el primer trimestre se descarta el ectópico; en la segunda mitad, no hay tacto hasta saber dónde está la placenta [^msd-sangrado-temprano][^msd-sangrado-tardio].
 5. El riesgo sigue hasta un año después del parto, también en el ánimo [^cdc-alarma-materna]. La atención de urgencias es un derecho, sin pago previo ni denuncia [^ley-100-1993][^ley-1719-2014]. {critico}
+
+![Reto: cuánto puede esperar cada una](grafica:reto)

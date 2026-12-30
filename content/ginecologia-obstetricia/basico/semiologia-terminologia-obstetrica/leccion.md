@@ -56,6 +56,8 @@ Estas palabras dicen en qué semana ocurre el parto. Se cuentan **semanas cumpli
 
 En Colombia, la Resolución 3280 también llama prematuro al que nace antes de las 37 semanas [^res-3280-2018]. {critico}
 
+![Qué semanas abarca cada palabra](grafica:termino)
+
 ### ACOG divide el término en tres
 
 El Colegio Americano de Obstetras y Ginecólogos (ACOG, Estados Unidos, 2013, reafirmado en 2025) no usa "a término" a secas, porque al bebé no le va igual en todas esas semanas, sobre todo al respirar [^acog-579]:
@@ -108,6 +110,8 @@ Cuatro palabras describen cómo está el feto dentro del útero. Cada una respon
 | **Presentación** | ¿Qué parte está más cerca de la pelvis? | Cefálica, la cabeza; de nalgas o podálica; de hombro [^msd-presentacion][^sp-leopold] |
 | **Posición** | ¿Hacia dónde mira esa parte? | Con la cabeza abajo, el occipucio (la nuca) hacia delante, atrás o a un lado [^msd-presentacion] |
 | **Actitud** | ¿Está encogido o estirado? | Lo habitual es encogido: mentón al pecho, brazos y piernas recogidos [^medline-presentacion] |
+
+![Tres formas en que puede estar el bebé](grafica:colocacion)
 
 Lo más frecuente es situación longitudinal, presentación cefálica, occipucio hacia delante y actitud flexionada [^msd-presentacion][^medline-presentacion].
 
@@ -295,3 +299,5 @@ La guía colombiana de 2013 pide confirmar antes que sea **necesario**, porque e
 3. Situación, presentación, posición y actitud describen al bebé. Se palpan con las cuatro maniobras de Leopold y, ante la duda, se confirman con ecografía [^msd-presentacion][^sp-leopold][^nice-ng201].
 4. El corazón del bebé late de 110 a 160 veces por minuto. Se compara con el pulso de ella, y fuera de ese rango o si no se oye, se valora en ese momento [^nice-ng229][^figo-auscultacion]. {critico}
 5. Permiso, privacidad, semisentada y parar si lo pide. Con sangrado en la segunda mitad, nada de tacto hasta descartar placenta previa por ecografía [^sp-leopold][^msd-placenta-previa][^sp-placenta-previa].
+
+![Reto: qué se valora ahora](grafica:reto)
