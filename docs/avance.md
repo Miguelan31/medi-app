@@ -1,7 +1,21 @@
 # Avance
 
-**Fase actual:** variantes de Práctica, lote 4 (historia clínica), el último, aprobado, en un pull request sin fusionar. "Sigue donde estabas" (pull request 24) ya está fusionado.
-**Después:** el grupo 2 de contenido. No empezar sin aviso.
+**Fase actual:** contenido, tanda 1: cinco temas básicos seguidos, en una rama y un solo pull request sin fusionar.
+**Después:** aprobar la tanda 1. No empezar otra sin aviso.
+
+## Tanda 1, tema por tema
+Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
+
+| Tema | Estado |
+| --- | --- |
+| 1. `pubertad-desarrollo` | Pendiente |
+| 2. `sindrome-premenstrual` | Pendiente |
+| 3. `metodos-anticonceptivos` | Pendiente |
+| 4. `flora-vaginal-conceptos-its` | Pendiente |
+| 5. `vph-carcinogenesis-prevencion` | Pendiente |
+
+### Ilustraciones pendientes de la tanda 1
+Cada una lleva hoy un esquema limpio.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
@@ -78,9 +92,7 @@
 - Tres reglas nuevas en [contenido](contenido.md): cita suficiente por sí sola, paso de seguridad y opciones creíbles.
 
 ## Grupos siguientes, en orden
-Uno por pull request, sin empezar hasta tener aprobado el anterior.
-2. Módulo 4: Pubertad y desarrollo; Síndrome premenstrual.
-3. Módulos 7 a 9: Métodos anticonceptivos; Flora vaginal y conceptos de ITS; VPH, carcinogénesis y prevención.
+Los grupos 2 y 3 van juntos en la tanda 1. Los demás, uno por pull request, sin empezar hasta tener aprobado el anterior.
 4. Módulo 10, primera mitad: Semiología y terminología obstétrica; Diagnóstico de embarazo y edad gestacional.
 5. Módulo 10, segunda mitad: Cambios maternos en el embarazo; Desarrollo y fisiología fetal.
 6. Módulos 11, 13 y 15: Nutrición y medicamentos en el embarazo; Etapas y mecanismos del parto; Signos de alarma.
