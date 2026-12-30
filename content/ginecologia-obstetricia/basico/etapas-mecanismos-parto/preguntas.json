@@ -1,0 +1,98 @@
+[
+  {
+    "id": "retraccion",
+    "tipo": "comprension",
+    "seccion": "las-contracciones",
+    "pregunta": "¿Qué es la retracción del útero y para qué sirve?",
+    "respuesta": "Después de cada contracción, las fibras no recuperan todo su largo. Así el bebé no vuelve a subir.",
+    "explicacion": "Por eso el avance se conserva entre una contracción y otra, aunque el útero se ablande.",
+    "fuentes": [
+      "openstax-parto-factores"
+    ]
+  },
+  {
+    "id": "borrar-o-dilatar",
+    "tipo": "comprension",
+    "seccion": "borramiento-y-dilatacion",
+    "pregunta": "¿Qué diferencia hay entre borramiento y dilatación?",
+    "respuesta": "Borrarse es adelgazarse y acortarse, y se mide en porcentaje. Dilatarse es abrirse, y se mide en centímetros.",
+    "explicacion": "Un cuello puede estar muy borrado y casi cerrado. Por eso se anotan los dos datos.",
+    "fuentes": [
+      "msd-parto-normal",
+      "openstax-parto-factores"
+    ]
+  },
+  {
+    "id": "lo-que-decide",
+    "tipo": "comprension",
+    "seccion": "verdadero-o-falso-trabajo-de-parto",
+    "pregunta": "¿Qué distingue de verdad el trabajo de parto de las contracciones de Braxton Hicks?",
+    "respuesta": "Que el cuello cambia: se borra y se abre.",
+    "explicacion": "El ritmo, la fuerza y el lugar del dolor orientan, pero hay contracciones falsas regulares y dolorosas.",
+    "fuentes": [
+      "sp-parto-normal",
+      "sp-braxton-hicks"
+    ]
+  },
+  {
+    "id": "tres-etapas",
+    "tipo": "comprension",
+    "seccion": "las-etapas-del-parto",
+    "pregunta": "¿Dónde termina cada una de las tres etapas del parto?",
+    "respuesta": "La primera, con la dilatación completa, de 10 cm. La segunda, cuando nace el bebé. La tercera, cuando salen la placenta y las membranas.",
+    "explicacion": "Algunos textos llaman cuarta etapa a las primeras horas, cuando más se vigila el sangrado.",
+    "fuentes": [
+      "msd-parto-normal",
+      "sp-parto-normal"
+    ]
+  },
+  {
+    "id": "por-que-gira",
+    "tipo": "comprension",
+    "seccion": "los-movimientos-del-bebe",
+    "pregunta": "¿Por qué el bebé tiene que girar para nacer?",
+    "respuesta": "Porque la entrada de la pelvis es más ancha de lado a lado y la salida, de adelante hacia atrás.",
+    "explicacion": "La cabeza es más larga de la frente a la nuca. En cada nivel busca poner su medida larga donde hay más espacio.",
+    "fuentes": [
+      "glowm-mecanismo-parto",
+      "sp-parto-normal"
+    ]
+  },
+  {
+    "id": "cinco-centimetros",
+    "tipo": "aplicacion",
+    "seccion": "desde-cuando-es-activo",
+    "pregunta": "Un tacto muestra 5 cm, con contracciones regulares. ¿Está en fase activa?",
+    "respuesta": "Para la OMS, sí. Para ACOG, desde los 6 cm. Para la Resolución 3280, con más de 6.",
+    "explicacion": "Al decir \"fase activa\" conviene nombrar la guía. El corte cambia lo que se considera un avance lento.",
+    "fuentes": [
+      "oms-guia-parto-2020",
+      "acog-parto-2024",
+      "res-3280-2018"
+    ]
+  },
+  {
+    "id": "tirar-del-cordon",
+    "tipo": "aplicacion",
+    "seccion": "el-alumbramiento",
+    "pregunta": "La placenta no ha salido y un familiar propone tirar del cordón. ¿Qué le explicas?",
+    "respuesta": "Que no se hace: si la placenta sigue pegada, el útero puede salir al revés y ella puede sangrar mucho.",
+    "explicacion": "Solo una persona entrenada hace una tracción controlada, después de la oxitocina y con signos de que la placenta se despegó.",
+    "fuentes": [
+      "sp-hemorragia-posparto",
+      "nice-ng235"
+    ]
+  },
+  {
+    "id": "cordon-a-la-vista",
+    "tipo": "aplicacion",
+    "seccion": "si-se-ve-el-cordon",
+    "pregunta": "En casa se rompe la bolsa y el cordón asoma por la vagina. ¿Qué se hace mientras llega la ambulancia?",
+    "respuesta": "Llamar al 123. Ella se pone de rodillas, con codos y pecho en el suelo y la cadera en alto. El cordón no se toca.",
+    "explicacion": "Esa postura le quita peso al cordón. Si no puede, se acuesta de lado con almohadas bajo la cadera.",
+    "fuentes": [
+      "rcog-prolapso-cordon",
+      "sp-prolapso-cordon"
+    ]
+  }
+]

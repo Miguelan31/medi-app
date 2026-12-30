@@ -212,9 +212,9 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Contracciones | etapas-mecanismos-parto |  | En preparación |
-| Dilatación | etapas-mecanismos-parto |  | En preparación |
-| Borramiento | etapas-mecanismos-parto |  | En preparación |
+| Contracciones | etapas-mecanismos-parto | las-contracciones | Borrador |
+| Dilatación | etapas-mecanismos-parto | borramiento-y-dilatacion | Borrador |
+| Borramiento | etapas-mecanismos-parto | borramiento-y-dilatacion | Borrador |
 | Presentación | pelvis-mecanismo-parto |  | En preparación |
 | Posición | pelvis-mecanismo-parto |  | En preparación |
 | Pelvimetría | pelvis-mecanismo-parto |  | En preparación |

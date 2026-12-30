@@ -13,7 +13,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | 3. `cambios-maternos-embarazo` | Escrito, en borrador |
 | 4. `desarrollo-fisiologia-fetal` | Escrito, en borrador |
 | 5. `nutricion-medicamentos-embarazo` | Escrito, en borrador |
-| 6. `etapas-mecanismos-parto` | Pendiente |
+| 6. `etapas-mecanismos-parto` | Escrito, en borrador |
 | 7. `signos-alarma-ginecologicos-obstetricos` | Pendiente |
 
 ### Gráficos pendientes de la tanda 2
@@ -51,6 +51,13 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 - `alimentos-cambiar` ("Alimentos que conviene evitar"). Idea: casi todo se resuelve cocinando, lavando o eligiendo pasteurizado. Evita prohibir de más. Nombres: queso campesino (calentar), leche (pasteurizada), carne y huevo (bien cocidos), verduras (lavar), pez espada (cambiar por sardina). Fuentes: `cdc-alimentos-embarazo`, `cdc-toxoplasmosis`, `nhs-alimentos-evitar`, `fda-pescado`. Conviene tocarla: cada alimento muestra su cambio.
 - `balanza-medicamento` ("Cómo se valora un medicamento"). Idea: hay dos riesgos, tomarlo y no tratar la enfermedad. Evita el "suspéndalo todo". Nombres: riesgo del medicamento, riesgo de no tratar, semana, dosis y datos. Fuente: `cdc-medicamentos-embarazo`. Conviene moverla: cambiar un peso y ver la balanza.
 - `que-hago-con-mi-medicamento` ("Nunca suspender sola un tratamiento"). Idea: casi siempre se sigue tomando y se llama hoy; la isotretinoína se deja ya. Evita esperar al control. Nombres: ¿es de todos los días?, sigo y llamo hoy, ¿era ocasional?, no lo repito y pregunto, ¿tomé de más?, urgencias. Fuentes: `nhs-medicamentos-embarazo`, `sp-isotretinoina`, `minsalud-toxicologia`. Conviene tocarla: tres preguntas.
+
+**Tema 6, `etapas-mecanismos-parto`.** Pelvis ósea, útero y feto simplificados; ninguno necesita mostrar un cuerpo desnudo.
+- `borramiento-y-dilatacion` ("Borramiento y dilatación"). Idea: borrarse es adelgazarse, dilatarse es abrirse, y cada uno tiene su medida. Evita anotar solo los centímetros. Nombres: cuello largo, cuello borrado (en %), abertura (en cm), cabeza del bebé. Datos: de 0 a 100 %; de 0 a 10 cm. Fuentes: `msd-parto-normal`, `openstax-parto-factores`. Conviene moverla: dos controles separados, porcentaje y centímetros.
+- `etapas-del-parto-linea` ("Las etapas del parto" y "Desde cuándo es activo"). Idea: las etapas van en orden, y el inicio de la fase activa depende de la guía. Evita creer que 4 cm vale en todas partes. Nombres: latente, activa, expulsivo, alumbramiento, primeras horas. Datos: 5 cm OMS 2018; 6 ACOG 2024; más de 6 Resolución 3280; más de 4 guía de 2013; 4 NICE 2023. Fuentes: `oms-guia-parto-2020`, `acog-parto-2024`, `res-3280-2018`, `gpc-embarazo-2013`, `nice-ng235`. Conviene tocarla: elegir la guía y ver cómo se corre el corte.
+- `movimientos-cardinales` ("Los movimientos del bebé"). Idea: la cabeza gira porque la entrada es ancha de lado a lado y la salida, de adelante hacia atrás. Evita confundir la rotación interna con la externa y hacia dónde mira la cara. Nombres: encajamiento, descenso, flexión, rotación interna, extensión, rotación externa, expulsión; pubis, espalda de la madre, nuca, mentón, hombros. Datos: mira a un costado, luego a la espalda y al final a un muslo. Fuentes: `glowm-mecanismo-parto`, `medline-presentacion`, `sp-parto-normal`. Conviene moverla: pasar de un paso al siguiente, con la cabeza y los hombros en colores distintos.
+- `signos-desprendimiento-placenta` ("El alumbramiento"). Idea: tres señales avisan que la placenta se soltó. Evita tirar del cordón antes de tiempo. Nombres: chorro de sangre, cordón más largo, útero redondo y firme, placenta. Fuentes: `sp-parto-normal`, `nice-ng235`. Basta fija: antes y después.
+- `cordon-visible-postura` ("Si se ve el cordón"). Idea: con la cadera en alto, el bebé pesa menos sobre el cordón. Evita sentarla, dejarla de pie o tocar el cordón. Nombres: codos y pecho en el suelo, cadera en alto; de lado, almohadas bajo la cadera. Silueta con ropa. Fuentes: `rcog-prolapso-cordon`, `sp-prolapso-cordon`. Basta fija, con las dos posturas.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
