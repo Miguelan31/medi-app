@@ -1,0 +1,50 @@
+/* Reto: cierra el tema. Primero se responde. */
+.reto figcaption small { display: block; margin-bottom: 2px; color: var(--dorado-texto); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.reto figcaption { font-size: 1.375rem; font-weight: var(--peso-marca); letter-spacing: -0.02em; line-height: 1.2; }
+.reto-leer { color: var(--texto-2); }
+.reto .explorar { margin-inline: 0; }
+.reto ul { margin: 0; padding: 0; list-style: none; }
+.reto-solucion { display: none; }
+.reto [aria-disabled='true'] { cursor: default; opacity: 1; }
+.marca-reto { flex: none; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--error); color: var(--superficie); }
+.marca-reto[data-bien] { background: var(--exito); }
+.marca-reto svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.reto-cuadros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e3); }
+.reto-cuadros button { display: grid; align-content: start; gap: 6px; padding: 3px; border: 2px solid var(--borde); border-radius: var(--r-panel); background: none; font-weight: var(--peso-fuerte); line-height: 1.2; }
+.reto-cuadros button > span:last-child:not(.cuadro) { padding: 0 4px 6px; }
+.reto-cuadros .cuadro { border-radius: 11px; }
+.reto-cuadros .marca-reto { position: absolute; top: var(--e2); right: var(--e2); }
+.reto-cuadros [aria-pressed='true'] { border-color: var(--error); }
+.reto-cuadros [data-correcta][data-correcta] { border-color: var(--exito); }
+
+.reto-respuesta { display: grid; gap: var(--e2); }
+.reto-respuesta p > .marca-reto { width: 22px; height: 22px; margin-right: 6px; vertical-align: -5px; }
+.reto-respuesta strong[data-bien] { color: var(--exito); }
+
+.reto-carta { display: grid; gap: var(--e3); }
+.reto-carta > div:first-child { display: grid; justify-items: center; align-content: center; min-height: 14rem; padding: var(--e3); border-radius: var(--r-panel); background: var(--suave); text-align: center; }
+.reto-carta .objeto { width: min(15rem, 100%); aspect-ratio: 1.5; object-fit: cover; }
+.reto-carta p { font-size: 1.25rem; font-weight: var(--peso-fuerte); line-height: 1.25; text-wrap: balance; }
+.reto-grupos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e2); }
+.reto-grupos button { min-height: var(--e12); padding: var(--e2); border: 2px solid var(--serie-2); border-radius: var(--r-control); background: none; color: var(--serie-2); font-weight: var(--peso-fuerte); line-height: 1.2; }
+.reto-grupos [data-grupo='2'] { border-color: var(--serie-1); color: var(--serie-1); }
+.reto-tabla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e4); }
+.reto-tabla section { padding-top: var(--e2); border-top: 3px solid var(--serie-2); }
+.reto-tabla h4 { margin: 0; color: var(--serie-2); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.reto-tabla [data-grupo='2'] { border-color: var(--serie-1); }
+.reto-tabla [data-grupo='2'] h4 { color: var(--serie-1); }
+.reto-tabla li { display: flex; align-items: center; gap: var(--e2); min-height: 2.75rem; padding-block: var(--e1); font-size: var(--t-etiqueta); line-height: 1.2; }
+.reto-tabla .objeto { flex: none; width: 2.75rem; }
+
+.reto-opciones { display: grid; gap: var(--e2); }
+.reto-opciones li { border: 1px solid var(--borde-control); border-radius: var(--r-control); }
+.reto-opciones button { display: grid; grid-template-columns: 3.75rem minmax(0, 1fr) 26px; align-items: center; gap: var(--e3); width: 100%; min-height: 4.25rem; padding: var(--e1) var(--e3) var(--e1) var(--e2); border: 0; border-radius: var(--r-control); background: none; font-weight: var(--peso-medio); line-height: 1.25; text-align: left; }
+.reto-opciones li:has([aria-pressed='true']) { border-color: var(--accion); background: var(--suave); box-shadow: inset 0 0 0 1px var(--accion); }
+.reto-opciones li > p { padding: 0 var(--e3) var(--e3); font-size: 0.9375rem; }
+.reto-fallo { color: var(--error); }
+.reto-opciones li[data-correcta][data-correcta] { border-color: var(--exito); box-shadow: inset 0 0 0 1px var(--exito); }
+.reto-casilla { width: 24px; height: 24px; border: 1.5px solid var(--borde-control); border-radius: 7px; background: var(--superficie); }
+[aria-pressed='true'] > .reto-casilla { border: 7px solid var(--accion); }
+.reto-repetir { justify-self: start; }
+@container (min-width: 34em) { .reto-cuadros { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

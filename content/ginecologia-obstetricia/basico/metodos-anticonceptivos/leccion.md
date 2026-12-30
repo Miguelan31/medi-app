@@ -48,7 +48,7 @@ Cada método tiene dos cifras:
 
 **La distancia entre las dos mide cuánto depende de la persona.** El implante no depende de recordar nada, y sus cifras coinciden. El condón depende de cada relación, y se separan [^msd-anticoncepcion][^attini-2020].
 
-![Con uso típico, los que no dependen de recordar nada fallan menos. Datos de Estados Unidos, publicados por los CDC en 2024.](eficacia.svg)
+![Cuántas de cada 100 se embarazan con cada método](grafica:eficacia)
 
 | Método {en-fila} | Uso típico (CDC, 2024) | Uso perfecto |
 | --- | --- | --- |
@@ -221,7 +221,7 @@ No poder descartarlo no obliga a irse sin nada. Con los métodos distintos del D
 
 ## Si un método falla
 
-![Qué hacer, y hasta cuándo, desde la relación sexual.](si-falla.svg)
+![Hasta cuándo sirve cada opción si un método falla](grafica:si-falla)
 
 Vale para un condón roto, un olvido, un retiro fallido o una relación en días fértiles [^res-3280-2018][^oms-emergencia]. Son tres preguntas, y ninguna puede esperar a la próxima cita.
 
@@ -269,3 +269,5 @@ Los detalles de cada opción están en [Anticoncepción hormonal, DIU y de emerg
 3. Solo los condones protegen de las ITS. Con látex, nunca aceite [^oms-planificacion][^cdc-its-prevencion].
 4. Los naturales piden ciclos regulares y constancia; la lactancia, sus tres condiciones a la vez [^cdc-dias-fijos-2024][^cdc-mela-2024].
 5. Si algo falla: anticoncepción de emergencia hasta 5 días, profilaxis del VIH hasta 72 horas, y siempre preguntar si fue consentido [^cdc-emergencia-2024][^cdc-vih-pep-2025]. {critico}
+
+![Reto: qué ofrecer cuando el método falló](grafica:reto)

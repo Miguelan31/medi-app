@@ -1,0 +1,72 @@
+/* Escena: el fondo oscuro donde se mueve una sola cosa. En los dos modos. */
+.explorar { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e3); container-type: inline-size; margin-inline: calc(-1 * var(--e2)); }
+.explorar button { cursor: pointer; }
+.objeto { display: block; width: 100%; height: auto; aspect-ratio: 1; }
+.escena { display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; border-radius: var(--r-panel); background: var(--escena); color: var(--escena-texto); font-size: var(--t-cuerpo); line-height: 1.4; }
+.escena :focus-visible { outline-color: var(--escena-acento); }
+.escena-suave, .escena-cifra span, .escena-tiempo span, .escena-marcas { color: var(--escena-texto-2); }
+
+/* Un cuadro de la tira: la tira entera se desliza. */
+.cuadro { position: relative; display: block; overflow: hidden; aspect-ratio: 1; background: var(--escena-alta); }
+.cuadro img { display: block; max-width: none; height: 100%; transition: transform var(--abrir) var(--curva); }
+.cuadro-numero { position: absolute; left: var(--e2); bottom: var(--e2); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-weight: var(--peso-marca); line-height: 1; }
+.pin { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border: 3px solid var(--dibujo-papel); border-radius: 50%; background: var(--dibujo-tinta); }
+.pin > span { position: absolute; top: 50%; padding: 3px 10px; border-radius: 14px; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-size: 0.8125rem; font-weight: var(--peso-fuerte); line-height: 1.4; white-space: nowrap; transform: translateY(-50%); }
+.pin[data-hacia='derecha'] > span { left: 15px; }
+.pin[data-hacia='izquierda'] > span { right: 15px; }
+.pin[data-hacia='arriba'] > span { top: auto; bottom: 14px; left: -22px; transform: none; }
+
+.escena-lado { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; gap: var(--e3); padding: var(--e4); }
+.escena-pasos { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
+.escena-pasos button { min-height: var(--tactil); padding: 0; border: 0; border-radius: var(--r-control); background: var(--escena-alta); color: var(--escena-texto); font-size: 1.125rem; font-weight: var(--peso-fuerte); }
+.escena-pasos button[aria-pressed='true'] { background: var(--escena-acento); color: var(--dibujo-tinta); }
+.escena-textos { display: grid; grid-template-columns: minmax(0, 1fr); }
+.escena-textos > div { grid-area: 1 / 1; display: grid; align-content: start; gap: 6px; visibility: hidden; }
+.escena-textos > [data-visto] { visibility: visible; }
+.escena-nombre { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--e3); }
+.escena-nombre strong { font-size: 1.375rem; font-weight: var(--peso-marca); letter-spacing: -0.02em; line-height: 1.2; }
+.escena-nombre span { color: var(--escena-si); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); }
+.escena-nombre [data-llego] { color: var(--escena-no); }
+
+/* De cada 100 */
+.fichas-objeto { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--e2); padding: var(--e3) var(--e3) 0; }
+.fichas-objeto button { display: grid; justify-items: center; align-content: space-between; gap: 2px; padding: 4px 4px 9px; border: 3px solid transparent; border-radius: 14px; background: var(--escena-alta); color: var(--escena-texto); font-size: 0.8125rem; font-weight: var(--peso-fuerte); line-height: 1.15; overflow-wrap: anywhere; }
+.fichas-objeto .objeto { max-width: 88px; }
+.fichas-objeto button[aria-pressed='true'] { border-color: var(--escena-acento); background: var(--dibujo-papel); color: var(--dibujo-tinta); }
+.escena-cifra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--e3); }
+.escena-cifra strong { min-width: 1.6em; color: var(--escena-acento); font-size: 3.5rem; font-weight: var(--peso-marca); letter-spacing: -0.04em; line-height: 1; }
+.cien { display: block; width: 100%; height: auto; }
+.cien path { fill: var(--escena-punto); }
+.cien [data-lleno] { fill: var(--escena-acento); }
+.cien [data-lleno='parte'] { fill: var(--escena-parte); }
+.escena-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e1); padding: var(--e1); border-radius: var(--r-control); background: var(--escena-alta); }
+.escena-dos button { min-height: var(--tactil); padding: var(--e1); border: 0; border-radius: 9px; background: none; color: var(--escena-texto); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); line-height: 1.15; }
+.escena-dos button[aria-pressed='true'] { background: var(--dibujo-papel); color: var(--dibujo-tinta); }
+.escena-lectura { min-height: 2.8em; }
+
+/* Plazos */
+.escena-plazos { gap: var(--e2); padding: var(--e4); }
+.escena-tiempo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--e3); }
+.escena-tiempo strong { color: var(--escena-acento); font-size: 1.875rem; font-weight: var(--peso-marca); letter-spacing: var(--compacto); line-height: 1.2; }
+.escena-plazos input { width: 100%; height: var(--tactil); margin: 0; accent-color: var(--escena-acento); cursor: pointer; }
+.escena-marcas { position: relative; height: 1.5em; margin: calc(-1 * var(--e2)) 8px var(--e1); font-size: 0.8125rem; }
+.escena-marcas span { position: absolute; left: calc(var(--parte) * 100%); transform: translateX(-50%); white-space: nowrap; }
+.escena-plazos ul { margin: 0; padding: 0; list-style: none; }
+.escena-plazos li { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); align-items: center; gap: var(--e3); min-height: 7rem; padding-block: var(--e2); border-top: 1px solid var(--escena-borde); }
+.escena-plazos li p { display: grid; }
+.escena-plazos li small { color: var(--escena-si); font-size: 0.8125rem; font-weight: var(--peso-fuerte); }
+.escena-plazos li strong { font-size: 1.0625rem; line-height: 1.2; }
+.escena-plazos li span { color: var(--escena-texto-2); font-size: var(--t-etiqueta); }
+.escena-plazos .objeto { transition: opacity var(--normal) var(--curva); }
+.escena-plazos [data-estado='no'] small { color: var(--escena-no); }
+.escena-plazos [data-estado='depende'] small { color: var(--escena-acento); }
+.escena-plazos [data-estado='no'] .objeto { opacity: 0.35; filter: grayscale(1); }
+.escena-plazos [data-estado='depende'] .objeto { opacity: 0.75; }
+
+/* Con espacio, lo que se elige va al lado de lo que cambia. */
+@container (min-width: 34em) {
+  .escena-etapas, .escena-proporcion { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fichas-objeto { align-content: center; padding: var(--e4) 0 var(--e4) var(--e4); }
+  .escena-plazos ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--e4); }
+}
+@container (max-width: 15em) { .fichas-objeto { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pin > span { white-space: normal; } }

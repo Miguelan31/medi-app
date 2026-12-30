@@ -29,7 +29,8 @@ Cada una lleva hoy un esquema limpio.
   Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
 - `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
 
-**Métodos anticonceptivos.** Los cuatro dibujos actuales (`donde-actuan`, `eficacia`, `ventana-fertil` y `si-falla`) se quedan como esquema. Faltan dos ilustraciones,
+**Métodos anticonceptivos.** Los dibujos `donde-actuan` y `ventana-fertil` se quedan como esquema.
+`eficacia` y `si-falla` ya son gráficas para explorar. Faltan dos ilustraciones,
 que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
 - `condon-partes`, en "El condón externo": un condón sin desenrollar, visto de lado. Nombres: Punta ("se aprieta para sacar el aire"), Aro enrollado ("se desenrolla
   hasta la base") y Empaque ("fecha y sin roturas"). Fuentes: `cdc-condon-externo` y `cdc-its-prevencion`.
@@ -44,12 +45,15 @@ que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitale
 - `ph-etapas`, `incubacion-ventana` y `reinfeccion` se quedan como esquema.
 
 **VPH, carcinogénesis y prevención.** Solo tejidos ampliados: ninguna muestra genitales ni el cuerpo.
-- `camino-cancer`, en "De la infección al cáncer": un corte ampliado del epitelio del cuello uterino, en cuatro tramos. Nombres: Virus (entra por una pequeña rotura),
-  Células basales (la capa más profunda), Persistencia (células infectadas en la capa baja), Lesión precursora (células anormales, sin pasar la línea de abajo), Membrana
-  basal (línea que separa el epitelio del tejido de abajo) y Cáncer invasor (células que la atraviesan). Fuentes: `sp-vph`, `sp-nic` y `seer-terminos`.
 - `benigno-maligno`, en "Tumor benigno y tumor maligno": dos cortes de la pared muscular del útero. Nombres: Mioma (masa redonda, "empuja"), Borde definido, Leiomiosarcoma
   (masa irregular, "invade") y Borde irregular. Fuentes: `sp-mioma` y `sp-leiomiosarcoma`.
 - `aclaramiento` y `e6-e7` se quedan como esquema.
+
+## Hecho en las gráficas para explorar
+- Cinco tipos: `etapas`, `decidir`, `proporcion`, `plazos` y `reto`.
+- Piloto en tres temas: VPH, Flora vaginal y Métodos anticonceptivos.
+- Falta aplicarlo al resto de Básico, en una sola pasada, cuando estén los 19 temas.
+- **Falta probar en un celular real.**
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.
