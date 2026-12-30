@@ -11,7 +11,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | 1. `pubertad-desarrollo` | Escrito, en borrador |
 | 2. `sindrome-premenstrual` | Escrito, en borrador |
 | 3. `metodos-anticonceptivos` | Escrito, en borrador |
-| 4. `flora-vaginal-conceptos-its` | Pendiente |
+| 4. `flora-vaginal-conceptos-its` | Escrito, en borrador |
 | 5. `vph-carcinogenesis-prevencion` | Pendiente |
 
 ### Ilustraciones pendientes de la tanda 1
@@ -36,6 +36,12 @@ que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitale
 - `barreras-internas`, en "Otros métodos de barrera": tres objetos en fila, a la misma escala. Nombres: Condón interno (bolsa con dos aros), Aro interno (el del extremo
   cerrado, "va dentro"), Aro externo (el del extremo abierto, "queda fuera"), Diafragma (copa ancha de borde flexible) y Capuchón cervical (copa más pequeña).
   Fuentes: `cdc-condon-interno` y `msd-barrera`.
+
+**Flora vaginal y conceptos de ITS.** No muestra genitales ni el cuerpo completo.
+- `flora-acidez`, en "La flora vaginal": un corte ampliado de la pared vaginal. Nombres: Estrógeno (llega por la sangre), Glucógeno (gránulos dentro de las
+  células de la pared), Lactobacilos (bastones sobre la superficie), Ácido láctico (capa que los rodea) y Otras bacterias (pocas, frenadas). Fuentes: `microbiota-2018` y
+  `sp-vaginitis`.
+- `ph-etapas`, `incubacion-ventana` y `reinfeccion` se quedan como esquema.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.

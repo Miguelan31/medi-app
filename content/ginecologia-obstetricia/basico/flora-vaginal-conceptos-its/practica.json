@@ -1,0 +1,2425 @@
+{
+  "estado": "borrador",
+  "preguntas": [
+    {
+      "id": "acidez",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué mantiene ácida la vagina en la edad fértil?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El ácido láctico de los lactobacilos",
+          "correcta": true,
+          "porque": "Lo producen a partir del glucógeno de la pared vaginal."
+        },
+        {
+          "id": "b",
+          "texto": "La orina que queda en la entrada",
+          "porque": "Falso: la acidez se forma dentro de la vagina, por su flora."
+        },
+        {
+          "id": "c",
+          "texto": "El moco que baja del cuello del útero",
+          "porque": "Falso: ese moco es menos ácido y puede subir el pH de la muestra."
+        },
+        {
+          "id": "d",
+          "texto": "El hongo Candida, cuando hay poca cantidad",
+          "porque": "Falso: puede vivir ahí, pero no es quien mantiene la acidez."
+        }
+      ],
+      "fuentes": [
+        "microbiota-2018",
+        "sp-vaginitis"
+      ],
+      "seccion": "la-flora-vaginal",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué papel tiene el estrógeno en la flora vaginal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Carga la pared vaginal del azúcar que usan los lactobacilos",
+              "correcta": true,
+              "porque": "Ese azúcar es el glucógeno. Sin él hay menos ácido láctico."
+            },
+            {
+              "id": "b",
+              "texto": "Mata directamente a las bacterias que causan infecciones",
+              "porque": "Falso: las frena el ácido que producen los lactobacilos."
+            },
+            {
+              "id": "c",
+              "texto": "Baja la cantidad de lactobacilos para que no haya infección",
+              "porque": "Falso: el estrógeno los favorece, y ellos protegen."
+            },
+            {
+              "id": "d",
+              "texto": "Hace que la vagina deje de producir flujo entre una regla y otra",
+              "porque": "Falso: en la edad fértil es normal tener flujo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una estudiante lee \"bacterias en la vagina\" en un informe y se asusta. No tiene molestias. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es normal tenerlas, y que muchas de ellas la protegen",
+              "correcta": true,
+              "porque": "La flora habitual incluye muchas bacterias, y casi siempre dominan los lactobacilos."
+            },
+            {
+              "id": "b",
+              "texto": "Que una vagina sana no tiene bacterias y hay que repetir el examen",
+              "porque": "Falso: la vagina sana siempre tiene bacterias."
+            },
+            {
+              "id": "c",
+              "texto": "Que debe tomar antibiótico para eliminarlas",
+              "porque": "Falso: sin síntomas ni diagnóstico no se trata, y además podría alterar su flora."
+            },
+            {
+              "id": "d",
+              "texto": "Que se quitan con un lavado interno cada semana",
+              "porque": "Falso: el lavado interno altera la flora y se asocia a vaginosis."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Tras la menopausia, una mujer tiene menos lactobacilos que antes. ¿Cuál es la causa principal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La baja del estrógeno propia de la edad",
+              "correcta": true,
+              "porque": "Con menos alimento, los lactobacilos disminuyen y el pH sube."
+            },
+            {
+              "id": "b",
+              "texto": "La falta de regla, que antes limpiaba la vagina",
+              "porque": "Falso: la sangre de la regla sube el pH y baja los lactobacilos por unos días."
+            },
+            {
+              "id": "c",
+              "texto": "Una infección antigua que nunca se trató bien",
+              "porque": "Falso: es un cambio esperado de esta etapa."
+            },
+            {
+              "id": "d",
+              "texto": "El uso de condón durante muchos años",
+              "porque": "Falso: el condón no quita los lactobacilos."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En qué orden ocurre la cadena que protege la vagina?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Estrógeno, azúcar, lactobacilos, ácido láctico",
+              "correcta": true,
+              "porque": "Cada paso alimenta al siguiente, y el ácido frena a otras bacterias."
+            },
+            {
+              "id": "b",
+              "texto": "Lactobacilos, estrógeno, ácido láctico, azúcar de reserva",
+              "porque": "Falso: los lactobacilos no producen estrógeno; dependen de él."
+            },
+            {
+              "id": "c",
+              "texto": "Ácido láctico, estrógeno, lactobacilos",
+              "porque": "Falso: el ácido lo producen los lactobacilos, así que va al final."
+            },
+            {
+              "id": "d",
+              "texto": "Ácido láctico, lactobacilos, glucógeno, estrógeno",
+              "porque": "Falso: es el orden inverso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flora-sana",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Un estudio de 2011 encontró cinco tipos de flora en mujeres sin síntomas. ¿Qué enseña?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que hay más de una flora vaginal sana",
+          "correcta": true,
+          "porque": "En uno de los tipos no dominaban los lactobacilos, y esas mujeres no tenían síntomas."
+        },
+        {
+          "id": "b",
+          "texto": "Que solo es sana la flora con lactobacilos",
+          "porque": "Falso: el quinto tipo no los tenía como dominantes y no había enfermedad."
+        },
+        {
+          "id": "c",
+          "texto": "Que una de cada cinco mujeres está enferma",
+          "porque": "Falso: eran cinco tipos de flora, no una de cada cinco mujeres."
+        },
+        {
+          "id": "d",
+          "texto": "Que la flora nunca cambia",
+          "porque": "Falso: cambia con la edad, el ciclo, el embarazo y los antibióticos."
+        }
+      ],
+      "fuentes": [
+        "ravel-2011",
+        "microbiota-2018"
+      ],
+      "seccion": "la-flora-vaginal",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer afrocolombiana sin molestias tiene un pH de 4,8. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Puede ser normal en ella; se mira junto con la historia y el examen",
+              "correcta": true,
+              "porque": "Hay mujeres sanas con pocos lactobacilos y un pH algo más alto."
+            },
+            {
+              "id": "b",
+              "texto": "Tiene vaginosis, porque un pH de más de 4,5 basta para el diagnóstico",
+              "porque": "Falso: el pH alto no basta; hacen falta otros criterios."
+            },
+            {
+              "id": "c",
+              "texto": "Tiene una ITS sin síntomas y necesita tratamiento desde hoy",
+              "porque": "Falso: el pH no diagnostica una ITS. Las pruebas se ofrecen según su historia."
+            },
+            {
+              "id": "d",
+              "texto": "Es un error del examen, porque el pH es igual en todas las mujeres",
+              "porque": "Falso: cambia de una mujer a otra y de una etapa a otra."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cómo se habla con respeto de las diferencias de flora entre grupos de mujeres?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se dice que hay varias floras sanas",
+              "correcta": true,
+              "porque": "Los autores del estudio cuestionan llamar enfermas a mujeres sanas solo por su pH."
+            },
+            {
+              "id": "b",
+              "texto": "Se dice que unas se cuidan mejor",
+              "porque": "Falso: el estudio no mostró eso, y además culpa a la persona."
+            },
+            {
+              "id": "c",
+              "texto": "Se evita el tema, porque no hay ninguna diferencia",
+              "porque": "Falso: sí se encontraron diferencias, y conocerlas evita diagnósticos equivocados."
+            },
+            {
+              "id": "d",
+              "texto": "Se usa un límite de pH distinto según el color de piel",
+              "porque": "Falso: el origen no diagnostica. Se valora a cada persona."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Un informe dice \"pocos lactobacilos\". La paciente está bien y no está embarazada. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Explicarle el dato, sin tratarla por él",
+              "correcta": true,
+              "porque": "Ese hallazgo solo, sin síntomas, no es una enfermedad."
+            },
+            {
+              "id": "b",
+              "texto": "Recetarle un antibiótico preventivo",
+              "porque": "Falso: un antibiótico puede quitar los pocos que hay."
+            },
+            {
+              "id": "c",
+              "texto": "Recomendarle duchas con vinagre para el pH",
+              "porque": "Falso: las duchas alteran la flora y no se recomiendan."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que traiga a su pareja",
+              "porque": "Falso: no hay una infección diagnosticada que tratar."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué quiere decir que el pH de una muestra sea bajo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es más ácida",
+              "correcta": true,
+              "porque": "Cuanto más bajo es el número, más ácido es el líquido."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene menos ácido",
+              "porque": "Falso: es al revés."
+            },
+            {
+              "id": "c",
+              "texto": "Que hay una infección",
+              "porque": "Falso: en la edad fértil, lo habitual es un pH bajo."
+            },
+            {
+              "id": "d",
+              "texto": "Que hay sangre",
+              "porque": "Falso: la sangre sube el pH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ph-etapas",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿En qué etapa se usa 4,5 como límite del pH vaginal?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo en la edad fértil",
+          "correcta": true,
+          "porque": "En esa etapa, lo habitual es de 3,8 a 4,5."
+        },
+        {
+          "id": "b",
+          "texto": "En la niñez, antes de la pubertad",
+          "porque": "Falso: antes de la pubertad, el pH habitual es de 6 a 7,5."
+        },
+        {
+          "id": "c",
+          "texto": "Después de la menopausia",
+          "porque": "Falso: en esa etapa, el pH habitual ya pasa de 4,5."
+        },
+        {
+          "id": "d",
+          "texto": "En todas las etapas por igual",
+          "porque": "Falso: el pH depende del estrógeno, que cambia con la edad."
+        }
+      ],
+      "fuentes": [
+        "sp-vaginitis",
+        "sp-atrofica"
+      ],
+      "seccion": "el-ph-cambia-con-la-vida",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 62 años, sin molestias, tiene un pH vaginal de 6. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es lo esperado a su edad, por la baja del estrógeno",
+              "correcta": true,
+              "porque": "Después de la menopausia, el pH habitual es de más de 4,5."
+            },
+            {
+              "id": "b",
+              "texto": "Tiene vaginosis, porque el pH pasó del límite de 4,5",
+              "porque": "Falso: ese límite es para la edad fértil."
+            },
+            {
+              "id": "c",
+              "texto": "Tiene una candidiasis, que siempre sube el pH",
+              "porque": "Falso: en la candidiasis, el pH suele ser normal."
+            },
+            {
+              "id": "d",
+              "texto": "Volvió a tener ovulaciones, y por eso cambió el pH",
+              "porque": "Falso: si volviera el estrógeno, el pH bajaría."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Se mide el pH a una mujer de 28 años en el segundo día de la regla y sale en 5,5. ¿Qué haces con ese dato?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No sacar conclusiones: la sangre sube el pH",
+              "correcta": true,
+              "porque": "Se interpreta con la historia y el examen. Si hace falta, se repite después de la regla."
+            },
+            {
+              "id": "b",
+              "texto": "Diagnosticar vaginosis y empezar el tratamiento",
+              "porque": "Falso: la sangre puede explicar ese valor. Faltan otros criterios."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que ya entró en la menopausia",
+              "porque": "Falso: tiene 28 años y está con la regla."
+            },
+            {
+              "id": "d",
+              "texto": "Explicarle que su vagina está más ácida de lo normal",
+              "porque": "Falso: 5,5 es menos ácido que 4,5."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué puede hacer que una muestra dé un pH falsamente alto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Semen, sangre o moco del cuello del útero",
+              "correcta": true,
+              "porque": "Los tres son menos ácidos que la vagina. Por eso se toma la muestra de la pared lateral."
+            },
+            {
+              "id": "b",
+              "texto": "Haber usado ropa interior de algodón ese mismo día",
+              "porque": "Falso: la ropa no cambia el pH de la muestra."
+            },
+            {
+              "id": "c",
+              "texto": "Tomar la muestra de la pared lateral de la vagina",
+              "porque": "Falso: ese es el lugar correcto."
+            },
+            {
+              "id": "d",
+              "texto": "Tener muchos lactobacilos ese día",
+              "porque": "Falso: los lactobacilos bajan el pH."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué suele pasar con la flora vaginal en un embarazo normal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tiene más lactobacilos y es más estable",
+              "correcta": true,
+              "porque": "El estrógeno alto aporta más glucógeno a la pared vaginal."
+            },
+            {
+              "id": "b",
+              "texto": "Desaparece hasta después del parto",
+              "porque": "Falso: la flora sigue ahí durante todo el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Se vuelve parecida a la de la niñez",
+              "porque": "Falso: en la niñez hay poco estrógeno; en el embarazo, mucho."
+            },
+            {
+              "id": "d",
+              "texto": "Pierde los lactobacilos por el estrógeno alto",
+              "porque": "Falso: el estrógeno alto los favorece."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "altera",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué se recomienda para la higiene vaginal?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lavar solo por fuera, con agua tibia",
+          "correcta": true,
+          "porque": "Por dentro, la vagina se limpia con su propio moco."
+        },
+        {
+          "id": "b",
+          "texto": "Una ducha tras cada regla",
+          "porque": "Falso: las duchas alteran la flora y no aportan beneficio."
+        },
+        {
+          "id": "c",
+          "texto": "Jabón perfumado por dentro, una vez al día",
+          "porque": "Falso: puede irritar y alterar la flora."
+        },
+        {
+          "id": "d",
+          "texto": "Un desodorante íntimo si aparece mal olor",
+          "porque": "Falso: puede irritar y tapa una señal que hay que estudiar."
+        }
+      ],
+      "fuentes": [
+        "owh-duchas",
+        "cdc-vaginosis"
+      ],
+      "seccion": "que-altera-la-flora",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer tiene picazón vaginal unos días después de tomar un antibiótico para la garganta. ¿Qué pudo pasar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Su flora bajó y creció el hongo Candida",
+              "correcta": true,
+              "porque": "Es un factor de riesgo conocido. Aun así, se confirma con examen y pruebas."
+            },
+            {
+              "id": "b",
+              "texto": "El antibiótico le subió el estrógeno",
+              "porque": "Falso: el antibiótico no sube el estrógeno, y el estrógeno alto no reseca."
+            },
+            {
+              "id": "c",
+              "texto": "Se contagió de su pareja, porque los hongos son una ITS",
+              "porque": "Falso: la candidiasis no suele adquirirse por el sexo."
+            },
+            {
+              "id": "d",
+              "texto": "La infección de la garganta bajó a la vagina por la sangre",
+              "porque": "Falso: lo más probable es un cambio en su propia flora."
+            }
+          ],
+          "fuentes": [
+            "sp-vaginitis",
+            "sp-candidiasis"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una paciente quiere hacerse una ducha vaginal antes de la consulta \"para llegar limpia\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que mejor no: dificulta saber qué está pasando",
+              "correcta": true,
+              "porque": "La ducha quita parte de lo que se necesita ver y medir. Dilo sin regañar."
+            },
+            {
+              "id": "b",
+              "texto": "Que lo haga, para mayor comodidad",
+              "porque": "Falso: puede cambiar los resultados y aumentar el riesgo de infección."
+            },
+            {
+              "id": "c",
+              "texto": "Que la use solo con agua, porque así no altera nada",
+              "porque": "Falso: también con agua se altera la flora."
+            },
+            {
+              "id": "d",
+              "texto": "Que la use con vinagre, para que el pH salga normal",
+              "porque": "Falso: falsearía el resultado y ocultaría el problema."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué se sabe de la relación entre las duchas vaginales y las infecciones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hay más infecciones en quienes las usan",
+              "correcta": true,
+              "porque": "Se ha visto más vaginosis, más ITS y más infección pélvica. Aún se estudia cuánto es causa directa."
+            },
+            {
+              "id": "b",
+              "texto": "Previenen las ITS si se hacen pronto",
+              "porque": "Falso: no las previenen, y podrían aumentar el riesgo."
+            },
+            {
+              "id": "c",
+              "texto": "No tienen ninguna relación entre sí",
+              "porque": "Falso: varios estudios encontraron una asociación."
+            },
+            {
+              "id": "d",
+              "texto": "Curan la vaginosis si se repiten cada semana",
+              "porque": "Falso: no sirven como tratamiento, y se asocian a que vuelva."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer tuvo una relación sin condón y se hizo una ducha vaginal para no quedar embarazada. ¿Qué le explicas primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no lo evita, pero hay opciones de emergencia",
+              "correcta": true,
+              "porque": "Hay anticoncepción de emergencia hasta 5 días después. También se valora el riesgo de VIH y otras ITS."
+            },
+            {
+              "id": "b",
+              "texto": "Que sirve si la hizo antes de una hora",
+              "porque": "Falso: no evita el embarazo a ninguna hora."
+            },
+            {
+              "id": "c",
+              "texto": "Que espere a la regla para saber si la ducha funcionó",
+              "porque": "Falso: esperar le quita tiempo para la anticoncepción de emergencia."
+            },
+            {
+              "id": "d",
+              "texto": "Que repita la ducha durante tres días para estar segura",
+              "porque": "Falso: no evita el embarazo y altera más la flora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flujo-normal",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál de estos flujos suele ser normal en la edad fértil?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Uno transparente o blanco, sin molestias",
+          "correcta": true,
+          "porque": "Puede tener un olor leve y cambiar durante el ciclo."
+        },
+        {
+          "id": "b",
+          "texto": "Uno gris con olor fuerte a pescado",
+          "porque": "Falso: orienta a vaginosis y se estudia."
+        },
+        {
+          "id": "c",
+          "texto": "Uno amarillo verdoso que causa ardor al orinar",
+          "porque": "Falso: se estudia; una causa posible es la tricomoniasis."
+        },
+        {
+          "id": "d",
+          "texto": "Uno con sangre fuera de la regla",
+          "porque": "Falso: siempre se estudia de dónde viene esa sangre."
+        }
+      ],
+      "fuentes": [
+        "sp-vaginitis",
+        "msd-vaginitis"
+      ],
+      "seccion": "flujo-normal-y-flujo-que-se-estudia",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una joven nota flujo claro y elástico a mitad del ciclo, sin olor ni picazón. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es normal en esos días",
+              "correcta": true,
+              "porque": "En esos días el moco es más claro, abundante y elástico."
+            },
+            {
+              "id": "b",
+              "texto": "Que es una infección que empieza",
+              "porque": "Falso: no hay cambios de olor ni molestias."
+            },
+            {
+              "id": "c",
+              "texto": "Que está embarazada",
+              "porque": "Falso: es propio de la ovulación. Si hay duda, se hace una prueba."
+            },
+            {
+              "id": "d",
+              "texto": "Que debe usar óvulos hasta la regla",
+              "porque": "Falso: no hay nada que tratar."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pregunta ayuda más a saber si un flujo es normal en una persona?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"¿Es distinto de tu flujo de siempre?\"",
+              "correcta": true,
+              "porque": "Un cambio claro frente a lo habitual orienta más que una sola descripción."
+            },
+            {
+              "id": "b",
+              "texto": "\"¿Es igual al flujo de tu hermana o de tu madre?\"",
+              "porque": "Falso: cada mujer tiene un flujo habitual distinto."
+            },
+            {
+              "id": "c",
+              "texto": "\"¿Mojas la ropa interior algún día?\"",
+              "porque": "Falso: el flujo normal también puede mojarla."
+            },
+            {
+              "id": "d",
+              "texto": "\"¿Cuántas veces te lavas al día?\"",
+              "porque": "Falso: saber de su higiene ayuda, pero no dice si el flujo cambió."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 30 años dice que su flujo de siempre ahora huele fuerte y le arde. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Estudiarlo con historia, examen y pruebas",
+              "correcta": true,
+              "porque": "Hay dos cambios: olor y molestia. No se puede saber la causa solo con eso."
+            },
+            {
+              "id": "b",
+              "texto": "Decirle que es normal porque ya tenía flujo",
+              "porque": "Falso: lo importante es que cambió."
+            },
+            {
+              "id": "c",
+              "texto": "Pedirle que vuelva solo si aparece fiebre",
+              "porque": "Falso: ya hay motivos para estudiarlo. La fiebre lo haría más urgente."
+            },
+            {
+              "id": "d",
+              "texto": "Darle un antimicótico y ver si mejora",
+              "porque": "Falso: el ardor y el olor tienen varias causas; se trataría a ciegas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Una mujer de 58 años, ya sin regla, tiene flujo acuoso con sangre. ¿Cuál es la conducta correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Examinarla pronto para buscar la causa",
+              "correcta": true,
+              "porque": "Puede ser irritación por falta de estrógeno, pero también un cáncer. Hace falta examen."
+            },
+            {
+              "id": "b",
+              "texto": "Explicarle que es la regla, que a veces regresa",
+              "porque": "Falso: un sangrado después de la menopausia siempre se estudia."
+            },
+            {
+              "id": "c",
+              "texto": "Medir el pH y, si pasa de 4,5, tratar una vaginosis",
+              "porque": "Falso: a su edad ese pH es habitual y no explica la sangre."
+            },
+            {
+              "id": "d",
+              "texto": "Recomendarle duchas vaginales",
+              "porque": "Falso: no tratan la causa y retrasan el diagnóstico."
+            }
+          ],
+          "fuentes": [
+            "sp-cervicitis",
+            "msd-vaginitis"
+          ],
+          "seccion": "signos-de-alarma"
+        }
+      ]
+    },
+    {
+      "id": "ninas",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una niña de 5 años tiene flujo con sangre desde hace dos semanas. ¿Qué se piensa y qué se hace?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se estudia: puede tener un objeto en la vagina",
+          "correcta": true,
+          "porque": "También puede haber irritación, infección o una lesión. La valora alguien con experiencia."
+        },
+        {
+          "id": "b",
+          "texto": "Es el comienzo de la pubertad, y basta con esperar unos meses",
+          "porque": "Falso: el flujo previo a la primera regla es claro y a otra edad. Con sangre se estudia."
+        },
+        {
+          "id": "c",
+          "texto": "Es candidiasis, muy frecuente a su edad",
+          "porque": "Falso: es poco frecuente en niñas y se diagnostica de más."
+        },
+        {
+          "id": "d",
+          "texto": "Se hace un examen con espéculo en la consulta ese mismo día",
+          "porque": "Falso: si hay que mirar por dentro, casi siempre es con anestesia y con alguien experto."
+        }
+      ],
+      "fuentes": [
+        "msd-vaginitis-ninas",
+        "sp-cuerpo-extrano"
+      ],
+      "seccion": "flujo-normal-y-flujo-que-se-estudia",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuándo es normal que una niña tenga flujo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Recién nacida y poco antes de la primera regla",
+              "correcta": true,
+              "porque": "En esos dos momentos hay más estrógeno."
+            },
+            {
+              "id": "b",
+              "texto": "Entre los 4 y los 7 años, si no le pica ni le arde",
+              "porque": "Falso: a esa edad hay poco estrógeno; si persiste, se estudia."
+            },
+            {
+              "id": "c",
+              "texto": "En cualquier edad, si es amarillo y no huele",
+              "porque": "Falso: un flujo amarillo que persiste se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "En ningún momento antes de la primera regla",
+              "porque": "Falso: puede haberlo en la recién nacida y en la pubertad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña de 6 años tiene irritación en la vulva, sin sangre ni flujo que persista. Usa baños de espuma. ¿Qué es lo más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una irritación por el producto, que se retira",
+              "correcta": true,
+              "porque": "Los jabones y la espuma son una causa frecuente a esa edad."
+            },
+            {
+              "id": "b",
+              "texto": "Una ITS, muy común a esa edad",
+              "porque": "Falso: es poco frecuente. Aun así, si algo hace sospechar abuso, se actúa."
+            },
+            {
+              "id": "c",
+              "texto": "Una vaginosis por falta de lactobacilos en su vagina",
+              "porque": "Falso: tener pocos lactobacilos es lo habitual en la niñez."
+            },
+            {
+              "id": "d",
+              "texto": "Un cambio normal de la pubertad que no necesita nada",
+              "porque": "Falso: hay irritación, y retirar la causa la mejora."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Al examinar por fuera a una niña con flujo, ves un moretón en la vulva y ella se asusta. ¿Qué haces primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Parar, cuidar que esté a salvo y activar la ruta de protección",
+              "correcta": true,
+              "porque": "Hay que sospechar abuso. No se la obliga a seguir, y se avisa a las autoridades."
+            },
+            {
+              "id": "b",
+              "texto": "Terminar el examen rápido, para no tener que repetirlo otro día",
+              "porque": "Falso: no se examina a la fuerza. Lo hará un equipo preparado."
+            },
+            {
+              "id": "c",
+              "texto": "Preguntarle a la madre delante de ella quién le hizo eso",
+              "porque": "Falso: puede ponerla en riesgo y hacer que calle."
+            },
+            {
+              "id": "d",
+              "texto": "Tratar el flujo y citarla en un mes para ver si hay más moretones",
+              "porque": "Falso: esperar la deja en peligro."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Hace falta mirar dentro de la vagina de una niña. ¿Cómo se hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Con alguien experto, casi siempre dormida",
+              "correcta": true,
+              "porque": "La anestesia evita dolor y miedo. Antes se explica a la niña y a su familia."
+            },
+            {
+              "id": "b",
+              "texto": "Con el espéculo de adulta y mucho lubricante",
+              "porque": "Falso: puede hacerle daño."
+            },
+            {
+              "id": "c",
+              "texto": "Con ayuda de dos personas que la sujeten",
+              "porque": "Falso: no se examina a la fuerza."
+            },
+            {
+              "id": "d",
+              "texto": "En casa, por la madre, con una linterna",
+              "porque": "Falso: retrasa el diagnóstico y puede lastimarla."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aspecto",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una mujer describe por teléfono un flujo blanco con picazón y pide \"algo para los hongos\". ¿Qué respondes?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que conviene examinarla, porque otras causas dan lo mismo",
+          "correcta": true,
+          "porque": "Ningún síntoma es exclusivo de la candidiasis. Contarlos no basta."
+        },
+        {
+          "id": "b",
+          "texto": "Que lo compre, porque blanco siempre es hongo",
+          "porque": "Falso: hay irritaciones y otras infecciones que se parecen."
+        },
+        {
+          "id": "c",
+          "texto": "Que espere, porque los hongos desaparecen con la siguiente regla",
+          "porque": "Falso: tiene molestias y no se sabe la causa."
+        },
+        {
+          "id": "d",
+          "texto": "Que su pareja también debe tratarse, aunque no sienta nada",
+          "porque": "Falso: aún no hay diagnóstico, y en la candidiasis no se trata a la pareja sin molestias."
+        }
+      ],
+      "fuentes": [
+        "cdc-flujo",
+        "cdc-candidiasis"
+      ],
+      "seccion": "por-que-no-se-trata-a-ojo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué se necesita para saber la causa de un flujo anormal?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La historia, el examen y las pruebas, juntos",
+              "correcta": true,
+              "porque": "Cada parte sola se equivoca con frecuencia."
+            },
+            {
+              "id": "b",
+              "texto": "El color del flujo, comparado con una tabla de fotos",
+              "porque": "Falso: el aspecto orienta, pero no es diagnóstico."
+            },
+            {
+              "id": "c",
+              "texto": "La lista de síntomas, si la persona los explica bien",
+              "porque": "Falso: la historia sola lleva a tratamientos equivocados."
+            },
+            {
+              "id": "d",
+              "texto": "El pH, distinto en cada infección",
+              "porque": "Falso: el pH se repite entre causas distintas."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "De estas causas de flujo anormal, ¿cuál es sin duda una ITS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La tricomoniasis",
+              "correcta": true,
+              "porque": "La causa un parásito que pasa de una persona a otra en las relaciones."
+            },
+            {
+              "id": "b",
+              "texto": "La candidiasis",
+              "porque": "Falso: no suele adquirirse por el sexo."
+            },
+            {
+              "id": "c",
+              "texto": "La irritación por jabones",
+              "porque": "Falso: no es una infección."
+            },
+            {
+              "id": "d",
+              "texto": "La vaginosis bacteriana",
+              "porque": "Se relaciona con el sexo, pero las fuentes no coinciden en llamarla ITS."
+            }
+          ],
+          "fuentes": [
+            "cdc-tricomoniasis",
+            "oms-its-hoja"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una paciente trató su flujo dos veces con cremas para hongos y sigue igual. ¿Cuál es el siguiente paso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Examinarla y hacer pruebas: puede no ser un hongo",
+              "correcta": true,
+              "porque": "Dos tratamientos sin mejora obligan a revisar el diagnóstico."
+            },
+            {
+              "id": "b",
+              "texto": "Darle la misma crema, pero durante el doble de días",
+              "porque": "Falso: antes hay que confirmar que sea un hongo."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que su flujo es así y que no se preocupe",
+              "porque": "Falso: sigue con molestias y no tiene diagnóstico."
+            },
+            {
+              "id": "d",
+              "texto": "Tratar a su pareja con la misma crema para hongos",
+              "porque": "Falso: no hay diagnóstico, y no se trata a la pareja sin molestias."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "No hay microscopio en el puesto de salud, y una mujer tiene flujo con mal olor. ¿Qué conducta es la mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Historia, examen y pH, y pedir las pruebas que falten",
+              "correcta": true,
+              "porque": "Se hace lo que se puede allí. Si no hay laboratorio, existe el manejo por síndromes, con sus límites."
+            },
+            {
+              "id": "b",
+              "texto": "Recetar por el olor, porque sin microscopio no hay otra forma",
+              "porque": "Falso: aún quedan la historia, el examen, el pH y otras pruebas."
+            },
+            {
+              "id": "c",
+              "texto": "Pedirle que vuelva cuando haya microscopio",
+              "porque": "Falso: la deja sin atención. Se puede avanzar o remitir."
+            },
+            {
+              "id": "d",
+              "texto": "Recetar tres medicamentos sin examinarla, por si acaso",
+              "porque": "Falso: ni el manejo por síndromes permite saltarse el examen."
+            }
+          ],
+          "fuentes": [
+            "cdc-flujo",
+            "sp-vaginitis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sindromes",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es el manejo por síndromes?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tratar las causas más probables de un cuadro",
+          "correcta": true,
+          "porque": "Se usa donde no hay laboratorio, y permite tratar el mismo día."
+        },
+        {
+          "id": "b",
+          "texto": "Tratar a la persona según el color que ella dice ver en su flujo",
+          "porque": "Falso: exige historia y examen."
+        },
+        {
+          "id": "c",
+          "texto": "Tratar solo lo que confirma el laboratorio",
+          "porque": "Falso: ese es el manejo según la causa."
+        },
+        {
+          "id": "d",
+          "texto": "Tratar a todas las personas con vida sexual, por prevención",
+          "porque": "Falso: solo se aplica a quien tiene síntomas."
+        }
+      ],
+      "fuentes": [
+        "oms-its-hoja",
+        "gpc-its-2013"
+      ],
+      "seccion": "por-que-no-se-trata-a-ojo",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es un límite importante del manejo por síndromes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "No encuentra a quien no tiene síntomas",
+              "correcta": true,
+              "porque": "Muchas ITS no dan síntomas. Por eso también se ofrecen pruebas."
+            },
+            {
+              "id": "b",
+              "texto": "No permite tratar el mismo día",
+              "porque": "Falso: esa es justamente su ventaja."
+            },
+            {
+              "id": "c",
+              "texto": "Solo sirve en hospitales con laboratorio",
+              "porque": "Falso: se pensó para lugares sin laboratorio."
+            },
+            {
+              "id": "d",
+              "texto": "Deja sin tratar a quien sí tiene síntomas",
+              "porque": "Falso: suele tratar de más, no de menos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "En un puesto rural sin laboratorio, una mujer consulta por flujo anormal. Según la guía colombiana de 2013, ¿qué se hace?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Historia, examen con su permiso y tratamiento del síndrome",
+              "correcta": true,
+              "porque": "Es para lo que se diseñó esa guía. También se le explica cómo volver si no mejora."
+            },
+            {
+              "id": "b",
+              "texto": "Remitirla siempre, porque sin laboratorio no se puede tratar",
+              "porque": "Falso: la guía permite tratar el síndrome allí mismo."
+            },
+            {
+              "id": "c",
+              "texto": "Tratarla sin examinarla, porque la guía solo pide los síntomas",
+              "porque": "Falso: la guía incluye el examen, con espéculo."
+            },
+            {
+              "id": "d",
+              "texto": "Tratar a su pareja en todos los casos de flujo vaginal",
+              "porque": "Falso: en el flujo vaginal, la guía lo pide solo si se sospecha tricomoniasis."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pide la OMS (2026) sobre el manejo por síndromes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sumarle pruebas de laboratorio poco a poco",
+              "correcta": true,
+              "porque": "Y usar el laboratorio para decidir donde esté disponible."
+            },
+            {
+              "id": "b",
+              "texto": "Prohibirlo en todos los países desde ya",
+              "porque": "Falso: aún es útil donde no hay pruebas."
+            },
+            {
+              "id": "c",
+              "texto": "Usarlo en lugar del laboratorio donde sí lo hay",
+              "porque": "Falso: donde hay pruebas de calidad, se trata según el resultado."
+            },
+            {
+              "id": "d",
+              "texto": "Aplicarlo también a personas sin síntomas",
+              "porque": "Falso: sin síntomas no hay síndrome. A ellas se les ofrecen pruebas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer recibió tratamiento por síndrome de flujo vaginal y mejoró. Pregunta si ya sabe \"qué tenía\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no se sabe: se trataron varias causas",
+              "correcta": true,
+              "porque": "Es la verdad de este manejo. También se le pueden ofrecer pruebas de ITS."
+            },
+            {
+              "id": "b",
+              "texto": "Que tenía una ITS, porque mejoró con el tratamiento",
+              "porque": "Falso: la mayoría de los flujos anormales no son ITS."
+            },
+            {
+              "id": "c",
+              "texto": "Que tenía un hongo, lo más común",
+              "porque": "Falso: no se confirmó ninguna causa."
+            },
+            {
+              "id": "d",
+              "texto": "Que no tenía nada, porque mejoró muy rápido",
+              "porque": "Falso: mejorar rápido no significa que no hubiera causa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portador",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Qué significa ser portador sin síntomas de una ITS?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Tener la infección sin notarla",
+          "correcta": true,
+          "porque": "Puede transmitirla. Por eso se ofrecen pruebas aunque la persona se sienta bien."
+        },
+        {
+          "id": "b",
+          "texto": "Haber tenido la infección y estar ya curado",
+          "porque": "Falso: quien es portador tiene la infección ahora."
+        },
+        {
+          "id": "c",
+          "texto": "Tener la infección, pero sin poder transmitirla",
+          "porque": "Falso: sin síntomas también se puede transmitir."
+        },
+        {
+          "id": "d",
+          "texto": "Haber estado expuesto hace poco",
+          "porque": "Falso: estar expuesto no es lo mismo que infectarse."
+        }
+      ],
+      "fuentes": [
+        "msd-its",
+        "cdc-tricomoniasis"
+      ],
+      "seccion": "infeccion-no-es-lo-mismo-que-enfermedad",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se prefiere decir ITS en lugar de ETS?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque incluye a quien no tiene síntomas",
+              "correcta": true,
+              "porque": "ETS se refiere a la enfermedad que la infección ya causó."
+            },
+            {
+              "id": "b",
+              "texto": "Porque ETS solo se usa para el VIH",
+              "porque": "Falso: el VIH también es una ITS."
+            },
+            {
+              "id": "c",
+              "texto": "Porque ITS se refiere solo a las que se curan",
+              "porque": "Falso: incluye las que se curan y las que no."
+            },
+            {
+              "id": "d",
+              "texto": "Porque las dos palabras significan lo mismo",
+              "porque": "Falso: hay diferencia entre infección y enfermedad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Un hombre dice: \"Me siento perfecto, así que no tengo nada\". Su pareja tiene clamidia. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que puede tenerla sin notarlo y conviene atenderlo",
+              "correcta": true,
+              "porque": "Muchas veces no da síntomas. Se evalúa, se le hace la prueba y se trata sin esperar a que tenga molestias."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene razón, porque en los hombres siempre produce molestias",
+              "porque": "Falso: también en hombres suele no dar síntomas."
+            },
+            {
+              "id": "c",
+              "texto": "Que espere un mes y consulte si aparece algo",
+              "porque": "Falso: puede transmitirla mientras espera."
+            },
+            {
+              "id": "d",
+              "texto": "Que basta con que ella termine su tratamiento",
+              "porque": "Falso: si él no se trata, ella puede infectarse de nuevo."
+            }
+          ],
+          "fuentes": [
+            "cdc-clamidia",
+            "oms-its-hoja"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estas ITS se cura con medicamentos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La sífilis reciente",
+              "correcta": true,
+              "porque": "También la gonorrea, la clamidia y la tricomoniasis."
+            },
+            {
+              "id": "b",
+              "texto": "La infección por VIH",
+              "porque": "Falso: el tratamiento lo controla muy bien, pero no lo cura."
+            },
+            {
+              "id": "c",
+              "texto": "El herpes genital",
+              "porque": "Falso: los medicamentos alivian los brotes, pero no lo eliminan."
+            },
+            {
+              "id": "d",
+              "texto": "La hepatitis B",
+              "porque": "Los antivirales la frenan, pero la OMS no la cuenta entre las curables. Hay vacuna."
+            }
+          ],
+          "fuentes": [
+            "oms-its-hoja"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer embarazada pregunta si una ITS solo puede pasar en las relaciones. ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que algunas también pueden pasar al bebé",
+              "correcta": true,
+              "porque": "Por eso se ofrecen pruebas en el control prenatal, aunque se sienta bien."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí, y que el bebé está protegido por la placenta",
+              "porque": "Falso: algunas, como la sífilis, atraviesan la placenta."
+            },
+            {
+              "id": "c",
+              "texto": "Que solo pasan al bebé si la madre tiene síntomas",
+              "porque": "Falso: también pueden pasar cuando ella no siente nada."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo pasan al bebé en un parto vaginal, nunca antes",
+              "porque": "Falso: algunas pasan también durante el embarazo, como la sífilis."
+            }
+          ],
+          "fuentes": [
+            "msd-its",
+            "oms-its-hoja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reinfeccion",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es una reinfección?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Adquirir otra vez una infección ya curada",
+          "correcta": true,
+          "porque": "En clamidia, casi siempre porque la pareja no se trató o hay una pareja nueva."
+        },
+        {
+          "id": "b",
+          "texto": "Tener dos infecciones distintas a la vez",
+          "porque": "Falso: eso es una coinfección."
+        },
+        {
+          "id": "c",
+          "texto": "Tener una infección que nunca respondió al medicamento",
+          "porque": "Falso: eso es un fallo del tratamiento."
+        },
+        {
+          "id": "d",
+          "texto": "Notar los síntomas mucho después de infectarse",
+          "porque": "Falso: eso tiene que ver con la incubación."
+        }
+      ],
+      "fuentes": [
+        "cdc-clamidia",
+        "msd-its"
+      ],
+      "seccion": "infeccion-no-es-lo-mismo-que-enfermedad",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer trató bien su clamidia. Dos meses después vuelve a salir positiva. Su pareja no se trató. ¿Qué es lo más probable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una reinfección por su pareja",
+              "correcta": true,
+              "porque": "Es la causa más frecuente. Ahora se tratan los dos a la vez."
+            },
+            {
+              "id": "b",
+              "texto": "Un tratamiento demasiado débil",
+              "porque": "Es menos probable. La mayoría de las veces no falló el medicamento."
+            },
+            {
+              "id": "c",
+              "texto": "Un error, porque la clamidia no se repite",
+              "porque": "Falso: haberla tenido no protege."
+            },
+            {
+              "id": "d",
+              "texto": "Una prueba que seguirá positiva toda la vida",
+              "porque": "Falso: no ocurre con la clamidia, que se cura."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué son frecuentes las coinfecciones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque se transmiten de forma parecida",
+              "correcta": true,
+              "porque": "Además, una úlcera o una inflamación facilitan la entrada de otras, como el VIH."
+            },
+            {
+              "id": "b",
+              "texto": "Porque una ITS se convierte en otra con el tiempo",
+              "porque": "Falso: cada una la causa un microbio distinto."
+            },
+            {
+              "id": "c",
+              "texto": "Porque tratar una provoca la otra",
+              "porque": "Falso: el tratamiento no causa otra ITS."
+            },
+            {
+              "id": "d",
+              "texto": "Porque son de quien tiene varias parejas",
+              "porque": "Falso: basta una sola pareja que tenga las dos."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "A una mujer le confirman tricomoniasis. ¿Qué más se le ofrece?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pruebas de las demás ITS frecuentes",
+              "correcta": true,
+              "porque": "Son VIH, sífilis, clamidia y gonorrea. Tener una hace más probable tener otra."
+            },
+            {
+              "id": "b",
+              "texto": "Nada más, si el flujo desaparece con el tratamiento",
+              "porque": "Falso: las demás pueden no dar síntomas."
+            },
+            {
+              "id": "c",
+              "texto": "Solo la del VIH, la más grave",
+              "porque": "Falso: también se buscan sífilis, clamidia y gonorrea."
+            },
+            {
+              "id": "d",
+              "texto": "Pruebas solo si dice que tiene varias parejas",
+              "porque": "Falso: se ofrecen a toda persona con una ITS."
+            }
+          ],
+          "fuentes": [
+            "cdc-tricomoniasis",
+            "cdc-clamidia"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Para qué se repite la prueba 3 meses después de tratar una clamidia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Para encontrar a tiempo una reinfección",
+              "correcta": true,
+              "porque": "Las reinfecciones son frecuentes y aumentan el riesgo de enfermedad pélvica."
+            },
+            {
+              "id": "b",
+              "texto": "Para decidir si hay que tratar a la pareja",
+              "porque": "Falso: la pareja se trata desde el comienzo, sin esperar tres meses."
+            },
+            {
+              "id": "c",
+              "texto": "Para saber quién la transmitió primero",
+              "porque": "Falso: ninguna prueba dice eso."
+            },
+            {
+              "id": "d",
+              "texto": "Para terminar de curarla con otra dosis igual",
+              "porque": "Falso: solo se trata otra vez si sale positiva."
+            }
+          ],
+          "fuentes": [
+            "cdc-repetir",
+            "cdc-clamidia"
+          ],
+          "seccion": "prevenir-y-ofrecer-pruebas"
+        }
+      ]
+    },
+    {
+      "id": "ventana",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué mide el período de ventana?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lo que tarda en detectarla una prueba",
+          "correcta": true,
+          "porque": "Se cuenta desde la exposición. Depende del tipo de prueba."
+        },
+        {
+          "id": "b",
+          "texto": "Lo que tardan en aparecer los primeros síntomas",
+          "porque": "Falso: eso es la incubación."
+        },
+        {
+          "id": "c",
+          "texto": "Lo que tarda el laboratorio en entregar el resultado",
+          "porque": "Falso: no tiene que ver con el tiempo de entrega."
+        },
+        {
+          "id": "d",
+          "texto": "Lo que tarda la infección en curarse",
+          "porque": "Falso: la ventana termina cuando la prueba ya puede detectarla."
+        }
+      ],
+      "fuentes": [
+        "cdc-vih-pruebas",
+        "sp-vih-pruebas"
+      ],
+      "seccion": "incubacion-y-ventana",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Un joven tuvo una relación de riesgo hace 12 días. Su prueba rápida de VIH es negativa. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es pronto y tendrá que repetirla",
+              "correcta": true,
+              "porque": "Se repite al terminar la ventana. La mayoría de las pruebas rápidas detectan entre 23 y 90 días después. Mientras tanto, condón."
+            },
+            {
+              "id": "b",
+              "texto": "Que ya está libre del VIH",
+              "porque": "Falso: a los 12 días la prueba puede no detectarlo todavía."
+            },
+            {
+              "id": "c",
+              "texto": "Que la repita mañana, para confirmar el resultado",
+              "porque": "Falso: mañana seguirá dentro de la ventana."
+            },
+            {
+              "id": "d",
+              "texto": "Que espere a tener síntomas",
+              "porque": "Falso: pueden no aparecer o pasar por una gripe."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una mujer consulta 20 horas después de una relación con riesgo de VIH. La prueba de hoy es negativa. ¿Qué es lo más urgente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Valorar hoy el tratamiento preventivo del VIH",
+              "correcta": true,
+              "porque": "Empieza lo antes posible, a más tardar a las 72 horas. Las pruebas se repiten después."
+            },
+            {
+              "id": "b",
+              "texto": "Citarla cuando termine la ventana para repetir la prueba",
+              "porque": "Falso: para entonces ya habría pasado el plazo del tratamiento preventivo."
+            },
+            {
+              "id": "c",
+              "texto": "Tranquilizarla por la prueba negativa",
+              "porque": "Falso: a las 20 horas ninguna prueba detecta esa exposición."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar a que venga su pareja",
+              "porque": "Falso: ayuda saber si la pareja tiene VIH, pero no se espera por eso."
+            }
+          ],
+          "fuentes": [
+            "cdc-vih-pep-2025",
+            "cdc-vih-pruebas"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "La úlcera de la sífilis puede salir entre 10 y 90 días después de la exposición. ¿Qué describe ese dato?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Su período de incubación",
+              "correcta": true,
+              "porque": "Va de la exposición a los síntomas. A menudo son unas 3 semanas."
+            },
+            {
+              "id": "b",
+              "texto": "Su período de ventana",
+              "porque": "Falso: la ventana se refiere a las pruebas, no a la úlcera."
+            },
+            {
+              "id": "c",
+              "texto": "El tiempo que dura la úlcera",
+              "porque": "Falso: es cuánto tarda en aparecer."
+            },
+            {
+              "id": "d",
+              "texto": "El tiempo que tarda en curarse",
+              "porque": "Falso: el dato no habla del tratamiento."
+            }
+          ],
+          "fuentes": [
+            "cdc-sifilis-lab",
+            "sp-sifilis"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una mujer tiene una úlcera genital que no duele, desde hace 3 días. Su prueba de sífilis es negativa. ¿Qué piensas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la sífilis no está descartada y hay que seguir el estudio",
+              "correcta": true,
+              "porque": "Al comienzo, la prueba puede ser negativa. Se valora a la persona y se repite."
+            },
+            {
+              "id": "b",
+              "texto": "Que no es sífilis, porque con úlcera la prueba siempre es positiva",
+              "porque": "Falso: puede ser negativa al comienzo, aun con la úlcera."
+            },
+            {
+              "id": "c",
+              "texto": "Que no es una ITS, porque las úlceras de las ITS duelen",
+              "porque": "Falso: la de la sífilis suele no doler."
+            },
+            {
+              "id": "d",
+              "texto": "Que basta con esperar, porque si se cierra sola no era nada",
+              "porque": "Falso: la úlcera de la sífilis se cierra sola, y la infección sigue."
+            }
+          ],
+          "fuentes": [
+            "cdc-sifilis-lab",
+            "sp-sifilis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pruebas",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué se ofrecen pruebas de ITS a personas sin síntomas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque muchas ITS no se notan y pueden causar daño",
+          "correcta": true,
+          "porque": "Encontrarlas pronto protege a la persona y a sus parejas."
+        },
+        {
+          "id": "b",
+          "texto": "Porque la ley obliga a todas las personas a hacérselas",
+          "porque": "Falso: se ofrecen, y la persona decide."
+        },
+        {
+          "id": "c",
+          "texto": "Porque sin síntomas la prueba es más exacta",
+          "porque": "Falso: la exactitud no mejora por no tener síntomas."
+        },
+        {
+          "id": "d",
+          "texto": "Porque así ya no hace falta usar condón",
+          "porque": "Falso: una prueba no protege de una exposición nueva."
+        }
+      ],
+      "fuentes": [
+        "cdc-tamizacion",
+        "cdc-clamidia"
+      ],
+      "seccion": "prevenir-y-ofrecer-pruebas",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una embarazada sin síntomas pregunta por qué le ofrecen pruebas de VIH y sífilis. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que se ofrecen a todas para cuidar al bebé",
+              "correcta": true,
+              "porque": "Están en el control prenatal colombiano. No significan que se sospeche algo de ella."
+            },
+            {
+              "id": "b",
+              "texto": "Que hay una sospecha en su historia",
+              "porque": "Falso: se ofrecen a toda embarazada, sin sospecha previa."
+            },
+            {
+              "id": "c",
+              "texto": "Que su pareja debe tener síntomas",
+              "porque": "Falso: la pareja también puede no tener síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "Que con hacerlas una vez, al comienzo, siempre basta",
+              "porque": "Falso: en Colombia, la del VIH se repite cada trimestre y en el parto."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "oms-sifilis"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer de 21 años, con vida sexual y sin molestias, consulta por anticoncepción. ¿Qué se le puede ofrecer además, según los CDC?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Prueba de clamidia y de gonorrea",
+              "correcta": true,
+              "porque": "Los CDC (Estados Unidos) las recomiendan antes de los 25 años a quien tiene vida sexual."
+            },
+            {
+              "id": "b",
+              "texto": "Un antibiótico preventivo, por ser menor de 25",
+              "porque": "Falso: no se trata sin prueba ni exposición conocida."
+            },
+            {
+              "id": "c",
+              "texto": "Una prueba de herpes en sangre",
+              "porque": "Falso: los CDC no la piden de rutina a quien no tiene síntomas."
+            },
+            {
+              "id": "d",
+              "texto": "Nada, porque solo se ofrecen si hay flujo",
+              "porque": "Falso: la clamidia suele no dar síntomas."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Contra cuáles de estas ITS hay vacuna?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hepatitis B y papiloma",
+              "correcta": true,
+              "porque": "Son dos vacunas seguras y muy eficaces."
+            },
+            {
+              "id": "b",
+              "texto": "Sífilis y gonorrea",
+              "porque": "Falso: se curan con antibióticos, pero no hay vacuna disponible contra la sífilis."
+            },
+            {
+              "id": "c",
+              "texto": "VIH y herpes genital",
+              "porque": "Falso: todavía no hay vacuna para ninguna de las dos."
+            },
+            {
+              "id": "d",
+              "texto": "Clamidia, tricomoniasis y sífilis",
+              "porque": "Falso: se curan con medicamentos, pero no hay vacuna."
+            }
+          ],
+          "fuentes": [
+            "oms-its-hoja",
+            "cdc-its-prevencion"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Un hombre de 40 años rechaza la prueba del VIH que le ofreces. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Respetar su decisión y aclarar sus dudas",
+              "correcta": true,
+              "porque": "En Colombia hace falta su consentimiento. La oferta queda abierta, y preguntar qué le preocupa ayuda."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerla con la sangre de otro examen, sin decirle nada",
+              "porque": "Falso: hacerla sin su consentimiento va contra la norma."
+            },
+            {
+              "id": "c",
+              "texto": "No atenderlo hasta que acepte",
+              "porque": "Falso: no se puede exigir para atenderlo."
+            },
+            {
+              "id": "d",
+              "texto": "Anotar que tal vez es positivo",
+              "porque": "Falso: rechazar una prueba no dice nada sobre el resultado."
+            }
+          ],
+          "fuentes": [
+            "cdc-vih-pruebas",
+            "decreto-780-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pareja",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Por qué se trata a la vez a la paciente y a su pareja en una ITS como la clamidia?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para que no se infecten otra vez entre ellos",
+          "correcta": true,
+          "porque": "También protege la salud de la pareja y la de otras personas."
+        },
+        {
+          "id": "b",
+          "texto": "Para que el medicamento haga más efecto en ella",
+          "porque": "Falso: el medicamento actúa igual; lo que cambia es el riesgo de reinfección."
+        },
+        {
+          "id": "c",
+          "texto": "Para descubrir cuál de los dos la adquirió primero",
+          "porque": "Falso: el tratamiento no dice eso, y buscar culpables no ayuda."
+        },
+        {
+          "id": "d",
+          "texto": "Para no tener que suspender las relaciones",
+          "porque": "Falso: se evitan hasta que los dos terminen."
+        }
+      ],
+      "fuentes": [
+        "cdc-parejas",
+        "msd-its"
+      ],
+      "seccion": "por-que-se-trata-tambien-a-la-pareja",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una pareja recibe tratamiento por tricomoniasis. ¿Cuándo pueden volver a tener relaciones?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cuando los dos terminen el tratamiento y no tengan síntomas",
+              "correcta": true,
+              "porque": "Si uno no ha terminado, la infección puede volver."
+            },
+            {
+              "id": "b",
+              "texto": "Cuando ella deje de tener flujo, aunque él no haya terminado",
+              "porque": "Falso: él aún podría transmitirla."
+            },
+            {
+              "id": "c",
+              "texto": "El mismo día, si usan condón y ya tomaron la primera dosis",
+              "porque": "Falso: se aconseja esperar a que los dos terminen."
+            },
+            {
+              "id": "d",
+              "texto": "Después de tres meses, cuando se repite la prueba",
+              "porque": "Falso: no hace falta esperar tanto. Esa prueba busca reinfecciones."
+            }
+          ],
+          "fuentes": [
+            "cdc-tricomoniasis",
+            "cdc-clamidia"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una mujer con clamidia te dice, a solas: \"Si se lo cuento, me pega\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tratarla y no insistir en que avise ahora",
+              "correcta": true,
+              "porque": "Su seguridad va primero. Se le ofrece apoyo y se busca con ella una salida segura."
+            },
+            {
+              "id": "b",
+              "texto": "Llamar a su pareja para calmarlo",
+              "porque": "Falso: podría ponerla en peligro."
+            },
+            {
+              "id": "c",
+              "texto": "No tratarla hasta que se lo cuente",
+              "porque": "Falso: su atención no depende de avisar."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que lo cuente en casa, delante de su familia",
+              "porque": "Falso: no garantiza su seguridad, y expone su intimidad."
+            }
+          ],
+          "fuentes": [
+            "cdc-parejas"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En cuál de estos casos no se trata a la pareja si no tiene molestias?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En la candidiasis",
+              "correcta": true,
+              "porque": "No suele adquirirse por el sexo, y tratar a la pareja no ha mostrado beneficio."
+            },
+            {
+              "id": "b",
+              "texto": "En la tricomoniasis",
+              "porque": "Falso: es una ITS y se trata a la pareja."
+            },
+            {
+              "id": "c",
+              "texto": "En la clamidia",
+              "porque": "Falso: se trata a la pareja aunque no sienta nada."
+            },
+            {
+              "id": "d",
+              "texto": "En la sífilis reciente",
+              "porque": "Falso: se trata a las parejas recientes, incluso con la prueba negativa."
+            }
+          ],
+          "fuentes": [
+            "cdc-candidiasis",
+            "gpc-its-2013"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A un hombre le diagnostican sífilis reciente. Su pareja de hace 3 semanas tiene la prueba negativa. ¿Qué indican los CDC?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tratarla también, porque la prueba puede ser aún negativa",
+              "correcta": true,
+              "porque": "Lo indican para las parejas de los últimos 90 días."
+            },
+            {
+              "id": "b",
+              "texto": "No tratarla, porque la prueba negativa descarta la infección",
+              "porque": "Falso: puede estar en el período de ventana."
+            },
+            {
+              "id": "c",
+              "texto": "Esperar a que le salga una úlcera para tratarla",
+              "porque": "Falso: puede no aparecer o no verse, y mientras tanto transmitirla."
+            },
+            {
+              "id": "d",
+              "texto": "Darle solo condones y ninguna otra atención",
+              "porque": "Falso: el condón ayuda después, pero no trata una infección ya adquirida."
+            }
+          ],
+          "fuentes": [
+            "cdc-sifilis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reserva",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según el Decreto 780 de 2016, ¿puede una empresa exigir la prueba del VIH para contratar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, está prohibido",
+          "correcta": true,
+          "porque": "Tampoco se puede exigir para estudiar ni para recibir atención en salud."
+        },
+        {
+          "id": "b",
+          "texto": "Sí, si la paga la empresa",
+          "porque": "Falso: no importa quién la pague."
+        },
+        {
+          "id": "c",
+          "texto": "Sí, si el resultado queda en secreto",
+          "porque": "Falso: guardar el secreto no permite exigirla."
+        },
+        {
+          "id": "d",
+          "texto": "Solo si el trabajo es en salud",
+          "porque": "Falso: esa norma no hace esa excepción para el trabajo."
+        }
+      ],
+      "fuentes": [
+        "decreto-780-2016"
+      ],
+      "seccion": "confidencialidad-y-lenguaje-sin-culpa",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "La madre de una paciente de 30 años pide el resultado de la prueba de VIH de su hija. ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que solo su hija puede compartirlo",
+              "correcta": true,
+              "porque": "La información es reservada y el equipo debe guardar sigilo. Puedes ofrecerle hablar con las dos si la hija quiere."
+            },
+            {
+              "id": "b",
+              "texto": "Que salió negativa, porque así se queda tranquila",
+              "porque": "Falso: también un resultado negativo es reservado."
+            },
+            {
+              "id": "c",
+              "texto": "Que se lo dices si promete no contárselo a nadie",
+              "porque": "Falso: la promesa no cambia la reserva."
+            },
+            {
+              "id": "d",
+              "texto": "Que lo busque en la historia",
+              "porque": "Falso: la historia es reservada y un tercero necesita autorización."
+            }
+          ],
+          "fuentes": [
+            "decreto-780-2016",
+            "res-1995-1999"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer casada hace 4 años tiene tricomoniasis y pregunta: \"¿Él me fue infiel?\". ¿Qué respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la prueba no dice cuándo ni de quién se adquirió",
+              "correcta": true,
+              "porque": "Puede durar meses o años sin síntomas. Lo importante ahora es que los dos se traten."
+            },
+            {
+              "id": "b",
+              "texto": "Que sí, porque una ITS en el matrimonio lo demuestra",
+              "porque": "Falso: pudo adquirirse antes, sin que nadie lo notara."
+            },
+            {
+              "id": "c",
+              "texto": "Que no, porque la tricomoniasis no se transmite por el sexo",
+              "porque": "Falso: sí es una ITS."
+            },
+            {
+              "id": "d",
+              "texto": "Que le pregunte a él y vuelva cuando sepa la respuesta",
+              "porque": "Falso: retrasa el tratamiento y puede causar un conflicto."
+            }
+          ],
+          "fuentes": [
+            "cdc-tricomoniasis"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estas preguntas evita culpar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"¿Con quién has tenido relaciones este año?\"",
+              "correcta": true,
+              "porque": "Se explica para qué se pregunta: para que esas personas también reciban atención."
+            },
+            {
+              "id": "b",
+              "texto": "\"¿Quién te contagió esta infección, tu esposo u otro?\"",
+              "porque": "Busca un culpable, y casi nunca se puede saber."
+            },
+            {
+              "id": "c",
+              "texto": "\"¿Por qué no te cuidaste, si sabías que había riesgo?\"",
+              "porque": "Culpa a la persona y cierra la conversación."
+            },
+            {
+              "id": "d",
+              "texto": "\"¿Verdad que tú no andas con varias personas?\"",
+              "porque": "Da por hecho cuál es la respuesta \"buena\" y hace difícil ser sincera."
+            }
+          ],
+          "fuentes": [
+            "gpc-its-2013",
+            "cdc-parejas"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Un hombre con VIH pide ayuda porque no sabe cómo contárselo a su esposa. ¿Cuál es el primer paso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Acompañarlo para que él mismo pueda contárselo",
+              "correcta": true,
+              "porque": "La norma le pide informar a su pareja. El equipo puede ayudarle a prepararlo y a ofrecerle pruebas a ella."
+            },
+            {
+              "id": "b",
+              "texto": "Llamar a la esposa hoy mismo sin decírselo a él",
+              "porque": "Falso: revelar es una excepción, con prudencia y consejería previa."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que no hace falta contarlo si se siente bien",
+              "porque": "Falso: la norma le pide informarlo, y ella necesita saberlo para cuidarse."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar a que ella pregunte por su cuenta",
+              "porque": "Falso: ella puede no saber que está en riesgo, y necesita que le ofrezcan pruebas."
+            }
+          ],
+          "fuentes": [
+            "decreto-780-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alarma",
+      "tema": "flora-vaginal-conceptos-its",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una mujer de 23 años tiene flujo, dolor pélvico y dolor al mover el cuello del útero en el tacto. No tiene fiebre. ¿Qué piensas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En una enfermedad pélvica inflamatoria, que se atiende hoy",
+          "correcta": true,
+          "porque": "Puede no haber fiebre. Demorar el tratamiento puede dañar las trompas."
+        },
+        {
+          "id": "b",
+          "texto": "En una vaginosis, porque sin fiebre no hay infección pélvica",
+          "porque": "Falso: la fiebre puede faltar."
+        },
+        {
+          "id": "c",
+          "texto": "En una candidiasis, que se trata en casa y no necesita control",
+          "porque": "Falso: la candidiasis no causa dolor al mover el cuello del útero."
+        },
+        {
+          "id": "d",
+          "texto": "En un dolor de ovulación, que pasa solo en uno o dos días",
+          "porque": "Falso: no explica el flujo ni el dolor en el tacto."
+        }
+      ],
+      "fuentes": [
+        "cdc-epi",
+        "msd-epi"
+      ],
+      "seccion": "signos-de-alarma",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una mujer tiene una úlcera en la vulva que no le duele y quiere esperar a que se cierre. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que conviene examinarla: puede ser sífilis",
+              "correcta": true,
+              "porque": "La úlcera de la sífilis se cierra sola, pero la infección sigue."
+            },
+            {
+              "id": "b",
+              "texto": "Que si no duele, no es nada que deba preocuparla",
+              "porque": "Falso: la de la sífilis suele no doler."
+            },
+            {
+              "id": "c",
+              "texto": "Que se ponga una crema y vuelva si crece",
+              "porque": "Falso: puede ocultar la lesión y retrasar el diagnóstico."
+            },
+            {
+              "id": "d",
+              "texto": "Que es herpes, porque es la úlcera más común",
+              "porque": "Falso: el herpes suele dar varias úlceras que duelen. Hacen falta examen y pruebas."
+            }
+          ],
+          "fuentes": [
+            "msd-its",
+            "oms-sifilis"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Una embarazada tiene flujo, fiebre y dolor pélvico, y se sospecha una infección pélvica. ¿Dónde se atiende?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En el hospital, sin demora",
+              "correcta": true,
+              "porque": "Hay más riesgo para ella y de parto antes de tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "En su casa, con reposo",
+              "porque": "Falso: el reposo no trata la infección."
+            },
+            {
+              "id": "c",
+              "texto": "En el control prenatal del mes próximo",
+              "porque": "Falso: no puede esperar."
+            },
+            {
+              "id": "d",
+              "texto": "En la farmacia, con un óvulo para el flujo",
+              "porque": "Falso: un óvulo no trata una infección pélvica."
+            }
+          ],
+          "fuentes": [
+            "cdc-epi"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Durante el examen con espéculo por flujo con mal olor, la paciente dice: \"Pare, por favor\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Parar, retirar el espéculo y hablar con ella",
+              "correcta": true,
+              "porque": "Puede retirar su permiso en cualquier momento. Después se ven otras opciones."
+            },
+            {
+              "id": "b",
+              "texto": "Pedirle un minuto más, porque ya casi terminas de tomar la muestra",
+              "porque": "Falso: cuando pide parar, se para."
+            },
+            {
+              "id": "c",
+              "texto": "Seguir, porque ella aceptó el examen antes de empezar",
+              "porque": "Falso: el permiso se puede retirar durante el examen."
+            },
+            {
+              "id": "d",
+              "texto": "Llamar a alguien para que la ayude a quedarse quieta",
+              "porque": "Falso: sujetarla sería examinarla contra su voluntad."
+            }
+          ],
+          "fuentes": [
+            "msd-examen-pelvico",
+            "sp-consentimiento"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Una mujer de 35 años sangra después de las relaciones desde hace un mes. No tiene dolor. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mirar el cuello del útero, con su permiso",
+              "correcta": true,
+              "porque": "También se hacen pruebas. Puede ser una cervicitis o, a veces, un cáncer."
+            },
+            {
+              "id": "b",
+              "texto": "Recomendarle un lubricante y no hacer nada más por ahora",
+              "porque": "Falso: el lubricante puede ayudar si hay sequedad, pero primero se estudia la causa."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que sin dolor no es grave",
+              "porque": "Falso: una cervicitis o un cáncer pueden no doler."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que evite las relaciones",
+              "porque": "Falso: evitarlas no trata la causa; el examen no debe esperar."
+            }
+          ],
+          "fuentes": [
+            "sp-cervicitis",
+            "msd-vaginitis"
+          ]
+        }
+      ]
+    }
+  ]
+}

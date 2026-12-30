@@ -123,8 +123,8 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Flora vaginal | flora-vaginal-conceptos-its |  | En preparación |
-| Conceptos de ITS | flora-vaginal-conceptos-its |  | En preparación |
+| Flora vaginal | flora-vaginal-conceptos-its | la-flora-vaginal | Borrador |
+| Conceptos de ITS | flora-vaginal-conceptos-its | infeccion-no-es-lo-mismo-que-enfermedad | Borrador |
 | Candidiasis simple | vaginitis-infecciones-transmision-sexual |  | En preparación |
 | Tricomoniasis | vaginitis-infecciones-transmision-sexual |  | En preparación |
 | Vaginosis bacteriana | vaginitis-infecciones-transmision-sexual |  | En preparación |

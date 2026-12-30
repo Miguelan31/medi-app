@@ -1,0 +1,96 @@
+[
+  {
+    "id": "acidez",
+    "tipo": "comprension",
+    "seccion": "la-flora-vaginal",
+    "pregunta": "¿Cómo mantiene el estrógeno ácida la vagina en la edad fértil?",
+    "respuesta": "Carga la pared vaginal de glucógeno; los lactobacilos lo usan y producen ácido láctico, que baja el pH.",
+    "explicacion": "Ese ácido frena a otras bacterias. Sin estrógeno, la cadena se interrumpe.",
+    "fuentes": [
+      "microbiota-2018",
+      "sp-vaginitis"
+    ]
+  },
+  {
+    "id": "ph-limite",
+    "tipo": "comprension",
+    "seccion": "el-ph-cambia-con-la-vida",
+    "pregunta": "¿Por qué el límite de pH de 4,5 no sirve en una niña ni después de la menopausia?",
+    "respuesta": "Porque con poco estrógeno el pH habitual ya es más alto.",
+    "explicacion": "Hay menos glucógeno y menos lactobacilos. Un pH de 6 puede ser lo esperado en esas etapas.",
+    "fuentes": [
+      "sp-vaginitis",
+      "sp-atrofica"
+    ]
+  },
+  {
+    "id": "ducha",
+    "tipo": "aplicacion",
+    "seccion": "que-altera-la-flora",
+    "pregunta": "Una paciente se hace duchas vaginales porque \"huele mal\". ¿Qué le explicas?",
+    "respuesta": "Que la ducha solo tapa el olor, altera la flora y dificulta encontrar la causa. Se lava por fuera y se estudia el olor.",
+    "explicacion": "Se explica sin regañar: muchas personas la aprendieron como higiene.",
+    "fuentes": [
+      "owh-duchas",
+      "cdc-vaginosis"
+    ]
+  },
+  {
+    "id": "aspecto",
+    "tipo": "comprension",
+    "seccion": "por-que-no-se-trata-a-ojo",
+    "pregunta": "¿Por qué no se trata un flujo solo por su color?",
+    "respuesta": "Porque varias causas se parecen. Hacen falta historia, examen y pruebas.",
+    "explicacion": "Tratar por el aspecto o solo por los síntomas lleva a medicamentos equivocados.",
+    "fuentes": [
+      "cdc-flujo",
+      "sp-vaginitis"
+    ]
+  },
+  {
+    "id": "its-ets",
+    "tipo": "comprension",
+    "seccion": "infeccion-no-es-lo-mismo-que-enfermedad",
+    "pregunta": "¿Qué diferencia hay entre ITS y ETS?",
+    "respuesta": "ITS es tener la infección, con síntomas o sin ellos. ETS es la enfermedad que esa infección ya causó.",
+    "explicacion": "Se prefiere ITS porque incluye a quien no siente nada.",
+    "fuentes": [
+      "msd-its"
+    ]
+  },
+  {
+    "id": "incubacion-ventana",
+    "tipo": "comprension",
+    "seccion": "incubacion-y-ventana",
+    "pregunta": "¿En qué se diferencian la incubación y la ventana?",
+    "respuesta": "La incubación va de la exposición a los síntomas. La ventana, de la exposición a que la prueba pueda detectar la infección.",
+    "explicacion": "Las dos empiezan el mismo día, pero no terminan a la vez.",
+    "fuentes": [
+      "cdc-vih-pruebas",
+      "sp-vih-pruebas"
+    ]
+  },
+  {
+    "id": "negativa-pronto",
+    "tipo": "aplicacion",
+    "seccion": "incubacion-y-ventana",
+    "pregunta": "Una prueba de VIH sale negativa 10 días después de una relación sin condón. ¿Qué haces?",
+    "respuesta": "Explicar que es pronto para descartarla, repetirla al terminar la ventana y usar condón mientras tanto.",
+    "explicacion": "Si hubieran pasado 72 horas o menos, además se consultaría de inmediato por el tratamiento preventivo.",
+    "fuentes": [
+      "cdc-vih-pruebas",
+      "sp-vih-pruebas"
+    ]
+  },
+  {
+    "id": "aviso-pareja",
+    "tipo": "aplicacion",
+    "seccion": "por-que-se-trata-tambien-a-la-pareja",
+    "pregunta": "Antes de pedirle a una paciente que avise a su pareja, ¿qué le preguntas a solas?",
+    "respuesta": "Si contarlo la pone en peligro.",
+    "explicacion": "Si hay riesgo de violencia, no se le insiste. Se busca una forma segura y su tratamiento sigue.",
+    "fuentes": [
+      "cdc-parejas"
+    ]
+  }
+]
