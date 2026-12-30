@@ -1571,7 +1571,7 @@
       "nivel": "basico",
       "dificultad": "media",
       "tipo": "concepto",
-      "enunciado": "Según MinSalud (consulta de 2026), ¿quiénes reciben una sola dosis contra el VPH?",
+      "enunciado": "Según el esquema de MinSalud de 2026, ¿quiénes reciben una sola dosis contra el VPH?",
       "opciones": [
         {
           "id": "a",
@@ -1596,6 +1596,8 @@
         }
       ],
       "fuentes": [
+        "minsalud-esquema-2026",
+        "minsalud-pai-2026",
         "minsalud-vph"
       ],
       "seccion": "en-colombia",
@@ -1633,7 +1635,7 @@
           "id": "v2",
           "borrador": true,
           "tipo": "concepto",
-          "enunciado": "Según MinSalud (consulta de 2026), ¿qué cambia si la niña o el niño tiene las defensas bajas?",
+          "enunciado": "Según el esquema de MinSalud de 2026, ¿qué cambia si la niña o el niño tiene las defensas bajas?",
           "opciones": [
             {
               "id": "a",

@@ -1,7 +1,7 @@
 # Avance
 
-**Fase actual:** contenido, tanda 1: cinco temas básicos seguidos, en una rama y un solo pull request sin fusionar.
-**Después:** aprobar la tanda 1. No empezar otra sin aviso.
+**Fase actual:** contenido, tanda 1: cinco temas básicos escritos, en borrador, en un solo pull request sin fusionar.
+**Después:** aprobar la tanda 1 (lecciones, bancos y variantes) y hacer sus ilustraciones. No empezar otra sin aviso.
 
 ## Tanda 1, tema por tema
 Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.

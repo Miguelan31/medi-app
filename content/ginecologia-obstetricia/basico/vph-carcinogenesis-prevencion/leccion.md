@@ -7,7 +7,7 @@ orden: 12
 minutos: 17
 estado: borrador
 revisado: 2026-12-30
-fuentes: oms-vph, nci-cancer-cuello, nci-vph, oms-cancer-cuello, oms-vph-2022, sp-vph, msd-vph, nci-vacuna-vph, cdc-vph-its, minsalud-vph, sp-nic, sp-cancer-cuello, msd-cancer-cuello, seer-terminos, nci-pdq-cuello, msd-cancer-bases, vph-integracion-2025, nci-anticonceptivos, colaboracion-aco-2007, medline-tumor, nci-cancer, tumores-benignos-2025, sp-leiomiosarcoma, msd-tumor, sp-mioma, nci-grado, seer-tipos, msd-miomas, res-3280-2018, msd-vacuna-vph, cdc-vph-vacuna, kff-vph-2026, oms-gacvs-vph, nice-ng12, msd-examen-pelvico, sp-consentimiento, nci-resultados
+fuentes: oms-vph, nci-cancer-cuello, nci-vph, oms-cancer-cuello, oms-vph-2022, sp-vph, msd-vph, nci-vacuna-vph, cdc-vph-its, minsalud-vph, minsalud-pai-2026, minsalud-esquema-2026, sp-nic, sp-cancer-cuello, msd-cancer-cuello, seer-terminos, nci-pdq-cuello, msd-cancer-bases, vph-integracion-2025, nci-anticonceptivos, colaboracion-aco-2007, medline-tumor, nci-cancer, tumores-benignos-2025, sp-leiomiosarcoma, msd-tumor, sp-mioma, nci-grado, seer-tipos, msd-miomas, res-3280-2018, msd-vacuna-vph, cdc-vph-vacuna, kff-vph-2026, oms-gacvs-vph, nice-ng12, msd-examen-pelvico, sp-consentimiento, nci-resultados
 ---
 
 ## Qué vas a poder explicar
@@ -179,12 +179,12 @@ Todas las aprobadas protegen contra el 16 y el 18. Algunas añaden el 6 y el 11,
 
 ### En Colombia
 
-Según el Ministerio de Salud (página consultada en diciembre de 2026) [^minsalud-vph]:
+Según el esquema nacional del Ministerio de Salud, actualizado en julio de 2026 [^minsalud-esquema-2026]:
 
-- **Niñas y niños sanos de 9 a 17 años:** una sola dosis [^minsalud-vph]. {critico}
-- **Niñas y niños con las defensas bajas:** dos dosis, separadas por 6 meses [^minsalud-vph]. {critico}
+- **Niñas y niños sanos de 9 a 17 años:** una sola dosis [^minsalud-esquema-2026][^minsalud-pai-2026]. {critico}
+- **Niñas y niños con las defensas bajas:** dos dosis, separadas por 6 meses [^minsalud-esquema-2026][^minsalud-vph]. {critico}
 
-**Paso de seguridad:** el esquema cambia. En 2018, la norma nacional hablaba solo de niñas [^res-3280-2018]. Confirma el del día en el Programa Ampliado de Inmunizaciones antes de aplicar o de aconsejar. {critico}
+**Paso de seguridad:** el esquema cambia. En 2018, la norma nacional hablaba solo de niñas [^res-3280-2018]; los niños se incluyeron en 2024 [^minsalud-pai-2026]. Confirma el del día en el Programa Ampliado de Inmunizaciones antes de aplicar o de aconsejar. {critico}
 
 ### Otros criterios
 
