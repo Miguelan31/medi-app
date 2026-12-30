@@ -160,10 +160,10 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Signos y síntomas del embarazo | diagnostico-embarazo-edad-gestacional |  | En preparación |
-| Trimestres | diagnostico-embarazo-edad-gestacional |  | En preparación |
-| Fecha probable de parto | diagnostico-embarazo-edad-gestacional |  | En preparación |
-| Discrepancias de datación | diagnostico-embarazo-edad-gestacional |  | En preparación |
+| Signos y síntomas del embarazo | diagnostico-embarazo-edad-gestacional | lo-que-hace-sospechar-y-lo-que-confirma | Borrador |
+| Trimestres | diagnostico-embarazo-edad-gestacional | los-trimestres | Borrador |
+| Fecha probable de parto | diagnostico-embarazo-edad-gestacional | la-fecha-probable-de-parto | Borrador |
+| Discrepancias de datación | diagnostico-embarazo-edad-gestacional | si-la-ecografia-no-coincide-con-la-regla | Borrador |
 | Terminología obstétrica | semiologia-terminologia-obstetrica | primigesta-nulipara-y-multipara | Borrador |
 | Cordón umbilical | desarrollo-fisiologia-fetal |  | En preparación |
 | Desarrollo por semanas | desarrollo-fisiologia-fetal |  | En preparación |
@@ -297,7 +297,7 @@ lección ya escrita o si el estado no es el real.
 | Farmacología: anticoagulantes | tromboembolia |  | En preparación |
 | Farmacología: metotrexato | embarazo-ectopico |  | En preparación |
 | Laboratorio: hemograma | anemia-embarazo |  | En preparación |
-| Laboratorio: beta-hCG | diagnostico-embarazo-edad-gestacional |  | En preparación |
+| Laboratorio: beta-hCG | diagnostico-embarazo-edad-gestacional | como-se-interpreta-el-resultado | Borrador |
 | Laboratorio: perfil hormonal | amenorreas |  | En preparación |
 | Laboratorio: pruebas infecciosas | infecciones-transmision-sexual |  | En preparación |
 | Laboratorio: función renal y hepática | trastornos-hipertensivos-embarazo |  | En preparación |

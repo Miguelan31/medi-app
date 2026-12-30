@@ -1,0 +1,2452 @@
+{
+  "estado": "borrador",
+  "preguntas": [
+    {
+      "id": "signos-certeza",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál de estos hallazgos da certeza de un embarazo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La falta de la regla con náuseas por la mañana",
+          "porque": "Falso. Son hallazgos presuntivos: también los causan el estrés, la tiroides o una gastroenteritis."
+        },
+        {
+          "id": "b",
+          "texto": "Ver el embrión en una ecografía",
+          "correcta": true,
+          "porque": "Correcto. Viene del propio embrión, y por eso confirma."
+        },
+        {
+          "id": "c",
+          "texto": "Un cuello del útero blando y azulado al examen",
+          "porque": "Falso. Son hallazgos probables: apoyan la sospecha, pero tienen otras causas."
+        },
+        {
+          "id": "d",
+          "texto": "Que ella sienta movimientos en su abdomen",
+          "porque": "Falso. Lo que ella nota es presuntivo; es de certeza cuando los palpa quien la examina."
+        }
+      ],
+      "fuentes": [
+        "openstax-embarazo"
+      ],
+      "seccion": "lo-que-hace-sospechar-y-lo-que-confirma",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Marta tiene 5 semanas de retraso, náuseas y mamas sensibles. Está segura de su embarazo y pregunta si hace falta algo más. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que esos síntomas juntos ya lo confirman",
+              "porque": "Falso. Aunque vengan juntos, son presuntivos y tienen otras causas."
+            },
+            {
+              "id": "b",
+              "texto": "Que conviene un examen vaginal para buscar el cuello azulado",
+              "porque": "Falso. Ese signo solo apoya la sospecha, y hay una prueba más sencilla."
+            },
+            {
+              "id": "c",
+              "texto": "Que lo hacen sospechar, y que una prueba lo aclara",
+              "correcta": true,
+              "porque": "Correcto. Con un retraso se hace la prueba, y la ecografía confirma y ubica."
+            },
+            {
+              "id": "d",
+              "texto": "Que hay que esperar a sentir movimientos para saberlo",
+              "porque": "Falso. Los movimientos llegan mucho más tarde y, si los nota ella, son un hallazgo presuntivo."
+            }
+          ],
+          "fuentes": [
+            "openstax-embarazo",
+            "res-3280-2018"
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué una prueba de embarazo positiva se clasifica como hallazgo probable y no de certeza?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la mitad de las veces se equivoca",
+              "porque": "Falso. Un falso positivo es raro."
+            },
+            {
+              "id": "b",
+              "texto": "Porque solo funciona después del primer trimestre completo",
+              "porque": "Falso. Detecta el embarazo desde mucho antes, cerca de la fecha de la regla."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la hormona puede tener otro origen, aunque sea raro",
+              "correcta": true,
+              "porque": "Correcto. Por ejemplo, un medicamento con hCG o algunos tumores."
+            },
+            {
+              "id": "d",
+              "texto": "Porque depende de lo que ella cuenta",
+              "porque": "Falso. Eso describe a los presuntivos; la prueba mide una hormona."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Al palpar el abdomen de Rosa, con su permiso, sientes que el feto se mueve bajo tu mano. ¿Qué valor tiene?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es presuntivo, igual que si lo sintiera solo ella",
+              "porque": "Falso. Es presuntivo cuando lo nota ella; palparlo tú cambia su valor."
+            },
+            {
+              "id": "b",
+              "texto": "Es probable, igual que un útero agrandado",
+              "porque": "Falso. El útero agrandado tiene otras causas; un movimiento palpado viene del feto."
+            },
+            {
+              "id": "c",
+              "texto": "Es de certeza, porque lo palpa quien la examina",
+              "correcta": true,
+              "porque": "Correcto. El Manual MSD lo sitúa después de la semana 20."
+            },
+            {
+              "id": "d",
+              "texto": "No tiene valor si no se acompaña de una hCG en sangre",
+              "porque": "Falso. Los hallazgos de certeza confirman por sí solos."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué tienen en común los hallazgos de certeza?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Vienen del embrión o del feto",
+              "correcta": true,
+              "porque": "Correcto. Verlo, oír su corazón o palpar sus movimientos."
+            },
+            {
+              "id": "b",
+              "texto": "Los nota ella antes que nadie",
+              "porque": "Falso. Lo que ella nota es presuntivo."
+            },
+            {
+              "id": "c",
+              "texto": "Aparecen en las primeras dos semanas del embarazo",
+              "porque": "Falso. En esas semanas todavía no hay nada que ver ni oír."
+            },
+            {
+              "id": "d",
+              "texto": "Se encuentran solo con un examen vaginal",
+              "porque": "Falso. El cuello blando o azulado se ve así, y es solo probable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desde-cuando-orina",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuándo es más fiable una prueba de embarazo en orina?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Al día siguiente de la relación sexual",
+          "porque": "Falso. Ni siquiera hubo implantación, así que no hay hormona que medir."
+        },
+        {
+          "id": "b",
+          "texto": "Unos 5 días después de ovular",
+          "porque": "Falso. La orina la detecta desde unos 12 a 15 días después de ovular."
+        },
+        {
+          "id": "c",
+          "texto": "De 1 a 2 semanas después de la falta",
+          "correcta": true,
+          "porque": "Correcto. Para entonces casi siempre hay hormona de sobra en la orina."
+        },
+        {
+          "id": "d",
+          "texto": "Solo cuando ya pasaron 2 meses sin regla",
+          "porque": "Falso. No hace falta esperar tanto: retrasa los controles y las decisiones."
+        }
+      ],
+      "fuentes": [
+        "fda-prueba-embarazo",
+        "medline-prueba-embarazo"
+      ],
+      "seccion": "desde-cuando-detecta-la-prueba",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué diferencia hay entre la prueba en sangre y la de orina?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La de sangre dice en qué lugar está el embarazo",
+              "porque": "Falso. Ninguna de las dos lo dice: eso lo muestra la ecografía."
+            },
+            {
+              "id": "b",
+              "texto": "La de sangre lo detecta unos días antes",
+              "correcta": true,
+              "porque": "Correcto. Encuentra cantidades más pequeñas de la hormona."
+            },
+            {
+              "id": "c",
+              "texto": "La de orina es la que mide cuánta hormona hay",
+              "porque": "Falso. Es al revés: la de orina solo dice sí o no."
+            },
+            {
+              "id": "d",
+              "texto": "La de orina busca otra hormona",
+              "porque": "Falso. Las dos buscan la hCG."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Paola ovuló hace 6 días, según su aplicación, y hoy se hizo una prueba de orina: negativa. ¿Qué significa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que no hay embarazo en este ciclo",
+              "porque": "Falso. Es demasiado pronto para saberlo."
+            },
+            {
+              "id": "b",
+              "texto": "Que la prueba está dañada y conviene cambiar de marca",
+              "porque": "Falso. A los 6 días cualquier prueba de orina saldría negativa."
+            },
+            {
+              "id": "c",
+              "texto": "Que hay un embarazo que no avanza bien",
+              "porque": "Falso. Un negativo tan temprano no informa sobre un embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Que es muy pronto para que responda",
+              "correcta": true,
+              "porque": "Correcto. En orina se detecta desde unos 12 a 15 días después de ovular."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Lina tiene ciclos regulares de 28 días. La regla le debía llegar ayer y quiere hacerse hoy la prueba de orina. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que hoy no sirve en ningún caso",
+              "porque": "Falso. Hoy ya puede salir positiva."
+            },
+            {
+              "id": "b",
+              "texto": "Que un resultado de hoy, sea cual sea, es definitivo",
+              "porque": "Falso. Un negativo de hoy puede cambiar en pocos días."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede hacerla, y repetirla si sale negativa",
+              "correcta": true,
+              "porque": "Correcto. Un positivo casi siempre es un sí; un negativo tan pronto se repite."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo la de sangre funciona antes de una semana de retraso",
+              "porque": "Falso. La de orina detecta muchos embarazos desde la fecha de la regla."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Un compañero propone pedir siempre la prueba en sangre, \"porque es mejor\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene razón, porque la de orina falla con frecuencia",
+              "porque": "Falso. La de orina es muy buena si se hace a tiempo."
+            },
+            {
+              "id": "b",
+              "texto": "Que la de sangre solo sirve en el segundo trimestre",
+              "porque": "Falso. Detecta el embarazo incluso antes que la de orina."
+            },
+            {
+              "id": "c",
+              "texto": "Que la de orina basta casi siempre, si se hace a tiempo",
+              "correcta": true,
+              "porque": "Correcto. Es barata y rápida; la de sangre se reserva para cuando urge o hay dudas."
+            },
+            {
+              "id": "d",
+              "texto": "Que tiene razón, porque la de sangre dice además las semanas",
+              "porque": "Falso. Los valores varían demasiado para calcular las semanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negativo-temprano",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Diana tiene 2 días de retraso y una prueba de orina negativa. Se siente bien. ¿Cuál es la interpretación correcta?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No está embarazada y no necesita otra prueba",
+          "porque": "Falso. A los 2 días de retraso, varias embarazadas todavía tienen un negativo."
+        },
+        {
+          "id": "b",
+          "texto": "Puede ser pronto: se repite en unos días",
+          "correcta": true,
+          "porque": "Correcto. La hormona sube rápido, y en pocos días la prueba puede cambiar."
+        },
+        {
+          "id": "c",
+          "texto": "Está embarazada, porque ya tiene un retraso",
+          "porque": "Falso. Un retraso tiene muchas causas; por sí solo no lo confirma."
+        },
+        {
+          "id": "d",
+          "texto": "Hay que hacerle ya una ecografía por vagina",
+          "porque": "Falso. Sin síntomas, lo que corresponde es repetir la prueba."
+        }
+      ],
+      "fuentes": [
+        "fda-prueba-embarazo",
+        "medline-prueba-embarazo"
+      ],
+      "seccion": "un-negativo-no-siempre-es-un-no",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cuál es la causa más común de un falso negativo en orina?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Haber tomado antibióticos en esos días",
+              "porque": "Falso. Los antibióticos no cambian el resultado."
+            },
+            {
+              "id": "b",
+              "texto": "El efecto gancho, por exceso de hormona",
+              "porque": "Falso. Existe, pero es raro."
+            },
+            {
+              "id": "c",
+              "texto": "Estar tomando pastillas anticonceptivas",
+              "porque": "Falso. No cambian el resultado de la prueba."
+            },
+            {
+              "id": "d",
+              "texto": "Hacerla cuando todavía hay poca hormona",
+              "correcta": true,
+              "porque": "Correcto. Por eso, si la regla no llega, se repite."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Antes de la prueba, a Sara le pidieron beber un litro de agua \"para que saliera bastante orina\". Tiene una semana de retraso y salió negativa. ¿Qué pudo pasar?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El agua eliminó la hormona de la sangre",
+              "porque": "Falso. La hormona sigue en la sangre; lo que cambió es la orina."
+            },
+            {
+              "id": "b",
+              "texto": "La orina quedó diluida y tenía poca hormona",
+              "correcta": true,
+              "porque": "Correcto. Se repite con la primera orina de la mañana, que lleva más."
+            },
+            {
+              "id": "c",
+              "texto": "El agua causó un efecto gancho",
+              "porque": "Falso. Ese efecto se debe a demasiada hormona, no a la orina diluida."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: a la semana de retraso, ya no hay errores",
+              "porque": "Falso. Una orina muy diluida puede ocultarlo, y se repite."
+            }
+          ],
+          "fuentes": [
+            "sp-hcg",
+            "fda-prueba-embarazo"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "¿Qué es el efecto gancho en una prueba de embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un positivo causado por un medicamento con hCG",
+              "porque": "Falso. Eso es un falso positivo; el gancho da un negativo."
+            },
+            {
+              "id": "b",
+              "texto": "Un negativo porque el embarazo tiene pocos días",
+              "porque": "Falso. Eso es un negativo por poca hormona, que es lo contrario."
+            },
+            {
+              "id": "c",
+              "texto": "Un negativo porque hay tanta hormona que la prueba se satura",
+              "correcta": true,
+              "porque": "Correcto. Es raro; se sospecha si se piensa en una mola, y el laboratorio diluye la muestra."
+            },
+            {
+              "id": "d",
+              "texto": "Una raya tenue que aparece cuando el embarazo se está perdiendo",
+              "porque": "Falso. Una raya tenue es un positivo y no dice cómo va el embarazo."
+            }
+          ],
+          "fuentes": [
+            "sp-hcg",
+            "sp-diagnostico-embarazo"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Elena llega a urgencias pálida, con dolor abdominal súbito y un desmayo. Su prueba de orina es negativa. ¿Qué lectura es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El negativo permite pensar solo en causas digestivas o urinarias",
+              "porque": "Falso. Con ese cuadro, un negativo en orina no basta para dejar de pensar en un ectópico."
+            },
+            {
+              "id": "b",
+              "texto": "El negativo permite que espere su turno sentada",
+              "porque": "Falso. Está inestable: necesita atención inmediata, sea cual sea la prueba."
+            },
+            {
+              "id": "c",
+              "texto": "El negativo no descarta un ectópico: falta la de sangre",
+              "correcta": true,
+              "porque": "Correcto. Y mientras tanto se la atiende como una emergencia."
+            },
+            {
+              "id": "d",
+              "texto": "El negativo obliga a repetir la de orina en una semana",
+              "porque": "Falso. Eso vale para quien está bien; ella no puede esperar."
+            }
+          ],
+          "fuentes": [
+            "msd-ectopico",
+            "sp-diagnostico-embarazo"
+          ],
+          "seccion": "un-negativo-no-siempre-es-un-no"
+        }
+      ]
+    },
+    {
+      "id": "antes-de-radiografia",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Antes de una tomografía de abdomen a una mujer en edad fértil, ¿qué se hace?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Negarle el examen si hay alguna duda de embarazo",
+          "porque": "Falso. Si lo necesita, no se le niega: se conversa y se elige lo mejor."
+        },
+        {
+          "id": "b",
+          "texto": "Preguntarle si podría estar embarazada y ofrecer la prueba",
+          "correcta": true,
+          "porque": "Correcto. Así ella decide con información, y se puede elegir otro examen si sirve igual."
+        },
+        {
+          "id": "c",
+          "texto": "Preguntarle solo si tiene síntomas de embarazo",
+          "porque": "Falso. Muchas embarazadas no tienen síntomas al comienzo."
+        },
+        {
+          "id": "d",
+          "texto": "Hacerlo sin preguntar, porque la radiación no tiene ningún efecto",
+          "porque": "Falso. Suele ser muy inferior a la que daña, pero se pregunta siempre antes."
+        }
+      ],
+      "fuentes": [
+        "acog-723",
+        "msd-obstetrica"
+      ],
+      "seccion": "antes-de-una-radiografia-o-de-un-medicamento",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "A Nora le hicieron una radiografía de tórax y una semana después supo que estaba embarazada. Llora: cree que le hizo daño al bebé. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "\"Seguro no pasó nada, no hay nada que revisar\"",
+              "porque": "Falso. Lo más probable es que esté bien, pero se revisa qué estudio fue y en qué semana."
+            },
+            {
+              "id": "b",
+              "texto": "\"Es una razón médica para interrumpir el embarazo\"",
+              "porque": "Falso. Casi todos los estudios usan una radiación muy inferior a la que causa daño."
+            },
+            {
+              "id": "c",
+              "texto": "\"Casi siempre es muy poca radiación; revisemos cuál fue\"",
+              "correcta": true,
+              "porque": "Correcto. Se la tranquiliza con datos y se comprueba el estudio y la semana."
+            },
+            {
+              "id": "d",
+              "texto": "\"Debiste avisar que podías estar embarazada antes del examen\"",
+              "porque": "Falso. Ella no lo sabía; preguntar antes es tarea del equipo de salud."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué estudios de imagen no usan la radiación que preocupa en el embarazo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La tomografía y la radiografía",
+              "porque": "Falso. Las dos usan radiación."
+            },
+            {
+              "id": "b",
+              "texto": "La ecografía y la resonancia magnética",
+              "correcta": true,
+              "porque": "Correcto. Por eso son las preferidas, si responden la pregunta."
+            },
+            {
+              "id": "c",
+              "texto": "La resonancia y la medicina nuclear",
+              "porque": "Falso a medias: la resonancia no la usa, pero la medicina nuclear sí."
+            },
+            {
+              "id": "d",
+              "texto": "La ecografía y la tomografía de baja dosis",
+              "porque": "Falso a medias: la ecografía no la usa, pero la tomografía sí, aunque sea baja."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Carla, de 9 semanas, tiene un problema grave y el equipo cree que la tomografía es el examen que puede aclararlo. ¿Qué criterio es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Aplazarla hasta el parto, sea cual sea el riesgo para ella",
+              "porque": "Falso. Retrasar un diagnóstico grave la pone en peligro a ella y al embarazo."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerla sin decirle nada, para no preocuparla",
+              "porque": "Falso. Tiene derecho a saber y a decidir."
+            },
+            {
+              "id": "c",
+              "texto": "Cambiarla por una radiografía, que no tiene radiación",
+              "porque": "Falso. La radiografía también usa radiación, y quizá no responda la pregunta."
+            },
+            {
+              "id": "d",
+              "texto": "Explicarle por qué se necesita y hacerla si acepta",
+              "correcta": true,
+              "porque": "Correcto. Un estudio necesario no se niega por el embarazo, y su salud importa por ella misma."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se pregunta por un posible embarazo antes de indicar ciertos medicamentos?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque todos los medicamentos se prohíben en el embarazo",
+              "porque": "Falso. Muchos se usan, y suspender un tratamiento puede ser peligroso para ella."
+            },
+            {
+              "id": "b",
+              "texto": "Porque algunos pueden dañar al embrión",
+              "correcta": true,
+              "porque": "Correcto. Saberlo antes permite elegir otro o conversar con ella los riesgos."
+            },
+            {
+              "id": "c",
+              "texto": "Porque los medicamentos cambian la fecha de parto",
+              "porque": "Falso. La fecha depende de la regla y de la ecografía."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la mayoría hace que la prueba salga positiva",
+              "porque": "Falso. Solo lo hacen los que contienen hCG, como algunos para la fertilidad."
+            }
+          ],
+          "fuentes": [
+            "sp-diagnostico-embarazo",
+            "msd-obstetrica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numero-hcg",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Una hCG en sangre de 1100 mUI/mL, por sí sola, ¿qué permite afirmar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el embarazo tiene exactamente 5 semanas",
+          "porque": "Falso. Los valores normales varían mucho de una mujer a otra."
+        },
+        {
+          "id": "b",
+          "texto": "Que el embarazo está dentro del útero",
+          "porque": "Falso. La hCG no dice dónde está."
+        },
+        {
+          "id": "c",
+          "texto": "Que hay hormona del embarazo, y poco más",
+          "correcta": true,
+          "porque": "Correcto. Ni el lugar, ni las semanas, ni si avanza bien."
+        },
+        {
+          "id": "d",
+          "texto": "Que el embarazo se está perdiendo, porque es baja",
+          "porque": "Falso. Puede ser un embarazo sano y muy reciente."
+        }
+      ],
+      "fuentes": [
+        "nice-ng126",
+        "sp-hcg"
+      ],
+      "seccion": "que-no-dice-un-numero-de-hcg",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Julia tiene prueba positiva y dolor en un lado del abdomen. Su hCG es de 700 mUI/mL. Le dicen: \"está muy baja para un ectópico\". ¿Es correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí, porque un ectópico siempre tiene la hCG alta",
+              "porque": "Falso. Puede tenerla baja."
+            },
+            {
+              "id": "b",
+              "texto": "No: una hCG baja no descarta un ectópico",
+              "correcta": true,
+              "porque": "Correcto. Con dolor, se la valora de inmediato con ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Sí, si la próxima hCG sube bien",
+              "porque": "Falso. Un ectópico también puede subir bien."
+            },
+            {
+              "id": "d",
+              "texto": "No, porque con 700 seguro es un ectópico",
+              "porque": "Falso. Tampoco se puede asegurar: el número no dice dónde está."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué es la zona discriminatoria?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El valor de hCG que separa un ectópico de un embarazo sano",
+              "porque": "Falso. Ningún valor los separa."
+            },
+            {
+              "id": "b",
+              "texto": "El valor desde el que la ecografía vaginal debería ver un embarazo en el útero",
+              "correcta": true,
+              "porque": "Correcto. Hoy se prefiere un valor alto, de hasta 3500 mUI/mL."
+            },
+            {
+              "id": "c",
+              "texto": "El valor por debajo del cual la ecografía vaginal no se debe hacer nunca, aunque haya dolor",
+              "porque": "Falso. Con síntomas se hace sin importar el número."
+            },
+            {
+              "id": "d",
+              "texto": "El valor de hCG que indica que la prueba de orina es fiable",
+              "porque": "Falso. La orina detecta valores mucho más bajos."
+            }
+          ],
+          "fuentes": [
+            "aafp-ectopico-2020",
+            "msd-ectopico"
+          ],
+          "seccion": "la-zona-discriminatoria"
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Inés desea su embarazo y se siente bien. Su hCG es de 1800 mUI/mL y la ecografía vaginal todavía no ve nada. ¿Qué interpretación es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El embarazo se perdió, porque ya se debería ver",
+              "porque": "Falso. Con ese valor puede ser un embarazo sano y muy reciente."
+            },
+            {
+              "id": "b",
+              "texto": "Es un ectópico, porque pasó de 1500 y no se ve",
+              "porque": "Falso. Hoy se prefiere un valor de hasta 3500 para no equivocarse con un embarazo sano."
+            },
+            {
+              "id": "c",
+              "texto": "Es demasiado pronto, así que puede volver en un mes",
+              "porque": "Falso en la segunda parte. Puede ser pronto, pero un ectópico es posible y se sigue de cerca."
+            },
+            {
+              "id": "d",
+              "texto": "Todavía no se sabe dónde está, y se sigue de cerca",
+              "correcta": true,
+              "porque": "Correcto. Se repite la hCG a las 48 horas y se le dice adónde ir si algo cambia."
+            }
+          ],
+          "fuentes": [
+            "aafp-ectopico-2020",
+            "msd-ectopico"
+          ],
+          "seccion": "la-zona-discriminatoria"
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "alta",
+          "enunciado": "\"Si la hCG no se duplica en dos días, el embarazo no es viable\". ¿Qué hay de cierto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es cierto para todos los valores",
+              "porque": "Falso. Es una simplificación: muchos embarazos sanos suben menos."
+            },
+            {
+              "id": "b",
+              "texto": "Es una simplificación: muchos sanos suben menos",
+              "correcta": true,
+              "porque": "Correcto. Con un valor inicial bajo, casi todos suben al menos 49 % en 48 horas."
+            },
+            {
+              "id": "c",
+              "texto": "Es cierto solo si el valor inicial ya es muy alto ese día",
+              "porque": "Falso. Es al revés: cuanto más alto empieza, menos sube."
+            },
+            {
+              "id": "d",
+              "texto": "Es falso, porque la hCG no cambia en dos días",
+              "porque": "Falso. Al comienzo del embarazo sube rápido."
+            }
+          ],
+          "fuentes": [
+            "aafp-ectopico-2020",
+            "nice-ng126"
+          ],
+          "seccion": "cuanto-deberia-subir"
+        }
+      ]
+    },
+    {
+      "id": "contar-semanas",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "La última regla de Vera empezó el 2 de marzo de 2026 y está segura de la fecha. Hoy es 20 de mayo de 2026. ¿Cuánto tiene?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "9+2",
+          "porque": "Falso. Son 79 días; restar 2 semanas es contar desde la fecundación."
+        },
+        {
+          "id": "b",
+          "texto": "11+2",
+          "correcta": true,
+          "porque": "Correcto. Son 79 días: 11 semanas y 2 días."
+        },
+        {
+          "id": "c",
+          "texto": "12+0",
+          "porque": "Falso. No se redondea: van 11 semanas cumplidas."
+        },
+        {
+          "id": "d",
+          "texto": "13+2",
+          "porque": "Falso. Sumar 2 semanas no tiene sentido: ya se cuenta desde la última regla."
+        }
+      ],
+      "fuentes": [
+        "acog-crecimiento",
+        "acog-700"
+      ],
+      "seccion": "como-se-cuentan-las-semanas",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Desde qué día se cuenta la edad gestacional?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Desde el día de la relación sexual que ella recuerda",
+              "porque": "Falso. Ese día no siempre coincide con la fecundación, y no es la referencia."
+            },
+            {
+              "id": "b",
+              "texto": "Desde el último día de sangrado de la última regla",
+              "porque": "Falso. Se usa el primero, no el último."
+            },
+            {
+              "id": "c",
+              "texto": "Desde el primer día de la última regla",
+              "correcta": true,
+              "porque": "Correcto. Aunque ese día todavía no había embarazo."
+            },
+            {
+              "id": "d",
+              "texto": "Desde el primer día de retraso",
+              "porque": "Falso. Para entonces ya van unas 4 semanas."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Tania sabe con certeza que la fecundación fue hace 6 semanas exactas. ¿Qué edad gestacional tiene?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "4 semanas, porque se restan 2",
+              "porque": "Falso. Se suman: la última regla fue antes de la fecundación."
+            },
+            {
+              "id": "b",
+              "texto": "6 semanas, porque es la fecha real",
+              "porque": "Falso. Esa es la edad desde la fecundación, no la gestacional."
+            },
+            {
+              "id": "c",
+              "texto": "8 semanas, porque se suman unas 2",
+              "correcta": true,
+              "porque": "Correcto. La edad gestacional empieza a contar unas 2 semanas antes de la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "10 semanas, porque se suma un ciclo completo",
+              "porque": "Falso. La diferencia es de unas 2 semanas, no de 4."
+            }
+          ],
+          "fuentes": [
+            "sp-fecha-parto",
+            "msd-obstetrica"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿En cuál de estos casos es más fiable la última regla para calcular las semanas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Dejó las pastillas anticonceptivas hace un mes",
+              "porque": "Falso. Después de un método hormonal, la ovulación puede cambiar de fecha."
+            },
+            {
+              "id": "b",
+              "texto": "Recuerda el día y sus ciclos son regulares, de 28 días",
+              "correcta": true,
+              "porque": "Correcto. Es la situación que supone el cálculo."
+            },
+            {
+              "id": "c",
+              "texto": "Recuerda bien el día, pero sus ciclos van de 25 a 50 días",
+              "porque": "Falso. Con ciclos irregulares no se sabe cuándo ovuló."
+            },
+            {
+              "id": "d",
+              "texto": "La última \"regla\" fue un sangrado escaso y raro",
+              "porque": "Falso. Pudo ser un sangrado del comienzo del embarazo."
+            }
+          ],
+          "fuentes": [
+            "sp-fecha-parto",
+            "sp-eco-edad-gestacional"
+          ],
+          "seccion": "cuando-la-ultima-regla-engana"
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué las semanas se cuentan desde la última regla y no desde la fecundación?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la fecundación ocurre ese mismo día",
+              "porque": "Falso. Ocurre unas 2 semanas después, en un ciclo de 28 días."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el embrión se implanta durante la regla",
+              "porque": "Falso. La implantación ocurre después de la fecundación, y evita la regla siguiente."
+            },
+            {
+              "id": "c",
+              "texto": "Porque así el embarazo dura 266 días",
+              "porque": "Falso. Desde la última regla dura unos 280; los 266 se cuentan desde la fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el día de la regla se suele recordar",
+              "correcta": true,
+              "porque": "Correcto. El de la fecundación casi nunca se conoce."
+            }
+          ],
+          "fuentes": [
+            "acog-700",
+            "sp-fecha-parto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trimestres-limites",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Hasta cuándo va el primer trimestre?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hasta 13+6 en todas las fuentes",
+          "porque": "Falso. Ese es el límite de ACOG; la tabla de la OMS llega a la 12."
+        },
+        {
+          "id": "b",
+          "texto": "Hasta la semana 12 en todas las fuentes",
+          "porque": "Falso. Es lo que usa la OMS; ACOG llega a 13+6."
+        },
+        {
+          "id": "c",
+          "texto": "Hasta 13+6 para ACOG y hasta la 12 para la OMS",
+          "correcta": true,
+          "porque": "Correcto. Por eso conviene escribir la semana exacta."
+        },
+        {
+          "id": "d",
+          "texto": "Hasta la semana 16 para ACOG y hasta la 14 para la OMS",
+          "porque": "Falso. Las dos ponen el límite antes."
+        }
+      ],
+      "fuentes": [
+        "acog-crecimiento",
+        "oms-trimestres"
+      ],
+      "seccion": "los-trimestres",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Gloria tiene 13+3. En un informe dice \"primer trimestre\" y en otro, \"segundo\". ¿Quién se equivocó?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El primero, porque a las 13 semanas siempre es el segundo",
+              "porque": "Falso. Para ACOG, 13+3 todavía es el primero."
+            },
+            {
+              "id": "b",
+              "texto": "El segundo, porque el primer trimestre termina en la 14",
+              "porque": "Falso. Con la tabla de la OMS, la 13 ya es el segundo."
+            },
+            {
+              "id": "c",
+              "texto": "Quizá nadie: usaron fuentes con límites distintos",
+              "correcta": true,
+              "porque": "Correcto. Escribir 13+3 evita la confusión."
+            },
+            {
+              "id": "d",
+              "texto": "Los dos, porque a esa semana no se usa ninguno",
+              "porque": "Falso. Todas las semanas están en algún trimestre."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Desde qué semana empieza el tercer trimestre?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Desde la 24 para la OMS y para ACOG",
+              "porque": "Falso. Las dos lo ponen después."
+            },
+            {
+              "id": "b",
+              "texto": "Desde la 28, para la OMS y para ACOG",
+              "correcta": true,
+              "porque": "Correcto. En este límite coinciden; en el del primero, no."
+            },
+            {
+              "id": "c",
+              "texto": "Desde la 32 para la OMS y para ACOG",
+              "porque": "Falso. Empieza antes, en la 28."
+            },
+            {
+              "id": "d",
+              "texto": "Desde la 37 para la OMS y desde la 39 para ACOG",
+              "porque": "Falso. La 37 marca el término para la OMS, y la 39, el término completo de ACOG."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Un formato pide \"trimestre\" y Yaneth tiene 27+5. ¿Qué escribes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Tercer trimestre, porque 27+5 se redondea a 28",
+              "porque": "Falso. Se usan semanas cumplidas, sin redondear."
+            },
+            {
+              "id": "b",
+              "texto": "Primer trimestre, porque aún no llega a la mitad",
+              "porque": "Falso. La mitad es la semana 20, y el primero terminó mucho antes."
+            },
+            {
+              "id": "c",
+              "texto": "Segundo trimestre, y al lado 27+5",
+              "correcta": true,
+              "porque": "Correcto. Le faltan 2 días para la 28, y la semana exacta evita dudas."
+            },
+            {
+              "id": "d",
+              "texto": "Segundo trimestre para la OMS y tercero para ACOG",
+              "porque": "Falso. Para las dos, el tercero empieza en la 28."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Qué pide la Resolución 3280 sobre el comienzo de los controles?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que empiecen al terminar el primer trimestre",
+              "porque": "Falso. Es más tarde de lo que pide la norma."
+            },
+            {
+              "id": "b",
+              "texto": "Que empiecen antes de la semana 10",
+              "correcta": true,
+              "porque": "Correcto. Da una semana exacta, no un trimestre."
+            },
+            {
+              "id": "c",
+              "texto": "Que empiecen cuando ya se oye el corazón",
+              "porque": "Falso. No hace falta esperar a eso."
+            },
+            {
+              "id": "d",
+              "texto": "Que empiecen después de la ecografía de las 11 a 14 semanas",
+              "porque": "Falso. La ecografía se pide dentro del control, no antes de empezarlo."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fecha-280",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "La última regla de Andrea empezó el 5 de febrero de 2026. Sus ciclos son regulares, de 28 días. ¿Cuál es su fecha probable de parto?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "29 de octubre de 2026",
+          "porque": "Falso. Son 266 días, que se cuentan desde la fecundación."
+        },
+        {
+          "id": "b",
+          "texto": "5 de noviembre de 2026",
+          "porque": "Falso. Faltó sumar los 7 días."
+        },
+        {
+          "id": "c",
+          "texto": "12 de noviembre de 2026",
+          "correcta": true,
+          "porque": "Correcto. Sumar 280 días y la regla de Naegele dan lo mismo en este caso."
+        },
+        {
+          "id": "d",
+          "texto": "26 de noviembre de 2026",
+          "porque": "Falso. Son 294 días, que es cuando empieza el postérmino."
+        }
+      ],
+      "fuentes": [
+        "acog-700",
+        "msd-obstetrica",
+        "sp-fecha-parto"
+      ],
+      "seccion": "dos-formas-de-calcularla",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "¿Cómo se calcula la fecha probable de parto con la regla de Naegele?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se suman 14 días y se restan 3 meses",
+              "porque": "Falso. Se suman 7 días, no 14."
+            },
+            {
+              "id": "b",
+              "texto": "Se suman 7 días y se restan 3 meses",
+              "correcta": true,
+              "porque": "Correcto. Se parte del primer día de la última regla."
+            },
+            {
+              "id": "c",
+              "texto": "Se restan 7 días y se suman 3 meses",
+              "porque": "Falso. Los signos están al revés."
+            },
+            {
+              "id": "d",
+              "texto": "Se suman 9 meses desde el primer día de retraso",
+              "porque": "Falso. Se cuenta desde el primer día de la última regla, y faltan los 7 días."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Última regla: 20 de abril de 2026. Una aplicación dice 25 de enero de 2027 y tú, con la regla de Naegele, obtienes 27 de enero. ¿Qué explica la diferencia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La aplicación contó desde la fecundación",
+              "porque": "Falso. Contar desde ahí daría una diferencia de 2 semanas."
+            },
+            {
+              "id": "b",
+              "texto": "Hiciste mal la regla de Naegele",
+              "porque": "Falso. 20 de abril más 7 días, menos 3 meses, es 27 de enero."
+            },
+            {
+              "id": "c",
+              "texto": "Los meses no duran lo mismo, y la aplicación suma 280 días",
+              "correcta": true,
+              "porque": "Correcto. La diferencia va de 0 a 3 días; se usa la de 280."
+            },
+            {
+              "id": "d",
+              "texto": "La aplicación supone que sus ciclos duran 26 días, y no 28",
+              "porque": "Falso. Contó 280 días, que es lo de un ciclo de 28."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué significa que la fecha de parto sea \"probable\"?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que solo es válida si se confirma con la hCG",
+              "porque": "Falso. La hCG no sirve para calcular la fecha."
+            },
+            {
+              "id": "b",
+              "texto": "Que es una referencia: puede nacer antes o después",
+              "correcta": true,
+              "porque": "Correcto. Marca las 40 semanas, no una cita."
+            },
+            {
+              "id": "c",
+              "texto": "Que cambia en cada control según el tamaño del bebé",
+              "porque": "Falso. Una vez fijada, no se mueve."
+            },
+            {
+              "id": "d",
+              "texto": "Que a partir de ese día el embarazo es postérmino",
+              "porque": "Falso. El postérmino empieza dos semanas después, en 42+0."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Pilar pasó ayer su fecha probable de parto y está asustada porque \"ya se le pasó el bebé\". Está bien y va a sus controles. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que tiene razón, y que ayer debió nacer",
+              "porque": "Falso. La fecha es una referencia, no un límite."
+            },
+            {
+              "id": "b",
+              "texto": "Que ya no necesita más controles hasta que tenga dolores",
+              "porque": "Falso. Los controles siguen, y son importantes en estas semanas."
+            },
+            {
+              "id": "c",
+              "texto": "Que puede nacer unos días después, y que siga sus controles",
+              "correcta": true,
+              "porque": "Correcto. También conviene que sepa con qué señales ir a urgencias."
+            },
+            {
+              "id": "d",
+              "texto": "Que la fecha estaba mal calculada y que hay que cambiarla ahora",
+              "porque": "Falso. Que no haya nacido ese día no significa que esté mal, y no se cambia al final."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ciclos-distintos",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "La última regla de Olga empezó el 6 de julio de 2026. Sus ciclos son regulares, de 35 días. Con ciclos de 28 sería el 12 de abril de 2027. ¿Cuál es la suya?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "5 de abril de 2027",
+          "porque": "Falso. Se restaron 7 días; con ciclos largos se suman."
+        },
+        {
+          "id": "b",
+          "texto": "12 de abril de 2027",
+          "porque": "Falso. Supone que ovuló el día 14, y con ciclos de 35 ovula más tarde."
+        },
+        {
+          "id": "c",
+          "texto": "19 de abril de 2027",
+          "correcta": true,
+          "porque": "Correcto. Se suman los 7 días que sus ciclos tienen de más."
+        },
+        {
+          "id": "d",
+          "texto": "17 de mayo de 2027",
+          "porque": "Falso. Se sumó un ciclo entero; solo se suma la diferencia con 28."
+        }
+      ],
+      "fuentes": [
+        "msd-obstetrica",
+        "sp-fecha-parto"
+      ],
+      "seccion": "si-sus-ciclos-son-mas-cortos-o-mas-largos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se corrige la fecha si los ciclos regulares no duran 28 días?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque el embarazo dura más en quien tiene ciclos largos",
+              "porque": "Falso. Lo que cambia es el día en que ovuló, no la duración desde la fecundación."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la cuenta supone que ovuló el día 14",
+              "correcta": true,
+              "porque": "Correcto. Con ciclos más largos suele ovular después, y con más cortos, antes."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la regla duró más días de lo normal",
+              "porque": "Falso. Importa la duración del ciclo, no la del sangrado."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la hCG tarda más en aparecer",
+              "porque": "Falso. La fecha no depende de la hCG."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A Mónica le transfirieron un embrión de 5 días el 1 de septiembre de 2026. ¿Cómo se calcula su fecha probable de parto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sumando 280 días a la transferencia",
+              "porque": "Falso. Los 280 se cuentan desde la última regla."
+            },
+            {
+              "id": "b",
+              "texto": "Sumando 266 días a la transferencia",
+              "porque": "Falso. Los 266 son desde la fecundación, y el embrión ya tenía 5 días."
+            },
+            {
+              "id": "c",
+              "texto": "Sumando 261 días a la transferencia",
+              "correcta": true,
+              "porque": "Correcto. Son los 266 días menos los 5 que ya tenía: el 20 de mayo de 2027."
+            },
+            {
+              "id": "d",
+              "texto": "Esperando la ecografía, que manda sobre la transferencia",
+              "porque": "Falso. En la fecundación in vitro se usa siempre la fecha de la transferencia."
+            }
+          ],
+          "fuentes": [
+            "acog-700",
+            "sp-fecha-parto"
+          ],
+          "seccion": "si-se-conoce-el-dia-de-la-fecundacion"
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Los ciclos de Karen van de 24 a 60 días. Recuerda bien su última regla y pide su fecha probable de parto. ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sumar 280 días, porque recuerda la fecha",
+              "porque": "Falso. Recordarla no basta: no se sabe cuándo ovuló."
+            },
+            {
+              "id": "b",
+              "texto": "Sumar 280 días y después 14, por el promedio de sus ciclos",
+              "porque": "Falso. La corrección solo vale con ciclos regulares."
+            },
+            {
+              "id": "c",
+              "texto": "Usar una ecografía temprana para fijarla",
+              "correcta": true,
+              "porque": "Correcto. Con ciclos irregulares, la medida del embrión es más fiable."
+            },
+            {
+              "id": "d",
+              "texto": "Medir la hCG para saber cuántas semanas tiene",
+              "porque": "Falso. Los valores varían demasiado para calcular semanas."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Con ciclos regulares de 24 días, ¿qué se hace con la fecha que sale al sumar 280 días?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se le restan 4 días",
+              "correcta": true,
+              "porque": "Correcto. Sus ciclos duran 4 días menos que 28."
+            },
+            {
+              "id": "b",
+              "texto": "Se le suman 4 días",
+              "porque": "Falso. Se suman cuando los ciclos son más largos."
+            },
+            {
+              "id": "c",
+              "texto": "Se le restan los 24 días",
+              "porque": "Falso. Se resta la diferencia con 28, no el ciclo entero."
+            },
+            {
+              "id": "d",
+              "texto": "Se deja igual, porque es regular",
+              "porque": "Falso. Ser regular permite corregirla, no evita la corrección."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "margen-datacion",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Por la última regla, Sofía tiene 8+4. La primera ecografía mide 7+4. Según ACOG, ¿qué fecha se usa?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La de la regla, porque difieren en una sola semana",
+          "porque": "Falso. Son 7 días, y hasta 8+6 el margen es de 5."
+        },
+        {
+          "id": "b",
+          "texto": "La de la ecografía, porque pasa de 5 días",
+          "correcta": true,
+          "porque": "Correcto. Hasta 8+6, una diferencia de más de 5 días cambia la fecha."
+        },
+        {
+          "id": "c",
+          "texto": "El punto medio entre las dos fechas",
+          "porque": "Falso. No se promedian: se elige una."
+        },
+        {
+          "id": "d",
+          "texto": "La de la hCG, que decide entre las dos",
+          "porque": "Falso. La hCG no sirve para calcular las semanas."
+        }
+      ],
+      "fuentes": [
+        "acog-700",
+        "msd-obstetrica"
+      ],
+      "seccion": "si-la-ecografia-no-coincide-con-la-regla",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Por la última regla, Eva tiene 12+0. La primera ecografía mide 11+3. Según ACOG, ¿qué fecha se usa?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La de la ecografía, porque siempre manda",
+              "porque": "Falso. Manda solo si la diferencia pasa el margen."
+            },
+            {
+              "id": "b",
+              "texto": "La de la regla, porque son solo 4 días",
+              "correcta": true,
+              "porque": "Correcto. Entre 9+0 y 15+6 se cambia si pasa de 7 días."
+            },
+            {
+              "id": "c",
+              "texto": "La de la ecografía, porque pasa de 3 días",
+              "porque": "Falso. A esa semana el margen es de 7 días."
+            },
+            {
+              "id": "d",
+              "texto": "Ninguna: se repite la ecografía hasta que coincidan",
+              "porque": "Falso. Una diferencia pequeña es normal, y no hace falta que coincidan."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "¿Por qué el margen para cambiar la fecha crece con las semanas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la regla se vuelve más fiable con el tiempo",
+              "porque": "Falso. La regla es la misma; lo que cambia es la ecografía."
+            },
+            {
+              "id": "b",
+              "texto": "Porque la ecografía se vuelve menos exacta para datar",
+              "correcta": true,
+              "porque": "Correcto. Al avanzar, el tamaño depende también de cómo crece cada bebé."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la hCG baja después del primer trimestre",
+              "porque": "Falso. Es cierto que baja, pero la fecha no depende de ella."
+            },
+            {
+              "id": "d",
+              "texto": "Porque los equipos de ecografía no miden bien a los bebés grandes",
+              "porque": "Falso. Miden bien; lo que varía es el tamaño entre bebés de la misma edad."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Según ACOG, ¿cuándo se cambia la fecha si la primera ecografía se hace a las 18 semanas por la última regla?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Si difieren en más de 5 días",
+              "porque": "Falso. Ese margen vale hasta 8+6."
+            },
+            {
+              "id": "b",
+              "texto": "Si difieren en más de 7 días",
+              "porque": "Falso. Ese margen va de 9+0 a 15+6."
+            },
+            {
+              "id": "c",
+              "texto": "Si difieren en más de 10 días",
+              "correcta": true,
+              "porque": "Correcto. Es el margen de 16+0 a 21+6."
+            },
+            {
+              "id": "d",
+              "texto": "Si difieren en más de 21 días",
+              "porque": "Falso. Ese margen es desde 28+0."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Por la regla tiene 10+0 y su primera ecografía mide 8+6. Laura oye que le \"bajaron\" las semanas y teme que el bebé vaya atrasado. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el bebé crece poco y hay que vigilarlo",
+              "porque": "Falso. En esta primera ecografía lo más probable es que la cuenta estuviera corrida."
+            },
+            {
+              "id": "b",
+              "texto": "Que se corrigió la cuenta, porque pasó de 7 días",
+              "correcta": true,
+              "porque": "Correcto. Son 8 días. Quizá ovuló más tarde de lo que supone el cálculo."
+            },
+            {
+              "id": "c",
+              "texto": "Que la ecografía falló y se mantiene la fecha de la regla",
+              "porque": "Falso. Son 8 días, y a esa semana el margen es de 7."
+            },
+            {
+              "id": "d",
+              "texto": "Que se equivocó al dar la fecha de su regla",
+              "porque": "Falso. Puede haberla dado bien y haber ovulado más tarde; no se la culpa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fecha-fija",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "La fecha de Ruth se fijó con una ecografía a las 9 semanas. Hoy tiene 33+0 y el bebé mide como de 30+0. ¿Qué se hace con la fecha?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se cambia, porque difieren en 21 días",
+          "porque": "Falso. Ese margen es para una primera ecografía tardía, no cuando ya hubo una temprana."
+        },
+        {
+          "id": "b",
+          "texto": "Se cambia por el punto medio, 31+3",
+          "porque": "Falso. No se promedian las fechas."
+        },
+        {
+          "id": "c",
+          "texto": "Se deja igual, y se estudia cómo está creciendo",
+          "correcta": true,
+          "porque": "Correcto. Con una fecha segura, medir menos hace pensar en un problema de crecimiento."
+        },
+        {
+          "id": "d",
+          "texto": "Se deja igual, y se repite la ecografía después del parto",
+          "porque": "Falso en la segunda parte. Hay que estudiar el crecimiento ahora."
+        }
+      ],
+      "fuentes": [
+        "acog-700",
+        "sp-eco-edad-gestacional",
+        "msd-obstetrica"
+      ],
+      "seccion": "una-vez-fijada-no-se-mueve",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué riesgo tiene cambiar la fecha con una ecografía tardía?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que ella pierda los controles que ya tuvo",
+              "porque": "Falso. Los controles hechos no se pierden; el riesgo es clínico."
+            },
+            {
+              "id": "b",
+              "texto": "Que se pase por alto un bebé que crece poco",
+              "correcta": true,
+              "porque": "Correcto. Al \"quitarle\" semanas, un bebé pequeño parecería normal."
+            },
+            {
+              "id": "c",
+              "texto": "Que la hCG deje de ser útil para calcular las semanas",
+              "porque": "Falso. Nunca sirvió para eso."
+            },
+            {
+              "id": "d",
+              "texto": "Que se adelante el parto por el cambio",
+              "porque": "Falso. Cambiar un número no adelanta el parto, pero sí puede llevar a malas decisiones."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Irene llega a su primer control con 30+0 por la última regla, sin ecografías. La de hoy mide 28+6. ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Cambiar la fecha a 28+6, porque es su primera ecografía",
+              "porque": "Falso. Son 8 días, y desde 28+0 el margen es de más de 21."
+            },
+            {
+              "id": "b",
+              "texto": "Dar la fecha por segura, porque la diferencia con la regla es pequeña",
+              "porque": "Falso. Sin ecografía antes de 22+0, ACOG la considera mal datada."
+            },
+            {
+              "id": "c",
+              "texto": "Dejar la de la regla, y repetir la ecografía para ver si crece",
+              "correcta": true,
+              "porque": "Correcto. La fecha es poco segura, y el crecimiento se comprueba en el tiempo."
+            },
+            {
+              "id": "d",
+              "texto": "Dejar la de la regla y no hacer más ecografías",
+              "porque": "Falso. Con una fecha poco segura, repetirla ayuda a ver el crecimiento."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "baja",
+          "enunciado": "Un embarazo tiene ecografías a las 8, 20 y 32 semanas. ¿Cuál se usa para fijar la fecha?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La de las 8 semanas, la primera",
+              "correcta": true,
+              "porque": "Correcto. Es la más exacta; las otras no la mueven."
+            },
+            {
+              "id": "b",
+              "texto": "La de las 20 semanas, la más detallada",
+              "porque": "Falso. Sirve para mirar la anatomía; ya había una más temprana."
+            },
+            {
+              "id": "c",
+              "texto": "La de las 32 semanas, la más reciente",
+              "porque": "Falso. Es la menos exacta de las tres para datar."
+            },
+            {
+              "id": "d",
+              "texto": "El promedio de las tres",
+              "porque": "Falso. No se promedian: se usa la primera."
+            }
+          ],
+          "fuentes": [
+            "acog-700",
+            "msd-obstetrica"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "ACOG llama \"mal datado\" a un embarazo. ¿Qué quiere decir?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que ella no recuerda ninguna fecha",
+              "porque": "Falso. Puede recordarla y aun así faltar la ecografía que la confirme."
+            },
+            {
+              "id": "b",
+              "texto": "Que la fecha probable de parto ya pasó",
+              "porque": "Falso. Eso no dice nada sobre cómo se calculó."
+            },
+            {
+              "id": "c",
+              "texto": "Que no tuvo una ecografía que confirme la fecha antes de 22+0",
+              "correcta": true,
+              "porque": "Correcto. Después de esa semana, el tamaño dice menos sobre la edad."
+            },
+            {
+              "id": "d",
+              "texto": "Que la regla y la primera ecografía difieren en unos pocos días",
+              "porque": "Falso. Una diferencia pequeña es normal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quien-no-espera",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Cuatro mujeres con prueba positiva llaman a la misma hora. ¿Quién es la emergencia?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La que tiene náuseas y vomitó una vez hoy",
+          "porque": "Falso. Es frecuente al comienzo; se le explica cuándo consultar."
+        },
+        {
+          "id": "b",
+          "texto": "La que tiene las mamas muy sensibles desde ayer",
+          "porque": "Falso. Es un cambio esperable."
+        },
+        {
+          "id": "c",
+          "texto": "La que se mareó y tiene dolor en el hombro",
+          "correcta": true,
+          "porque": "Correcto. Sugiere un ectópico roto que sangra por dentro."
+        },
+        {
+          "id": "d",
+          "texto": "La que orina con más frecuencia y sin ardor",
+          "porque": "Falso. Es un cambio frecuente, sin señales de peligro."
+        }
+      ],
+      "fuentes": [
+        "nice-ng126",
+        "sp-ectopico",
+        "rcog-ectopico"
+      ],
+      "seccion": "dolor-o-sangrado-a-quien-no-se-le-dice-espere",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Milena, de 6 semanas, tiene un dolor súbito y fuerte en el abdomen, está pálida y su pulso va rápido. No sangra por la vagina. ¿Qué lectura es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sin sangrado por la vagina, un ectópico es poco probable",
+              "porque": "Falso. Puede sangrar por dentro sin que se vea nada."
+            },
+            {
+              "id": "b",
+              "texto": "Hay que medir la hCG hoy y otra vez en dos días",
+              "porque": "Falso. Ese seguimiento es solo para quien está estable."
+            },
+            {
+              "id": "c",
+              "texto": "Es una emergencia, aunque no se vea sangre",
+              "correcta": true,
+              "porque": "Correcto. Va a urgencias de un hospital con cirugía, acompañada y en ambulancia."
+            },
+            {
+              "id": "d",
+              "texto": "Es un dolor de ligamentos, propio de estas semanas",
+              "porque": "Falso. Un dolor súbito con palidez y pulso rápido no se atribuye al embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "\"No tiene factores de riesgo, así que no es un ectópico\". ¿Qué hay de cierto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es cierto si es su primer embarazo",
+              "porque": "Falso. Puede ocurrir en el primero."
+            },
+            {
+              "id": "b",
+              "texto": "Es falso: muchas con un ectópico no tenían ninguno",
+              "correcta": true,
+              "porque": "Correcto. Entre un tercio y la mitad, según la fuente."
+            },
+            {
+              "id": "c",
+              "texto": "Es cierto si usaba un método anticonceptivo",
+              "porque": "Falso. Usar un método no lo descarta; con un DIU hay que pensar más en él."
+            },
+            {
+              "id": "d",
+              "texto": "Es falso, porque todas las embarazadas tienen el mismo riesgo",
+              "porque": "Falso. El riesgo sí cambia; lo que no hay es riesgo cero."
+            }
+          ],
+          "fuentes": [
+            "nice-ng126",
+            "aafp-ectopico-2020"
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Patricia, de 5 semanas, tiene un sangrado escaso, sin dolor. ¿Qué recomienda la guía colombiana de 2013?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar en casa y repetir la prueba en una semana",
+              "porque": "Falso para la guía colombiana. NICE lo admite en un caso muy concreto, sin dolor ni factores de riesgo."
+            },
+            {
+              "id": "b",
+              "texto": "Consultar por urgencias, aunque sea poco",
+              "correcta": true,
+              "porque": "Correcto. La guía no hace excepciones con el sangrado en el embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Reposo en cama y consulta solo si aparece dolor",
+              "porque": "Falso. La guía pide consultar por el sangrado, con dolor o sin él."
+            },
+            {
+              "id": "d",
+              "texto": "Contarlo en el próximo control prenatal",
+              "porque": "Falso. No se deja para otro día."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "nice-ng126"
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Una embarazada sin síntomas tuvo un ectópico hace dos años. ¿Qué recomienda la guía colombiana?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Lo mismo que a las demás, porque no tiene síntomas",
+              "porque": "Falso. Su antecedente aumenta el riesgo, y un ectópico puede no dar síntomas."
+            },
+            {
+              "id": "b",
+              "texto": "Hospitalizarla hasta las 12 semanas",
+              "porque": "Falso. Sin síntomas no hace falta; lo que se adelanta es la ecografía."
+            },
+            {
+              "id": "c",
+              "texto": "Una ecografía por vagina temprana, para ubicarlo",
+              "correcta": true,
+              "porque": "Correcto. También se le explican las señales para ir a urgencias."
+            },
+            {
+              "id": "d",
+              "texto": "Una ecografía cuando ya se oiga el corazón por el abdomen",
+              "porque": "Falso. Sería tarde: se quiere saber pronto dónde está."
+            }
+          ],
+          "fuentes": [
+            "gpc-embarazo-2013",
+            "sp-ectopico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "localizacion-desconocida",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué es un embarazo de localización desconocida?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un embarazo que se perdió antes de verse en la ecografía",
+          "porque": "Falso. Es una de las posibilidades, pero no se sabe todavía."
+        },
+        {
+          "id": "b",
+          "texto": "Un ectópico que está en un sitio poco frecuente",
+          "porque": "Falso. Puede ser un ectópico, pero también uno normal muy reciente."
+        },
+        {
+          "id": "c",
+          "texto": "Una prueba positiva sin que la ecografía vea dónde está",
+          "correcta": true,
+          "porque": "Correcto. Es una situación pasajera, que hay que aclarar."
+        },
+        {
+          "id": "d",
+          "texto": "Una prueba positiva en quien todavía no tiene ecografía",
+          "porque": "Falso. Hace falta haber hecho la ecografía y no haberlo visto."
+        }
+      ],
+      "fuentes": [
+        "aafp-ectopico-2020",
+        "nice-ng126"
+      ],
+      "seccion": "embarazo-de-localizacion-desconocida",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Adriana está estable y sin dolor. La ecografía no ve el embarazo. Su hCG pasó de 900 a 1530 en 48 horas, un 70 % más. Según NICE, ¿qué interpretación es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Está en el útero, y se cierra el seguimiento desde hoy",
+              "porque": "Falso. Es probable, pero no está demostrado."
+            },
+            {
+              "id": "b",
+              "texto": "Es un ectópico, porque no llegó a duplicarse",
+              "porque": "Falso. Subir más de 63 % hace probable que esté en el útero."
+            },
+            {
+              "id": "c",
+              "texto": "Es probable que sea uterino, y falta comprobarlo",
+              "correcta": true,
+              "porque": "Correcto. Se hace una ecografía entre 7 y 14 días después, antes si llega a 1500, como aquí."
+            },
+            {
+              "id": "d",
+              "texto": "Se está perdiendo, porque la subida es lenta",
+              "porque": "Falso. Una subida de 70 % en 48 horas no sugiere eso."
+            }
+          ],
+          "fuentes": [
+            "nice-ng126"
+          ],
+          "seccion": "como-se-sigue"
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Beatriz está estable. La ecografía no ve el embarazo y su hCG pasó de 1200 a 1500 en 48 horas, un 25 % más. ¿Qué corresponde, según NICE?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Esperar 14 días y repetir la prueba de orina",
+              "porque": "Falso. Eso es para cuando la hCG baja más de la mitad."
+            },
+            {
+              "id": "b",
+              "texto": "Una revisión en las 24 horas siguientes",
+              "correcta": true,
+              "porque": "Correcto. Sube menos de 63 %: no aclara nada, y un ectópico sigue siendo posible."
+            },
+            {
+              "id": "c",
+              "texto": "Tranquilizarla y citarla en un mes, porque subió",
+              "porque": "Falso. Subir poco no tranquiliza."
+            },
+            {
+              "id": "d",
+              "texto": "Decirle que perdió el embarazo",
+              "porque": "Falso. No se puede asegurar con esos valores."
+            }
+          ],
+          "fuentes": [
+            "nice-ng126"
+          ],
+          "seccion": "como-se-sigue"
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "A una paciente estable le dicen: \"en la ecografía no hay nada, así que no está embarazada\". Su prueba fue positiva. ¿Cuál es el error?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Ninguno: la ecografía manda sobre la prueba",
+              "porque": "Falso. No verlo no significa que no esté."
+            },
+            {
+              "id": "b",
+              "texto": "La prueba positiva asegura que está en el útero",
+              "porque": "Falso. La prueba no dice dónde está."
+            },
+            {
+              "id": "c",
+              "texto": "Faltó decirle que es un ectópico",
+              "porque": "Falso. Todavía no se sabe."
+            },
+            {
+              "id": "d",
+              "texto": "Puede haber un embarazo que aún no se ve",
+              "correcta": true,
+              "porque": "Correcto. Puede ser muy pronto, estarse perdiendo o ser un ectópico, y se sigue hasta saberlo."
+            }
+          ],
+          "fuentes": [
+            "nice-ng126"
+          ],
+          "seccion": "que-no-significa"
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Ayer, a Claudia le dijeron que su hCG \"subió muy bien\" y se fue a casa. Hoy llama: tiene un dolor abdominal nuevo. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que espere a la ecografía de la semana entrante",
+              "porque": "Falso. Un síntoma nuevo cambia el plan, aunque los números fueran buenos."
+            },
+            {
+              "id": "b",
+              "texto": "Que repita la hCG mañana, para completar las 48 horas",
+              "porque": "Falso. Mandan los síntomas, no el calendario de la hCG."
+            },
+            {
+              "id": "c",
+              "texto": "Que vaya ahora, sin importar el número de ayer",
+              "correcta": true,
+              "porque": "Correcto. Una hCG que sube bien no descarta un ectópico."
+            },
+            {
+              "id": "d",
+              "texto": "Que tome algo para el dolor y llame si no mejora",
+              "porque": "Falso. Puede ser un ectópico, y no se resuelve por teléfono."
+            }
+          ],
+          "fuentes": [
+            "nice-ng126"
+          ],
+          "seccion": "como-se-sigue"
+        }
+      ]
+    },
+    {
+      "id": "dar-noticia",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "caso",
+      "enunciado": "La prueba de Natalia es positiva. Está sola contigo y espera el resultado. ¿Qué frase es la mejor para empezar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "\"¡Felicitaciones, vas a ser mamá!\"",
+          "porque": "Falso. Supone que es una buena noticia y que va a continuar."
+        },
+        {
+          "id": "b",
+          "texto": "\"La prueba salió positiva: hay un embarazo\"",
+          "correcta": true,
+          "porque": "Correcto. Es clara y neutra. Después se calla, se espera y se le pregunta cómo se siente."
+        },
+        {
+          "id": "c",
+          "texto": "\"Lo siento mucho, salió positiva\"",
+          "porque": "Falso. Supone que es una mala noticia."
+        },
+        {
+          "id": "d",
+          "texto": "\"Salió positiva. ¿Ya sabes si lo vas a tener?\"",
+          "porque": "Falso. La presiona a decidir antes de saber cómo se siente."
+        }
+      ],
+      "fuentes": [
+        "sp-diagnostico-embarazo",
+        "res-3280-2018"
+      ],
+      "seccion": "dar-la-noticia",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "La mamá de Valeria, de 19 años, pide el resultado de su hija en el pasillo: \"yo la traje, tengo derecho\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se lo das, porque la trajo y la acompañó",
+              "porque": "Falso. El resultado es de Valeria, y ella decide quién lo sabe."
+            },
+            {
+              "id": "b",
+              "texto": "Le dices que salió negativa, para evitar un problema",
+              "porque": "Falso. Mentir no protege a nadie y rompe la confianza."
+            },
+            {
+              "id": "c",
+              "texto": "Le explicas que hablarás primero con su hija, a solas",
+              "correcta": true,
+              "porque": "Correcto. Así Valeria lo sabe antes que nadie y decide a quién contárselo."
+            },
+            {
+              "id": "d",
+              "texto": "Las reúnes a las dos en el consultorio y lo dices una sola vez",
+              "porque": "Falso. Valeria no tendría un momento privado para reaccionar o contar algo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué no conviene felicitar al dar un resultado positivo?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque está prohibido por la Resolución 3280",
+              "porque": "Falso. La norma pide preguntar si el embarazo es deseado; no prohíbe esa palabra."
+            },
+            {
+              "id": "b",
+              "texto": "Porque un falso positivo es muy frecuente",
+              "porque": "Falso. Es raro."
+            },
+            {
+              "id": "c",
+              "texto": "Porque todavía es posible que pierda el embarazo",
+              "porque": "Falso como motivo. Es posible, pero la razón es que no se sabe qué siente ella."
+            },
+            {
+              "id": "d",
+              "texto": "Porque supone lo que ella siente sin preguntarle",
+              "correcta": true,
+              "porque": "Correcto. Puede ser alegría, miedo o un golpe."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "media",
+          "enunciado": "Al saber que está embarazada, Lorena se queda callada y mira al piso. ¿Qué respuesta es mejor?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Explicarle enseguida los controles, los exámenes y las vitaminas",
+              "porque": "Falso. Todavía no puede escuchar tanto, y supone que va a continuar."
+            },
+            {
+              "id": "b",
+              "texto": "Decirle que con el tiempo se va a alegrar",
+              "porque": "Falso. Supone lo que va a sentir y cierra la conversación."
+            },
+            {
+              "id": "c",
+              "texto": "Darle un momento, y después preguntarle cómo se siente",
+              "correcta": true,
+              "porque": "Correcto. El silencio también es una respuesta, y no hay que llenarlo."
+            },
+            {
+              "id": "d",
+              "texto": "Llamar a su pareja para que la acompañe",
+              "porque": "Falso. Eso lo decide ella, y su pareja puede ser parte del problema."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "dificultad": "media",
+          "enunciado": "Además de cómo se siente, ¿qué conviene averiguar a solas al dar la noticia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Por qué no usó un método anticonceptivo",
+              "porque": "Falso. Suena a reproche y no la ayuda ahora."
+            },
+            {
+              "id": "b",
+              "texto": "Quién la apoya y si alguien la presiona",
+              "correcta": true,
+              "porque": "Correcto. La noticia puede aumentar el peligro si vive con quien la agrede."
+            },
+            {
+              "id": "c",
+              "texto": "Quién es el padre y si él está de acuerdo",
+              "porque": "Falso. Puede contarlo si quiere, pero no es un requisito para atenderla."
+            },
+            {
+              "id": "d",
+              "texto": "Qué piensa hacer, para dejarlo escrito ese mismo día",
+              "porque": "Falso. No tiene que decidir en ese momento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opciones-colombia",
+      "tema": "diagnostico-embarazo-edad-gestacional",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "Según la Sentencia C-055 de 2022, ¿qué se necesita en Colombia para interrumpir un embarazo de 12 semanas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que un médico certifique un peligro para su salud",
+          "porque": "Falso. Las causales se piden después de la semana 24."
+        },
+        {
+          "id": "b",
+          "texto": "La decisión de ella, sin dar un motivo",
+          "correcta": true,
+          "porque": "Correcto. Hasta la semana 24 no se exige ninguna causal."
+        },
+        {
+          "id": "c",
+          "texto": "El permiso escrito de su pareja o de un familiar",
+          "porque": "Falso. No se le pide a nadie más."
+        },
+        {
+          "id": "d",
+          "texto": "Asistir primero a una asesoría obligatoria",
+          "porque": "Falso. Está disponible si la quiere, pero no es obligatoria."
+        }
+      ],
+      "fuentes": [
+        "c-055-2022",
+        "res-1575-2026"
+      ],
+      "seccion": "que-dice-la-ley",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Gina, de 8 semanas, dice: \"no sé qué hacer\". ¿Qué respuesta cumple la norma colombiana?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Contarle qué hicieron otras mujeres en su situación, para orientarla",
+              "porque": "Falso. Eso la empuja; la información debe ser imparcial."
+            },
+            {
+              "id": "b",
+              "texto": "Explicarle solo la interrupción, porque dudó",
+              "porque": "Falso. Dudar no es haber decidido: se explican todas."
+            },
+            {
+              "id": "c",
+              "texto": "Explicarle todas sus opciones, sin inclinarla",
+              "correcta": true,
+              "porque": "Correcto. Continuar y criar, continuar y dar en adopción, o interrumpir."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que vuelva cuando haya decidido",
+              "porque": "Falso. Necesita la información para decidir, y el tiempo cuenta."
+            }
+          ],
+          "fuentes": [
+            "res-1575-2026"
+          ],
+          "seccion": "sus-opciones-en-colombia"
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Después de la semana 24, ¿en qué casos abortar no es delito en Colombia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "En ninguno: el límite no tiene excepciones",
+              "porque": "Falso. La sentencia mantiene tres."
+            },
+            {
+              "id": "b",
+              "texto": "En cualquiera, si ella lo solicita por escrito",
+              "porque": "Falso. Después de la 24 debe existir una de las tres causales."
+            },
+            {
+              "id": "c",
+              "texto": "Peligro para ella, malformación inviable o violencia sexual",
+              "correcta": true,
+              "porque": "Correcto. Son las tres que vienen de la Sentencia C-355 de 2006."
+            },
+            {
+              "id": "d",
+              "texto": "Solo si hay peligro para la vida de la mujer, no para su salud",
+              "porque": "Falso. Incluye el peligro para su salud, y hay otras dos causales."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una niña de 13 años tiene la prueba positiva. Dice que su novio es de su edad y que nadie la obligó. ¿Qué corresponde?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Atenderla como a cualquier adulta, porque ella dice que consintió",
+              "porque": "Falso. Antes de los 14 años se activa la ruta, sin importar cómo lo cuente ella."
+            },
+            {
+              "id": "b",
+              "texto": "Avisar a las autoridades, y atenderla cuando respondan",
+              "porque": "Falso. El aviso no frena ni limita la atención."
+            },
+            {
+              "id": "c",
+              "texto": "Atenderla ya y activar la ruta de violencia sexual",
+              "correcta": true,
+              "porque": "Correcto. Las dos cosas a la vez, a solas, creyéndole y sin interrogarla."
+            },
+            {
+              "id": "d",
+              "texto": "Pedir que su familia decida si continúa el embarazo",
+              "porque": "Falso. Su decisión está por encima de la de su familia."
+            }
+          ],
+          "fuentes": [
+            "res-3280-2018",
+            "res-1575-2026"
+          ],
+          "seccion": "cuando-es-una-nina"
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Rocío, de 10 semanas, pidió interrumpir su embarazo. Le dicen que \"se tome 15 días para pensarlo\". ¿Qué dice la Resolución 1575 de 2026?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que es correcto, si la espera es por escrito",
+              "porque": "Falso. La norma no permite imponerle tiempos de reflexión."
+            },
+            {
+              "id": "b",
+              "texto": "Que es correcto hasta la semana 14",
+              "porque": "Falso. No hay un periodo en que se le pueda imponer una espera."
+            },
+            {
+              "id": "c",
+              "texto": "Que deben atenderla en un máximo de 5 días calendario",
+              "correcta": true,
+              "porque": "Correcto. El plazo cuenta desde que ella lo solicita."
+            },
+            {
+              "id": "d",
+              "texto": "Que deben atenderla en 15 días, contados desde la primera consulta",
+              "porque": "Falso. El máximo es menor, y cuenta desde que lo solicita."
+            }
+          ],
+          "fuentes": [
+            "res-1575-2026"
+          ],
+          "seccion": "sus-opciones-en-colombia"
+        }
+      ]
+    }
+  ]
+}

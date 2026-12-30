@@ -9,7 +9,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | Tema | Estado |
 | --- | --- |
 | 1. `semiologia-terminologia-obstetrica` | Escrito, en borrador |
-| 2. `diagnostico-embarazo-edad-gestacional` | Pendiente |
+| 2. `diagnostico-embarazo-edad-gestacional` | Escrito, en borrador |
 | 3. `cambios-maternos-embarazo` | Pendiente |
 | 4. `desarrollo-fisiologia-fetal` | Pendiente |
 | 5. `nutricion-medicamentos-embarazo` | Pendiente |
@@ -25,6 +25,12 @@ Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se
 - `altura-uterina-referencias` ("Altura uterina"). Idea: dónde está el fondo a las 12, 16 y 20 semanas, y entre qué puntos va la cinta. Evita medir desde el ombligo. Nombres: borde de arriba del pubis, ombligo, fondo uterino, cinta por la curva. Datos: 12, apenas sobre el pubis; 16, a mitad de camino; 20, en el ombligo. Fuentes: `msd-obstetrica`, `sp-leopold`, `glowm-crecimiento`. Conviene moverla: deslizar las semanas.
 - `leopold-cuatro` ("Las maniobras de Leopold"). Idea: dónde van las manos y qué busca cada maniobra. Evita aprenderlas de memoria sin saber para qué sirven. Nombres: primera (fondo), segunda (lados: espalda, y brazos y piernas), tercera (sobre el pubis), cuarta (hacia la pelvis, mirando a los pies). Fuentes: `sp-leopold`, `msd-presentacion`. Conviene tocarla: pasar de una a otra.
 - `decubito-lateral` ("Antes de tocar: permiso y postura"). Idea: de lado, el útero deja de apretar la vena cava. Evita dejarla boca arriba cuando se marea. Nombres: útero, vena cava, columna, lado izquierdo. Fuente: `sp-hipotension-supina`. Basta fija, con dos posturas lado a lado.
+
+**Tema 2, `diagnostico-embarazo-edad-gestacional`.** Líneas, calendarios y esquemas simples; ninguno necesita mostrar un cuerpo.
+- `dos-relojes-semanas` ("Cómo se cuentan las semanas"). Idea: la edad gestacional empieza a contar unas 2 semanas antes de la fecundación. Evita restar o sumar 2 semanas al revés. Nombres: primer día de la última regla (semana 0), fecundación (día 14 de un ciclo de 28), fecha probable de parto (280 días desde la regla, 266 desde la fecundación). Fuentes: `acog-700`, `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: deslizar el día y leer las dos cuentas.
+- `rueda-fecha-parto` ("La fecha probable de parto"). Idea: la fecha sale de la última regla y se corre si los ciclos regulares no son de 28 días. Evita sumar 280 días a todas por igual. Nombres: última regla, duración del ciclo, fecha probable. Datos: 280 días más la diferencia con 28; ejemplo del 1 de junio de 2026 con ciclos de 21, 28 y 35 (1, 8 y 15 de marzo de 2027). Fuentes: `msd-obstetrica`, `sp-fecha-parto`. Conviene moverla: cambiar la fecha y el ciclo.
+- `margen-datacion` ("Si la ecografía no coincide con la regla"). Idea: el margen para cambiar la fecha crece con las semanas, y la misma diferencia puede cambiarla o no. Evita aplicar un solo margen. Nombres y datos: hasta 8+6, más de 5 días; 9+0 a 15+6, más de 7; 16+0 a 21+6, más de 10; 22+0 a 27+6, más de 14; desde 28+0, más de 21. Fuente: `acog-700`. Conviene tocarla: elegir semana y diferencia, y ver qué fecha se usa.
+- `hcg-no-ubica` ("Qué no dice un número de hCG"). Idea: el mismo valor de hCG puede venir de un embarazo en el útero o de un ectópico. Evita descartar un ectópico por una hCG baja o que sube bien. Nombres: útero, trompa, saco en el útero, saco en la trompa, y el mismo número en los dos. Solo útero y trompas, sin cuerpo. Fuentes: `nice-ng126`, `msd-ectopico`. Basta fija.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
