@@ -1,0 +1,98 @@
+[
+  {
+    "id": "dos-caminos",
+    "tipo": "comprension",
+    "seccion": "que-enciende-la-pubertad",
+    "pregunta": "¿Qué diferencia hay entre gonadarquia y adrenarquia?",
+    "respuesta": "La gonadarquia es el encendido del ovario por el eje. La adrenarquia es la maduración de la suprarrenal, que produce andrógenos.",
+    "explicacion": "Son procesos independientes que suelen coincidir. El primero se nota en la mama y el segundo, en el vello, el olor corporal y el acné.",
+    "fuentes": [
+      "endotext-pubertad",
+      "aafp-pubertad-2017"
+    ]
+  },
+  {
+    "id": "encendido",
+    "tipo": "comprension",
+    "seccion": "el-primer-reloj-el-ovario",
+    "pregunta": "¿Qué hormonas forman la cadena que enciende la pubertad, en orden?",
+    "respuesta": "GnRH en pulsos, después LH y FSH, y por último estradiol.",
+    "explicacion": "El eje estaba frenado durante la niñez. Cuando el freno cede, el hipotálamo vuelve a liberar GnRH en pulsos.",
+    "fuentes": [
+      "endotext-pubertad",
+      "sp-tanner"
+    ]
+  },
+  {
+    "id": "orden",
+    "tipo": "comprension",
+    "seccion": "el-orden-de-los-cambios",
+    "pregunta": "¿Cuál suele ser el primer signo visible de la pubertad y cuál es uno de los últimos?",
+    "respuesta": "El primero suele ser la telarquia. La menarquia es de los últimos, unos 2 a 3 años después.",
+    "explicacion": "Entre las dos suelen aparecer el vello y el estirón. Por eso la menarquia no marca el comienzo.",
+    "fuentes": [
+      "msd-pubertad-precoz",
+      "sp-menarquia"
+    ]
+  },
+  {
+    "id": "tanner",
+    "tipo": "comprension",
+    "seccion": "como-se-describe-los-estadios-de-tanner",
+    "pregunta": "¿Por qué la mama y el vello se puntúan por separado en la escala de Tanner?",
+    "respuesta": "Porque dependen de procesos distintos y no siempre avanzan juntos.",
+    "explicacion": "El estadio 2 de la mama marca el inicio de la pubertad. El vello solo no sirve para decirlo.",
+    "fuentes": [
+      "endotext-pubertad",
+      "sp-tanner"
+    ]
+  },
+  {
+    "id": "tres-edades",
+    "tipo": "comprension",
+    "seccion": "cuando-hay-que-estudiar",
+    "pregunta": "¿Qué se estudia antes de los 8 años, a los 13 y a los 15?",
+    "respuesta": "Antes de los 8, cualquier signo de pubertad. A los 13, que la mama no haya empezado. A los 15, que no haya llegado la menarquia.",
+    "explicacion": "También se estudia si pasan más de 3 años desde la telarquia sin menarquia, o si el desarrollo se detiene.",
+    "fuentes": [
+      "aafp-pubertad-2025",
+      "msd-pubertad-retrasada"
+    ]
+  },
+  {
+    "id": "vello-solo",
+    "tipo": "aplicacion",
+    "seccion": "el-segundo-reloj-la-suprarrenal",
+    "pregunta": "Una adolescente de 13 años tiene vello púbico, pero la mama no ha empezado a desarrollarse. ¿Se puede decir que ya inició la pubertad?",
+    "respuesta": "No. El vello indica que maduró la suprarrenal, no el ovario. A los 13 años sin desarrollo de la mama, hay que estudiarla.",
+    "explicacion": "La adrenarquia no depende del eje, así que puede ocurrir aunque el ovario no se haya encendido.",
+    "fuentes": [
+      "abreu-2016",
+      "sp-pubertad-retrasada"
+    ]
+  },
+  {
+    "id": "noventa-dias",
+    "tipo": "aplicacion",
+    "seccion": "los-primeros-anos-de-ciclos",
+    "pregunta": "Una joven de 14 años, con menarquia hace un año, lleva más de 90 días sin menstruar. ¿Qué haces primero?",
+    "respuesta": "Descartar un embarazo, con respeto y en privado, y después buscar otras causas.",
+    "explicacion": "Los ciclos varían en los primeros años, pero más de 90 días sin sangrar se estudia siempre.",
+    "fuentes": [
+      "rosenfield-2013",
+      "hillard-2008"
+    ]
+  },
+  {
+    "id": "grasa",
+    "tipo": "aplicacion",
+    "seccion": "mama",
+    "pregunta": "En una niña con obesidad parece haber desarrollo de la mama. ¿Cómo se distingue de la grasa?",
+    "respuesta": "Palpando si hay tejido glandular bajo la areola, después de explicarlo y pedir permiso.",
+    "explicacion": "A simple vista, la grasa y la glándula se confunden. Se detiene el examen si ella lo pide.",
+    "fuentes": [
+      "endotext-pubertad",
+      "aafp-pubertad-2017"
+    ]
+  }
+]

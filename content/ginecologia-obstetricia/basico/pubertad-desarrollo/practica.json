@@ -1,0 +1,2334 @@
+{
+  "estado": "borrador",
+  "preguntas": [
+    {
+      "id": "relojes",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué signo indica mejor que el ovario ya se encendió?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El comienzo del desarrollo de la mama",
+          "correcta": true,
+          "porque": "Responde al estradiol, que fabrica el ovario."
+        },
+        {
+          "id": "b",
+          "texto": "La aparición de vello en el pubis y la axila",
+          "porque": "Falso: depende de los andrógenos de la suprarrenal, que madura por su cuenta."
+        },
+        {
+          "id": "c",
+          "texto": "El olor corporal parecido al de un adulto",
+          "porque": "Falso: también es efecto de los andrógenos suprarrenales."
+        },
+        {
+          "id": "d",
+          "texto": "La aparición de acné leve en la cara",
+          "porque": "Falso: se debe a los andrógenos, no al estradiol del ovario."
+        }
+      ],
+      "fuentes": [
+        "endotext-pubertad",
+        "aafp-pubertad-2017",
+        "abreu-2016"
+      ],
+      "seccion": "que-enciende-la-pubertad",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña de 9 años tiene vello púbico escaso y olor corporal. No hay tejido mamario al palpar. ¿Qué proceso explica mejor lo que ocurre?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La maduración de la glándula suprarrenal",
+              "correcta": true,
+              "porque": "Sus andrógenos producen vello y olor corporal sin que el ovario haya empezado."
+            },
+            {
+              "id": "b",
+              "texto": "El encendido del ovario por la LH y la FSH",
+              "porque": "Falso: produciría estradiol, y la mama habría empezado a crecer."
+            },
+            {
+              "id": "c",
+              "texto": "Una descarga de LH que ya disparó la ovulación",
+              "porque": "Falso: la ovulación llega mucho después, y ni siquiera hay desarrollo de la mama."
+            },
+            {
+              "id": "d",
+              "texto": "El aumento del estradiol durante la noche",
+              "porque": "Falso: el estradiol actúa sobre la mama; el vello depende de andrógenos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Alguien afirma: \"sin adrenarquia no puede haber pubertad\". ¿Cuál es el error?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El ovario puede encenderse sin ella",
+              "correcta": true,
+              "porque": "Son procesos independientes: el eje no necesita a la suprarrenal para activarse."
+            },
+            {
+              "id": "b",
+              "texto": "La adrenarquia ocurre siempre después de la menarquia",
+              "porque": "Falso: suele empezar incluso antes que el desarrollo de la mama."
+            },
+            {
+              "id": "c",
+              "texto": "La adrenarquia es el nombre del primer sangrado",
+              "porque": "Falso: el primer sangrado es la menarquia."
+            },
+            {
+              "id": "d",
+              "texto": "La adrenarquia la produce el ovario, no la suprarrenal",
+              "porque": "Falso: es precisamente la maduración de la suprarrenal."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente cuyas suprarrenales producen muy pocos andrógenos tiene un eje normal. ¿Qué esperas en su pubertad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Mama que se desarrolla, con poco vello",
+              "correcta": true,
+              "porque": "El estradiol del ovario actúa sobre la mama; faltan los andrógenos suprarrenales que hacen crecer el vello."
+            },
+            {
+              "id": "b",
+              "texto": "Vello abundante, sin desarrollo de la mama",
+              "porque": "Falso: es lo contrario. El vello depende de los andrógenos que le faltan."
+            },
+            {
+              "id": "c",
+              "texto": "Ningún cambio, porque el eje queda frenado",
+              "porque": "Falso: el eje no depende de la suprarrenal."
+            },
+            {
+              "id": "d",
+              "texto": "Menarquia antes de que la mama empiece",
+              "porque": "Falso: la falta de andrógenos no invierte el orden; la mama va antes."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pareja une bien el órgano con el cambio que produce?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Suprarrenal y vello de la axila",
+              "correcta": true,
+              "porque": "Sus andrógenos hacen crecer el vello púbico y axilar."
+            },
+            {
+              "id": "b",
+              "texto": "Suprarrenal y desarrollo de la mama",
+              "porque": "Falso: la mama responde al estradiol del ovario."
+            },
+            {
+              "id": "c",
+              "texto": "Ovario y olor corporal de adulto",
+              "porque": "Falso: ese olor se debe a los andrógenos suprarrenales."
+            },
+            {
+              "id": "d",
+              "texto": "Hipófisis y producción de estradiol",
+              "porque": "Falso: la hipófisis libera LH y FSH; el estradiol lo fabrica el ovario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "encendido",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "concepto",
+      "enunciado": "¿Qué ocurre en el eje cuando empieza la pubertad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cede el freno y la GnRH vuelve a liberarse en pulsos",
+          "correcta": true,
+          "porque": "El eje ya había funcionado en los primeros meses de vida y estaba frenado."
+        },
+        {
+          "id": "b",
+          "texto": "La hipófisis fabrica GnRH por primera vez en la vida",
+          "porque": "Falso: la GnRH la fabrica el hipotálamo, y ya se liberó en la etapa de lactante."
+        },
+        {
+          "id": "c",
+          "texto": "El ovario empieza a ordenar a la hipófisis que libere LH",
+          "porque": "Falso: la orden baja del hipotálamo a la hipófisis y de esta al ovario."
+        },
+        {
+          "id": "d",
+          "texto": "La GnRH pasa a liberarse de forma continua, sin pausas",
+          "porque": "Falso: es la liberación en pulsos la que activa a la hipófisis."
+        }
+      ],
+      "fuentes": [
+        "endotext-pubertad",
+        "sp-tanner",
+        "abreu-2016"
+      ],
+      "seccion": "el-primer-reloj-el-ovario",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Se dice que el eje de la reproducción \"se enciende por primera vez\" en la pubertad. ¿Qué lo desmiente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La minipubertad de los primeros meses",
+              "correcta": true,
+              "porque": "El eje tiene una activación breve al comienzo de la vida y después queda frenado."
+            },
+            {
+              "id": "b",
+              "texto": "La adrenarquia, propia de la edad escolar",
+              "porque": "Falso como prueba: es de la suprarrenal y no depende del eje."
+            },
+            {
+              "id": "c",
+              "texto": "El estirón que acompaña a la mama",
+              "porque": "Falso como prueba: ocurre en la pubertad, no antes."
+            },
+            {
+              "id": "d",
+              "texto": "La menarquia, que llega sin aviso",
+              "porque": "Falso como prueba: es un cambio tardío de la propia pubertad."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "En una niña que aún no tiene desarrollo de la mama, un estudio encuentra pulsos de LH solo mientras duerme. ¿Qué sugiere?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la pubertad está por comenzar",
+              "correcta": true,
+              "porque": "Los primeros pulsos de LH de la pubertad aparecen durante el sueño."
+            },
+            {
+              "id": "b",
+              "texto": "Que acaba de ovular esa misma noche",
+              "porque": "Falso: la ovulación depende de una descarga grande de LH, en una etapa mucho más tardía."
+            },
+            {
+              "id": "c",
+              "texto": "Que ya terminó todo su desarrollo",
+              "porque": "Falso: al final de la pubertad desaparece la diferencia entre el sueño y la vigilia."
+            },
+            {
+              "id": "d",
+              "texto": "Que la LH la produce la suprarrenal",
+              "porque": "Falso: la LH es de la hipófisis."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente tiene dañadas las neuronas que producen kisspeptina, y el ovario y la hipófisis son normales. ¿Qué esperas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Pocos pulsos de GnRH y pubertad sin iniciar",
+              "correcta": true,
+              "porque": "La kisspeptina estimula a las neuronas de GnRH; sin ella, la cadena no arranca."
+            },
+            {
+              "id": "b",
+              "texto": "Mucha GnRH, con una pubertad que se adelanta",
+              "porque": "Falso: la kisspeptina estimula, no frena. Su falta reduce la GnRH."
+            },
+            {
+              "id": "c",
+              "texto": "Estradiol alto con LH y FSH muy bajas",
+              "porque": "Falso: sin LH ni FSH, el ovario no recibe la orden de fabricarlo."
+            },
+            {
+              "id": "d",
+              "texto": "Ausencia de vello, con mama desarrollada",
+              "porque": "Falso: la mama sería la afectada; el vello depende de la suprarrenal."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuál es el orden correcto de la señal que termina en el crecimiento de la mama?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "GnRH, luego LH y FSH, luego estradiol",
+              "correcta": true,
+              "porque": "Hipotálamo, hipófisis y ovario, en ese orden."
+            },
+            {
+              "id": "b",
+              "texto": "Estradiol, luego GnRH, luego LH y FSH",
+              "porque": "Falso: el estradiol es el resultado de la cadena, no el comienzo."
+            },
+            {
+              "id": "c",
+              "texto": "LH y FSH, luego GnRH, y por último la DHEA",
+              "porque": "Falso: la GnRH va antes que la LH y la FSH, y la DHEA es de la suprarrenal."
+            },
+            {
+              "id": "d",
+              "texto": "DHEA, luego LH y FSH, luego estradiol",
+              "porque": "Falso: la DHEA no pertenece a esta cadena, que empieza con la GnRH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energia",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una gimnasta de 13 años entrena muchas horas, come poco y no ha iniciado el desarrollo de la mama. ¿Qué mecanismo explica mejor el retraso?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con poca grasa hay poca leptina, y el eje no recibe permiso",
+          "correcta": true,
+          "porque": "La leptina avisa al cerebro de que hay energía suficiente para madurar."
+        },
+        {
+          "id": "b",
+          "texto": "El ejercicio agota los ovocitos y el ovario deja de responder",
+          "porque": "Falso: el problema está en la señal que llega al ovario, no en su reserva."
+        },
+        {
+          "id": "c",
+          "texto": "La poca grasa eleva el estradiol y ese exceso frena el eje",
+          "porque": "Falso: con poca energía, la señal del eje baja y el estradiol también."
+        },
+        {
+          "id": "d",
+          "texto": "El ejercicio impide que la suprarrenal produzca andrógenos",
+          "porque": "Falso: la mama depende del ovario, no de la suprarrenal."
+        }
+      ],
+      "fuentes": [
+        "abreu-2016",
+        "msd-endocrino",
+        "msd-pubertad-retrasada"
+      ],
+      "seccion": "que-influye-en-el-momento",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué se dice que la leptina es un permiso y no el interruptor de la pubertad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque hace falta para madurar, pero no decide el momento",
+              "correcta": true,
+              "porque": "Informa de las reservas de energía; el arranque depende de más señales."
+            },
+            {
+              "id": "b",
+              "texto": "Porque sustituye a la GnRH cuando el hipotálamo está frenado",
+              "porque": "Falso: la leptina no reemplaza a la GnRH, que sigue siendo necesaria."
+            },
+            {
+              "id": "c",
+              "texto": "Porque solo actúa cuando la menarquia ya ha llegado",
+              "porque": "Falso: su aviso cuenta desde antes, para que el eje pueda madurar."
+            },
+            {
+              "id": "d",
+              "texto": "Porque la produce la hipófisis cuando el ovario se lo pide",
+              "porque": "Falso: la produce el tejido graso."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Dos hermanas sanas: una tiene obesidad y la otra, un peso habitual. ¿Qué es más probable en la primera?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que su pubertad empiece algo antes",
+              "correcta": true,
+              "porque": "La obesidad se asocia a un comienzo más temprano, aunque no permite predecir una fecha."
+            },
+            {
+              "id": "b",
+              "texto": "Que su pubertad empiece mucho después",
+              "porque": "Falso: el retraso se asocia a la desnutrición grave."
+            },
+            {
+              "id": "c",
+              "texto": "Que el peso no tenga ninguna relación",
+              "porque": "Falso: las reservas de energía influyen en el momento de la pubertad."
+            },
+            {
+              "id": "d",
+              "texto": "Que la menarquia llegue antes que la mama",
+              "porque": "Falso: el peso puede adelantar el comienzo, pero no invierte el orden."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Una familia pregunta si los plásticos y cosméticos adelantaron la pubertad de su hija. ¿Qué respuesta es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se estudia, pero los datos en humanos no son concluyentes",
+              "correcta": true,
+              "porque": "Algunas sustancias alteran las hormonas en animales; en personas aún no hay certeza."
+            },
+            {
+              "id": "b",
+              "texto": "Está demostrado que son la causa principal de ese adelanto",
+              "porque": "Falso: no se ha demostrado, y también influyen la herencia y el peso."
+            },
+            {
+              "id": "c",
+              "texto": "Está demostrado que no tienen ningún efecto hormonal",
+              "porque": "Falso: tampoco se ha descartado; sigue en estudio."
+            },
+            {
+              "id": "d",
+              "texto": "Solo adelantan el vello, porque actúan en la suprarrenal",
+              "porque": "Falso: la sospecha principal es sobre la mama, y sigue sin confirmarse."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña de 12 años con una enfermedad intestinal mal controlada ha perdido peso y su desarrollo se detuvo. ¿Qué relación es la más razonable?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La enfermedad y la falta de energía pueden frenar el eje",
+              "correcta": true,
+              "porque": "Las enfermedades crónicas mal controladas pueden retrasar o detener la pubertad."
+            },
+            {
+              "id": "b",
+              "texto": "No guardan relación, porque el intestino no produce hormonas sexuales",
+              "porque": "Falso: la enfermedad afecta la nutrición, y esta influye en el eje."
+            },
+            {
+              "id": "c",
+              "texto": "La pubertad ya terminó, y por eso dejó de avanzar a esa edad",
+              "porque": "Falso: un desarrollo que se detiene a mitad de camino se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "La pérdida de peso suele acelerar la pubertad, no detenerla",
+              "porque": "Falso: es al revés; lo que la adelanta es el exceso de peso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orden",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "baja",
+      "tipo": "concepto",
+      "enunciado": "¿Cuál es el orden más habitual de los cambios de la pubertad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mama, vello, estirón y menarquia",
+          "correcta": true,
+          "porque": "La telarquia suele ser el primer signo y la menarquia, uno de los últimos."
+        },
+        {
+          "id": "b",
+          "texto": "Menarquia, mama, vello y estirón",
+          "porque": "Falso: la menarquia llega al final, no al principio."
+        },
+        {
+          "id": "c",
+          "texto": "Vello, menarquia, mama y estirón",
+          "porque": "Falso: la mama va antes que la menarquia."
+        },
+        {
+          "id": "d",
+          "texto": "Estirón, menarquia, vello y mama",
+          "porque": "Falso: la mama suele aparecer primero, y la menarquia llega tras el estirón."
+        }
+      ],
+      "fuentes": [
+        "endotext-pubertad",
+        "msd-pubertad-precoz",
+        "sp-menarquia"
+      ],
+      "seccion": "el-orden-de-los-cambios",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña de 10 años acaba de notar un botón bajo la areola. Su madre pregunta si la menstruación llegará el mes próximo. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que suele tardar unos 2 a 3 años",
+              "correcta": true,
+              "porque": "Es el tiempo habitual entre la telarquia y la menarquia."
+            },
+            {
+              "id": "b",
+              "texto": "Que llegará en pocas semanas, casi con seguridad",
+              "porque": "Falso: el botón mamario es el comienzo, no el final del proceso."
+            },
+            {
+              "id": "c",
+              "texto": "Que debería haber llegado antes que ese botón",
+              "porque": "Falso: lo habitual es que la mama empiece primero."
+            },
+            {
+              "id": "d",
+              "texto": "Que solo llegará cuando deje de crecer del todo",
+              "porque": "Falso: después de la menarquia todavía se crece un poco."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué cambio indica que la pubertad ya está avanzada, y no empezando?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La primera menstruación",
+              "correcta": true,
+              "porque": "Llega cuando el estirón ya pasó su punto más rápido."
+            },
+            {
+              "id": "b",
+              "texto": "La aparición del botón mamario",
+              "porque": "Falso: es el primer signo habitual."
+            },
+            {
+              "id": "c",
+              "texto": "El olor corporal",
+              "porque": "Falso: puede aparecer pronto, por la suprarrenal."
+            },
+            {
+              "id": "d",
+              "texto": "El vello escaso",
+              "porque": "Falso: es un estadio inicial del vello."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente de 13 años ya menstrúa y le preocupa quedarse \"de la misma estatura\". ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que aún puede crecer unos centímetros",
+              "correcta": true,
+              "porque": "Después de la menarquia se sigue creciendo, aunque poco."
+            },
+            {
+              "id": "b",
+              "texto": "Que ya no crecerá nada más a partir de hoy",
+              "porque": "Falso: el crecimiento baja, pero no se detiene ese día."
+            },
+            {
+              "id": "c",
+              "texto": "Que su estirón está por empezar",
+              "porque": "Falso: el punto más rápido suele quedar antes de la menarquia."
+            },
+            {
+              "id": "d",
+              "texto": "Que crecerá si deja de menstruar",
+              "porque": "Falso: la menstruación no detiene el crecimiento; solo llega cuando ya es más lento."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un compañero escribe: \"la pubertad comienza con la menarquia\". ¿Cómo lo corriges?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Suele comenzar con el desarrollo de la mama",
+              "correcta": true,
+              "porque": "La menarquia llega tarde, unos años después."
+            },
+            {
+              "id": "b",
+              "texto": "Suele comenzar con la primera ovulación",
+              "porque": "Falso: la ovulación regular llega aún más tarde que la menarquia."
+            },
+            {
+              "id": "c",
+              "texto": "Suele comenzar cuando ya termina el estirón",
+              "porque": "Falso: el estirón ocurre durante la pubertad, no antes."
+            },
+            {
+              "id": "d",
+              "texto": "Suele comenzar con el flujo claro y sin olor",
+              "porque": "Falso: ese flujo aparece cuando los estrógenos ya actúan, antes de la menarquia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-lado",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una niña de 10 años tiene una masa pequeña, sensible y móvil justo bajo la areola izquierda. El lado derecho no ha cambiado. ¿Qué es lo más probable?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El comienzo normal de la mama",
+          "correcta": true,
+          "porque": "Puede empezar en un solo lado y con una molestia leve."
+        },
+        {
+          "id": "b",
+          "texto": "Un tumor que hay que extirpar pronto",
+          "porque": "Falso: a esta edad, un botón bajo la areola suele ser el comienzo del desarrollo."
+        },
+        {
+          "id": "c",
+          "texto": "Una infección, porque hay dolor al tocar",
+          "porque": "Falso: la sensibilidad leve es habitual; una infección daría enrojecimiento y calor."
+        },
+        {
+          "id": "d",
+          "texto": "Una falla de la hipófisis del mismo lado",
+          "porque": "Falso: la hipófisis libera hormonas a la sangre, que llegan a ambos lados."
+        }
+      ],
+      "fuentes": [
+        "endotext-pubertad",
+        "sp-tanner",
+        "farello-2019"
+      ],
+      "seccion": "variantes-normales",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué hallazgo es una variante normal del comienzo de la pubertad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que una mama empiece antes que la otra",
+              "correcta": true,
+              "porque": "La telarquia puede comenzar en un solo lado."
+            },
+            {
+              "id": "b",
+              "texto": "Que el desarrollo se detenga y retroceda",
+              "porque": "Falso: un desarrollo que se detiene se estudia."
+            },
+            {
+              "id": "c",
+              "texto": "Que haya sangrado sin desarrollo de la mama",
+              "porque": "Falso: ese sangrado no es una menarquia y obliga a buscar la causa."
+            },
+            {
+              "id": "d",
+              "texto": "Que todos los cambios ocurran en pocas semanas",
+              "porque": "Falso: un avance muy rápido no es normal."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "El botón mamario de una niña de 9 años apareció en un solo lado hace dos meses. La familia pide \"una biopsia para salir de dudas\". ¿Qué es lo correcto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Explicar que es esperable y vigilar",
+              "correcta": true,
+              "porque": "Tiene una edad normal para empezar y el inicio en un lado es frecuente."
+            },
+            {
+              "id": "b",
+              "texto": "Hacerla, porque un solo lado no es normal",
+              "porque": "Falso: es una variante normal y no necesita biopsia."
+            },
+            {
+              "id": "c",
+              "texto": "Hacerla solo si el otro lado crece después",
+              "porque": "Falso: que el otro lado crezca después confirma el desarrollo normal."
+            },
+            {
+              "id": "d",
+              "texto": "Decir que nada se vigila antes de la menarquia",
+              "porque": "Falso: el crecimiento y el desarrollo se siguen desde antes."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "\"Si el vello aparece antes que la mama, siempre hay una enfermedad.\" ¿Qué falla en la frase?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La palabra \"siempre\", porque puede ser normal",
+              "correcta": true,
+              "porque": "Ocurre en una minoría. Antes de los 8 años sí se estudia."
+            },
+            {
+              "id": "b",
+              "texto": "La palabra \"vello\", porque la mama nunca es primero",
+              "porque": "Falso: la mama suele ser el primer signo."
+            },
+            {
+              "id": "c",
+              "texto": "La palabra \"enfermedad\", porque el vello nunca se estudia",
+              "porque": "Falso: antes de los 8 años sí se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Nada, porque el vello depende del eje y del ovario",
+              "porque": "Falso: depende sobre todo de la suprarrenal."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "baja",
+          "enunciado": "Una niña de 11 años con mama en estadio 3 nota un flujo blanquecino, sin olor ni picazón. Aún no ha menstruado. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es efecto normal de los estrógenos",
+              "correcta": true,
+              "porque": "Suele aparecer antes de la menarquia."
+            },
+            {
+              "id": "b",
+              "texto": "Es una infección que requiere antibiótico",
+              "porque": "Falso: no hay mal olor, picazón ni otras molestias que la sugieran."
+            },
+            {
+              "id": "c",
+              "texto": "Es una menarquia que ha llegado sin sangre",
+              "porque": "Falso: la menarquia es un sangrado; el flujo claro la precede."
+            },
+            {
+              "id": "d",
+              "texto": "Es un signo de que el ovario no funciona",
+              "porque": "Falso: indica lo contrario, que ya hay estrógenos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tanner",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Al examinar a una adolescente, la mama y la areola han crecido con un solo contorno. El vello es escaso y poco pigmentado. ¿Cómo lo registras?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Mama 3 y vello 2, cada uno por su lado",
+          "correcta": true,
+          "porque": "Un solo contorno es mama 3; el vello escaso y claro es estadio 2."
+        },
+        {
+          "id": "b",
+          "texto": "Tanner 3, porque se anota el más avanzado",
+          "porque": "Falso: no hay un número único; se perdería el dato del vello."
+        },
+        {
+          "id": "c",
+          "texto": "Mama 4 y vello 2, por el tamaño de la areola",
+          "porque": "Falso: en el 4, la areola forma una elevación propia, y aquí hay un solo contorno."
+        },
+        {
+          "id": "d",
+          "texto": "Tanner 2, porque se anota el más atrasado",
+          "porque": "Falso: mama y vello se puntúan por separado."
+        }
+      ],
+      "fuentes": [
+        "aafp-pubertad-2017",
+        "endotext-pubertad",
+        "sp-tanner"
+      ],
+      "seccion": "como-se-describe-los-estadios-de-tanner",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué distingue el estadio 4 de la mama del estadio 3?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La areola se eleva sobre la mama",
+              "correcta": true,
+              "porque": "En el 3, la mama y la areola comparten un solo contorno."
+            },
+            {
+              "id": "b",
+              "texto": "Aparece un botón firme bajo la areola",
+              "porque": "Falso: eso define el estadio 2."
+            },
+            {
+              "id": "c",
+              "texto": "El vello llega hasta los muslos",
+              "porque": "Falso: el vello se puntúa en otra escala y no define el estadio de la mama."
+            },
+            {
+              "id": "d",
+              "texto": "La mama alcanza cierto tamaño",
+              "porque": "Falso: la escala mira la forma, no el tamaño."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente pregunta si su mama \"se quedó en el estadio 4\" porque es pequeña. El contorno es único y la areola ya no sobresale. ¿Qué le explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que por la forma está en el 5, no en el 4",
+              "correcta": true,
+              "porque": "La areola volvió al contorno de la mama; el tamaño no define el estadio."
+            },
+            {
+              "id": "b",
+              "texto": "Que sigue en el 4 hasta que la mama crezca más",
+              "porque": "Falso: el tamaño no forma parte de la escala."
+            },
+            {
+              "id": "c",
+              "texto": "Que está en el 3, porque hay un solo contorno",
+              "porque": "Falso: en el 3 aún crece; tras la elevación del 4, el contorno único es el 5."
+            },
+            {
+              "id": "d",
+              "texto": "Que no se puede saber sin medir las hormonas",
+              "porque": "Falso: los estadios se asignan con el examen, no con un análisis."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un informe dice solo \"Tanner 3\". ¿Qué le falta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Decir si es la mama o el vello",
+              "correcta": true,
+              "porque": "Son dos escalas que no siempre avanzan juntas."
+            },
+            {
+              "id": "b",
+              "texto": "Decir a qué edad llegó la menarquia",
+              "porque": "Falso: es útil en la historia, pero no aclara a qué escala se refiere el 3."
+            },
+            {
+              "id": "c",
+              "texto": "Decir el tamaño de cada mama",
+              "porque": "Falso: la escala no se basa en el tamaño."
+            },
+            {
+              "id": "d",
+              "texto": "Decir la talla de la madre",
+              "porque": "Falso: sirve para el crecimiento, no para leer el estadio."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Entre dos consultas, una adolescente pasó de mama 2 y vello 2 a mama 3 y vello 2. ¿Qué concluyes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Avanzó, y el vello puede ir a otro ritmo",
+              "correcta": true,
+              "porque": "La mama y el vello dependen de procesos distintos."
+            },
+            {
+              "id": "b",
+              "texto": "No avanzó, porque el vello sigue igual",
+              "porque": "Falso: el avance de la mama ya indica progreso."
+            },
+            {
+              "id": "c",
+              "texto": "El registro está mal, porque deben coincidir",
+              "porque": "Falso: no tienen por qué coincidir."
+            },
+            {
+              "id": "d",
+              "texto": "Retrocedió, porque los dos números difieren",
+              "porque": "Falso: ningún número bajó."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palpar",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una niña de 7 años con obesidad parece tener desarrollo de la mama. ¿Qué dato del examen resuelve la duda?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Si se palpa tejido firme bajo la areola",
+          "correcta": true,
+          "porque": "El tejido glandular distingue el desarrollo de la simple grasa."
+        },
+        {
+          "id": "b",
+          "texto": "Si el volumen es parecido en ambos lados",
+          "porque": "Falso: la grasa puede ser simétrica, y la telarquia puede empezar en un solo lado."
+        },
+        {
+          "id": "c",
+          "texto": "Si la piel de la zona tiene un color normal",
+          "porque": "Falso: el color de la piel no distingue la grasa de la glándula."
+        },
+        {
+          "id": "d",
+          "texto": "Si hay vello en el pubis o en la axila",
+          "porque": "Falso: el vello informa de la suprarrenal, no de lo que hay en la mama."
+        }
+      ],
+      "fuentes": [
+        "endotext-pubertad",
+        "aafp-pubertad-2017"
+      ],
+      "seccion": "mama",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué mirar no basta para decir que la mama empezó a desarrollarse?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque la grasa puede dar el mismo aspecto",
+              "correcta": true,
+              "porque": "Hay que palpar si hay tejido glandular bajo la areola."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el botón solo se ve en una ecografía",
+              "porque": "Falso: se puede palpar; la ecografía no es indispensable."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la mama empieza siempre por los dos lados",
+              "porque": "Falso: puede empezar en uno solo."
+            },
+            {
+              "id": "d",
+              "texto": "Porque solo el estradiol en sangre lo demuestra",
+              "porque": "Falso: la telarquia se reconoce con el examen."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Al palpar a una niña con obesidad, el centro bajo la areola se siente hundido y blando, sin botón. ¿Cómo lo interpretas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Es grasa, sin desarrollo glandular",
+              "correcta": true,
+              "porque": "Al faltar tejido bajo la areola, no hay telarquia."
+            },
+            {
+              "id": "b",
+              "texto": "Es un estadio 2, porque hay volumen",
+              "porque": "Falso: el estadio 2 exige un botón palpable bajo la areola."
+            },
+            {
+              "id": "c",
+              "texto": "Es un estadio 5, por el contorno único",
+              "porque": "Falso: no hay tejido glandular, así que no es una mama madura."
+            },
+            {
+              "id": "d",
+              "texto": "Es una falla del ovario, que no responde",
+              "porque": "Falso: no palpar glándula no demuestra una falla; puede que aún no haya empezado."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Vas a palpar para distinguir grasa de glándula. La niña acepta, pero a mitad del examen dice que ya no quiere seguir. ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Paras y acuerdan cómo y cuándo seguir",
+              "correcta": true,
+              "porque": "Puede retirar su permiso; el dato importa, pero puede obtenerse más adelante o de otra forma."
+            },
+            {
+              "id": "b",
+              "texto": "Sigues, porque la madre ya había aceptado",
+              "porque": "Falso: la autorización de la madre no obliga a la niña a tolerar un examen que no es urgente."
+            },
+            {
+              "id": "c",
+              "texto": "Sigues deprisa, porque falta muy poco",
+              "porque": "Falso: su petición de parar se respeta, falte lo que falte."
+            },
+            {
+              "id": "d",
+              "texto": "Paras y anotas que el desarrollo es normal",
+              "porque": "Falso: no se puede anotar como normal lo que no se examinó. Queda pendiente."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué afirmación sobre la telarquia es correcta?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se confirma al palpar un botón glandular",
+              "correcta": true,
+              "porque": "Así se distingue de la grasa."
+            },
+            {
+              "id": "b",
+              "texto": "Se confirma si aparece vello en la axila",
+              "porque": "Falso: el vello es de la suprarrenal."
+            },
+            {
+              "id": "c",
+              "texto": "Se confirma si aumenta el índice de masa corporal",
+              "porque": "Falso: más grasa puede imitarla, pero no la demuestra."
+            },
+            {
+              "id": "d",
+              "texto": "Se confirma al llegar la primera menstruación",
+              "porque": "Falso: la menarquia llega mucho después."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temprano",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "A una niña de 6 años y medio se le palpa tejido mamario y ha crecido más rápido de lo habitual. ¿Qué corresponde?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estudiarla, porque es antes de los 8 años",
+          "correcta": true,
+          "porque": "Es el límite que se usa para buscar una pubertad precoz."
+        },
+        {
+          "id": "b",
+          "texto": "Esperar a los 8 años para ver si continúa",
+          "porque": "Falso: esperar retrasa el estudio, y además está creciendo más rápido."
+        },
+        {
+          "id": "c",
+          "texto": "Tranquilizar, porque hoy todas empiezan antes",
+          "porque": "Falso: la mama tiende a empezar antes, pero el límite de 8 años se mantiene."
+        },
+        {
+          "id": "d",
+          "texto": "Estudiarla solo si también tiene menstruación",
+          "porque": "Falso: basta con los signos de pubertad; la menarquia llega al final."
+        }
+      ],
+      "fuentes": [
+        "aafp-pubertad-2025",
+        "sp-pubertad-precoz",
+        "msd-pubertad-precoz"
+      ],
+      "seccion": "cuando-hay-que-estudiar",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Según la AAFP (2025), ¿qué signo en una niña obliga a pensar en una pubertad precoz?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Desarrollo de la mama antes de los 8 años",
+              "correcta": true,
+              "porque": "Es el límite actual, sin cambiarlo según la raza."
+            },
+            {
+              "id": "b",
+              "texto": "Desarrollo de la mama antes de los 10 años",
+              "porque": "Falso: entre los 8 y los 13 años el inicio es esperable."
+            },
+            {
+              "id": "c",
+              "texto": "Primera menstruación antes de los 13 años",
+              "porque": "Falso: muchas personas menstrúan por primera vez a los 12 años."
+            },
+            {
+              "id": "d",
+              "texto": "Estirón que llega antes que la menarquia",
+              "porque": "Falso: es el orden habitual."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña afrodescendiente de 7 años tiene desarrollo de la mama. Un colega dice que \"en ella es normal y no se estudia\". ¿Qué le respondes?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que el límite de 8 años vale para todas",
+              "correcta": true,
+              "porque": "La AAFP (2025) ya no considera válido usar un límite según la raza."
+            },
+            {
+              "id": "b",
+              "texto": "Que tiene razón, porque su límite son los 6",
+              "porque": "Falso: esa propuesta antigua ya no se considera válida, y puede retrasar un diagnóstico."
+            },
+            {
+              "id": "c",
+              "texto": "Que solo se estudia si la madre maduró tarde",
+              "porque": "Falso: la historia familiar ayuda, pero no decide si se estudia."
+            },
+            {
+              "id": "d",
+              "texto": "Que se estudia solo si tiene además obesidad",
+              "porque": "Falso: la edad basta para estudiar, tenga o no obesidad."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "Una niña de 5 años tiene desarrollo de la mama, dolor de cabeza frecuente y ve peor desde hace un mes. ¿Qué te preocupa más?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Una lesión del cerebro que activa el eje",
+              "correcta": true,
+              "porque": "Una edad tan temprana y los síntomas neurológicos obligan a buscarla pronto."
+            },
+            {
+              "id": "b",
+              "texto": "Una variante benigna que solo se vigila",
+              "porque": "Falso: podría serlo en otro caso, pero el dolor de cabeza y la visión cambian la urgencia."
+            },
+            {
+              "id": "c",
+              "texto": "Una adrenarquia normal para esa edad",
+              "porque": "Falso: la adrenarquia da vello y olor, no desarrollo de la mama ni síntomas visuales."
+            },
+            {
+              "id": "d",
+              "texto": "Un exceso de grasa que imita la glándula",
+              "porque": "Falso: no explicaría el dolor de cabeza ni la pérdida de visión."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Una familia oye \"pubertad precoz\" y supone que hay un tumor. ¿Qué es cierto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Hay que estudiarla, aunque a menudo es benigna",
+              "correcta": true,
+              "porque": "La mayoría de los comienzos tempranos son variantes benignas, pero se confirma estudiando."
+            },
+            {
+              "id": "b",
+              "texto": "No hay que estudiarla, porque siempre es benigna",
+              "porque": "Falso: una parte tiene una causa que necesita tratamiento."
+            },
+            {
+              "id": "c",
+              "texto": "Casi siempre es un tumor y se opera enseguida",
+              "porque": "Falso: los tumores son una minoría de los casos."
+            },
+            {
+              "id": "d",
+              "texto": "Solo es benigna si ya apareció la menstruación",
+              "porque": "Falso: una menstruación temprana no es señal de benignidad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tardio",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una adolescente de 13 años y medio no tiene desarrollo de la mama. Su madre menstruó a los 16. ¿Qué haces?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estudiarla ahora, y anotar el dato familiar",
+          "correcta": true,
+          "porque": "Desde los 13 se estudia. El antecedente orienta a un retraso constitucional, que se concluye tras descartar otras causas."
+        },
+        {
+          "id": "b",
+          "texto": "Esperar a los 16, porque es algo de familia",
+          "porque": "Falso: el antecedente no descarta otras causas; esperar puede retrasar un diagnóstico."
+        },
+        {
+          "id": "c",
+          "texto": "Esperar a los 15, que es el límite de la mama",
+          "porque": "Falso: 15 años es el límite para la menarquia, no para la mama."
+        },
+        {
+          "id": "d",
+          "texto": "Diagnosticar un retraso constitucional y dar el alta",
+          "porque": "Falso: se diagnostica por descarte, y aún no se ha estudiado."
+        }
+      ],
+      "fuentes": [
+        "aafp-pubertad-2025",
+        "msd-pubertad-retrasada",
+        "sp-pubertad-retrasada"
+      ],
+      "seccion": "cuando-hay-que-estudiar",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Desde qué edad se estudia la falta de desarrollo de la mama?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Desde los 13 años",
+              "correcta": true,
+              "porque": "Coinciden la AAFP (2025) y el Manual MSD (2026)."
+            },
+            {
+              "id": "b",
+              "texto": "Desde los 11 años",
+              "porque": "Falso: a los 11 todavía es normal no haber empezado."
+            },
+            {
+              "id": "c",
+              "texto": "A partir de los 15 años",
+              "porque": "Falso: esa edad es la de la falta de menarquia."
+            },
+            {
+              "id": "d",
+              "texto": "Desde los 18 años",
+              "porque": "Falso: sería demasiado tarde para encontrar la causa a tiempo."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente de 14 años tiene vello púbico en estadio 3 y ningún tejido mamario. La familia cree que \"va bien, porque ya tiene vello\". ¿Qué explicas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "El vello no cuenta como inicio: hay que estudiarla",
+              "correcta": true,
+              "porque": "El vello viene de la suprarrenal. Falta la señal del ovario, y ya pasó los 13 años."
+            },
+            {
+              "id": "b",
+              "texto": "El vello confirma que el ovario funciona bien",
+              "porque": "Falso: puede haber vello aunque el ovario no se haya encendido."
+            },
+            {
+              "id": "c",
+              "texto": "La mama siempre aparece después del vello",
+              "porque": "Falso: lo habitual es lo contrario."
+            },
+            {
+              "id": "d",
+              "texto": "Hay que esperar a que el vello llegue hasta el estadio 5",
+              "porque": "Falso: el avance del vello no informa sobre el ovario."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué define un retraso constitucional de la pubertad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Llega sola, más tarde, y a menudo hay familiares iguales",
+              "correcta": true,
+              "porque": "Es un diagnóstico que se hace después de descartar otras causas."
+            },
+            {
+              "id": "b",
+              "texto": "No llega nunca si no se dan hormonas durante toda la vida",
+              "porque": "Falso: la pubertad comienza por sí sola, aunque tarde."
+            },
+            {
+              "id": "c",
+              "texto": "Llega a tiempo, pero se detiene antes de la menarquia",
+              "porque": "Falso: eso es un desarrollo detenido, que obliga a buscar la causa."
+            },
+            {
+              "id": "d",
+              "texto": "Se debe a una falla del ovario presente desde el nacimiento",
+              "porque": "Falso: el ovario es normal; solo madura más tarde."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "El desarrollo de la mama de una niña empezó a los 10 años y lleva mucho tiempo sin avanzar. Hoy tiene 12. Un colega sugiere esperar a los 13. ¿Qué opinas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se estudia ya, porque se detuvo tras empezar",
+              "correcta": true,
+              "porque": "Un desarrollo que se detiene no espera a los límites de edad."
+            },
+            {
+              "id": "b",
+              "texto": "Se espera, porque todavía no ha llegado a los 13",
+              "porque": "Falso: ese límite es para quien no ha empezado, no para quien se detuvo."
+            },
+            {
+              "id": "c",
+              "texto": "Se espera, porque la mama ya había empezado",
+              "porque": "Falso: haber empezado no garantiza que siga; detenerse es motivo de estudio."
+            },
+            {
+              "id": "d",
+              "texto": "Se estudia solo si además no tiene vello",
+              "porque": "Falso: el vello depende de otro proceso y no resuelve la duda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falta-menarquia",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una joven de 15 años y medio tiene mama y vello desarrollados, pero nunca ha menstruado. ¿Qué corresponde?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estudiar la causa, empezando por descartar embarazo",
+          "correcta": true,
+          "porque": "A los 15 años sin menarquia se estudia, aunque el resto del desarrollo sea normal."
+        },
+        {
+          "id": "b",
+          "texto": "Esperar, porque el resto del desarrollo es normal",
+          "porque": "Falso: precisamente con desarrollo normal, a los 15 se busca la causa."
+        },
+        {
+          "id": "c",
+          "texto": "Esperar a que cumpla 18 años, si no hay dolor",
+          "porque": "Falso: la ausencia de dolor no descarta un problema."
+        },
+        {
+          "id": "d",
+          "texto": "Tranquilizar, porque la mama demuestra que ya ovula",
+          "porque": "Falso: la mama indica estrógenos, no ovulación ni que haya salida para la regla."
+        }
+      ],
+      "fuentes": [
+        "aafp-pubertad-2025",
+        "msd-pubertad-retrasada",
+        "sp-tanner",
+        "rosenfield-2013"
+      ],
+      "seccion": "cuando-hay-que-estudiar",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Además de la edad, ¿qué intervalo obliga a estudiar la falta de menarquia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Más de 3 años desde que empezó la mama",
+              "correcta": true,
+              "porque": "Lo habitual es que llegue unos 2 a 3 años después."
+            },
+            {
+              "id": "b",
+              "texto": "Más de 3 meses desde que empezó la mama",
+              "porque": "Falso: es muy pronto; lo habitual son unos 2 a 3 años."
+            },
+            {
+              "id": "c",
+              "texto": "Más de 1 año desde que apareció el vello",
+              "porque": "Falso: el tiempo se cuenta desde la mama, no desde el vello."
+            },
+            {
+              "id": "d",
+              "texto": "Más de 5 años desde que empezó el acné",
+              "porque": "Falso: el acné depende de andrógenos y no sirve para contar."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "El desarrollo de la mama de una adolescente empezó a los 9 años. Tiene 13 y no ha menstruado. ¿Hay que estudiarla?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Sí, porque pasaron más de 3 años",
+              "correcta": true,
+              "porque": "Aunque no ha cumplido 15, el intervalo ya es largo."
+            },
+            {
+              "id": "b",
+              "texto": "No, porque el límite único son los 15 años",
+              "porque": "Falso: también cuenta el tiempo desde la telarquia."
+            },
+            {
+              "id": "c",
+              "texto": "No, porque a los 13 solo se mira el vello",
+              "porque": "Falso: a los 13 se mira la mama, y aquí además importa el intervalo."
+            },
+            {
+              "id": "d",
+              "texto": "Sí, porque a los 13 toda joven debe menstruar",
+              "porque": "Falso: muchas personas sanas aún no menstrúan a esa edad."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una joven de 14 años tuvo el botón mamario a los 12 y no ha menstruado. Crece bien y el desarrollo avanza. ¿Qué le dices?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que aún está dentro de lo esperable",
+              "correcta": true,
+              "porque": "Lleva 2 años desde la telarquia y no ha cumplido 15. Si llega a los 15 sin regla, se estudia."
+            },
+            {
+              "id": "b",
+              "texto": "Que ya debería estar en estudio por retraso",
+              "porque": "Falso: todavía no cumple ninguno de los límites."
+            },
+            {
+              "id": "c",
+              "texto": "Que no hace falta volver a consultar por esto",
+              "porque": "Falso: si no menstrúa a los 15 años, hay que estudiarla."
+            },
+            {
+              "id": "d",
+              "texto": "Que su menarquia llegará cuando deje de crecer",
+              "porque": "Falso: la menarquia no espera al final del crecimiento."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "Un texto dice 16 años y otro, 15, para estudiar la falta de menarquia. ¿Cómo se maneja esa diferencia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Se cita el criterio usado; aquí son 15 años",
+              "correcta": true,
+              "porque": "Lo usan la AAFP (2025) y el Manual MSD (2026); otros textos recogen 16."
+            },
+            {
+              "id": "b",
+              "texto": "Se hace un promedio y se estudia a los 15 y medio",
+              "porque": "Falso: un criterio no se promedia; se elige uno y se dice de dónde sale."
+            },
+            {
+              "id": "c",
+              "texto": "Se espera siempre al más tardío, para no alarmar",
+              "porque": "Falso: esperar por sistema puede retrasar un diagnóstico."
+            },
+            {
+              "id": "d",
+              "texto": "Se ignoran los dos, porque la edad no importa",
+              "porque": "Falso: la edad es uno de los datos que deciden el estudio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sangrado-sin-mama",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "alta",
+      "tipo": "caso",
+      "enunciado": "Una niña de 7 años tiene un sangrado vaginal. No hay desarrollo de la mama ni vello. ¿Cómo lo interpretas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No es una menarquia hasta demostrar lo contrario",
+          "correcta": true,
+          "porque": "Sin desarrollo de la mama hay que buscar cuerpo extraño, infección, traumatismo, tumor o abuso."
+        },
+        {
+          "id": "b",
+          "texto": "Es una menarquia adelantada que solo se vigila",
+          "porque": "Falso: la menarquia llega cuando la mama lleva tiempo desarrollada."
+        },
+        {
+          "id": "c",
+          "texto": "Es efecto de la adrenarquia, que es normal a esa edad",
+          "porque": "Falso: la adrenarquia no produce sangrado, y tampoco hay vello."
+        },
+        {
+          "id": "d",
+          "texto": "Es la descarga de LH que anuncia la pubertad",
+          "porque": "Falso: la LH no provoca sangrado en una niña sin desarrollo."
+        }
+      ],
+      "fuentes": [
+        "farello-2019",
+        "endotext-pubertad",
+        "aafp-pubertad-2017"
+      ],
+      "seccion": "signos-de-alarma",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué dato hace sospechar que un sangrado en una niña no es una menarquia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que la mama no se haya desarrollado",
+              "correcta": true,
+              "porque": "La menarquia llega al final, cuando la mama ya se desarrolló."
+            },
+            {
+              "id": "b",
+              "texto": "Que haya durado menos de siete días",
+              "porque": "Falso: una menstruación normal también dura menos de una semana."
+            },
+            {
+              "id": "c",
+              "texto": "Que haya aparecido sin ningún aviso",
+              "porque": "Falso: la menarquia suele llegar sin aviso."
+            },
+            {
+              "id": "d",
+              "texto": "Que haya tenido antes un flujo claro",
+              "porque": "Falso: el flujo claro suele preceder a la menarquia normal."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña de 6 años sin signos de pubertad tiene sangrado y flujo con mal olor. ¿Qué buscas primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un cuerpo extraño o una infección",
+              "correcta": true,
+              "porque": "Son causas locales que explican el mal olor. También se pregunta por traumatismo o abuso."
+            },
+            {
+              "id": "b",
+              "texto": "Un ovario que se encendió antes de tiempo",
+              "porque": "Falso: habría desarrollo de la mama, y no explica el mal olor."
+            },
+            {
+              "id": "c",
+              "texto": "Un ciclo sin ovulación, propio del inicio",
+              "porque": "Falso: los ciclos anovulatorios aparecen tras la menarquia, no a esta edad."
+            },
+            {
+              "id": "d",
+              "texto": "Una suprarrenal que maduró demasiado pronto",
+              "porque": "Falso: daría vello u olor corporal, no sangrado con mal olor."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Al preguntar por un sangrado, una niña sin desarrollo de la mama dice que alguien le hizo daño. ¿Qué es lo primero?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Creerle, protegerla y activar la atención especial",
+              "correcta": true,
+              "porque": "La prioridad es su seguridad; la causa se estudia sin dejarla expuesta."
+            },
+            {
+              "id": "b",
+              "texto": "Repetirle las preguntas hasta que dé cada detalle",
+              "porque": "Falso: insistir la daña. Se escucha lo necesario y sigue el equipo preparado."
+            },
+            {
+              "id": "c",
+              "texto": "Enviarla a casa y citarla cuando pase el sangrado",
+              "porque": "Falso: puede volver al lugar donde corre peligro."
+            },
+            {
+              "id": "d",
+              "texto": "Esperar a que un examen confirme lo que ha contado",
+              "porque": "Falso: protegerla no puede esperar a un resultado."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "\"Todo sangrado vaginal antes de los 8 años es una pubertad precoz.\" ¿Por qué es falso?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque puede venir de una causa local",
+              "correcta": true,
+              "porque": "Cuerpo extraño, infección, traumatismo o abuso sangran sin que haya pubertad."
+            },
+            {
+              "id": "b",
+              "texto": "Porque antes de los 8 años no se sangra",
+              "porque": "Falso: puede ocurrir, y siempre se estudia."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la pubertad precoz nunca sangra",
+              "porque": "Falso: si avanza lo suficiente, puede llegar la menarquia."
+            },
+            {
+              "id": "d",
+              "texto": "Porque ese sangrado siempre es del ovario",
+              "porque": "Falso: la vulva, la vagina y el útero también pueden sangrar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "margen-ciclos",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una joven de 13 años tuvo la menarquia hace diez meses. Sus ciclos duran entre 28 y 42 días y sangra 5 días. ¿Cómo lo valoras?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es esperable en los primeros años",
+          "correcta": true,
+          "porque": "Está dentro de 21 a 45 días, y el sangrado no pasa de 7."
+        },
+        {
+          "id": "b",
+          "texto": "Es anormal, porque supera los 38 días",
+          "porque": "Falso: 38 es el límite del adulto; en la adolescencia el margen es más amplio."
+        },
+        {
+          "id": "c",
+          "texto": "Es anormal, porque los ciclos no son iguales",
+          "porque": "Falso: que varíen es frecuente al principio."
+        },
+        {
+          "id": "d",
+          "texto": "Es anormal, porque a los 13 no se menstrúa",
+          "porque": "Falso: es una edad habitual para tener la menarquia."
+        }
+      ],
+      "fuentes": [
+        "rosenfield-2013",
+        "hillard-2008",
+        "sp-menarquia"
+      ],
+      "seccion": "los-primeros-anos-de-ciclos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué margen de duración del ciclo se espera en la adolescencia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "De 21 a 45 días",
+              "correcta": true,
+              "porque": "Es más amplio que el del adulto, porque el eje aún madura."
+            },
+            {
+              "id": "b",
+              "texto": "De 24 a 38 días",
+              "porque": "Falso: es el margen del adulto según FIGO."
+            },
+            {
+              "id": "c",
+              "texto": "De 28 a 30 días",
+              "porque": "Falso: es demasiado estrecho incluso para un adulto."
+            },
+            {
+              "id": "d",
+              "texto": "De entre 45 y 90 días",
+              "porque": "Falso: ciclos que se quedan por encima de 45 días se estudian."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una joven de 16 años, con menarquia a los 12, tiene ciclos de 60 a 80 días desde hace más de un año. Le dijeron que \"es la edad\". ¿Qué opinas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que se estudia, porque sigue fuera del margen",
+              "correcta": true,
+              "porque": "Después de varios años de ciclos, quedarse por encima de 45 días no se atribuye a la inmadurez."
+            },
+            {
+              "id": "b",
+              "texto": "Que es normal hasta cinco años después de la menarquia",
+              "porque": "Falso: algunos ciclos varían, pero la mayoría ya cae dentro de 21 a 45 días."
+            },
+            {
+              "id": "c",
+              "texto": "Que es normal, porque aún no llega a 90 días",
+              "porque": "Falso: 90 días es el límite para una sola pausa; ciclos que siempre pasan de 45 también se estudian."
+            },
+            {
+              "id": "d",
+              "texto": "Que basta con repetirle que los anote un año más",
+              "porque": "Falso: anotar ayuda, pero ya lleva más de un año y no reemplaza el estudio."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Por qué los primeros ciclos varían tanto?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Porque muchos ocurren sin ovulación",
+              "correcta": true,
+              "porque": "El eje todavía no domina la descarga de LH que la dispara."
+            },
+            {
+              "id": "b",
+              "texto": "Porque el útero aún no tiene endometrio",
+              "porque": "Falso: sin endometrio no habría sangrado."
+            },
+            {
+              "id": "c",
+              "texto": "Porque la suprarrenal frena al ovario",
+              "porque": "Falso: la suprarrenal y el eje maduran por separado."
+            },
+            {
+              "id": "d",
+              "texto": "Porque el ovario todavía no hace estradiol",
+              "porque": "Falso: sin estradiol no habría mama ni menarquia."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pasa con los ciclos hacia el tercer año después de la menarquia?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "La mayoría ya se parece a los del adulto",
+              "correcta": true,
+              "porque": "Duran entre 21 y 34 o 35 días, según la fuente."
+            },
+            {
+              "id": "b",
+              "texto": "La mayoría se alarga y termina pasando de 45 días",
+              "porque": "Falso: con la maduración del eje se acortan y se regularizan."
+            },
+            {
+              "id": "c",
+              "texto": "La mayoría se detiene durante unos meses",
+              "porque": "Falso: una pausa larga se estudia, no es lo esperable."
+            },
+            {
+              "id": "d",
+              "texto": "La mayoría dura exactamente 28 días",
+              "porque": "Falso: se regularizan, pero siguen teniendo un margen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embarazo",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una joven de 15 años con ciclos regulares lleva tres meses y medio sin menstruar. La madre dice que \"es por la edad\". ¿Cuál es el primer paso?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Hablar a solas y ofrecer una prueba de embarazo",
+          "correcta": true,
+          "porque": "Es la causa que se descarta primero, con respeto y en privado."
+        },
+        {
+          "id": "b",
+          "texto": "Esperar seis meses, porque es algo hormonal",
+          "porque": "Falso: más de 90 días sin regla ya se estudia."
+        },
+        {
+          "id": "c",
+          "texto": "Preguntarle por su vida sexual delante de su madre",
+          "porque": "Falso: así es difícil que responda con libertad. Se habla a solas."
+        },
+        {
+          "id": "d",
+          "texto": "Darle hormonas para que vuelva a menstruar pronto",
+          "porque": "Falso: antes de cualquier medicamento hay que descartar un embarazo."
+        }
+      ],
+      "fuentes": [
+        "rosenfield-2013",
+        "hillard-2008"
+      ],
+      "seccion": "los-primeros-anos-de-ciclos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "\"Sus ciclos son irregulares porque aún no ovula, así que no puede estar embarazada.\" ¿Qué falla?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Que algún ciclo sí puede tener ovulación",
+              "correcta": true,
+              "porque": "Al principio muchos ciclos no la tienen, pero no todos."
+            },
+            {
+              "id": "b",
+              "texto": "Que los ciclos irregulares ovulan siempre",
+              "porque": "Falso: lo frecuente al principio es que falte la ovulación."
+            },
+            {
+              "id": "c",
+              "texto": "Que el embarazo no exige ninguna ovulación",
+              "porque": "Falso: sin ovocito no hay fecundación."
+            },
+            {
+              "id": "d",
+              "texto": "Nada: antes de los 16 años no se ovula",
+              "porque": "Falso: puede haber ovulación desde los primeros ciclos."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una joven de 17 años consulta por un sangrado distinto al habitual. Siempre ha tenido ciclos variables y cree que \"es lo mismo de siempre\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Descartar un embarazo antes de atribuirlo al ciclo",
+              "correcta": true,
+              "porque": "Un sangrado anormal lo exige, aunque los ciclos siempre hayan variado."
+            },
+            {
+              "id": "b",
+              "texto": "Aceptar su explicación, porque ya conoce bien su ciclo",
+              "porque": "Falso: un cambio en el sangrado también puede deberse a un embarazo."
+            },
+            {
+              "id": "c",
+              "texto": "Descartarlo solo si además lleva semanas de retraso",
+              "porque": "Falso: puede haber embarazo con sangrado, sin un retraso claro."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que espere y lo anote durante tres ciclos más",
+              "porque": "Falso: anotar sirve, pero no antes de descartar un embarazo."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué situación obliga a descartar un embarazo en una adolescente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un sangrado anormal, aunque niegue retrasos",
+              "correcta": true,
+              "porque": "Tanto la falta de regla como el sangrado anormal lo exigen."
+            },
+            {
+              "id": "b",
+              "texto": "Un flujo claro, sin olor ni otras molestias",
+              "porque": "Falso por sí solo: suele ser un efecto normal de los estrógenos."
+            },
+            {
+              "id": "c",
+              "texto": "Un ciclo de 40 días, cuando el anterior duró unos 35",
+              "porque": "Falso por sí solo: ambos entran en el margen de la adolescencia."
+            },
+            {
+              "id": "d",
+              "texto": "Un desarrollo de la mama que empezó en un lado",
+              "porque": "Falso: es una variante normal del comienzo de la pubertad."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "dificultad": "alta",
+          "enunciado": "A solas, una adolescente sin regla desde hace más de 90 días acepta la prueba de embarazo, que sale negativa. ¿Qué sigue?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Buscar otras causas de la falta de regla",
+              "correcta": true,
+              "porque": "Descartar el embarazo es el primer paso, no el último. La prueba se repite si la duda sigue."
+            },
+            {
+              "id": "b",
+              "texto": "Dar el alta, porque ya se descartó lo importante",
+              "porque": "Falso: más de 90 días sin regla necesita una explicación."
+            },
+            {
+              "id": "c",
+              "texto": "Decirle que a su edad cualquier pausa es normal",
+              "porque": "Falso: pasó el límite que se acepta en la adolescencia."
+            },
+            {
+              "id": "d",
+              "texto": "Contar el resultado a la madre sin avisarle a ella",
+              "porque": "Falso: el resultado se conversa primero con la adolescente y su reserva se protege."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abundante",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Desde su primera regla, una joven de 12 años empapa una toalla cada hora y mancha la cama por la noche. ¿Qué hay que considerar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un trastorno de la coagulación",
+          "correcta": true,
+          "porque": "Una regla muy abundante desde la menarquia obliga a pensarlo."
+        },
+        {
+          "id": "b",
+          "texto": "Una adaptación normal al inicio",
+          "porque": "Falso: los primeros ciclos varían, pero empapar una toalla cada hora no es esperable."
+        },
+        {
+          "id": "c",
+          "texto": "Un cáncer del cuello uterino",
+          "porque": "Falso: es muy raro a esa edad; hay causas mucho más probables."
+        },
+        {
+          "id": "d",
+          "texto": "Una menopausia muy temprana",
+          "porque": "Falso: daría falta de reglas, no un sangrado abundante desde la primera."
+        }
+      ],
+      "fuentes": [
+        "hillard-2008",
+        "rosenfield-2013"
+      ],
+      "seccion": "los-primeros-anos-de-ciclos",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué dato indica que una regla es demasiado abundante?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Empapar una toalla cada una o dos horas",
+              "correcta": true,
+              "porque": "Es una medida práctica, más útil que pedir mililitros."
+            },
+            {
+              "id": "b",
+              "texto": "Necesitar toalla durante cuatro o cinco días",
+              "porque": "Falso: esa duración es esperable."
+            },
+            {
+              "id": "c",
+              "texto": "Tener más flujo el segundo día que el último",
+              "porque": "Falso: que el sangrado disminuya hacia el final es habitual."
+            },
+            {
+              "id": "d",
+              "texto": "Cambiarse la toalla cada cuatro horas en el día",
+              "porque": "Falso: es un uso habitual, si no está empapada."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente sangra 11 días en cada ciclo y se siente muy cansada. Su tía dice que \"todas en la familia sangran así\". ¿Qué haces?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Estudiarla, y preguntar por sangrados en la familia",
+              "correcta": true,
+              "porque": "Pasa de 7 días. El antecedente puede apuntar a un trastorno de la coagulación heredado."
+            },
+            {
+              "id": "b",
+              "texto": "Tranquilizarla, porque lo familiar siempre es normal",
+              "porque": "Falso: una enfermedad también puede repetirse en la familia."
+            },
+            {
+              "id": "c",
+              "texto": "Esperar tres años, a que los ciclos se regularicen",
+              "porque": "Falso: la duración de cada ciclo puede regularse, pero 11 días de sangrado se estudia ya."
+            },
+            {
+              "id": "d",
+              "texto": "Pedirle que coma mejor y no hacer ninguna prueba",
+              "porque": "Falso: comer bien ayuda, pero no explica ni detiene el sangrado."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Cuál de estos sangrados se estudia en una adolescente?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Uno que dura más de siete días",
+              "correcta": true,
+              "porque": "Es el límite que se usa para la duración."
+            },
+            {
+              "id": "b",
+              "texto": "Uno que dura cuatro o cinco días",
+              "porque": "Falso: es una duración esperable."
+            },
+            {
+              "id": "c",
+              "texto": "Uno que llega a los 25 días del anterior",
+              "porque": "Falso: está dentro de 21 a 45 días."
+            },
+            {
+              "id": "d",
+              "texto": "Uno que llega a los 40 días del anterior",
+              "porque": "Falso: en la adolescencia el margen llega a 45 días."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una joven llega mareada: lleva varias horas empapando una toalla cada hora. ¿Cómo lo manejas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Como una urgencia que se atiende hoy",
+              "correcta": true,
+              "porque": "Un sangrado así, con mareo, puede ser una pérdida importante de sangre."
+            },
+            {
+              "id": "b",
+              "texto": "Como un ciclo inmaduro que ya pasará",
+              "porque": "Falso: la inmadurez puede causarlo, pero no le quita la urgencia."
+            },
+            {
+              "id": "c",
+              "texto": "Como algo que se revisa el próximo mes",
+              "porque": "Falso: con mareo y ese ritmo de sangrado, esperar es peligroso."
+            },
+            {
+              "id": "d",
+              "texto": "Como ansiedad propia de los cambios",
+              "porque": "Falso: atribuirlo a la ansiedad deja sin tratar una posible pérdida grave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consulta",
+      "tema": "pubertad-desarrollo",
+      "nivel": "basico",
+      "dificultad": "media",
+      "tipo": "caso",
+      "enunciado": "Una joven de 14 años, sana y con ciclos esperables, viene a un control. Su madre pide \"un examen pélvico para ver si todo creció bien\". ¿Qué haces?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Explicar que no hace falta y ofrecer un rato a solas",
+          "correcta": true,
+          "porque": "El examen pélvico necesita un motivo. Hablar en privado sí aporta información."
+        },
+        {
+          "id": "b",
+          "texto": "Hacerlo, porque la madre lo pide y ella es menor de edad",
+          "porque": "Falso: sin un motivo no está indicado, y la decisión también le corresponde a la joven."
+        },
+        {
+          "id": "c",
+          "texto": "Hacerlo, porque es la única forma de saber si creció bien",
+          "porque": "Falso: la talla, el desarrollo y los ciclos ya dan esa información."
+        },
+        {
+          "id": "d",
+          "texto": "Negarlo y terminar la consulta, porque está sana",
+          "porque": "Falso: aún quedan por hacer la conversación a solas y el control del crecimiento."
+        }
+      ],
+      "fuentes": [
+        "sp-menarquia",
+        "acog-754",
+        "aafp-pubertad-2017"
+      ],
+      "seccion": "como-se-acompana-en-la-consulta",
+      "variantes": [
+        {
+          "id": "v1",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué dato sencillo puede ser la primera pista de un problema de la pubertad?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Un cambio en el ritmo de crecimiento",
+              "correcta": true,
+              "porque": "Por eso se anotan la talla y el peso en su curva en cada control."
+            },
+            {
+              "id": "b",
+              "texto": "Una talla parecida a la de los padres",
+              "porque": "Falso: es lo esperable, porque la talla se hereda en buena parte."
+            },
+            {
+              "id": "c",
+              "texto": "Un ciclo que dura dos días más que otro",
+              "porque": "Falso: esa variación es normal."
+            },
+            {
+              "id": "d",
+              "texto": "Una mama algo más grande que la otra",
+              "porque": "Falso por sí solo: el desarrollo puede empezar en un lado."
+            }
+          ]
+        },
+        {
+          "id": "v2",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una niña de 9 años empieza a desarrollar la mama. La madre prefiere no hablarle de la menstruación \"hasta que llegue\". ¿Qué le aconsejas?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Contárselo ya, con palabras sencillas",
+              "correcta": true,
+              "porque": "Avisar antes de la menarquia quita miedo y desinformación."
+            },
+            {
+              "id": "b",
+              "texto": "Esperar, porque hablarlo la adelanta",
+              "porque": "Falso: hablar no cambia el momento en que llega."
+            },
+            {
+              "id": "c",
+              "texto": "Esperar, porque aún le faltan diez años",
+              "porque": "Falso: suele llegar unos 2 a 3 años después de que la mama empieza."
+            },
+            {
+              "id": "d",
+              "texto": "Contárselo solo si algún día llega a preguntar",
+              "porque": "Falso: puede no preguntar por vergüenza, y llegar a su primera regla asustada."
+            }
+          ]
+        },
+        {
+          "id": "v3",
+          "borrador": true,
+          "tipo": "caso",
+          "enunciado": "Una adolescente que se desarrolló antes que sus compañeras tiene notas más bajas y evita el deporte. Su examen es normal para la edad. ¿Qué haces además?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "Preguntarle cómo vive esos cambios",
+              "correcta": true,
+              "porque": "Desarrollarse antes o después que los demás puede causar burlas y angustia."
+            },
+            {
+              "id": "b",
+              "texto": "Decirle que no importa, porque está sana",
+              "porque": "Falso: que el examen sea normal no quita el malestar."
+            },
+            {
+              "id": "c",
+              "texto": "Pedir hormonas para explicar su conducta",
+              "porque": "Falso: si el desarrollo es normal para la edad, un análisis no explica cómo se siente."
+            },
+            {
+              "id": "d",
+              "texto": "Avisar al colegio sin contárselo a ella",
+              "porque": "Falso: rompe su confianza. Primero se habla con ella."
+            }
+          ]
+        },
+        {
+          "id": "v4",
+          "borrador": true,
+          "tipo": "concepto",
+          "enunciado": "¿Qué pregunta sobre la familia ayuda más a interpretar una pubertad que tarda?",
+          "opciones": [
+            {
+              "id": "a",
+              "texto": "A qué edad maduraron sus padres",
+              "correcta": true,
+              "porque": "En el retraso constitucional suele haber familiares con la misma historia."
+            },
+            {
+              "id": "b",
+              "texto": "A qué edad caminaron sus padres",
+              "porque": "Falso: no informa sobre el momento de la pubertad."
+            },
+            {
+              "id": "c",
+              "texto": "Qué estatura tienen sus vecinos",
+              "porque": "Falso: se compara con la familia y con las curvas de crecimiento."
+            },
+            {
+              "id": "d",
+              "texto": "Cuántos hijos tuvo cada abuela",
+              "porque": "Falso: no indica a qué edad maduraron."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

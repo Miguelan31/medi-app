@@ -60,10 +60,10 @@ test('guardar une lo leído en dos pestañas y no quita lo completado', () => {
 });
 
 const raiz = new URL('../../', import.meta.url).pathname;
-const { archivos } = compilar(leerTemarios(`${raiz}content`), leerLecciones(`${raiz}content`), leerFuentes(readFileSync(`${raiz}docs/fuentes.md`, 'utf8')));
+const { archivos } = compilar(leerTemarios(`${raiz}content`), leerLecciones(`${raiz}content`), leerFuentes(readFileSync(`${raiz}docs/fuentes.md`, 'utf8')), true);
 const lecciones = Object.entries(archivos).filter(([a]) => a.startsWith('lecciones/')).map(([, t]) => JSON.parse(t) as Leccion);
 
-test('en las lecciones publicadas, cada fuente sale en alguna parte y cada pregunta encuentra la suya', () => {
+test('en todas las lecciones, también en borrador, cada fuente sale en alguna parte y cada pregunta encuentra la suya', () => {
   assert.equal(lecciones.length, readdirSync(`${raiz}content/ginecologia-obstetricia/basico`).length);
   for (const { id, secciones, fuentes, preguntas } of lecciones) {
     const partes = dividir(secciones);

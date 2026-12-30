@@ -8,7 +8,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 
 | Tema | Estado |
 | --- | --- |
-| 1. `pubertad-desarrollo` | Pendiente |
+| 1. `pubertad-desarrollo` | Escrito, en borrador |
 | 2. `sindrome-premenstrual` | Pendiente |
 | 3. `metodos-anticonceptivos` | Pendiente |
 | 4. `flora-vaginal-conceptos-its` | Pendiente |
@@ -16,6 +16,12 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 
 ### Ilustraciones pendientes de la tanda 1
 Cada una lleva hoy un esquema limpio.
+
+**Pubertad y desarrollo.** Ninguna muestra el cuerpo: los estadios de Tanner van solo en tabla.
+- `dos-relojes`, en "Qué enciende la pubertad": los dos caminos, uno al lado del otro y sin flechas entre ellos. Nombres: Hipotálamo (zona de la base del
+  cerebro, "GnRH en pulsos"), Hipófisis (glándula bajo el hipotálamo, "LH y FSH"), Ovario ("estradiol"), Suprarrenal (glándula sobre el riñón) y Andrógenos ("como la
+  DHEA"). Solo órganos sueltos. Fuente: `endotext-pubertad`, "Clinical features of normal pubertal development".
+- `linea-tiempo` y `edades-limite` son gráficas de edades: se quedan como esquema.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.

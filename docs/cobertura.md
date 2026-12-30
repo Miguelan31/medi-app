@@ -62,7 +62,7 @@ lección ya escrita o si el estado no es el real.
 
 | punto | lección | apartado | estado |
 | --- | --- | --- | --- |
-| Pubertad normal | pubertad-desarrollo |  | En preparación |
+| Pubertad normal | pubertad-desarrollo | el-orden-de-los-cambios | Borrador |
 | Pubertad precoz y retrasada | pubertad-precoz-retrasada |  | En preparación |
 | Síndrome premenstrual | sindrome-premenstrual |  | En preparación |
 | Algoritmo de sangrado uterino anormal | sangrado-uterino-anormal |  | En preparación |
