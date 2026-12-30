@@ -116,13 +116,29 @@ esquema, `esquema: true` lo avisa junto al dibujo y la nota lo explica.
 | Algo que cambia en el tiempo, por momentos | `curvas` | Disponible |
 | Cuánto varía algo, o un valor frente a varios rangos | `rangos` | Disponible |
 | Valores normales de varios parámetros | `parametros` | Disponible |
-| Hechos o etapas en orden | Línea de tiempo | Crear cuando una lección la necesite |
-| Qué hacer según el caso | Algoritmo de decisión | Crear cuando una lección la necesite |
+| Un proceso por etapas, sobre un dibujo | `etapas` | Disponible |
+| Si algo es normal o se estudia, según lo que se ve y lo que se cuenta | `decidir` | Disponible |
+| Cuántas de cada 100, con dos formas de medirlo | `proporcion` | Disponible |
+| Hasta cuándo sirve cada opción | `plazos` | Disponible |
+| Cerrar el tema respondiendo | `reto` | Disponible |
+| Qué hacer según el caso, con más de dos salidas | Algoritmo de decisión | Crear cuando una lección la necesite |
 | Diferencias entre dos o más cuadros | Tabla de comparación | Usar una tabla |
 | Dónde está una estructura, un proceso o una maniobra | Ilustración fija | `ilustracion:id` |
 
 Los valores normales de varios parámetros van en una gráfica `parametros`: qué se mira, sus zonas y una sola normal por escala. Un rango con `ejemplos` lleva `quien` y
 `fuera` (cómo llama a lo menor y a lo mayor), con las palabras de su fuente.
+
+### Gráficas para explorar y reto
+Los campos están en [`src/data/explorar.ts`](../src/data/explorar.ts). Los ejemplos: `camino` (VPH), `flujo` (Flora vaginal), `eficacia` y `si-falla` (Métodos anticonceptivos).
+
+- **Se mueve una sola cosa** y se ve qué cambia. Si hay que explicar cómo se usa, son dos gráficas.
+- El `titulo` dice la conclusión en una frase que se pueda recordar. Debajo del dibujo, dos renglones como máximo.
+- La app arma sola "Ver todo junto", que es lo que sale en papel: no se escribe aparte. La tabla del texto se queda, con sus citas.
+- Cada tema termina con un `reto`, al final de "Resumen en 5 puntos": `elegir` (una correcta sobre un dibujo), `clasificar` (dos grupos, de 5 a 8 cartas) o
+  `marcar` (todas las que apliquen). Pide aplicar, no recordar una frase. Cada `porque` es de una o dos frases y sirve también a quien acertó. No guarda nada ni cuenta en los repasos.
+- `etapas` y el reto `elegir` usan `<imagen>.webp`, en la carpeta de la lección: una tira con un cuadro cuadrado por etapa, de 300 KB como máximo, sin texto dentro.
+- `objeto` nombra un dibujo de `src/ui/lectura/graficas/objetos/`, compartido por todos los temas: WebP de 560 × 560, transparente, de unos 25 KB. Reutiliza los que hay.
+  Si falta uno, no lo dibujes en SVG: anótalo en `docs/avance.md` como "dibujo pendiente", con lo que debe verse.
 
 No pongas una gráfica si una frase o una tabla lo explica igual de bien.
 

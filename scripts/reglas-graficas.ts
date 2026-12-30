@@ -1,4 +1,7 @@
 import { ESTADOS, type Banda, type Caso, type Grafica, type Respaldo } from '../src/data/grafica.ts';
+import { esExplorar } from '../src/data/explorar.ts';
+import { imagenDe } from './dibujos-graficas.ts';
+import { datosDeExplorar, revisarExplorar } from './reglas-explorar.ts';
 import { lista, type Leccion } from './lecciones.ts';
 
 /** Todo dato de una gráfica debe decir su fuente y el apartado exacto. Lo que no los tenga no se puede mostrar. */
@@ -16,6 +19,7 @@ function datosDeCaso(caso: Caso): Dato[] {
 
 export const datosDe = (g: Grafica): Dato[] => [
   ['"En la práctica"', g.practicaRespaldo],
+  ...(esExplorar(g) ? datosDeExplorar(g) : []),
   ...(g.tipo === 'curvas' ? g.casos.flatMap(datosDeCaso) : []),
   ...(g.tipo === 'parametros' ? g.parametros.map((x): Dato => [`parámetro "${x.nombre}"`, x.respaldo]) : []),
   ...(g.tipo === 'rangos' ? g.rangos.map((r): Dato => [`rango "${r.nombre}"`, r.respaldo]) : []),
@@ -25,6 +29,7 @@ export const datosDe = (g: Grafica): Dato[] => [
 function revisarForma(g: Grafica): string[] {
   const p: string[] = [];
   for (const campo of ['titulo', 'leer', 'practica'] as const) if (!g[campo]) p.push(`falta "${campo}"`);
+  if (esExplorar(g)) return [...p, ...revisarExplorar(g)];
   if (g.tipo === 'rangos') {
     for (const r of g.rangos) {
       if (!(r.desde < r.hasta) || r.desde < g.eje.desde || r.hasta > g.eje.hasta) p.push(`el rango "${r.nombre}" no cabe en el eje`);
@@ -62,7 +67,10 @@ function revisarForma(g: Grafica): string[] {
   return p;
 }
 
-export function revisarGraficas({ campos, cuerpo, graficas }: Leccion): string[] {
+/** 300 KB: se guardan todas para usarlas sin internet. */
+export const PESO_MAXIMO = 300 * 1024;
+
+export function revisarGraficas({ campos, cuerpo, graficas, imagenes }: Leccion): string[] {
   if (typeof graficas !== 'object' || graficas === null) return ['graficas.json tiene errores'];
   const todas = graficas as Record<string, Grafica>;
   const declaradas = new Set(lista(campos.fuentes));
@@ -72,6 +80,9 @@ export function revisarGraficas({ campos, cuerpo, graficas }: Leccion): string[]
     const conId = (x: string): string => `gráfica "${id}": ${x}`;
     if (!usadas.has(id)) p.push(conId('no aparece en el texto'));
     try {
+      const imagen = imagenDe(g);
+      if (imagen && !imagenes[`${imagen}.webp`]) p.push(conId(`falta "${imagen}.webp"`));
+      else if (imagen && (imagenes[`${imagen}.webp`]?.peso ?? 0) > PESO_MAXIMO) p.push(conId(`"${imagen}.webp" pasa de 300 KB`));
       p.push(...revisarForma(g).map(conId));
       for (const [nombre, respaldo] of datosDe(g)) {
         if (!respaldo?.length || respaldo.some((r) => !r.seccion)) p.push(conId(`${nombre} necesita fuente y apartado`));

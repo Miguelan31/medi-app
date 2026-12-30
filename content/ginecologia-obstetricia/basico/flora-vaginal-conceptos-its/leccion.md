@@ -83,6 +83,8 @@ La vagina se limpia sola con su propio moco. Basta lavar **por fuera** con agua 
 
 El flujo normal arrastra células, moco y bacterias. Cambia durante el ciclo: cerca de la ovulación es más claro, abundante y elástico [^sp-vaginitis][^msd-vaginitis].
 
+![Qué flujo suele ser normal y cuál se estudia](grafica:flujo)
+
 | Qué se mira {en-fila} | Suele ser normal | Se estudia |
 | --- | --- | --- |
 | Color | Transparente o blanco [^sp-vaginitis][^msd-vaginitis] | Gris, verde, amarillo o con sangre fuera de la regla [^msd-vaginitis][^owh-duchas] |
@@ -268,3 +270,5 @@ En la enfermedad pélvica los síntomas pueden ser leves. No hay que esperar a q
 3. El aspecto no basta para tratar: historia, examen y pruebas [^cdc-flujo][^sp-vaginitis].
 4. La incubación termina con los síntomas; la ventana, cuando la prueba ya puede detectar la infección [^cdc-vih-pruebas][^sp-vih-pruebas].
 5. Se trata también a la pareja cuando corresponde, sin culpar, con reserva y cuidando que avisar sea seguro [^cdc-parejas][^gpc-its-2013].
+
+![Reto: clasificar cada flujo](grafica:reto)

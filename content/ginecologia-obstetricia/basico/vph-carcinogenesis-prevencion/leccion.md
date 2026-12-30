@@ -66,7 +66,7 @@ Quien la controla es el sistema inmune [^nci-vph][^oms-vph]. No hay ningún medi
 
 El virus entra por una pequeña rotura del epitelio y llega a las **células basales**, las más profundas y las que se dividen [^sp-vph]. En el cuello uterino, casi todos los cánceres nacen en la **zona de transformación**, donde un epitelio reemplaza a otro [^msd-cancer-cuello][^sp-cancer-cuello]. Su ubicación está en [Anatomía pélvica y genital](leccion:anatomia-pelvica-genital).
 
-![El camino de la infección al cáncer, y sus dos salidas. Esquema simplificado.](camino-cancer.svg)
+![El camino de la infección al cáncer, en cuatro etapas](grafica:camino)
 
 1. **Infección.** Casi siempre se va sola [^oms-vph-2022][^nci-cancer-cuello].
 2. **Persistencia.** El virus se queda y las células empiezan a cambiar [^nci-vph][^oms-vph-2022].
@@ -281,3 +281,5 @@ El resultado se entrega en privado, con tiempo para preguntas. No se minimiza: u
 3. El tumor maligno invade y puede dar metástasis; el benigno, no. Pero un benigno también puede hacer daño [^nci-cancer][^seer-terminos].
 4. La vacuna previene infecciones nuevas. No trata las que ya hay ni reemplaza la tamización [^nci-vacuna-vph][^oms-vph-2022].
 5. Una lesión visible o un sangrado que persiste se estudia aunque la prueba sea normal [^msd-cancer-cuello][^oms-cancer-cuello].
+
+![Reto: en cuál de los cuatro ya es cáncer](grafica:reto)

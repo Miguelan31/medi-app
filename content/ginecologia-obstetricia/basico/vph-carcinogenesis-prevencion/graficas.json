@@ -1,0 +1,210 @@
+{
+ "camino": {
+  "tipo": "etapas",
+  "titulo": "Mientras la línea dorada siga entera, no es cáncer",
+  "leer": "Toca los números del 1 al 4. El dibujo es un corte del cuello uterino: arriba, la superficie; abajo, el tejido profundo.",
+  "practica": "Una lesión precursora se encuentra y se trata antes de que sea cáncer. Para eso existe la tamización.",
+  "practicaRespaldo": [
+   {
+    "fuente": "nci-cancer-cuello",
+    "seccion": "Cervical cancer is preventable"
+   }
+  ],
+  "nota": "Es un esquema: el tamaño de las células y el número de capas no están a escala. No toda infección recorre el camino entero.",
+  "imagen": "camino",
+  "descripcion": "Corte del cuello uterino.",
+  "etapas": [
+   {
+    "nombre": "Infección",
+    "estado": "No es cáncer",
+    "texto": "El virus entra por una pequeña rotura y llega a las células más profundas.",
+    "clave": "Casi siempre se va sola en 1 a 2 años.",
+    "corto": "Entra por una rotura. Casi siempre se va sola.",
+    "pines": [
+     {
+      "x": 47,
+      "y": 26,
+      "nombre": "Virus",
+      "hacia": "izquierda"
+     },
+     {
+      "x": 47,
+      "y": 50,
+      "nombre": "Infectadas",
+      "hacia": "izquierda"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "sp-vph",
+      "seccion": "Etiology"
+     },
+     {
+      "fuente": "nci-cancer-cuello",
+      "seccion": "HPV infection causes cervical cancer"
+     }
+    ]
+   },
+   {
+    "nombre": "Persistencia",
+    "estado": "No es cáncer",
+    "texto": "El virus se queda y las células de abajo empiezan a cambiar.",
+    "clave": "Aquí empieza el riesgo: se vigila.",
+    "corto": "El virus se queda y las células de abajo cambian.",
+    "pines": [
+     {
+      "x": 35,
+      "y": 45,
+      "nombre": "Células que cambian",
+      "hacia": "derecha"
+     },
+     {
+      "x": 16,
+      "y": 62,
+      "nombre": "Membrana basal",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "nci-vph",
+      "seccion": "Facts about HPV"
+     }
+    ]
+   },
+   {
+    "nombre": "Lesión precursora",
+    "estado": "No es cáncer",
+    "texto": "Hay células anormales, pero la línea dorada, la membrana basal, sigue entera.",
+    "clave": "Se puede encontrar y tratar antes de que avance.",
+    "corto": "Células anormales, sin pasar la línea.",
+    "pines": [
+     {
+      "x": 30,
+      "y": 24,
+      "nombre": "Células anormales",
+      "hacia": "derecha"
+     },
+     {
+      "x": 20,
+      "y": 61,
+      "nombre": "Membrana entera",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "nci-vph",
+      "seccion": "Dysplasia and precancers caused by HPV"
+     },
+     {
+      "fuente": "seer-terminos",
+      "seccion": "Tumor Terminology Generalizations"
+     }
+    ]
+   },
+   {
+    "nombre": "Cáncer invasor",
+    "estado": "Ya es cáncer",
+    "llego": true,
+    "texto": "Las células rompieron la membrana basal y entran al tejido de abajo.",
+    "clave": "Pueden llegar a otros órganos.",
+    "corto": "Rompen la línea y entran al tejido.",
+    "pines": [
+     {
+      "x": 24,
+      "y": 57,
+      "nombre": "Membrana rota",
+      "hacia": "arriba"
+     },
+     {
+      "x": 36,
+      "y": 78,
+      "nombre": "Células que invaden",
+      "hacia": "derecha"
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "seer-terminos",
+      "seccion": "Tumor Terminology Generalizations"
+     },
+     {
+      "fuente": "seer-terminos",
+      "seccion": "Cancer, Neoplasia, Tumor, Neoplasm"
+     }
+    ]
+   }
+  ],
+  "tiempo": {
+   "dato": "De 15 a 20 años,",
+   "texto": "por lo general. Con las defensas muy bajas, de 5 a 10.",
+   "respaldo": [
+    {
+     "fuente": "oms-cancer-cuello",
+     "seccion": "Causes"
+    }
+   ]
+  }
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿En cuál de los cuatro ya es cáncer?",
+  "leer": "Mira la línea dorada y toca un dibujo.",
+  "practica": "No es lo rara que se vea la célula: es si pasó la membrana basal.",
+  "practicaRespaldo": [
+   {
+    "fuente": "seer-terminos",
+    "seccion": "Tumor Terminology Generalizations"
+   }
+  ],
+  "reto": {
+   "forma": "elegir",
+   "imagen": "camino",
+   "descripcion": "Cuatro cortes del cuello uterino",
+   "opciones": [
+    {
+     "nombre": "Infección",
+     "porque": "El virus llegó a unas pocas células y la línea está entera.",
+     "respaldo": [
+      {
+       "fuente": "sp-vph",
+       "seccion": "Etiology"
+      }
+     ]
+    },
+    {
+     "nombre": "Persistencia",
+     "porque": "Las células cambian, pero la línea está entera.",
+     "respaldo": [
+      {
+       "fuente": "nci-vph",
+       "seccion": "Facts about HPV"
+      }
+     ]
+    },
+    {
+     "nombre": "Lesión precursora",
+     "porque": "Hay células anormales, pero ninguna pasó la línea.",
+     "respaldo": [
+      {
+       "fuente": "seer-terminos",
+       "seccion": "Tumor Terminology Generalizations"
+      }
+     ]
+    },
+    {
+     "nombre": "Cáncer invasor",
+     "correcta": true,
+     "porque": "Las células rompieron la línea dorada, la membrana basal, y entraron al tejido de abajo.",
+     "respaldo": [
+      {
+       "fuente": "seer-terminos",
+       "seccion": "Tumor Terminology Generalizations"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

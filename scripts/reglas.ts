@@ -3,7 +3,7 @@ import { necesitaRevision } from '../src/data/revision.ts';
 import { esNivel, MATERIA } from '../src/data/materias.ts';
 import type { Fuente } from '../src/data/leccion.ts';
 import { revisarNumeros } from './reglas-numeros.ts';
-import { revisarGraficas } from './reglas-graficas.ts';
+import { PESO_MAXIMO, revisarGraficas } from './reglas-graficas.ts';
 import { revisarPractica } from './reglas-practica.ts';
 import { ENLACE } from './markdown.ts';
 import { revisarCobertura, type Punto } from './cobertura.ts';
@@ -29,9 +29,6 @@ function revisarCampos({ campos }: Leccion, hoy: Date): string[] {
   }
   return p;
 }
-
-/** 300 KB: se guardan todas para usarlas sin internet. */
-const PESO_MAXIMO = 300 * 1024;
 
 function revisarIlustracion(id: string, { graficos, imagenes }: Leccion): string[] {
   const [svg, imagen] = [graficos[`${id}.svg`], imagenes[`${id}.webp`]];

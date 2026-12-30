@@ -1,0 +1,394 @@
+{
+ "eficacia": {
+  "tipo": "proporcion",
+  "titulo": "Cuanto menos hay que recordar, menos falla",
+  "leer": "Elige un método y mira cuántas de cada 100 mujeres se embarazan en el primer año. Después compara la vida real con el uso perfecto.",
+  "practica": "Di \"falla 13 de cada 100 en un año\", no \"es 87 % eficaz\": se entiende mejor.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-metodos-2024",
+    "seccion": "Barrier Methods"
+   }
+  ],
+  "nota": "Uso típico: CDC, Estados Unidos, 2024. Uso perfecto: Attini y otros, 2020. Otras tablas dan cifras algo distintas. El diafragma solo sale en \"Ver todo junto\": su cifra de uso perfecto cambia mucho según la fuente.",
+  "que": "Embarazos por cada 100 mujeres en el primer año",
+  "unidad": "de cada 100",
+  "inicio": "Píldora",
+  "elige": "Elige un método",
+  "usos": [
+   {
+    "boton": "En la vida real",
+    "frase": "con uso típico"
+   },
+   {
+    "boton": "Usado perfecto",
+    "frase": "con uso perfecto"
+   }
+  ],
+  "grupos": [
+   "No hay nada que recordar",
+   "Hay una fecha o una hora",
+   "Depende de cada relación"
+  ],
+  "metodos": [
+   {
+    "nombre": "Implante",
+    "objeto": "implante",
+    "valores": [
+     0.1,
+     0.1
+    ],
+    "grupo": 0,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Hormonal Methods"
+     },
+     {
+      "fuente": "attini-2020",
+      "seccion": "Efficacy of contraceptive methods"
+     }
+    ]
+   },
+   {
+    "nombre": "DIU de cobre",
+    "objeto": "diu",
+    "valores": [
+     0.8,
+     0.6
+    ],
+    "grupo": 0,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Intrauterine Contraception"
+     },
+     {
+      "fuente": "attini-2020",
+      "seccion": "Efficacy of contraceptive methods"
+     }
+    ]
+   },
+   {
+    "nombre": "Inyección",
+    "objeto": "inyeccion",
+    "valores": [
+     4,
+     0.2
+    ],
+    "grupo": 1,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Hormonal Methods"
+     },
+     {
+      "fuente": "attini-2020",
+      "seccion": "Efficacy of contraceptive methods"
+     }
+    ]
+   },
+   {
+    "nombre": "Píldora",
+    "objeto": "pildora",
+    "valores": [
+     7,
+     0.3
+    ],
+    "grupo": 1,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Hormonal Methods"
+     },
+     {
+      "fuente": "attini-2020",
+      "seccion": "Efficacy of contraceptive methods"
+     }
+    ]
+   },
+   {
+    "nombre": "Condón externo",
+    "objeto": "condon-externo",
+    "valores": [
+     13,
+     2
+    ],
+    "grupo": 2,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Barrier Methods"
+     },
+     {
+      "fuente": "attini-2020",
+      "seccion": "Efficacy of contraceptive methods"
+     },
+     {
+      "fuente": "oms-condones",
+      "seccion": "Effectiveness"
+     }
+    ]
+   },
+   {
+    "nombre": "Condón interno",
+    "objeto": "condon-interno",
+    "valores": [
+     21,
+     5
+    ],
+    "grupo": 2,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Barrier Methods"
+     },
+     {
+      "fuente": "attini-2020",
+      "seccion": "Efficacy of contraceptive methods"
+     },
+     {
+      "fuente": "oms-condones",
+      "seccion": "Effectiveness"
+     }
+    ]
+   },
+   {
+    "nombre": "Diafragma",
+    "objeto": "diafragma",
+    "valores": [
+     17
+    ],
+    "grupo": 2,
+    "respaldo": [
+     {
+      "fuente": "cdc-metodos-2024",
+      "seccion": "Barrier Methods"
+     }
+    ]
+   }
+  ],
+  "distancia": {
+   "igual": "Las dos cifras son iguales: no hay nada que recordar.",
+   "poca": "Casi no cambia: depende muy poco de quien lo usa.",
+   "mucha": "La diferencia son los olvidos y errores de la vida real.",
+   "respaldo": [
+    {
+     "fuente": "attini-2020",
+     "seccion": "Efficacy of contraceptive methods"
+    }
+   ]
+  },
+  "referencia": {
+   "texto": "Sin ningún método serían unas 85 de cada 100.",
+   "respaldo": [
+    {
+     "fuente": "attini-2020",
+     "seccion": "Efficacy of contraceptive methods"
+    }
+   ]
+  }
+ },
+ "si-falla": {
+  "tipo": "plazos",
+  "titulo": "Si un método falla, el tiempo decide qué se puede hacer",
+  "leer": "Desliza las horas que han pasado desde la relación y mira qué sigue sirviendo.",
+  "practica": "Son tres preguntas y ninguna espera a la próxima cita: ¿embarazo?, ¿infección?, ¿fue consentida?",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-emergencia-2024",
+    "seccion": "Timing"
+   },
+   {
+    "fuente": "cdc-vih-pep-2025",
+    "seccion": "Time to Initiation of HIV nPEP"
+   },
+   {
+    "fuente": "cdc-its-agresion",
+    "seccion": "Treatment"
+   }
+  ],
+  "nota": "El tiempo se cuenta desde la relación sexual. Que un plazo no haya pasado no significa que haga falta: se decide con cada persona.",
+  "pregunta": "Han pasado",
+  "eje": {
+   "hasta": 168,
+   "paso": 6,
+   "inicio": 24,
+   "marcas": [
+    {
+     "en": 72,
+     "nombre": "72 h"
+    },
+    {
+     "en": 120,
+     "nombre": "5 días"
+    }
+   ]
+  },
+  "opciones": [
+   {
+    "nombre": "Profilaxis del VIH",
+    "objeto": "medicamento",
+    "hasta": 72,
+    "texto": "Si hubo riesgo. Se decide ya en urgencias.",
+    "despues": "No hay pruebas suficientes para recomendarla. Corresponden las pruebas de VIH y de otras ITS, y su control.",
+    "respaldo": [
+     {
+      "fuente": "cdc-vih-pep-2025",
+      "seccion": "Time to Initiation of HIV nPEP"
+     }
+    ]
+   },
+   {
+    "nombre": "Pastilla de emergencia",
+    "objeto": "pastilla-emergencia",
+    "hasta": 120,
+    "texto": "Cuanto antes, mejor.",
+    "despues": "Ya no se recomienda.",
+    "respaldo": [
+     {
+      "fuente": "cdc-emergencia-2024",
+      "seccion": "Timing"
+     },
+     {
+      "fuente": "oms-emergencia",
+      "seccion": "Key facts"
+     }
+    ]
+   },
+   {
+    "nombre": "DIU de cobre",
+    "objeto": "diu",
+    "hasta": 120,
+    "texto": "Es la opción más eficaz.",
+    "despues": "Solo si no han pasado más de 5 días desde la ovulación.",
+    "depende": true,
+    "respaldo": [
+     {
+      "fuente": "cdc-emergencia-2024",
+      "seccion": "Timing"
+     },
+     {
+      "fuente": "oms-emergencia",
+      "seccion": "Key facts"
+     }
+    ]
+   },
+   {
+    "nombre": "Preguntar si fue consentida",
+    "objeto": "conversar",
+    "texto": "A solas. Si no lo fue, es una urgencia, aunque no haya heridas.",
+    "respaldo": [
+     {
+      "fuente": "cdc-its-agresion",
+      "seccion": "Treatment"
+     }
+    ]
+   }
+  ],
+  "ademas": [
+   {
+    "nombre": "Prueba de embarazo",
+    "objeto": "prueba-embarazo",
+    "texto": "Si no llega la regla en 3 semanas.",
+    "respaldo": [
+     {
+      "fuente": "cdc-emergencia-2024",
+      "seccion": "Use of regular contraception after ECPs"
+     }
+    ]
+   }
+  ]
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "Se rompió el condón hace 4 días. ¿Qué le ofreces?",
+  "leer": "No quiere un embarazo y tiene ciclos regulares. Marca todo lo que todavía corresponde.",
+  "practica": "Aunque un plazo haya pasado, siempre queda algo por hacer: otra opción, las pruebas o un método desde hoy.",
+  "practicaRespaldo": [
+   {
+    "fuente": "cdc-emergencia-2024",
+    "seccion": "Timing"
+   },
+   {
+    "fuente": "cdc-vih-pep-2025",
+    "seccion": "Time to Initiation of HIV nPEP"
+   }
+  ],
+  "reto": {
+   "forma": "marcar",
+   "opciones": [
+    {
+     "nombre": "Pastilla de emergencia",
+     "objeto": "pastilla-emergencia",
+     "correcta": true,
+     "porque": "Sirve hasta 5 días. Cada hora cuenta, así que se da ya.",
+     "respaldo": [
+      {
+       "fuente": "cdc-emergencia-2024",
+       "seccion": "Timing"
+      },
+      {
+       "fuente": "oms-emergencia",
+       "seccion": "Key facts"
+      }
+     ]
+    },
+    {
+     "nombre": "Empezar la profilaxis del VIH",
+     "objeto": "medicamento",
+     "porque": "El plazo es de 72 horas. Ahora corresponden las pruebas y su control.",
+     "respaldo": [
+      {
+       "fuente": "cdc-vih-pep-2025",
+       "seccion": "Time to Initiation of HIV nPEP"
+      }
+     ]
+    },
+    {
+     "nombre": "DIU de cobre",
+     "objeto": "diu",
+     "correcta": true,
+     "porque": "Está dentro de los 5 días y es la opción más eficaz.",
+     "respaldo": [
+      {
+       "fuente": "cdc-emergencia-2024",
+       "seccion": "Timing"
+      },
+      {
+       "fuente": "oms-emergencia",
+       "seccion": "Key facts"
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntar a solas si fue consentida",
+     "objeto": "conversar",
+     "correcta": true,
+     "porque": "Se pregunta siempre. Si no lo fue, la atención es urgente.",
+     "respaldo": [
+      {
+       "fuente": "cdc-its-agresion",
+       "seccion": "Treatment"
+      }
+     ]
+    },
+    {
+     "nombre": "Esperar a ver si llega la regla",
+     "objeto": "prueba-embarazo",
+     "porque": "Se perdería el plazo. La prueba se hace después, si no llega la regla en 3 semanas.",
+     "respaldo": [
+      {
+       "fuente": "cdc-emergencia-2024",
+       "seccion": "Timing"
+      },
+      {
+       "fuente": "cdc-emergencia-2024",
+       "seccion": "Use of regular contraception after ECPs"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "flujo": {
+  "tipo": "decidir",
+  "titulo": "Basta un cambio para estudiar el flujo",
+  "leer": "Cambia la muestra y lo que cuenta la paciente. La respuesta dice qué la hizo cambiar.",
+  "practica": "Compárala con ella misma: \"¿Es distinto de tu flujo de siempre? ¿Desde cuándo?\".",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-vaginitis",
+    "seccion": "Symptoms and Signs of Vaginitis"
+   }
+  ],
+  "nota": "Los colores son una guía: en la vida real se mezclan. El aspecto dice si se estudia, no cuál es la causa. En las niñas cambia: está más abajo.",
+  "motivo": "el color",
+  "muestras": [
+   {
+    "nombre": "Transparente",
+    "objeto": "muestra-transparente",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   },
+   {
+    "nombre": "Blanco",
+    "objeto": "muestra-blanca",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   },
+   {
+    "nombre": "Gris",
+    "objeto": "muestra-gris",
+    "estudia": true,
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   },
+   {
+    "nombre": "Verde",
+    "objeto": "muestra-verde",
+    "estudia": true,
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   },
+   {
+    "nombre": "Amarillo",
+    "objeto": "muestra-amarilla",
+    "estudia": true,
+    "respaldo": [
+     {
+      "fuente": "owh-duchas",
+      "seccion": "Should I douche to get rid of vaginal odor or other problems?"
+     }
+    ]
+   },
+   {
+    "nombre": "Con sangre fuera de la regla",
+    "objeto": "muestra-con-sangre",
+    "estudia": true,
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   }
+  ],
+  "signos": [
+   {
+    "nombre": "Olor",
+    "normal": "Ninguno o leve",
+    "estudia": "Fuerte o a pescado",
+    "motivo": "el olor",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   },
+   {
+    "nombre": "Molestias",
+    "normal": "Ninguna",
+    "estudia": "Picazón, ardor o dolor",
+    "motivo": "las molestias",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     },
+     {
+      "fuente": "owh-duchas",
+      "seccion": "Should I douche to get rid of vaginal odor or other problems?"
+     }
+    ]
+   },
+   {
+    "nombre": "Frente a lo habitual",
+    "normal": "Es el de siempre",
+    "estudia": "Es distinto",
+    "motivo": "el cambio",
+    "respaldo": [
+     {
+      "fuente": "msd-vaginitis",
+      "seccion": "Symptoms and Signs of Vaginitis"
+     }
+    ]
+   }
+  ],
+  "normal": {
+   "titulo": "Suele ser normal",
+   "texto": "Si algo cambia, se vuelve a valorar."
+  },
+  "estudia": {
+   "titulo": "Se estudia",
+   "texto": "Hacen falta historia, examen y pruebas."
+  }
+ },
+ "reto": {
+  "tipo": "reto",
+  "titulo": "Clasifica cada caso y arma tu propia tabla",
+  "leer": "¿Suele ser normal o se estudia?",
+  "practica": "Decidir que se estudia no es saber la causa: el color y el olor no bastan para tratar.",
+  "practicaRespaldo": [
+   {
+    "fuente": "msd-vaginitis",
+    "seccion": "Diagnosis of Vaginitis"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Suele ser normal",
+    "Se estudia"
+   ],
+   "cartas": [
+    {
+     "nombre": "Blanco, sin olor ni molestias",
+     "objeto": "muestra-blanca",
+     "grupo": 0,
+     "porque": "El blanco o transparente, sin molestias, es el esperado.",
+     "respaldo": [
+      {
+       "fuente": "msd-vaginitis",
+       "seccion": "Symptoms and Signs of Vaginitis"
+      }
+     ]
+    },
+    {
+     "nombre": "Verde",
+     "objeto": "muestra-verde",
+     "grupo": 1,
+     "porque": "Ese color no es el de un flujo normal.",
+     "respaldo": [
+      {
+       "fuente": "msd-vaginitis",
+       "seccion": "Symptoms and Signs of Vaginitis"
+      }
+     ]
+    },
+    {
+     "nombre": "Más claro y elástico cerca de la ovulación",
+     "objeto": "muestra-transparente",
+     "grupo": 0,
+     "porque": "El moco cambia así a mitad del ciclo.",
+     "respaldo": [
+      {
+       "fuente": "msd-vaginitis",
+       "seccion": "Symptoms and Signs of Vaginitis"
+      }
+     ]
+    },
+    {
+     "nombre": "Con sangre, sin tener la regla",
+     "objeto": "muestra-con-sangre",
+     "grupo": 1,
+     "porque": "La sangre fuera de la regla siempre se busca de dónde viene.",
+     "respaldo": [
+      {
+       "fuente": "msd-vaginitis",
+       "seccion": "Symptoms and Signs of Vaginitis"
+      }
+     ]
+    },
+    {
+     "nombre": "Gris, con olor a pescado",
+     "objeto": "muestra-gris",
+     "grupo": 1,
+     "porque": "El color y el olor ya son dos motivos.",
+     "respaldo": [
+      {
+       "fuente": "msd-vaginitis",
+       "seccion": "Symptoms and Signs of Vaginitis"
+      }
+     ]
+    },
+    {
+     "nombre": "Blanco, pero con picazón",
+     "objeto": "muestra-blanca",
+     "grupo": 1,
+     "porque": "El color es normal, la molestia no. Tampoco basta para decir que es un hongo.",
+     "respaldo": [
+      {
+       "fuente": "msd-vaginitis",
+       "seccion": "Symptoms and Signs of Vaginitis"
+      },
+      {
+       "fuente": "owh-duchas",
+       "seccion": "Should I douche to get rid of vaginal odor or other problems?"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

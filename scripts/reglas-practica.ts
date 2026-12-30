@@ -45,7 +45,7 @@ function revisarGrafica(q: GraficaPregunta, graficas: Record<string, Grafica>): 
     if (q.valor !== undefined && (q.valor < g.eje.desde || q.valor > g.eje.hasta)) p.push('el valor marcado no cabe en el eje');
     return p;
   }
-  if (g.tipo === 'parametros') return [...p, 'esa gráfica diría la respuesta: no sirve en una pregunta'];
+  if (g.tipo !== 'curvas') return [...p, 'esa gráfica diría la respuesta: no sirve en una pregunta'];
   const caso = g.casos.find((c) => c.id === q.caso);
   if (!caso) return [...p, `el caso "${q.caso ?? ''}" no existe`];
   if (!caso.comparar && !caso.momentos.some((m) => m.nombre === q.momento)) p.push(`el momento "${q.momento ?? ''}" no existe`);

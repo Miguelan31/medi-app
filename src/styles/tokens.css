@@ -83,6 +83,18 @@
   --consulta-texto: #fff3e6;
   --consulta-titulo: #f2c675;
 
+  /* Escena de las gráficas para explorar: oscura en los dos modos */
+  --escena: #381932;
+  --escena-alta: #52304b;
+  --escena-borde: #6a4662;
+  --escena-punto: #75526d;
+  --escena-parte: #b58a6c;
+  --escena-texto: #fff3e6;
+  --escena-texto-2: #dcc8d2;
+  --escena-acento: #f2c675;
+  --escena-si: #a6e0d5;
+  --escena-no: #ffb3c4;
+
   /* Tipografía: roles fijos */
   --fuente: 'Schibsted Grotesk', system-ui, sans-serif;
   --fuente-nivel: 'Nivel', serif;
@@ -203,6 +215,16 @@
   --consulta: #241020;
   --consulta-texto: #fff3e6;
   --consulta-titulo: #f2c675;
+  --escena: #2b1226;
+  --escena-alta: #4a2843;
+  --escena-borde: #6a4662;
+  --escena-punto: #75526d;
+  --escena-parte: #b58a6c;
+  --escena-texto: #fff3e6;
+  --escena-texto-2: #dcc8d2;
+  --escena-acento: #f2c675;
+  --escena-si: #a6e0d5;
+  --escena-no: #ffb3c4;
 }
 [data-tema='oscuro'] [data-nivel='basico'] { --materia: #fff3e6; --lomo: #e6d3c4; }
 [data-tema='oscuro'] [data-nivel='intermedio'] { --materia: #ebd9cc; --lomo: #d0bbae; }
