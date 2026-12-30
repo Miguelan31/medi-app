@@ -29,7 +29,8 @@ Cada una lleva hoy un esquema limpio.
   Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
 - `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
 
-**Métodos anticonceptivos.** Los cuatro dibujos actuales (`donde-actuan`, `eficacia`, `ventana-fertil` y `si-falla`) se quedan como esquema. Faltan dos ilustraciones,
+**Métodos anticonceptivos.** Los dibujos `donde-actuan` y `ventana-fertil` se quedan como esquema.
+`eficacia` y `si-falla` ya son gráficas para explorar. Faltan dos ilustraciones,
 que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
 - `condon-partes`, en "El condón externo": un condón sin desenrollar, visto de lado. Nombres: Punta ("se aprieta para sacar el aire"), Aro enrollado ("se desenrolla
   hasta la base") y Empaque ("fecha y sin roturas"). Fuentes: `cdc-condon-externo` y `cdc-its-prevencion`.
