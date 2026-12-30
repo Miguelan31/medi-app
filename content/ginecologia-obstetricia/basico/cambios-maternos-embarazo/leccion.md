@@ -274,7 +274,7 @@ El cuerpo no vuelve atrás en un día. El volumen de sangre se normaliza en unas
 
 **Los riesgos tampoco terminan con el nacimiento.** La trombosis es más probable en las semanas siguientes [^rcog-37b]. La preeclampsia puede aparecer entonces, y la Resolución 3280 pide avisar de sus síntomas al dar de alta [^res-3280-2018]. El CDC mantiene sus señales de alarma **durante un año** [^cdc-alarma-materna]. {critico}
 
-**Signo de alarma:** después del parto se vuelve **de inmediato** por sangrado abundante, fiebre, dolor de cabeza o cambios en la visión, dolor en el pecho o en el abdomen, o una pierna hinchada o dolorosa [^res-3280-2018]. En urgencias, que diga siempre que tuvo un parto hace poco [^cdc-alarma-materna].
+**Signo de alarma:** después del parto, la Resolución 3280 pide volver al hospital por sangrado abundante, fiebre, dolor de cabeza o cambios en la visión, dolor en el pecho o en el abdomen, o una pierna hinchada o dolorosa [^res-3280-2018]. No se espera a mañana: el CDC pide atención **inmediata** [^cdc-alarma-materna]. En urgencias, que diga siempre que tuvo un parto hace poco [^cdc-alarma-materna]. {critico}
 
 **El ánimo.** Llorar con facilidad o sentirse abrumada los primeros días es muy frecuente, y pasa **en menos de 2 semanas** [^msd-depresion-posparto][^sp-depresion-perinatal]. Si dura más, empeora o no la deja hacer su vida, puede ser depresión: se consulta sin esperar la cita. Si ve u oye cosas que no existen, está muy confundida o piensa en hacerse daño o en hacerle daño al bebé, es una **urgencia inmediata** [^cdc-alarma-materna][^nhs-depresion-embarazo]. {critico}
 

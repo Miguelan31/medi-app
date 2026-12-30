@@ -152,7 +152,7 @@ Hoy la etiqueta trae un texto con el riesgo, los datos y qué tener en cuenta [^
 
 ## Medicamentos que obligan a consultar hoy
 
-Estos se evitan en el embarazo, salvo casos muy especiales. Si alguien los toma y descubre que está embarazada, **habla el mismo día con quien los formula** o va a un servicio de salud. No espera al próximo control. La tercera columna dice qué hacer mientras tanto.
+Estos se evitan en el embarazo, salvo casos muy especiales. Si alguien los toma y descubre que está embarazada, **habla el mismo día con quien los formula** o va a un servicio de salud. No espera al próximo control. "Mientras la atienden" dice qué hacer entre tanto.
 
 | Medicamento {en-fila} | Qué puede causar | Mientras la atienden |
 | --- | --- | --- |

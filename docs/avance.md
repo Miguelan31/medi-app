@@ -1,6 +1,6 @@
 # Avance
 
-**Fase actual:** contenido, tanda 2: los siete temas que cierran el Básico, en una rama y un solo pull request sin fusionar. La tanda 1 ya está fusionada.
+**Fase actual:** contenido, tanda 2: los siete temas que cierran el Básico, escritos y en borrador, en un solo pull request sin fusionar. La tanda 1 ya está fusionada.
 **Después:** aprobar la tanda 2 y rediseñar juntos todos los elementos gráficos. No empezar otra sin aviso.
 
 ## Tanda 2, tema por tema

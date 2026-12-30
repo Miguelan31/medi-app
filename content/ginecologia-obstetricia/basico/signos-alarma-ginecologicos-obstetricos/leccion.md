@@ -265,7 +265,7 @@ El puerperio dura 42 días, pero el riesgo no termina ahí: el CDC mantiene las 
 | **Dolor de cabeza fuerte, visión borrosa o convulsión** | Preeclampsia o eclampsia del posparto [^sp-eclampsia] | Tomar la presión | **Ya** |
 | **Fiebre,** o flujo con mal olor [^res-3280-2018] | Infección del útero, la herida, la orina o la mama | Buscar el foco y antibiótico | **Ya** |
 | **Falta de aire o dolor en el pecho** | Coágulo o corazón [^cdc-alarma-materna] | Oxígeno y electro | **Ya** |
-| **Una pierna hinchada o dolorosa** | Trombosis [^cdc-alarma-materna] | Ecografía de las venas | **Hoy** |
+| **Una pierna hinchada o dolorosa** | Trombosis [^cdc-alarma-materna][^res-3280-2018] | Ecografía de las venas | **Ya** |
 | **Confusión, oye o ve cosas que no existen** | Psicosis posparto [^nhs-psicosis-posparto] | No dejarla sola ni sola con el bebé | **Ya** |
 
 El sangrado que cada día es menor y más claro es lo esperado. Que **vuelva a aumentar** o a ser rojo y abundante, no. Ver [Hemorragia posparto y código rojo](leccion:hemorragia-posparto-codigo-rojo).
