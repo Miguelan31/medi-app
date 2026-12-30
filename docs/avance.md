@@ -9,7 +9,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 | Tema | Estado |
 | --- | --- |
 | 1. `pubertad-desarrollo` | Escrito, en borrador |
-| 2. `sindrome-premenstrual` | Pendiente |
+| 2. `sindrome-premenstrual` | Escrito, en borrador |
 | 3. `metodos-anticonceptivos` | Pendiente |
 | 4. `flora-vaginal-conceptos-its` | Pendiente |
 | 5. `vph-carcinogenesis-prevencion` | Pendiente |
@@ -22,6 +22,12 @@ Cada una lleva hoy un esquema limpio.
   cerebro, "GnRH en pulsos"), Hipófisis (glándula bajo el hipotálamo, "LH y FSH"), Ovario ("estradiol"), Suprarrenal (glándula sobre el riñón) y Andrógenos ("como la
   DHEA"). Solo órganos sueltos. Fuente: `endotext-pubertad`, "Clinical features of normal pubertal development".
 - `linea-tiempo` y `edades-limite` son gráficas de edades: se quedan como esquema.
+
+**Síndrome premenstrual.** Ninguna muestra el cuerpo completo.
+- `sensibilidad`, en "Por qué ocurre": el mismo cambio hormonal llega a dos cerebros. Nombres: Cambios de la fase lútea (origen común, "estrógeno y progesterona
+  normales"), Respuesta habitual (cerebro que se adapta), Más sensibilidad (cerebro que reacciona, "GABA y serotonina"), Nada o poco y Síntomas (resultado de cada uno).
+  Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
+- `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes
 - Práctica: módulos o temas sueltos, cinco tipos de preguntas y cantidad propia. Repasar: lo de hoy en grande y "Tus temas" con una frase cada uno.

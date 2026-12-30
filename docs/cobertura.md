@@ -64,7 +64,7 @@ lección ya escrita o si el estado no es el real.
 | --- | --- | --- | --- |
 | Pubertad normal | pubertad-desarrollo | el-orden-de-los-cambios | Borrador |
 | Pubertad precoz y retrasada | pubertad-precoz-retrasada |  | En preparación |
-| Síndrome premenstrual | sindrome-premenstrual |  | En preparación |
+| Síndrome premenstrual | sindrome-premenstrual | que-es-y-que-no-es | Borrador |
 | Algoritmo de sangrado uterino anormal | sangrado-uterino-anormal |  | En preparación |
 | Oligomenorrea y polimenorrea: qué términos usa hoy FIGO | sangrado-uterino-anormal |  | En preparación |
 | Amenorrea primaria | amenorreas |  | En preparación |
