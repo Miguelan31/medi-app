@@ -1,7 +1,23 @@
 # Avance
 
-**Fase actual:** contenido, tanda 1: cinco temas básicos aprobados, en un solo pull request sin fusionar.
-**Después:** fusionar la tanda 1 y hacer sus ilustraciones pendientes. No empezar otra sin aviso.
+**Fase actual:** contenido, tanda 2: los siete temas que cierran el Básico, en una rama y un solo pull request sin fusionar. La tanda 1 ya está fusionada.
+**Después:** aprobar la tanda 2 y rediseñar juntos todos los elementos gráficos. No empezar otra sin aviso.
+
+## Tanda 2, tema por tema
+Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
+
+| Tema | Estado |
+| --- | --- |
+| 1. `semiologia-terminologia-obstetrica` | Pendiente |
+| 2. `diagnostico-embarazo-edad-gestacional` | Pendiente |
+| 3. `cambios-maternos-embarazo` | Pendiente |
+| 4. `desarrollo-fisiologia-fetal` | Pendiente |
+| 5. `nutricion-medicamentos-embarazo` | Pendiente |
+| 6. `etapas-mecanismos-parto` | Pendiente |
+| 7. `signos-alarma-ginecologicos-obstetricos` | Pendiente |
+
+### Gráficos pendientes de la tanda 2
+Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se entiende sin ellos.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
@@ -126,10 +142,7 @@ que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitale
 - Tres reglas nuevas en [contenido](contenido.md): cita suficiente por sí sola, paso de seguridad y opciones creíbles.
 
 ## Grupos siguientes, en orden
-Los grupos 2 y 3 van juntos en la tanda 1. Los demás, uno por pull request, sin empezar hasta tener aprobado el anterior.
-4. Módulo 10, primera mitad: Semiología y terminología obstétrica; Diagnóstico de embarazo y edad gestacional.
-5. Módulo 10, segunda mitad: Cambios maternos en el embarazo; Desarrollo y fisiología fetal.
-6. Módulos 11, 13 y 15: Nutrición y medicamentos en el embarazo; Etapas y mecanismos del parto; Signos de alarma.
+Los grupos 2 y 3 fueron la tanda 1, y los grupos 4 a 6 son la tanda 2.
 
 Con eso termina el nivel básico. Después sigue el intermedio, módulo por módulo.
 
