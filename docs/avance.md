@@ -1,6 +1,6 @@
 # Avance
 
-**Fase actual:** variantes de Práctica, lote 3 (embriología y fecundación), aprobado, en un pull request sin fusionar. La barra de partes, las tablas y las gráficas de valores (pull request 22) ya están fusionadas.
+**Fase actual:** al volver tras 10 minutos fuera, la app empieza en Hoy y ofrece "Sigue donde estabas", en un pull request sin fusionar. El lote 3 de variantes (pull request 23) ya está fusionado.
 **Después:** el lote 4 (historia clínica) y el grupo 2 de contenido. No empezar sin aviso.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes

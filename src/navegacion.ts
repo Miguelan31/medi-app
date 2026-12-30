@@ -3,7 +3,10 @@ import { cargarBancos, cargarLeccion, leccionAbierta } from './data/contenido.ts
 import { dividir, parteCon } from './data/partes.ts';
 import { prepararRonda } from './data/ronda.ts';
 import { prepararProgreso, sesionEnMemoria } from './data/progreso.ts';
+import { alAbrir, alRegresar, anotarSalida, AUSENCIA, leerSitio, olvidarSitio, sitioPendiente, type Sitio } from './data/regreso.ts';
 import { leerRuta, type Ruta } from './rutas.ts';
+import { describir } from './sitio.ts';
+import { enlaces } from './ui/enlaces.ts';
 import { precargarFiguras } from './ui/lectura/graficas/FiguraDiferida.tsx';
 import { transicionar, type Sentido } from './ui/transicion.ts';
 
@@ -68,9 +71,41 @@ async function preparar(ruta: Ruta): Promise<void> {
   await Promise.race([Promise.allSettled(tareas), new Promise((seguir) => setTimeout(seguir, ESPERA_MAXIMA))]);
 }
 
+/** Cierra con Atrás la hoja que hubiera quedado abierta, para que no tape Hoy ni sobre en el historial. */
+async function cerrarHoja(): Promise<void> {
+  if (!document.querySelector('dialog[open]')) return;
+  history.back();
+  for (let i = 0; i < 20 && document.querySelector('dialog'); i++) await new Promise((seguir) => setTimeout(seguir, 50));
+}
+
+/**
+ * Anota dónde se está al salir de la app. Al volver tras un buen rato llama a `irAHoy`, que ofrece seguir desde ahí.
+ */
+function vigilarAusencia(donde: () => Ruta, irAHoy: () => void): void {
+  let salida: { hora: number; sitio: Sitio | undefined } | undefined;
+  const alSalir = (): void => {
+    // Al cerrarse, el sistema avisa otra vez: vale la hora en que se dejó de ver.
+    if (salida) return;
+    const ruta = donde();
+    const descrito = describir(ruta);
+    const hora = Date.now();
+    salida = { hora, sitio: descrito && { ...descrito, hash: location.hash, y: Math.round(scrollY), hora } };
+    anotarSalida(salida.sitio, ruta.seccion === 'hoy');
+  };
+  addEventListener('pagehide', alSalir);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) return alSalir();
+    const previa = salida;
+    salida = undefined;
+    if (!previa || Date.now() - previa.hora < AUSENCIA || donde().seccion === 'hoy') return;
+    void cerrarHoja().then(() => { alRegresar(previa.sitio); irAHoy(); });
+  });
+}
+
 /** Escucha la dirección y dibuja cada pantalla. `pintar` debe dejarla lista antes de terminar. */
 export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
   const posiciones = new Map<string, number>();
+  if (alAbrir(location.hash, Date.now(), leerSitio())) history.replaceState(null, '', enlaces.hoy);
   let actual = leerRuta(location.hash);
   let turno = 0;
 
@@ -83,6 +118,10 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
   const mostrar = (destino: Ruta): void => {
     const sentido = sentidoEntre(actual, destino);
     const cambia = sentido !== 'quieto';
+    // Volver al sitio que ofrecía Hoy lleva a la misma altura. Empezar otra cosa lo deja atrás.
+    const sitio = sitioPendiente();
+    const sigue = sitio?.hash === location.hash ? sitio : undefined;
+    if (sigue || profundidad(destino) >= 1) olvidarSitio();
     // De una parte a otra se empieza siempre arriba, también con Atrás.
     const entrePartes = leyendo(actual) && leyendo(destino);
     if (cambia) {
@@ -94,6 +133,7 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
     if (!cambia) return;
     // El lector de pantalla y el teclado empiezan en el título de la pantalla nueva.
     titular()?.focus({ preventScroll: true });
+    if (sigue) return scrollTo(0, sigue.y);
     // Al llegar a un módulo, el foco va a su nombre: en computador puede quedar abajo.
     if (destino.seccion === 'temario' && sentido !== 'atras' && destino.modulo) return document.getElementById('modulo-abierto')?.focus();
     const previa = posiciones.get(clave(destino));
@@ -107,6 +147,12 @@ export function iniciarNavegacion(pintar: (ruta: Ruta) => void): void {
   titular();
   // La entrada animada espera a que la primera pantalla tenga sus datos y esté dibujada.
   void preparar(actual).then(() => requestAnimationFrame(() => requestAnimationFrame(() => window.appLista?.())));
+  vigilarAusencia(() => actual, () => {
+    turno++; // Lo que estuviera abriéndose ya no cuenta.
+    history.pushState(null, '', enlaces.hoy);
+    const hoy = leerRuta(enlaces.hoy);
+    void preparar(hoy).then(() => mostrar(hoy));
+  });
   addEventListener('hashchange', () => {
     const destino = leerRuta(location.hash);
     const mio = ++turno;

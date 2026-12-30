@@ -48,6 +48,8 @@ aquí solo se explican las reglas.
 - **Práctica:** acierto y error llevan icono, texto y color, solo en la respuesta; nunca la pantalla entera. La corrección aparece
   en el mismo sitio. La gráfica de una pregunta va quieta, sin su título ni nada que dé la respuesta.
 - **Hoy:** una sola propuesta. Primero los repasos que tocan, con su número y minutos; después, seguir o empezar un tema.
+- **Volver a la app:** tras 10 minutos fuera siempre se empieza en Hoy, con "Sigue donde estabas" primero (misma parte y altura, o misma pregunta) y lo que
+  tocaba hoy como segundo botón. Se deja de ofrecer al seguir o al abrir otro tema o práctica. Un resultado ya visto no se ofrece.
 - **Elegir en Práctica:** el cuadrito marca el módulo entero y su nombre lo despliega para elegir temas sueltos.
   Después, qué preguntas y cuántas. Los números de cada tipo cambian con los temas. Los niveles solo salen cuando hay más de uno con preguntas. En celular, la cantidad y el botón se quedan a la vista.
 - **Repasar:** un número grande, lo de hoy, con los temas mezclados y un tope diario. Lo que no cabe pasa a los días siguientes, sin avisos de atraso.
