@@ -7,7 +7,7 @@ orden: 7
 minutos: 18
 estado: verificado
 revisado: 2026-12-29
-fuentes: res-3280-2018, res-1995-1999, res-13437-1991, ley-1751-2015, acog-796, acog-754, nice-ng12, msd-historia, msd-examen-pelvico, sp-examen-pelvico, sp-examen-mama, sp-consentimiento, sp-masa-mamaria, sp-dismenorrea, sp-dispareunia, sp-sangrado-posmenopausico, sp-epi, sp-placenta-previa, jain-2023-figo, aafp-amenorrea, sp-menopausia, sp-ectropion, sp-fecha-parto
+fuentes: res-3280-2018, res-309-2025, res-1995-1999, res-13437-1991, ley-1751-2015, acog-796, acog-754, nice-ng12, msd-historia, msd-examen-pelvico, sp-examen-pelvico, sp-examen-mama, sp-consentimiento, sp-masa-mamaria, sp-dismenorrea, sp-dispareunia, sp-sangrado-posmenopausico, sp-epi, sp-placenta-previa, jain-2023-figo, aafp-amenorrea, sp-menopausia, sp-ectropion, sp-fecha-parto
 ---
 
 ## Qué vas a poder explicar
@@ -52,6 +52,8 @@ Hay dos figuras distintas:
 El Colegio Americano de Obstetras y Ginecólogos (ACOG, Estados Unidos, 2020) recomienda la presencia habitual de un acompañante clínico, como parte de un entorno seguro [^acog-796]. Se aplica a los exámenes de mama, genitales y recto [^msd-examen-pelvico]. Se ofrece según la preferencia de la paciente y las normas de la institución [^msd-examen-pelvico].
 
 Con **adolescentes**, la Resolución 3280 de 2018 indica que la primera parte de la consulta sea preferiblemente a solas. El padre o la madre pueden estar en el examen físico si el adolescente lo desea [^res-3280-2018]. {critico}
+
+La Resolución 309 de 2025 pide que participen en las decisiones sobre su salud según su desarrollo y el riesgo de lo que se va a hacer. Desde los 14 años pueden dar su propio consentimiento informado. Si rechazan una atención, sus motivos se tienen en cuenta para buscar una decisión compartida [^res-309-2025]. {critico}
 
 ### Trato respetuoso
 
