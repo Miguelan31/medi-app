@@ -147,6 +147,348 @@
    ]
   }
  },
+ "aclaramiento": {
+  "titulo": "De cada 10 infecciones, de 7 a 9 se van solas",
+  "leer": "Elige una parte de las diez infecciones.",
+  "practica": "Un resultado positivo no es un cáncer: lo más probable es que se vaya sin tratamiento.",
+  "practicaRespaldo": [
+   {
+    "fuente": "oms-vph-2022"
+   },
+   {
+    "fuente": "oms-vph"
+   }
+  ],
+  "nota": "En 1 a 2 años. La OMS dice del 70 al 90 % en 2022, y 90 % en su hoja informativa actual.",
+  "elige": "Elige una parte",
+  "tipo": "reparto",
+  "partes": [
+   {
+    "cuantos": 7,
+    "nombre": "Se van",
+    "objeto": "celula-sana",
+    "texto": "Desaparecen sin tratamiento en 1 a 2 años, como mínimo 7.",
+    "respaldo": [
+     {
+      "fuente": "oms-vph-2022"
+     },
+     {
+      "fuente": "oms-vph"
+     }
+    ]
+   },
+   {
+    "cuantos": 2,
+    "nombre": "Depende",
+    "objeto": "celula-dudosa",
+    "texto": "Unos estudios cuentan que también se van y otros no.",
+    "respaldo": [
+     {
+      "fuente": "oms-vph-2022"
+     },
+     {
+      "fuente": "oms-vph"
+     }
+    ]
+   },
+   {
+    "cuantos": 1,
+    "nombre": "Persiste",
+    "objeto": "celula-infectada",
+    "texto": "El virus sigue apareciendo en muestras repetidas. Es la que hay que vigilar.",
+    "respaldo": [
+     {
+      "fuente": "oms-vph-2022"
+     },
+     {
+      "fuente": "minsalud-vph"
+     }
+    ]
+   }
+  ]
+ },
+ "grados": {
+  "tipo": "etapas",
+  "titulo": "El grado dice hasta dónde suben las células anormales",
+  "leer": "Toca NIC 1, 2 o 3. El corchete mide qué parte del epitelio ocupan.",
+  "practica": "En los tres la línea dorada, la membrana basal, está entera: todavía no es cáncer.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-nic"
+   },
+   {
+    "fuente": "seer-terminos"
+   }
+  ],
+  "nota": "Es un esquema: en la vida real el límite no es una línea recta.",
+  "imagen": "grados",
+  "descripcion": "Epitelio del cuello uterino.",
+  "etapas": [
+   {
+    "nombre": "NIC 1",
+    "texto": "En la citología: LIE de bajo grado. Las células anormales ocupan el tercio de abajo.",
+    "corto": "El tercio de abajo.",
+    "respaldo": [
+     {
+      "fuente": "iarc-nic"
+     },
+     {
+      "fuente": "sp-nic"
+     },
+     {
+      "fuente": "nci-pdq-cuello"
+     }
+    ],
+    "boton": "NIC 1",
+    "estado": "Bajo grado",
+    "clave": "Lo más probable es que desaparezca.",
+    "alcance": {
+     "arriba": 52,
+     "abajo": 74,
+     "nombre": "Un tercio"
+    }
+   },
+   {
+    "nombre": "NIC 2",
+    "texto": "En la citología: LIE de alto grado. Llegan hasta el tercio del medio.",
+    "corto": "Hasta el tercio del medio.",
+    "respaldo": [
+     {
+      "fuente": "iarc-nic"
+     },
+     {
+      "fuente": "sp-nic"
+     },
+     {
+      "fuente": "nci-pdq-cuello"
+     }
+    ],
+    "boton": "NIC 2",
+    "estado": "Alto grado",
+    "llego": true,
+    "clave": "Es más probable que persista o avance.",
+    "alcance": {
+     "arriba": 30,
+     "abajo": 74,
+     "nombre": "Dos tercios"
+    }
+   },
+   {
+    "nombre": "NIC 3",
+    "texto": "En la citología: LIE de alto grado. Llegan al tercio de arriba.",
+    "corto": "Hasta el tercio de arriba.",
+    "respaldo": [
+     {
+      "fuente": "iarc-nic"
+     },
+     {
+      "fuente": "sp-nic"
+     },
+     {
+      "fuente": "nci-pdq-cuello"
+     }
+    ],
+    "boton": "NIC 3",
+    "estado": "Alto grado",
+    "llego": true,
+    "clave": "Es más probable que persista o avance.",
+    "alcance": {
+     "arriba": 8,
+     "abajo": 74,
+     "nombre": "Casi todo, o todo"
+    }
+   }
+  ]
+ },
+ "e6-e7": {
+  "titulo": "El virus quita los dos frenos de la célula",
+  "leer": "Cambia entre \"Sin el virus\" y \"Con el virus\".",
+  "practica": "Los tipos de alto riesgo pueden quitar estos frenos. Por eso importa qué tipo de VPH es.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-vph"
+   },
+   {
+    "fuente": "sp-nic"
+   }
+  ],
+  "nota": "En dorado, p53; en azul, pRb; en verde azulado, las proteínas del virus. Es un esquema, sin escala.",
+  "elige": "Elige una situación",
+  "tipo": "alternar",
+  "imagen": "frenos",
+  "cuadros": 4,
+  "situaciones": [
+   {
+    "boton": "Sin el virus",
+    "cuadros": [
+     {
+      "en": 0,
+      "nombre": "p53",
+      "estado": "En su sitio",
+      "texto": "Detiene a la célula con el ADN dañado"
+     },
+     {
+      "en": 2,
+      "nombre": "pRb",
+      "estado": "En su sitio",
+      "texto": "Frena la división"
+     }
+    ],
+    "final": {
+     "titulo": "La división está bajo control",
+     "texto": "Los dos frenos funcionan."
+    },
+    "respaldo": [
+     {
+      "fuente": "msd-cancer-bases"
+     }
+    ]
+   },
+   {
+    "boton": "Con el virus",
+    "llego": true,
+    "cuadros": [
+     {
+      "en": 1,
+      "nombre": "p53",
+      "estado": "E6 la quitó",
+      "mal": true,
+      "texto": "La célula con el ADN dañado sobrevive"
+     },
+     {
+      "en": 3,
+      "nombre": "pRb",
+      "estado": "E7 la quitó",
+      "mal": true,
+      "texto": "La célula se divide cuando no debe"
+     }
+    ],
+    "final": {
+     "titulo": "Se acumulan errores en el ADN",
+     "texto": "Toma años. Por eso el cáncer tarda."
+    },
+    "respaldo": [
+     {
+      "fuente": "sp-vph"
+     },
+     {
+      "fuente": "sp-cancer-cuello"
+     },
+     {
+      "fuente": "msd-cancer-bases"
+     },
+     {
+      "fuente": "vph-integracion-2025"
+     },
+     {
+      "fuente": "nci-vph"
+     }
+    ]
+   }
+  ]
+ },
+ "nombres": {
+  "titulo": "El nombre dice de qué tejido nace y si es maligno",
+  "leer": "Elige un tejido y un comportamiento.",
+  "practica": "Linfoma y mieloma son excepciones: terminan en -oma y son malignos.",
+  "practicaRespaldo": [
+   {
+    "fuente": "seer-tipos"
+   }
+  ],
+  "nota": "Hay otros nombres que no siguen esta regla. El nombre definitivo lo da la biopsia.",
+  "elige": "Arma el nombre",
+  "tipo": "combinar",
+  "filas": {
+   "titulo": "Tejido",
+   "opciones": [
+    "Glándula",
+    "Hueso",
+    "Músculo liso"
+   ]
+  },
+  "columnas": {
+   "titulo": "Comportamiento",
+   "opciones": [
+    "Benigno",
+    "Maligno"
+   ]
+  },
+  "resultados": [
+   [
+    {
+     "raiz": "Aden",
+     "final": "oma",
+     "texto": "Tumor benigno de una glándula.",
+     "respaldo": [
+      {
+       "fuente": "seer-tumores"
+      }
+     ]
+    },
+    {
+     "raiz": "Adeno",
+     "final": "carcinoma",
+     "texto": "Tumor maligno de una glándula.",
+     "respaldo": [
+      {
+       "fuente": "seer-tumores"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "raiz": "Oste",
+     "final": "oma",
+     "texto": "Tumor benigno de hueso.",
+     "respaldo": [
+      {
+       "fuente": "seer-tumores"
+      }
+     ]
+    },
+    {
+     "raiz": "Osteo",
+     "final": "sarcoma",
+     "texto": "Tumor maligno de hueso.",
+     "respaldo": [
+      {
+       "fuente": "seer-tumores"
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "raiz": "Leiomi",
+     "final": "oma",
+     "texto": "Tumor benigno de músculo liso, como el del útero.",
+     "respaldo": [
+      {
+       "fuente": "seer-tumores"
+      },
+      {
+       "fuente": "sp-mioma"
+      }
+     ]
+    },
+    {
+     "raiz": "Leiomio",
+     "final": "sarcoma",
+     "texto": "Tumor maligno de músculo liso, como el del útero.",
+     "respaldo": [
+      {
+       "fuente": "seer-tumores"
+      },
+      {
+       "fuente": "sp-leiomiosarcoma"
+      }
+     ]
+    }
+   ]
+  ]
+ },
  "reto": {
   "tipo": "reto",
   "titulo": "¿En cuál de los cuatro ya es cáncer?",

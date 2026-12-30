@@ -6,10 +6,6 @@
 .escena :focus-visible { outline-color: var(--escena-acento); }
 .escena-suave, .escena-cifra span, .escena-tiempo span, .escena-marcas { color: var(--escena-texto-2); }
 
-/* Un cuadro de la tira: la tira entera se desliza. */
-.cuadro { position: relative; display: block; overflow: hidden; aspect-ratio: 1; background: var(--escena-alta); }
-.cuadro img { display: block; max-width: none; height: 100%; transition: transform var(--abrir) var(--curva); }
-.cuadro-numero { position: absolute; left: var(--e2); bottom: var(--e2); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-weight: var(--peso-marca); line-height: 1; }
 .pin { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border: 3px solid var(--dibujo-papel); border-radius: 50%; background: var(--dibujo-tinta); }
 .pin > span { position: absolute; top: 50%; padding: 3px 10px; border-radius: 14px; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-size: 0.8125rem; font-weight: var(--peso-fuerte); line-height: 1.4; white-space: nowrap; transform: translateY(-50%); }
 .pin[data-hacia='derecha'] > span { left: 15px; }
@@ -20,6 +16,12 @@
 .escena-pasos { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
 .escena-pasos button { min-height: var(--tactil); padding: 0; border: 0; border-radius: var(--r-control); background: var(--escena-alta); color: var(--escena-texto); font-size: 1.125rem; font-weight: var(--peso-fuerte); }
 .escena-pasos button[aria-pressed='true'] { background: var(--escena-acento); color: var(--dibujo-tinta); }
+.escena-pasos button[data-largo] { font-size: 0.9375rem; line-height: 1.15; }
+.escena-objeto { display: grid; place-items: center; padding: var(--e4) var(--e4) 0; }
+.escena-objeto .objeto { max-width: 13rem; }
+/* Corchete: hasta dónde llega algo dentro del dibujo. */
+.alcance { position: absolute; right: 5%; width: 12px; border: 4px solid var(--dibujo-papel); border-left: 0; border-radius: 0 6px 6px 0; filter: drop-shadow(0 0 1.5px var(--dibujo-tinta)) drop-shadow(0 0 1.5px var(--dibujo-tinta)); }
+.alcance > span { position: absolute; top: 50%; right: 18px; padding: 3px 10px; border-radius: 14px; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-size: 0.8125rem; font-weight: var(--peso-fuerte); line-height: 1.4; white-space: nowrap; transform: translateY(-50%); }
 .escena-textos { display: grid; grid-template-columns: minmax(0, 1fr); }
 .escena-textos > div { grid-area: 1 / 1; display: grid; align-content: start; gap: 6px; visibility: hidden; }
 .escena-textos > [data-visto] { visibility: visible; }
@@ -39,7 +41,7 @@
 .cien path { fill: var(--escena-punto); }
 .cien [data-lleno] { fill: var(--escena-acento); }
 .cien [data-lleno='parte'] { fill: var(--escena-parte); }
-.escena-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e1); padding: var(--e1); border-radius: var(--r-control); background: var(--escena-alta); }
+.escena-dos { display: grid; grid-template-columns: repeat(var(--partes, 2), minmax(0, 1fr)); gap: var(--e1); padding: var(--e1); border-radius: var(--r-control); background: var(--escena-alta); }
 .escena-dos button { min-height: var(--tactil); padding: var(--e1); border: 0; border-radius: 9px; background: none; color: var(--escena-texto); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); line-height: 1.15; }
 .escena-dos button[aria-pressed='true'] { background: var(--dibujo-papel); color: var(--dibujo-tinta); }
 .escena-lectura { min-height: 2.8em; }

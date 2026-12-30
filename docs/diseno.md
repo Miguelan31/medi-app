@@ -35,8 +35,6 @@ aquí solo se explican las reglas.
 - **Todo se desplaza junto:** ningún dibujo ni columna queda fijo. Bajo la barra de arriba y sobre la de abajo, el texto se desvanece en 28 px (`--desvanecer`).
 - **Lectura en computador:** el índice toma el sitio del menú lateral. Desde 1100 px, cada subtítulo lleva el texto y su dibujo lado a lado, desde la misma altura.
 - **Dibujos numerados:** el dibujo va antes de lo que explica. Se numera cuando al menos tres filas coinciden con sus partes; cada fila lleva el mismo número.
-- **Tablas de las lecciones:** una tarjeta; cada fila, con su nombre arriba y sus datos debajo, cada uno con su encabezado. Dos datos cortos quedan enfrentados,
-  con una raya de color por columna; los largos van a todo el ancho. Con un solo dato por fila, el encabezado se dice una vez, arriba.
 - **Valores normales:** gráfica `parametros`: una pregunta por fila y una tira con lo normal en oscuro y lo de fuera en claro. Es un esquema, no una escala.
 - **Rangos con ejemplos:** se desliza un valor y cada rango dice cómo lo llama.
 - **Barra de partes:** se queda quieta al cambiar de parte; solo se desliza la marca dorada. Oscuro, lo leído.
@@ -47,6 +45,8 @@ aquí solo se explican las reglas.
   primeras caben en 740 px de alto. Se resalta el tramo activo y se atenúa el resto. Cada serie tiene color (`--serie-*`), trazo y etiqueta propios. Texto del SVG de 11,5 px o más a 360 px.
 - **Gráficas para explorar** (`etapas`, `decidir`, `proporcion`, `plazos`): lo que se mueve va en una escena, oscura en los dos modos (`--escena-*`), con lo elegido en dorado. `decidir` va
   sobre claro, porque ahí importa el color de la muestra. Verde (`--serie-2`) es normal o a tiempo y rosa (`--serie-1`) es estudiar o tarde, siempre con su palabra al lado. Al tocar, lo de abajo no se mueve.
+- **Esquemas** (`alternar`, `escala`, `patrones`, `reparto`, `combinar`): la misma escena oscura. Los tramos y las áreas son cintas pintadas (`graficas/cintas/`), nunca un color liso.
+- **Tablas:** tres formatos (enfrentada, lista y ficha), con la misma cinta pintada arriba. Verde y rosa solo si una columna preocupa; si no, azul y ocre. Un número suelto va en grande.
 - **"Ver todo junto":** la lámina, sin nada que tocar, para consultar y para el papel. Grupos separados por una raya de color, no por cajas.
 - **Reto:** el último bloque de cada tema. Primero se responde; la explicación y "En la práctica" salen después. Dice "Te faltó" o "Esta sobra", sin puntaje guardado.
 - **Dibujos de las gráficas:** objetos pintados, con volumen y luz de arriba a la izquierda, iguales en los dos modos. Los nombres van siempre como texto de la app.

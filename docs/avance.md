@@ -1,7 +1,7 @@
 # Avance
 
-**Fase actual:** contenido, tanda 1: cinco temas básicos aprobados, en un solo pull request sin fusionar.
-**Después:** fusionar la tanda 1 y hacer sus ilustraciones pendientes. No empezar otra sin aviso.
+**Fase actual:** estándar de gráficas y tablas en los 12 temas publicados, en un pull request sin fusionar. La tanda 1 ya está fusionada.
+**Después:** la tanda 2 de temas básicos. No empezar sin aviso.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.
@@ -15,44 +15,17 @@ Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. S
 | 5. `vph-carcinogenesis-prevencion` | Aprobado, `verificado` |
 
 ### Ilustraciones pendientes de la tanda 1
-Cada una lleva hoy un esquema limpio.
-
-**Pubertad y desarrollo.** Ninguna muestra el cuerpo: los estadios de Tanner van solo en tabla.
-- `dos-relojes`, en "Qué enciende la pubertad": los dos caminos, uno al lado del otro y sin flechas entre ellos. Nombres: Hipotálamo (zona de la base del
-  cerebro, "GnRH en pulsos"), Hipófisis (glándula bajo el hipotálamo, "LH y FSH"), Ovario ("estradiol"), Suprarrenal (glándula sobre el riñón) y Andrógenos ("como la
-  DHEA"). Solo órganos sueltos. Fuente: `endotext-pubertad`, "Clinical features of normal pubertal development".
-- `linea-tiempo` y `edades-limite` son gráficas de edades: se quedan como esquema.
-
-**Síndrome premenstrual.** Ninguna muestra el cuerpo completo.
-- `sensibilidad`, en "Por qué ocurre": el mismo cambio hormonal llega a dos cerebros. Nombres: Cambios de la fase lútea (origen común, "estrógeno y progesterona
-  normales"), Respuesta habitual (cerebro que se adapta), Más sensibilidad (cerebro que reacciona, "GABA y serotonina"), Nada o poco y Síntomas (resultado de cada uno).
-  Fuentes: `sp-premenstrual` y `alopregnanolona-2020`.
-- `tres-patrones` y `pasos-tratamiento` se quedan como esquema.
-
-**Métodos anticonceptivos.** Los dibujos `donde-actuan` y `ventana-fertil` se quedan como esquema.
-`eficacia` y `si-falla` ya son gráficas para explorar. Faltan dos ilustraciones,
-que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
+Solo dos, en Métodos anticonceptivos, que la lección todavía no usa. Objetos sueltos, sobre fondo liso, sin genitales ni personas:
 - `condon-partes`, en "El condón externo": un condón sin desenrollar, visto de lado. Nombres: Punta ("se aprieta para sacar el aire"), Aro enrollado ("se desenrolla
   hasta la base") y Empaque ("fecha y sin roturas"). Fuentes: `cdc-condon-externo` y `cdc-its-prevencion`.
 - `barreras-internas`, en "Otros métodos de barrera": tres objetos en fila, a la misma escala. Nombres: Condón interno (bolsa con dos aros), Aro interno (el del extremo
   cerrado, "va dentro"), Aro externo (el del extremo abierto, "queda fuera"), Diafragma (copa ancha de borde flexible) y Capuchón cervical (copa más pequeña).
   Fuentes: `cdc-condon-interno` y `msd-barrera`.
 
-**Flora vaginal y conceptos de ITS.** No muestra genitales ni el cuerpo completo.
-- `flora-acidez`, en "La flora vaginal": un corte ampliado de la pared vaginal. Nombres: Estrógeno (llega por la sangre), Glucógeno (gránulos dentro de las
-  células de la pared), Lactobacilos (bastones sobre la superficie), Ácido láctico (capa que los rodea) y Otras bacterias (pocas, frenadas). Fuentes: `microbiota-2018` y
-  `sp-vaginitis`.
-- `ph-etapas`, `incubacion-ventana` y `reinfeccion` se quedan como esquema.
-
-**VPH, carcinogénesis y prevención.** Solo tejidos ampliados: ninguna muestra genitales ni el cuerpo.
-- `benigno-maligno`, en "Tumor benigno y tumor maligno": dos cortes de la pared muscular del útero. Nombres: Mioma (masa redonda, "empuja"), Borde definido, Leiomiosarcoma
-  (masa irregular, "invade") y Borde irregular. Fuentes: `sp-mioma` y `sp-leiomiosarcoma`.
-- `aclaramiento` y `e6-e7` se quedan como esquema.
-
-## Hecho en las gráficas para explorar
-- Cinco tipos: `etapas`, `decidir`, `proporcion`, `plazos` y `reto`.
-- Piloto en tres temas: VPH, Flora vaginal y Métodos anticonceptivos.
-- Falta aplicarlo al resto de Básico, en una sola pasada, cuando estén los 19 temas.
+## Hecho en el estándar de gráficas y tablas
+- Un modelo para cada tipo de contenido y tres formatos de tabla. Cómo elegir: "Qué modelo usar" y "Estándar de tablas", en `docs/contenido.md`.
+- Aplicado a los 12 temas publicados: ya no queda ningún esquema plano y el validador no admite nuevos.
+- Los 12 temas terminan con un reto.
 - **Falta probar en un celular real.**
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes

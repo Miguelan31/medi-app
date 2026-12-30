@@ -3,23 +3,59 @@
 .numeradas { display: grid; gap: var(--e4); }
 .numeradas > li { display: grid; grid-template-columns: var(--ancho-numero) minmax(0, 1fr); gap: var(--e3); }
 .numeradas p + p { margin-top: 3px; }
-.tabla { container-type: inline-size; padding: 0 var(--e4); border: 1px solid var(--borde); border-radius: var(--r-panel); background: var(--superficie); }
-.tabla-cabecera { display: flex; flex-wrap: wrap; gap: 0 var(--e2); padding-block: var(--e3); border-bottom: 1px solid var(--borde); color: var(--texto-2); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); }
+
+/* Tablas. Tres formatos: enfrentada, lista y ficha (Filas.tsx). */
+.tabla { position: relative; container-type: inline-size; overflow: hidden; padding: 0 var(--e4); border: 1px solid var(--borde); border-radius: var(--r-panel); background: var(--superficie); --uno: var(--serie-3); --dos: var(--serie-4); --cinta-uno: url('./graficas/cintas/azul.webp'); --cinta-dos: url('./graficas/cintas/oro.webp'); }
+.tabla[data-modo='contraste'] { --uno: var(--serie-2); --dos: var(--serie-1); --cinta-uno: url('./graficas/cintas/verde.webp'); --cinta-dos: url('./graficas/cintas/rosa.webp'); }
+/* La misma pintura de las gráficas, en una cinta fina. */
+.tabla:not([data-formato='enfrentada'])::before { content: ''; position: absolute; inset: 0 0 auto; height: 6px; background: url('./graficas/cintas/oro.webp') 0 / auto 44px; }
+.tabla-cabecera { display: flex; flex-wrap: wrap; gap: 0 var(--e2); padding-block: var(--e4) var(--e2); border-bottom: 1px solid var(--borde); color: var(--texto-2); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); }
 .tabla-cabecera span + span::before { content: '→'; margin-right: var(--e2); }
 .filas > li { display: grid; gap: var(--e2); padding-block: var(--e4); }
 .filas > li + li { border-top: 1px solid var(--borde); }
-.fila-nombre { display: flex; align-items: center; gap: var(--e3); line-height: 1.3; }
+.fila-nombre { display: flex; align-items: center; gap: var(--e3); font-size: 1.25rem; line-height: 1.2; letter-spacing: -0.015em; }
 .fila-nombre > span:last-child { min-width: 0; }
-.fila-nombre small { display: block; color: var(--texto-2); font-size: var(--t-etiqueta); font-weight: var(--peso-normal); }
+/* Solo se parten las palabras que no caben de ningún modo, y por sílabas. */
+.fila-nombre strong, .tabla-columnas strong { overflow-wrap: anywhere; hyphens: auto; hyphenate-limit-chars: 13 5 4; }
+.fila-nombre strong { font-weight: var(--peso-marca); }
+[data-numero] > .fila-nombre strong { font-size: 1.75rem; letter-spacing: -0.03em; }
 .fila-datos { display: grid; gap: var(--e3); margin: 0; font-size: var(--t-cuerpo); line-height: 1.45; }
-.fila-datos dt { margin-bottom: 2px; color: var(--texto-2); font-size: var(--t-etiqueta); font-weight: var(--peso-medio); }
+.fila-datos dt { margin-bottom: 1px; color: var(--texto-2); font-size: var(--t-etiqueta); }
 .fila-datos dd { margin: 0; }
-/* Dos datos enfrentados. El color de la raya acompaña siempre a la misma columna. */
-.fila-datos[data-pares] { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--e4); }
-.fila-datos[data-pares] > div { padding-top: var(--e2); border-top: 3px solid var(--grafica-fuerte); }
-.fila-datos[data-pares] > [data-columna='2'] { border-color: var(--dorado-barra); }
-@container (max-width: 15em) { .fila-datos[data-pares] { grid-template-columns: minmax(0, 1fr); } }
-@container (min-width: 40em) { .filas > li { grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: var(--e6); } .fila-nombre { align-items: start; } }
+.fila-datos [data-cifra] { font-size: 1.375rem; font-weight: var(--peso-fuerte); letter-spacing: -0.02em; line-height: 1.25; }
+.fila-datos [data-cifra] .cita { font-size: 0.8125rem; letter-spacing: 0; }
+
+/* Enfrentada: el color y el lugar dicen de qué columna es cada dato. */
+.tabla-columnas, .tabla[data-formato='enfrentada'] .fila-datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e1) var(--e4); }
+.tabla-columnas { padding-top: var(--e4); }
+.tabla-columnas p { display: grid; grid-template-rows: 1fr auto; gap: var(--e3); color: var(--uno); font-size: 1.125rem; line-height: 1.2; }
+.tabla-columnas p + p { color: var(--dos); }
+.tabla-columnas p + p strong { background-image: var(--cinta-dos); }
+/* Una cinta por columna. */
+.tabla-columnas strong { padding-block: 14px var(--e2); background: var(--cinta-uno) 0 0 / auto 44px no-repeat; background-size: 480px 6px; }
+.tabla-columnas .cuadro { border-radius: var(--r-borde-libre); }
+.tabla[data-formato='enfrentada'] .filas > li { gap: 3px; padding-block: 10px var(--e3); border-top: 1px solid var(--borde); }
+.tabla[data-formato='enfrentada'] .fila-nombre { color: var(--texto-2); font-size: var(--t-etiqueta); letter-spacing: 0; }
+.tabla[data-formato='enfrentada'] .fila-nombre strong { font-weight: var(--peso-medio); }
+.tabla [data-clave] .fila-nombre.fila-nombre { color: var(--dorado-texto); }
+.tabla [data-clave] :is(.fila-nombre strong, .fila-clave, dd) { font-weight: var(--peso-fuerte); }
+
+/* Lista: con nombres cortos, el dato va al lado. */
+.tabla[data-al-lado] .filas > li { grid-template-columns: minmax(0, 7.75rem) minmax(0, 1fr); gap: var(--e4); }
+.tabla[data-al-lado] .filas > [data-numero] { grid-template-columns: minmax(0, 5.5rem) minmax(0, 1fr); }
+.tabla[data-al-lado] .fila-nombre { align-items: start; }
+@container (max-width: 15em) {
+  .tabla[data-formato='enfrentada'] .fila-datos, .tabla-columnas { grid-template-columns: minmax(0, 1fr); }
+  .tabla[data-formato='enfrentada'] .fila-datos dd { padding-left: var(--e2); border-left: 4px solid var(--uno); }
+  .tabla[data-formato='enfrentada'] [data-columna='2'] dd { border-color: var(--dos); }
+  .tabla[data-al-lado] .filas > li { grid-template-columns: minmax(0, 1fr); gap: var(--e1); }
+}
+@container (min-width: 40em) { .tabla:not([data-formato='enfrentada']) .filas > li { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: var(--e6); } .fila-nombre { align-items: start; } }
+
+/* Un cuadro de una tira pintada. Al cambiar, la tira entera se desliza. */
+.cuadro { position: relative; display: block; overflow: hidden; aspect-ratio: 1; background: var(--escena-alta); }
+.cuadro img { display: block; max-width: none; height: 100%; transition: transform var(--abrir) var(--curva); }
+.cuadro-numero { position: absolute; left: var(--e2); bottom: var(--e2); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--dibujo-papel); color: var(--dibujo-tinta); font-weight: var(--peso-marca); line-height: 1; }
 
 /* Igual que el número del dibujo, que no cambia con el modo. */
 .fila-numero {
@@ -35,3 +71,4 @@
 .consulta-titulo.consulta-titulo { margin: 0; color: var(--consulta-titulo); font-size: 1.1875rem; font-weight: var(--peso-fuerte); line-height: 1.25; letter-spacing: -0.01em; }
 .consulta .puntos { gap: 14px; padding: 0; list-style: none; }
 .consulta .cita { background: none; }
+@media print { .tabla::before, .tabla-columnas strong { print-color-adjust: exact; } .tabla-cabecera, .tabla-columnas, .tabla .cuadro { break-after: avoid; } }

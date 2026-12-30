@@ -32,7 +32,7 @@ const revisar = () => {
     const { position } = getComputedStyle(e);
     if (position === 'sticky' || position === 'fixed') mal.push(`fijo: ${e.className}`);
     const caja = e.getBoundingClientRect();
-    if (!e.closest('svg, .solo-lector, .figura') && caja.width && caja.right > hoja.getBoundingClientRect().right + 1) mal.push(`se sale ${e.className || e.tagName}`);
+    if (!e.closest('svg, .solo-lector, .figura, .cuadro') && caja.width && caja.right > hoja.getBoundingClientRect().right + 1) mal.push(`se sale ${e.className || e.tagName}`);
   }
   // Una cita que empieza renglón queda a la izquierda de la palabra a la que acompaña. Solo se admite si no caben juntas.
   for (const union of hoja.querySelectorAll('.cita-union')) {

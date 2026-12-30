@@ -7,6 +7,7 @@ import { Etapas } from './explorar/Etapas.tsx';
 import { Plazos } from './explorar/Plazos.tsx';
 import { Proporcion } from './explorar/Proporcion.tsx';
 import { Reto } from './explorar/Reto.tsx';
+import { Esquema } from './esquemas/Esquema.tsx';
 import { Parametros } from './Parametros.tsx';
 import { Rangos } from './Rangos.tsx';
 import '../grafico.css';
@@ -26,6 +27,7 @@ export function Figura({ grafica, ...resto }: { grafica: Grafica; fuentes: Fuent
     case 'proporcion': return <Proporcion grafica={grafica} {...resto} />;
     case 'plazos': return <Plazos grafica={grafica} {...resto} />;
     case 'reto': return <Reto grafica={grafica} {...resto} />;
+    case 'alternar': case 'escala': case 'patrones': case 'reparto': case 'combinar': return <Esquema grafica={grafica} {...resto} />;
     case 'rangos': return <Rangos grafica={grafica} {...resto} />;
   }
 }

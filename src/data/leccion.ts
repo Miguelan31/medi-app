@@ -8,8 +8,9 @@ export type Bloque =
   | { tipo: 'subtitulo'; id: string; texto: string }
   /** `numeros`: los del dibujo que va justo antes; `null` si esa fila no está en él. */
   | { tipo: 'lista'; ordenada: boolean; puntos: Fragmento[][]; numeros?: (number | null)[] }
+  /** `modo`: dos columnas enfrentadas; en `contraste`, la segunda es la que preocupa. `claves`: filas que deciden. `dibujo`: ruta de una tira, un cuadro por columna. */
   /** `compara`: se leen todos los encabezados. `enFila`: también el de la primera columna, porque sin él no se entiende. */
-  | { tipo: 'tabla'; cabecera: Fragmento[][]; filas: Fragmento[][][]; numeros?: (number | null)[]; compara?: true; enFila?: true }
+  | { tipo: 'tabla'; cabecera: Fragmento[][]; filas: Fragmento[][][]; numeros?: (number | null)[]; compara?: true; enFila?: true; modo?: 'frente' | 'contraste'; claves?: number[]; dibujo?: string }
   | { tipo: 'grafico'; svg: string; pie: string }
   /** SVG con sus nombres. La ruta del dibujo está en `data-href`: se pone al acercarse. */
   | { tipo: 'ilustracion'; svg: string; pie: string; numerada?: true }

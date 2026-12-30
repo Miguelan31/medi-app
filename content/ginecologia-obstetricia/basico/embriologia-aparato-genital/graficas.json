@@ -1,0 +1,85 @@
+{
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Viene de los conductos de Müller?",
+  "leer": "Decide de dónde sale cada parte.",
+  "practica": "Si encuentras una malformación de los conductos de Müller, estudia también los riñones.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-muller"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Viene de Müller",
+    "Viene de otro lado"
+   ],
+   "cartas": [
+    {
+     "nombre": "Trompas",
+     "grupo": 0,
+     "porque": "Son las partes altas, que quedan separadas.",
+     "respaldo": [
+      {
+       "fuente": "sp-muller"
+      }
+     ]
+    },
+    {
+     "nombre": "Conducto deferente",
+     "grupo": 1,
+     "porque": "Viene de Wolff, que la testosterona conserva.",
+     "respaldo": [
+      {
+       "fuente": "endotext-diferenciacion"
+      }
+     ]
+    },
+    {
+     "nombre": "Útero",
+     "grupo": 0,
+     "porque": "Se arma cuando las partes bajas de los dos conductos se juntan.",
+     "respaldo": [
+      {
+       "fuente": "endotext-diferenciacion"
+      },
+      {
+       "fuente": "sp-muller"
+      }
+     ]
+    },
+    {
+     "nombre": "Parte baja de la vagina",
+     "grupo": 1,
+     "porque": "La explicación más aceptada es que viene del seno urogenital.",
+     "respaldo": [
+      {
+       "fuente": "endotext-diferenciacion"
+      }
+     ]
+    },
+    {
+     "nombre": "Cuello uterino",
+     "grupo": 0,
+     "porque": "Sale de los conductos ya unidos, junto con el útero.",
+     "respaldo": [
+      {
+       "fuente": "sp-muller"
+      }
+     ]
+    },
+    {
+     "nombre": "Clítoris",
+     "grupo": 1,
+     "porque": "Viene del tubérculo genital, el mismo esbozo del pene.",
+     "respaldo": [
+      {
+       "fuente": "sp-embriologia-gu"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

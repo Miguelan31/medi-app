@@ -48,7 +48,7 @@ El cólico que llega con el sangrado es otra cosa: se estudia en [Dismenorrea y 
 
 ## Por qué ocurre
 
-![El mismo cambio hormonal, dos respuestas distintas. Sin escala.](sensibilidad.svg)
+![Las hormonas son parecidas; cambia la respuesta](grafica:sensibilidad)
 
 Los niveles de estrógeno y progesterona son parecidos en quien tiene síntomas y en quien no [^sp-premenstrual][^alopregnanolona-2020]. La hipótesis principal es una **mayor sensibilidad** a los cambios normales de la fase lútea [^sp-premenstrual][^alopregnanolona-2020]. Por eso medir hormonas no sirve para hacer el diagnóstico [^msd-premenstrual].
 
@@ -81,7 +81,7 @@ Los síntomas del cuerpo cuentan para llegar a 5, pero no bastan sin uno del án
 
 ## Tres patrones que se confunden
 
-![Dos ciclos seguidos. La franja marca la regla; la altura, cuánto molestan los síntomas. Esquema.](tres-patrones.svg)
+![Los días sin síntomas son la pista](grafica:tres-patrones)
 
 | Patrón {en-fila} | Después de la regla | Qué sugiere |
 | --- | --- | --- |
@@ -145,7 +145,7 @@ La línea acompaña, pero no reemplaza a urgencias si el peligro es inmediato.
 
 ## Tratamiento por pasos
 
-![De lo más sencillo a lo más complejo. Se puede empezar por el segundo paso si los síntomas son graves.](pasos-tratamiento.svg)
+![Se empieza por lo más sencillo, salvo si es grave](grafica:pasos-tratamiento)
 
 La elección depende de qué molesta más, de cuánto limita y de lo que ella prefiere, también de si busca un embarazo [^aafp-acog-premenstrual][^aafp-isrs-2026]. Ningún tratamiento les sirve a todas [^msd-premenstrual].
 
@@ -225,3 +225,5 @@ La guía de ACOG se conoció por su resumen abierto y por dos fuentes que la rec
 3. El trastorno disfórico es la forma grave: al menos 5 síntomas, uno del ánimo, confirmados con registro diario en 2 ciclos [^sp-premenstrual][^aafp-premenstrual-2016]. {critico}
 4. Los ISRS y la terapia cognitivo-conductual tienen el mejor respaldo para el ánimo; los anticonceptivos combinados ayudan más con el cuerpo [^aafp-acog-premenstrual][^sp-premenstrual].
 5. Pregunta siempre por ideas de hacerse daño, por embarazo y por contraindicaciones antes de tratar [^msd-premenstrual][^sp-isrs][^cdc-mec-2024].
+
+![Reto: premenstrual u otra causa](grafica:reto)

@@ -113,7 +113,7 @@ Los detalles día a día están en [Ciclo menstrual](leccion:ciclo-menstrual).
 
 Casi todo el estradiol y la progesterona circulan unidos a proteínas de la sangre. Solo la parte **libre** parece activa [^msd-endocrino]. Entran en la célula, se unen a un receptor y cambian qué genes se leen. Es el modo de actuar de todos los esteroides [^sp-progesterona].
 
-| Tejido | Estrógenos | Progesterona |
+| Tejido {frente} | Estrógenos | Progesterona |
 | --- | --- | --- |
 | Endometrio | Lo hacen crecer [^openstax-27-2][^endotext-ciclo] | Lo vuelve secretor y lo mantiene [^openstax-27-2][^endotext-ciclo] |
 | Moco del cuello | Lo vuelven fluido y elástico; facilita el paso de espermatozoides [^openstax-27-2] | Lo espesa y forma una barrera [^sp-progesterona] |
@@ -182,3 +182,5 @@ Un ejemplo de falla hipotalámica es el **síndrome de Kallmann**. En el embrió
 3. La LH hace que la teca fabrique andrógenos; la FSH, que la granulosa los convierta en estradiol [^endotext-ovario].
 4. Los estrógenos frenan el eje, salvo antes de ovular, cuando lo aceleran [^endotext-gnrh][^openstax-27-2].
 5. Descartado el embarazo y con estradiol bajo, una FSH alta señala al ovario [^sp-amenorrea]; una baja o normal, al hipotálamo o a la hipófisis [^endotext-amenorrea].
+
+![Reto: qué frena y qué enciende el eje](grafica:reto)

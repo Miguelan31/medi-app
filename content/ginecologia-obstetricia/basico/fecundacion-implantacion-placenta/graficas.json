@@ -1,0 +1,72 @@
+{
+ "reto": {
+  "tipo": "reto",
+  "titulo": "Semana 32 y está sangrando. ¿Qué haces?",
+  "leer": "Está estable y no sabes dónde está la placenta. Marca todo lo que corresponde.",
+  "practica": "Primero se ubica la placenta. Después se decide si se puede tocar.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-placenta-previa"
+   },
+   {
+    "fuente": "sp-desprendimiento-placenta"
+   }
+  ],
+  "reto": {
+   "forma": "marcar",
+   "opciones": [
+    {
+     "nombre": "Hacer una ecografía",
+     "correcta": true,
+     "porque": "Dice dónde está la placenta, y eso decide lo demás.",
+     "respaldo": [
+      {
+       "fuente": "sp-placenta-previa"
+      }
+     ]
+    },
+    {
+     "nombre": "Hacer un tacto vaginal",
+     "porque": "Tocar una placenta previa puede provocar una hemorragia grave.",
+     "respaldo": [
+      {
+       "fuente": "sp-placenta-previa"
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntar si hay dolor",
+     "correcta": true,
+     "porque": "El sangrado sin dolor orienta a una previa; con dolor y contracciones, a un desprendimiento.",
+     "respaldo": [
+      {
+       "fuente": "sp-placenta-previa"
+      },
+      {
+       "fuente": "sp-desprendimiento-placenta"
+      }
+     ]
+    },
+    {
+     "nombre": "Preguntar por cesáreas previas",
+     "correcta": true,
+     "porque": "Con una cesárea previa aumenta el riesgo de una placenta adherida.",
+     "respaldo": [
+      {
+       "fuente": "sp-placenta-acreta"
+      }
+     ]
+    },
+    {
+     "nombre": "Tranquilizarla porque sangra poco",
+     "porque": "En el desprendimiento la sangre puede quedar oculta detrás de la placenta.",
+     "respaldo": [
+      {
+       "fuente": "sp-desprendimiento-placenta"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

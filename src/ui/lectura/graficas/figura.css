@@ -54,8 +54,7 @@
 .rango-nombre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e1) var(--e2); margin-inline: calc(-1 * var(--e2)); font-size: var(--t-etiqueta); }
 .rango-pista { position: relative; display: block; height: calc(28px + 1.4rem); container-type: inline-size; }
 .rango-pista::before { content: ''; position: absolute; inset: 0 0 auto; height: 28px; border-radius: 8px; background: var(--banda); }
-.rango-barra { position: absolute; top: 0; height: 28px; border-radius: 8px; background: var(--grafica-fuerte); }
-.rango:nth-child(even) .rango-barra { background: var(--serie-2); }
+.rango-barra { position: absolute; top: 0; height: 28px; border-radius: 8px; background-size: auto 100%; }
 .rango-promedio { position: absolute; top: 6px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--superficie); border: 3px solid var(--texto); }
 .rango-extremo { position: absolute; top: 30px; transform: translateX(-50%); font-size: var(--t-etiqueta); font-weight: var(--peso-fuerte); white-space: nowrap; }
 .rango-ejemplo {

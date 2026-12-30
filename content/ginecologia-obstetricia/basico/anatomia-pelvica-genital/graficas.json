@@ -1,0 +1,88 @@
+{
+ "reto": {
+  "tipo": "reto",
+  "titulo": "¿Es una variante normal o un problema?",
+  "leer": "Lee cada hallazgo y decide.",
+  "practica": "Conocer las variantes evita asustar a alguien sana y tratar lo que no lo necesita.",
+  "practicaRespaldo": [
+   {
+    "fuente": "sp-genitales-externos"
+   },
+   {
+    "fuente": "sp-ectropion"
+   }
+  ],
+  "reto": {
+   "forma": "clasificar",
+   "grupos": [
+    "Variante normal",
+    "Problema"
+   ],
+   "cartas": [
+    {
+     "nombre": "Cuello rojo por un ectropión",
+     "grupo": 0,
+     "porque": "El epitelio cilíndrico asoma. No es una herida ni una infección.",
+     "respaldo": [
+      {
+       "fuente": "sp-ectropion"
+      }
+     ]
+    },
+    {
+     "nombre": "Útero inclinado hacia el recto",
+     "grupo": 0,
+     "porque": "La retroversión es una variante frecuente.",
+     "respaldo": [
+      {
+       "fuente": "sp-utero"
+      },
+      {
+       "fuente": "sp-genitales-internos"
+      }
+     ]
+    },
+    {
+     "nombre": "Ovario que gira sobre sus ligamentos",
+     "grupo": 1,
+     "porque": "Comprime sus vasos y puede quedarse sin sangre: es una urgencia.",
+     "respaldo": [
+      {
+       "fuente": "sp-torsion-ovarica"
+      }
+     ]
+    },
+    {
+     "nombre": "Himen que no cierra toda la entrada",
+     "grupo": 0,
+     "porque": "Es incompleto desde el nacimiento: la menstruación tiene que salir.",
+     "respaldo": [
+      {
+       "fuente": "openstax-27-2"
+      }
+     ]
+    },
+    {
+     "nombre": "Adherencias dentro del útero",
+     "grupo": 1,
+     "porque": "Son cicatrices que aparecen cuando se daña la capa basal.",
+     "respaldo": [
+      {
+       "fuente": "sp-utero"
+      }
+     ]
+    },
+    {
+     "nombre": "Poco líquido en el fondo de saco de Douglas al ovular",
+     "grupo": 0,
+     "porque": "Una pequeña cantidad es normal al ovular o menstruar.",
+     "respaldo": [
+      {
+       "fuente": "sp-cavidad-pelvica"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

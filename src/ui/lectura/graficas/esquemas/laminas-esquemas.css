@@ -1,0 +1,36 @@
+/* Los esquemas, todo a la vista: para consultar y para el papel. */
+.lamina-alternar { display: grid; gap: var(--e6); }
+.lamina-alternar section { --lado: var(--serie-2); display: grid; gap: var(--e3); padding-top: var(--e2); border-top: 4px solid var(--lado); }
+.lamina-alternar [data-llego] { --lado: var(--serie-1); }
+.lamina-alternar :is(h4, .alternar-final strong) { color: var(--lado); }
+.lamina-alternar .alternar-estado { color: var(--serie-2); }
+.lamina-alternar [data-mal] .alternar-estado { color: var(--serie-1); }
+.lamina-alternar .alternar-texto { color: var(--texto-2); }
+.lamina-alternar .alternar-final { padding-top: var(--e2); border-color: var(--borde); }
+.lamina-alternar .cuadro { max-width: 9rem; }
+
+.lamina-escala ul { display: grid; }
+.lamina-escala li { display: grid; gap: var(--e2); padding-block: var(--e3); }
+.lamina-escala li + li { border-top: 1px solid var(--borde); }
+.lamina-escala li > p:first-child { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--e3); font-size: 1.0625rem; line-height: 1.25; }
+.lamina-escala .tramo-pista::before { background: var(--superficie); opacity: 0.72; }
+.lamina-escala .tramo-pista:not([data-cinta])::before { background: var(--banda); opacity: 1; }
+.lamina-escala .tramo-barra { opacity: 1; }
+.lamina-escala .tramo-pista i { border-color: var(--texto); }
+.lamina-escala .tramo-eje { padding: 0; color: var(--texto-2); }
+.lamina-escala .patron-linea { stroke: var(--texto); }
+.lamina-escala .patron-franja, .lamina-escala .patron-leyenda i { fill: var(--serie-1); background: var(--serie-1); opacity: 0.22; }
+.lamina-escala .patron-leyenda { padding: 0; color: var(--texto-2); }
+
+.lamina-reparto { display: grid; gap: var(--e4); }
+.lamina-reparto .diez { max-width: 26rem; padding: 0; }
+.lamina-reparto li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); align-items: baseline; gap: var(--e3); padding-block: var(--e2); border-top: 1px solid var(--borde); }
+.lamina-reparto li > strong { font-size: 1.75rem; font-weight: var(--peso-marca); line-height: 1; }
+
+.lamina-combinar li { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px var(--e4); padding-block: var(--e2); border-top: 1px solid var(--borde); }
+.lamina-combinar span { grid-column: 1 / -1; color: var(--texto-2); font-size: var(--t-etiqueta); }
+.lamina-combinar strong { font-size: 1.0625rem; overflow-wrap: anywhere; }
+.lamina-combinar b { color: var(--serie-2); }
+.lamina-combinar [data-llego] b { color: var(--serie-1); }
+@container (min-width: 34em) { .lamina-alternar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media print { .lamina-escala :is(.tramo-pista, .tramo-barra) { print-color-adjust: exact; } }

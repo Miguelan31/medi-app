@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import type { GraficaReto } from '../../../../data/explorar.ts';
-import { Cuadro } from './Cuadro.tsx';
+import { Cuadro } from '../../Cuadro.tsx';
 import { Marca } from './Marca.tsx';
 
 type Elegir = Extract<GraficaReto['reto'], { forma: 'elegir' }>;

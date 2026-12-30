@@ -1,3 +1,4 @@
+import type { GraficaEsquema } from './esquemas.ts';
 import type { Comun, Respaldo } from './grafica.ts';
 
 /** Gráficas para explorar: se mueve una sola cosa y se ve qué cambia. Cada una trae también todo junto, para consultar e imprimir. */
@@ -11,16 +12,22 @@ interface Explorable extends Comun {
 
 export interface Etapa {
   nombre: string;
+  /** Sin él, su número. */
+  boton?: string;
   /** Lo que la separa de las demás: "No es cáncer". */
-  estado: string;
+  estado?: string;
   /** Ya pasó lo que se quería evitar. */
   llego?: true;
   texto: string;
-  clave: string;
+  clave?: string;
+  /** Sin `imagen`, un dibujo compartido. */
+  objeto?: Objeto;
+  /** Corchete a la derecha del dibujo, de 0 a 100: hasta dónde llega algo. */
+  alcance?: { arriba: number; abajo: number; nombre: string };
   /** Una línea, para verlas todas juntas. */
   corto: string;
   /** Nombres sobre el dibujo. `x` y `y`, de 0 a 100 dentro de su cuadro. */
-  pines: { x: number; y: number; nombre: string; hacia: 'izquierda' | 'derecha' | 'arriba' }[];
+  pines?: { x: number; y: number; nombre: string; hacia: 'izquierda' | 'derecha' | 'arriba' }[];
   respaldo: Respaldo[];
 }
 
@@ -28,7 +35,7 @@ export interface Etapa {
 export interface GraficaEtapas extends Explorable {
   tipo: 'etapas';
   /** WebP de la carpeta de la lección, sin la extensión: un cuadro igual de ancho por etapa. Al compilar pasa a ser su ruta. */
-  imagen: string;
+  imagen?: string;
   descripcion: string;
   etapas: Etapa[];
   /** Cuánto toma el camino entero. */
@@ -106,9 +113,9 @@ export interface GraficaReto extends Comun {
     | { forma: 'marcar'; opciones: (Carta & { correcta?: true })[] };
 }
 
-export type GraficaExplorar = GraficaEtapas | GraficaDecidir | GraficaProporcion | GraficaPlazos | GraficaReto;
+export type GraficaExplorar = GraficaEtapas | GraficaDecidir | GraficaProporcion | GraficaPlazos | GraficaReto | GraficaEsquema;
 
-const EXPLORAR = ['etapas', 'decidir', 'proporcion', 'plazos', 'reto'];
+const EXPLORAR = ['etapas', 'decidir', 'proporcion', 'plazos', 'reto', 'alternar', 'escala', 'patrones', 'reparto', 'combinar'];
 export const esExplorar = (g: { tipo: string }): g is GraficaExplorar => EXPLORAR.includes(g.tipo);
 
 /** "96" horas, como se dicen: "4 días". */

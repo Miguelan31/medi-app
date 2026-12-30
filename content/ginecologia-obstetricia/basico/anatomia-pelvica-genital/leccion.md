@@ -254,3 +254,5 @@ Por debajo de todo, los **músculos del suelo pélvico** sirven de base [^sp-lig
 3. En el útero, la capa funcional del endometrio se desprende y la basal la regenera. En el cuello, la zona de transformación concentra las lesiones [^openstax-27-2][^sp-reproduccion-femenina].
 4. La ampolla de la trompa es el sitio habitual de la fecundación y el más frecuente del embarazo ectópico [^sp-trompa][^sp-genitales-internos].
 5. Cardinales y uterosacros sostienen; el ligamento ancho envuelve. El uréter pasa por debajo de la arteria uterina [^sp-ligamento-cardinal][^sp-ligamento-ancho][^sp-arteria-uterina].
+
+![Reto: variante normal o problema](grafica:reto)

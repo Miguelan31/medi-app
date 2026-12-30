@@ -27,7 +27,7 @@ Vale para todos los temas, también los futuros. Cada `##` es una página; "Qué
 - Se numera cuando al menos tres filas de una lista o tabla coinciden con sus partes: `![Pie](ilustracion:id numerada)`, justo antes de ella. Los números del SVG
   usan la clase `il-num-t` y siguen el orden de las filas. Una fila que no está en el dibujo termina en `{sin-numero}`.
 - `numerada compara`: se leen todos los encabezados, para tablas que comparan condiciones.
-- `{en-fila}` en el primer encabezado de una tabla lo repite en cada fila, si el nombre solo no se entiende ("FSH: Alta").
+- Cómo se marca una tabla: "Estándar de tablas", más abajo.
 - Lo clínico va siempre en su recuadro: un subtítulo que empieza por "Utilidad clínica", o un párrafo que empieza por `**Utilidad clínica:**`,
   `**Signo de alarma:**` o `**Paso de seguridad:**`.
 
@@ -56,8 +56,7 @@ Cifra, dosis, criterio diagnóstico o ley [^id-fuente-1][^id-fuente-2] {critico}
 - Ilustración: `![Pie](ilustracion:id)`, con `id.svg` (los nombres y las líneas, como texto real, y una sola `<image href="id.webp">`)
   e `id.webp` (el dibujo, 300 KB como máximo) en la carpeta de la lección. El `<title>` del SVG es el texto alternativo. Usa las clases `il-*`
   de `src/ui/lectura/ilustracion.css`. Los scripts que las dibujan están en `docs/ilustraciones/`.
-- Gráfico: `![Pie visible](archivo.svg)`, con el SVG en la misma carpeta. Debe ser propio, llevar `<title>` y `<desc>`,
-  usar las clases `g-*` de `src/ui/lectura/grafico.css` y leerse a 360 px.
+- **Ningún esquema plano:** `![Pie](archivo.svg)` ya no se admite y el validador lo rechaza. Se elige un modelo de "Qué modelo usar".
 - Gráfica interactiva: `![Descripción](grafica:id)`, con ese `id` en `graficas.json`.
 - Enlace a otra lección: `[texto](leccion:id)`. Si aún no está publicada, se lee "en preparación".
 - `[^id]` enlaza la fuente. `{critico}` marca el párrafo o punto que contiene un dato crítico.
@@ -111,32 +110,51 @@ la lección molde. Todas llevan `titulo` (la conclusión, no el tema), `leer`, `
 tenga respaldo no se muestra, y la gráfica lo dice. Una curva termina donde termina su respaldo. Si es un
 esquema, `esquema: true` lo avisa junto al dibujo y la nota lo explica.
 
-| Para mostrar | Gráfica | Estado |
+### Qué modelo usar
+Es el estándar de todos los temas. Se elige por lo que se quiere mostrar, y el modelo ya trae los colores, la luz, el modo oscuro y el papel.
+
+| Para mostrar | Gráfica | Ejemplo |
 | --- | --- | --- |
-| Algo que cambia en el tiempo, por momentos | `curvas` | Disponible |
-| Cuánto varía algo, o un valor frente a varios rangos | `rangos` | Disponible |
-| Valores normales de varios parámetros | `parametros` | Disponible |
-| Un proceso por etapas, sobre un dibujo | `etapas` | Disponible |
-| Si algo es normal o se estudia, según lo que se ve y lo que se cuenta | `decidir` | Disponible |
-| Cuántas de cada 100, con dos formas de medirlo | `proporcion` | Disponible |
-| Hasta cuándo sirve cada opción | `plazos` | Disponible |
-| Cerrar el tema respondiendo | `reto` | Disponible |
+| Algo que cambia en el tiempo, por momentos | `curvas` | `ciclo`, en Ciclo menstrual |
+| Cuánto varía algo, o un valor frente a varios rangos | `rangos` | Ciclo menstrual |
+| Valores normales de varios parámetros | `parametros` | Ciclo menstrual |
+| Un proceso por etapas, sobre un dibujo | `etapas` con `imagen` | `camino`, en VPH |
+| Pasos en orden, sin una escena que los una | `etapas` con un `objeto` por paso | `pasos-tratamiento`, en Síndrome premenstrual |
+| Dos situaciones y en qué termina cada una | `alternar` | `e6-e7`, en VPH |
+| Plazos, edades, días o valores que ocupan un tramo del mismo eje | `escala` | `incubacion-ventana`, en Flora vaginal |
+| Cómo sube y baja algo en el tiempo, por su forma | `patrones` | `tres-patrones`, en Síndrome premenstrual |
+| Qué les pasa a 10 de cada 10 | `reparto` | `aclaramiento`, en VPH |
+| Un nombre o un resultado que se arma con dos partes | `combinar` | `nombres`, en VPH |
+| Si algo es normal o se estudia, según lo que se ve y lo que se cuenta | `decidir` | `flujo`, en Flora vaginal |
+| Cuántas de cada 100, con dos formas de medirlo | `proporcion` | `eficacia`, en Métodos anticonceptivos |
+| Hasta cuándo sirve cada opción | `plazos` | `si-falla`, en Métodos anticonceptivos |
+| Cerrar el tema respondiendo | `reto` | Todos los temas |
 | Qué hacer según el caso, con más de dos salidas | Algoritmo de decisión | Crear cuando una lección la necesite |
-| Diferencias entre dos o más cuadros | Tabla de comparación | Usar una tabla |
+| Diferencias entre dos o más cuadros | Tabla | "Estándar de tablas" |
 | Dónde está una estructura, un proceso o una maniobra | Ilustración fija | `ilustracion:id` |
 
 Los valores normales de varios parámetros van en una gráfica `parametros`: qué se mira, sus zonas y una sola normal por escala. Un rango con `ejemplos` lleva `quien` y
 `fuera` (cómo llama a lo menor y a lo mayor), con las palabras de su fuente.
 
+### Estándar de tablas
+La app elige el formato; en `leccion.md` solo se marca lo que no puede adivinar. Las marcas van entre llaves en la celda y no se leen.
+
+- **Dos cosas frente a frente** (tres columnas): `{frente}` en el primer encabezado; `{contraste}` si la segunda columna es la que preocupa ("Normal" y "Se estudia"). Si un dato
+  pasa de 100 letras, la app la muestra en filas para que se lea bien en un celular.
+- **La fila que decide:** `{clave}` en su nombre. Una o dos por tabla.
+- **Un dibujo por columna:** `{dibujo:id}` en el primer encabezado, con `id.webp`: una tira de dos cuadros.
+- Lo demás no se marca: con un solo dato por fila sale como lista y con varios, como ficha.
+
 ### Gráficas para explorar y reto
-Los campos están en [`src/data/explorar.ts`](../src/data/explorar.ts). Los ejemplos: `camino` (VPH), `flujo` (Flora vaginal), `eficacia` y `si-falla` (Métodos anticonceptivos).
+Los campos están en [`src/data/explorar.ts`](../src/data/explorar.ts) y [`src/data/esquemas.ts`](../src/data/esquemas.ts). En estas gráficas, `respaldo` puede llevar solo la `fuente` si ese mismo
+`##` ya la cita (en un `reto`, si la cita cualquier parte de la lección). Con `seccion`, siempre se admite. Los ejemplos: `camino` (VPH), `flujo` (Flora vaginal), `eficacia` y `si-falla` (Métodos anticonceptivos).
 
 - **Se mueve una sola cosa** y se ve qué cambia. Si hay que explicar cómo se usa, son dos gráficas.
 - El `titulo` dice la conclusión en una frase que se pueda recordar. Debajo del dibujo, dos renglones como máximo.
 - La app arma sola "Ver todo junto", que es lo que sale en papel: no se escribe aparte. La tabla del texto se queda, con sus citas.
 - Cada tema termina con un `reto`, al final de "Resumen en 5 puntos": `elegir` (una correcta sobre un dibujo), `clasificar` (dos grupos, de 5 a 8 cartas) o
   `marcar` (todas las que apliquen). Pide aplicar, no recordar una frase. Cada `porque` es de una o dos frases y sirve también a quien acertó. No guarda nada ni cuenta en los repasos.
-- `etapas` y el reto `elegir` usan `<imagen>.webp`, en la carpeta de la lección: una tira con un cuadro cuadrado por etapa, de 300 KB como máximo, sin texto dentro.
+- `etapas`, `alternar`, `escala` y el reto `elegir` usan `<imagen>.webp`, en la carpeta de la lección: una tira con un cuadro cuadrado por estado, de 300 KB como máximo, sin texto dentro.
 - `objeto` nombra un dibujo de `src/ui/lectura/graficas/objetos/`, compartido por todos los temas: WebP de 560 × 560, transparente, de unos 25 KB. Reutiliza los que hay.
   Si falta uno, no lo dibujes en SVG: anótalo en `docs/avance.md` como "dibujo pendiente", con lo que debe verse.
 
@@ -145,7 +163,7 @@ No pongas una gráfica si una frase o una tabla lo explica igual de bien.
 ## Ilustraciones
 - Toda lección lleva ilustraciones fijas junto al texto que explican: una por cada estructura, proceso, relación o maniobra que
   cueste imaginar. Nada decorativo.
-- Si falta alguna, la lección se entrega con un esquema limpio y se anota en [avance.md](avance.md) como "ilustración pendiente",
+- Si falta alguna, la lección se entrega sin ella, con un modelo sin dibujo o una tabla, y se anota en [avance.md](avance.md) como "ilustración pendiente",
   con lo que debe mostrar y los nombres que lleva.
 - Ningún nombre de la figura puede contradecir la lección. Si pasa, la figura no se publica.
 
