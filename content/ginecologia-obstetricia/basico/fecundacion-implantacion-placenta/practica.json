@@ -39,7 +39,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una pareja tuvo una única relación sexual dos días después de la ovulación. ¿Por qué es poco probable un embarazo?",
           "opciones": [
@@ -68,7 +67,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer ovuló un jueves. Tuvo relaciones el martes anterior y el domingo siguiente. ¿Cuál pudo dar lugar a un embarazo?",
           "opciones": [
@@ -97,7 +95,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué gameto pone el plazo más corto para la fecundación?",
           "opciones": [
@@ -126,7 +123,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien afirma: \"Solo hay embarazo si la relación ocurre el mismo día de la ovulación\". ¿Qué olvida?",
           "opciones": [
@@ -192,7 +188,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En el estudio de una pareja, los espermatozoides llegan hasta el ovocito, pero no liberan enzimas al tocar la zona pelúcida. ¿Qué consecuencia tiene?",
           "opciones": [
@@ -221,7 +216,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un laboratorio se ponen espermatozoides sin capacitar junto a los ovocitos de una mujer de 35 años. ¿Qué esperas?",
           "opciones": [
@@ -250,7 +244,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Dónde gana el espermatozoide la capacidad de fecundar?",
           "opciones": [
@@ -279,7 +272,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden siguen los pasos del espermatozoide?",
           "opciones": [
@@ -345,7 +337,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un tratamiento de fertilidad, una mujer de 36 años ve dos imágenes de su embrión durante la segmentación. En la segunda hay más células, pero el tamaño es igual. ¿Qué le explicas?",
           "opciones": [
@@ -374,7 +365,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Durante la segmentación, el embrión de una mujer de 31 años sigue encerrado en la zona pelúcida. ¿Cómo caben dentro cada vez más células?",
           "opciones": [
@@ -403,7 +393,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo es una célula de la mórula, comparada con el cigoto?",
           "opciones": [
@@ -432,7 +421,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué distingue a la segmentación de un crecimiento?",
           "opciones": [
@@ -498,7 +486,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un tratamiento de fertilidad se ve un blastocisto con la masa interna normal, pero con muy pocas células en la capa externa. ¿Qué será más difícil de formar?",
           "opciones": [
@@ -527,7 +514,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un blastocisto tiene un trofoblasto normal, pero le falta la masa celular interna. ¿Qué esperas si llega a implantarse?",
           "opciones": [
@@ -556,7 +542,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué tareas cumple el trofoblasto?",
           "opciones": [
@@ -585,7 +570,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿De dónde vienen las dos partes de la placenta?",
           "opciones": [
@@ -655,7 +639,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una ecografía muestra gemelos con dos placentas. La embarazada concluye que vienen, con seguridad, de dos ovocitos. ¿Qué le explicas?",
           "opciones": [
@@ -684,7 +667,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una ecografía muestra que dos gemelos comparten una sola placenta. ¿Qué orienta sobre su origen y su riesgo?",
           "opciones": [
@@ -717,7 +699,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En gemelos que vienen de un solo cigoto, ¿de qué depende que compartan la placenta?",
           "opciones": [
@@ -746,7 +727,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué dividirse en la etapa de blastocisto lleva a compartir la placenta?",
           "opciones": [
@@ -813,7 +793,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En el embarazo muy temprano de una mujer de 28 años, el sincitiotrofoblasto casi no produce hCG. ¿Qué pasa con el cuerpo lúteo?",
           "opciones": [
@@ -842,7 +821,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años tiene un retraso y una prueba de embarazo positiva. ¿Qué tejido produjo la hormona que detectó la prueba?",
           "opciones": [
@@ -871,7 +849,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cómo se reconoce el sincitiotrofoblasto?",
           "opciones": [
@@ -900,7 +877,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dos tareas hace el sincitiotrofoblasto en la implantación?",
           "opciones": [
@@ -966,7 +942,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con dolor abdominal bajo se hizo muy pronto una prueba casera, que salió negativa. Cree que así descarta un embarazo ectópico. ¿Qué es correcto?",
           "opciones": [
@@ -999,7 +974,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con un retraso de un día usa dos pruebas caseras de marcas distintas. Una sale negativa y la otra, positiva. ¿Qué lo explica mejor?",
           "opciones": [
@@ -1028,7 +1002,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué no sirve una prueba de embarazo hecha al tercer día desde la fecundación?",
           "opciones": [
@@ -1062,7 +1035,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Una prueba casera es menos sensible que otra. ¿Qué significa?",
           "opciones": [
@@ -1129,7 +1101,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer estuvo expuesta a una sustancia dañina durante las semanas 3 a 8 desde la fecundación. ¿Qué preocupa más por el momento en que ocurrió?",
           "opciones": [
@@ -1158,7 +1129,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer está en la semana 6 desde la fecundación. Empieza hoy a tomar folato y cree que así evitará un defecto del tubo neural. ¿Qué es correcto?",
           "opciones": [
@@ -1166,7 +1136,7 @@
               "id": "a",
               "texto": "El tubo ya debió cerrarse: esa prevención va antes",
               "correcta": true,
-              "porque": "Se cierra hacia la semana 4 desde la fecundación. El momento de prevenirlo es antes de concebir."
+              "porque": "Se cierra hacia la semana 4 desde la fecundación, así que el momento de prevenirlo es antes de concebir. Eso no es motivo para dejar el folato: se sigue recomendando durante los primeros meses del embarazo."
             },
             {
               "id": "b",
@@ -1187,7 +1157,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden siguen estos cambios del embrión?",
           "opciones": [
@@ -1216,7 +1185,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cambia en el embrión con la gastrulación?",
           "opciones": [
@@ -1283,7 +1251,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una embarazada tiene la glucosa en sangre más alta de lo normal. ¿Qué esperas que ocurra con el paso de glucosa al feto?",
           "opciones": [
@@ -1312,7 +1279,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la placenta de una mujer de 33 años funcionan mal los transportadores de glucosa. ¿Por qué el oxígeno puede seguir pasando bien?",
           "opciones": [
@@ -1341,7 +1307,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué se diferencia el paso de la glucosa del de los aminoácidos?",
           "opciones": [
@@ -1370,7 +1335,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué significa que la difusión de la glucosa sea \"facilitada\"?",
           "opciones": [
@@ -1437,7 +1401,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Al nacer un bebé se toman muestras de dos vasos del cordón. Una tiene más oxígeno que la otra. ¿Cómo lo interpretas?",
           "opciones": [
@@ -1466,7 +1429,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un feto se comprime la vena umbilical, mientras las arterias siguen abiertas. ¿Qué ocurre primero?",
           "opciones": [
@@ -1495,7 +1457,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Las arterias umbilicales llevan sangre pobre en oxígeno. ¿Por qué se llaman arterias?",
           "opciones": [
@@ -1524,7 +1485,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué le pasa a la sangre fetal entre las arterias umbilicales y la vena umbilical?",
           "opciones": [
@@ -1591,7 +1551,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un feto tiene un defecto que le impide tragar. Sus riñones funcionan bien. ¿Qué cambio esperas en el líquido amniótico?",
           "opciones": [
@@ -1624,7 +1583,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una embarazada tiene poco líquido amniótico y nota que sale un líquido claro por la vagina. El feto orina con normalidad. ¿Qué lo explica mejor?",
           "opciones": [
@@ -1657,7 +1615,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Cuando el embarazo avanza, ¿cómo mantiene el feto el equilibrio del líquido amniótico?",
           "opciones": [
@@ -1690,7 +1647,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Los riñones de un feto no producen orina. ¿Por qué al comienzo del embarazo puede haber líquido amniótico?",
           "opciones": [
@@ -1760,7 +1716,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer en la segunda mitad del embarazo sangra sin dolor. No hay ecografía y alguien propone un tacto vaginal. ¿Qué es correcto?",
           "opciones": [
@@ -1793,7 +1748,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una embarazada le ven una placenta baja en el segundo trimestre. No sangra. Pregunta si al final del embarazo seguirá igual. ¿Qué le explicas?",
           "opciones": [
@@ -1822,7 +1776,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué define a la placenta previa?",
           "opciones": [
@@ -1857,7 +1810,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En la segunda mitad del embarazo, ¿qué sangrado orienta más a una placenta previa?",
           "opciones": [
@@ -1929,7 +1881,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer en la segunda mitad del embarazo tiene dolor y contracciones, y mancha muy poco. Su acompañante dice que, por la cantidad, no es grave. ¿Qué es correcto?",
           "opciones": [
@@ -1958,7 +1909,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos embarazadas tienen un desprendimiento. Una sangra mucho por la vagina. La otra sangra poco, pero tiene signos de haber perdido mucha sangre. ¿Cuál perdió más?",
           "opciones": [
@@ -1987,7 +1937,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En un desprendimiento, ¿por qué puede engañar la cantidad de sangre que sale?",
           "opciones": [
@@ -2016,7 +1965,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien escribe: \"Poco sangrado significa un desprendimiento leve\". ¿Qué corriges?",
           "opciones": [
@@ -2083,7 +2031,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Después del parto, la placenta de una mujer con dos cesáreas previas no se separa y empieza una hemorragia. ¿Qué lo explica mejor?",
           "opciones": [
@@ -2117,7 +2064,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una embarazada con una cesárea previa tiene una placenta previa, justo sobre la cicatriz. ¿Por qué preocupa más que una previa sin cesárea?",
           "opciones": [
@@ -2146,7 +2092,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué función de la decidua falta en el espectro acreto?",
           "opciones": [
@@ -2179,7 +2124,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se suman los riesgos de una cesárea previa y una placenta previa?",
           "opciones": [
@@ -2245,7 +2189,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 24 años tiene una mola. El estudio muestra 69 cromosomas: 23 de la madre y 46 del padre. ¿Qué tipo de mola es y cómo se formó?",
           "opciones": [
@@ -2274,7 +2217,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 38 años tiene una mola. El estudio muestra que todo el ADN es del padre. ¿Por qué no es una mola parcial?",
           "opciones": [
@@ -2303,7 +2245,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué barrera no funcionó cuando se forma una mola parcial?",
           "opciones": [
@@ -2336,7 +2277,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia hay entre el ADN de una mola parcial y el de una completa?",
           "opciones": [

@@ -38,7 +38,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un laboratorio de fertilidad, una mujer de 33 años pregunta por qué, junto a su ovocito sin fecundar, se ve una célula diminuta con muy poco citoplasma. ¿Qué le explicas?",
           "opciones": [
@@ -67,7 +66,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Imagina que el ovocito de una mujer de 30 años se dividió en dos mitades iguales y que una de ellas se fecundó. ¿Qué problema tendría el embrión?",
           "opciones": [
@@ -96,7 +94,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué recibe el cuerpo polar en la primera división del ovocito?",
           "opciones": [
@@ -125,7 +122,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante escribe: \"De cada ovocito primario salen cuatro óvulos iguales\". ¿Qué corriges?",
           "opciones": [
@@ -192,7 +188,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 41 años y su pareja, de 60, preguntan por qué él sigue produciendo gametos y la reserva de ella disminuye. ¿Qué les explicas?",
           "opciones": [
@@ -221,7 +216,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años usa un anticonceptivo que impide la ovulación. Cree que, mientras tanto, sus ovarios fabricarán ovocitos nuevos. ¿Qué es correcto?",
           "opciones": [
@@ -250,7 +244,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué células renuevan la reserva del testículo adulto?",
           "opciones": [
@@ -279,7 +272,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si las ovogonias siguieran dividiéndose después de nacer, como las espermatogonias, ¿qué cambiaría?",
           "opciones": [
@@ -346,7 +338,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un feto 46,XX, las células germinales primordiales nunca salieron de su lugar de origen. ¿Dónde quedaron y qué le falta al ovario?",
           "opciones": [
@@ -375,7 +366,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 19 años tiene cintillas de tejido sin folículos en lugar de ovarios. En su desarrollo, las células germinales no llegaron a las crestas gonadales. ¿Qué falló?",
           "opciones": [
@@ -409,7 +399,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se dice que los gametos no tienen su origen en la gónada?",
           "opciones": [
@@ -438,7 +427,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué son las crestas gonadales para las células germinales primordiales?",
           "opciones": [
@@ -504,7 +492,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un feto 46,XY, el gen SRY no funciona. ¿Qué esperas de la gónada?",
           "opciones": [
@@ -533,7 +520,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un feto 46,XX recibió del padre un cromosoma X que lleva un gen SRY activo. ¿Hacia dónde esperas que vaya la gónada?",
           "opciones": [
@@ -562,7 +548,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué orden siguen los pasos que llevan la gónada hacia testículo?",
           "opciones": [
@@ -591,7 +576,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si SRY se activa, pero SOX9 no responde, ¿qué deja de aparecer primero?",
           "opciones": [
@@ -657,7 +641,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un feto 46,XX sin SRY, tampoco funcionan WNT4 ni FOXL2. ¿Qué puede pasar con la gónada?",
           "opciones": [
@@ -686,7 +669,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un feto 46,XX, los genes de la vía ovárica funcionan, pero las células germinales no avanzan en la meiosis. ¿Cómo esperas la gónada?",
           "opciones": [
@@ -715,7 +697,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un texto dice: \"Sin cromosoma Y, el ovario se forma solo\". ¿Qué le falta a esa frase?",
           "opciones": [
@@ -744,7 +725,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué hace la vía ovárica con SOX9?",
           "opciones": [
@@ -810,7 +790,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la cirugía de una hernia, un niño 46,XY tiene útero y trompas. También tiene conductos deferentes y genitales externos masculinos. ¿Qué señal falló?",
           "opciones": [
@@ -839,7 +818,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un feto 46,XY produce AMH, pero no testosterona. ¿Qué órganos internos esperas?",
           "opciones": [
@@ -868,7 +846,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué muestra que la AMH y la testosterona son dos señales independientes?",
           "opciones": [
@@ -897,7 +874,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En un feto 46,XX sin testículos, ¿por qué se conservan los conductos de Müller?",
           "opciones": [
@@ -964,7 +940,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un recién nacido 46,XY tiene testículos y conductos deferentes, y no tiene útero. Sus genitales externos están poco masculinizados. ¿Qué paso explica todo el conjunto?",
           "opciones": [
@@ -993,7 +968,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un feto 46,XY no tiene 5α-reductasa activa. Sus testículos producen testosterona y AMH. ¿Qué órganos internos esperas?",
           "opciones": [
@@ -1022,7 +996,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En el desarrollo masculino, ¿qué hormona actúa en los conductos de Wolff y cuál en los genitales externos?",
           "opciones": [
@@ -1051,7 +1024,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante dice: \"La testosterona masculiniza por sí sola los genitales externos\". ¿Qué paso olvida?",
           "opciones": [
@@ -1117,7 +1089,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En una recién nacida 46,XX expuesta a un exceso de andrógenos, los pliegues labioescrotales parecen un escroto. ¿Qué estructura suelen formar con poca DHT?",
           "opciones": [
@@ -1150,7 +1121,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Un recién nacido 46,XY tiene el pene normal, pero el escroto quedó dividido en dos mitades. ¿Qué paso explica esa forma?",
           "opciones": [
@@ -1179,7 +1149,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué significa que los labios mayores y el escroto sean homólogos?",
           "opciones": [
@@ -1208,7 +1177,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pareja comparte origen?",
           "opciones": [
@@ -1274,7 +1242,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años tiene un útero septado, único por fuera. Pregunta si tiene dos úteros. ¿Qué le explicas?",
           "opciones": [
@@ -1303,7 +1270,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una resonancia muestra un útero de contorno externo normal. Un tabique baja desde el fondo, pero no llega al cuello. ¿Cómo lo interpretas?",
           "opciones": [
@@ -1332,7 +1298,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dato orienta a un útero septado y no a uno bicorne?",
           "opciones": [
@@ -1365,7 +1330,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si la fusión de los conductos termina bien, pero falla el paso siguiente, ¿qué queda?",
           "opciones": [
@@ -1431,7 +1395,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer tiene dos cuernos uterinos unidos solo por la parte baja. Otra los tiene completos y separados. ¿Qué las diferencia?",
           "opciones": [
@@ -1460,7 +1423,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 27 años con un útero didelfo pregunta por qué tiene dos cuernos en vez de un solo útero. ¿Qué le explicas?",
           "opciones": [
@@ -1489,7 +1451,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Los dos conductos de Müller se forman bien, pero nunca se juntan en la línea media. ¿Qué resulta?",
           "opciones": [
@@ -1518,7 +1479,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante dice: \"En el útero didelfo sobró un conducto de Müller\". ¿Qué corriges?",
           "opciones": [
@@ -1584,7 +1544,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una joven de 17 años le faltan el útero y la parte alta de la vagina. La parte baja está presente. Según la explicación más aceptada, ¿qué lo explica?",
           "opciones": [
@@ -1617,7 +1576,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 18 años con una malformación de la vagina trae dos textos. Uno dice que Müller forma el tercio superior; otro, los dos tercios superiores. ¿Qué le explicas?",
           "opciones": [
@@ -1651,7 +1609,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la explicación más aceptada, ¿qué parte de la vagina viene del seno urogenital?",
           "opciones": [
@@ -1680,7 +1637,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué frase sobre el origen de la vagina afirma más de lo que se sabe?",
           "opciones": [
@@ -1747,7 +1703,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 18 años tiene insensibilidad completa a los andrógenos. Pregunta por qué sus genitales externos son femeninos si sus testículos producen testosterona. ¿Qué le explicas?",
           "opciones": [
@@ -1776,7 +1731,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos jóvenes no han menstruado y no tienen útero. Una es 46,XY, con testículos e insensibilidad completa a los andrógenos. La otra es 46,XX, con ovarios. ¿Por qué falta el útero en cada una?",
           "opciones": [
@@ -1810,7 +1764,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si en la insensibilidad completa a los andrógenos tampoco actuara la AMH, ¿qué cambiaría?",
           "opciones": [
@@ -1839,7 +1792,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En la insensibilidad completa a los andrógenos, ¿qué señal del testículo sí tiene efecto?",
           "opciones": [
@@ -1906,7 +1858,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con ciclos de 28 días lee que cierto cambio del embrión ocurre en la semana 10 desde la fecundación. ¿En qué semana de su embarazo será, contada desde la última menstruación?",
           "opciones": [
@@ -1935,7 +1886,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer con ciclos de 28 días sabe qué día concibió: hace 6 semanas. En la consulta anotan 8 semanas de embarazo y cree que hay un error. ¿Qué le explicas?",
           "opciones": [
@@ -1964,7 +1914,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "El embarazo dura en promedio 280 días en una cuenta y 266 en otra. ¿Por qué?",
           "opciones": [
@@ -1993,7 +1942,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante dice: \"En la semana 2 desde la última menstruación, el embrión ya tiene 2 semanas\". En un ciclo de 28 días, ¿qué corriges?",
           "opciones": [
@@ -2059,7 +2007,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 26 años, antes con ciclos regulares, lleva tres meses sin menstruar. Lo atribuye al estrés. ¿Qué estudio va primero?",
           "opciones": [
@@ -2088,7 +2035,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una joven de 16 años nunca ha menstruado. Su madre rechaza la prueba de embarazo: \"Sin regla no puede haber embarazo\". ¿Qué es correcto?",
           "opciones": [
@@ -2117,7 +2063,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se pide la prueba de embarazo incluso a quien nunca ha menstruado?",
           "opciones": [
@@ -2146,7 +2091,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En qué amenorrea se puede dejar para después la prueba de embarazo?",
           "opciones": [
@@ -2212,7 +2156,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente de 14 años, sin menstruación, tiene dolor cada mes y una masa azulada que abomba el himen. Hoy no puede orinar. ¿Qué sugiere ese dato nuevo?",
           "opciones": [
@@ -2241,7 +2184,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente con mamas desarrolladas tiene dolor abdominal cada mes, sin sangrado. La prueba de embarazo es negativa y el himen está abombado y azulado. ¿Por qué el dolor vuelve cada mes?",
           "opciones": [
@@ -2270,7 +2212,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En el himen imperforado, ¿por qué no se ve la menstruación aunque ocurra?",
           "opciones": [
@@ -2299,7 +2240,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué conjunto de datos orienta más a un himen imperforado?",
           "opciones": [
