@@ -8,7 +8,7 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 
 | Tema | Estado |
 | --- | --- |
-| 1. `semiologia-terminologia-obstetrica` | Pendiente |
+| 1. `semiologia-terminologia-obstetrica` | Escrito, en borrador |
 | 2. `diagnostico-embarazo-edad-gestacional` | Pendiente |
 | 3. `cambios-maternos-embarazo` | Pendiente |
 | 4. `desarrollo-fisiologia-fetal` | Pendiente |
@@ -18,6 +18,13 @@ Cada tema: lección en `borrador`, 8 preguntas de memoria y 15 de Práctica con 
 
 ### Gráficos pendientes de la tanda 2
 Esta tanda no lleva dibujos: se harán juntos, con el diseño nuevo. El texto se entiende sin ellos.
+
+**Tema 1, `semiologia-terminologia-obstetrica`.** Todos en esquema: contorno del abdomen y feto simplificado, con ropa o manta, sin cuerpos desnudos.
+- `linea-semanas` ("Pretérmino, a término y postérmino" y "Aborto"). Idea: el nombre depende de la semana y de quién lo define. Evita creer que el límite es igual en todas partes. Nombres: aborto espontáneo (22 OMS, 20 Estados Unidos, 24 Reino Unido), pretérmino (menos de 37+0), a término (37+0 a 41+6), postérmino (desde 42+0); y de ACOG, temprano (37+0 a 38+6), completo (39+0 a 40+6) y tardío (41+0 a 41+6). Fuentes: `cie11-guia`, `cdc-mortinato`, `nhs-aborto`, `acog-579`. Conviene tocarla: cambiar de criterio y ver cómo cambia el nombre.
+- `situacion-presentacion-posicion-actitud` ("Cómo está colocado el bebé"). Idea: cada palabra responde una pregunta distinta. Evita confundir presentación con posición. Nombres: situación (las dos columnas), presentación (la parte cercana a la pelvis), posición (el occipucio frente al pubis de la madre), actitud (mentón al pecho). Fuentes: `msd-presentacion`, `medline-presentacion`. Conviene tocarla: elegir una palabra y ver qué se resalta.
+- `altura-uterina-referencias` ("Altura uterina"). Idea: dónde está el fondo a las 12, 16 y 20 semanas, y entre qué puntos va la cinta. Evita medir desde el ombligo. Nombres: borde de arriba del pubis, ombligo, fondo uterino, cinta por la curva. Datos: 12, apenas sobre el pubis; 16, a mitad de camino; 20, en el ombligo. Fuentes: `msd-obstetrica`, `sp-leopold`, `glowm-crecimiento`. Conviene moverla: deslizar las semanas.
+- `leopold-cuatro` ("Las maniobras de Leopold"). Idea: dónde van las manos y qué busca cada maniobra. Evita aprenderlas de memoria sin saber para qué sirven. Nombres: primera (fondo), segunda (lados: espalda, y brazos y piernas), tercera (sobre el pubis), cuarta (hacia la pelvis, mirando a los pies). Fuentes: `sp-leopold`, `msd-presentacion`. Conviene tocarla: pasar de una a otra.
+- `decubito-lateral` ("Antes de tocar: permiso y postura"). Idea: de lado, el útero deja de apretar la vena cava. Evita dejarla boca arriba cuando se marea. Nombres: útero, vena cava, columna, lado izquierdo. Fuente: `sp-hipotension-supina`. Basta fija, con dos posturas lado a lado.
 
 ## Tanda 1, tema por tema
 Cada tema: lección, 8 preguntas de memoria y 15 de Práctica con 5 versiones. Si la sesión se corta, se sigue por el primero sin terminar.

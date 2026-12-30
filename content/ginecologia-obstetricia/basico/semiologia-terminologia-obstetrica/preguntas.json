@@ -1,0 +1,100 @@
+[
+  {
+    "id": "gesta-o-para",
+    "tipo": "comprension",
+    "seccion": "primigesta-nulipara-y-multipara",
+    "pregunta": "¿Qué diferencia hay entre una primigesta y una nulípara?",
+    "respuesta": "Primigesta quiere decir que está en su primer embarazo. Nulípara, que no ha tenido ningún parto.",
+    "explicacion": "Una palabra cuenta embarazos y la otra, partos. Por eso alguien con dos pérdidas tempranas puede estar en su tercer embarazo y seguir siendo nulípara.",
+    "fuentes": [
+      "patient-paridad",
+      "acog-datos"
+    ]
+  },
+  {
+    "id": "limites-del-termino",
+    "tipo": "comprension",
+    "seccion": "pretermino-a-termino-y-postermino",
+    "pregunta": "Para la OMS, ¿qué semanas son pretérmino, a término y postérmino?",
+    "respuesta": "Pretérmino, menos de 37 cumplidas; a término, de 37+0 a 41+6; postérmino, 42 o más.",
+    "explicacion": "ACOG divide el término en temprano, completo y tardío. Por eso conviene escribir siempre la semana y los días.",
+    "fuentes": [
+      "cie11-guia",
+      "acog-579"
+    ]
+  },
+  {
+    "id": "limite-del-aborto",
+    "tipo": "comprension",
+    "seccion": "aborto-el-limite-cambia-segun-el-pais",
+    "pregunta": "¿Por qué no basta con escribir \"aborto espontáneo\" en una historia?",
+    "respuesta": "Porque el límite cambia: 22 semanas para la OMS, 20 en Estados Unidos y 24 en el Reino Unido.",
+    "explicacion": "La misma pérdida puede llamarse aborto en un país y muerte fetal en otro. La edad gestacional exacta evita la confusión.",
+    "fuentes": [
+      "cie11-guia",
+      "cdc-mortinato",
+      "nhs-aborto"
+    ]
+  },
+  {
+    "id": "cuatro-palabras-del-bebe",
+    "tipo": "comprension",
+    "seccion": "como-esta-colocado-el-bebe",
+    "pregunta": "¿Qué pregunta responde cada palabra: situación, presentación, posición y actitud?",
+    "respuesta": "Situación: cómo está su columna frente a la de la madre. Presentación: qué parte está más cerca de la pelvis. Posición: hacia dónde mira esa parte. Actitud: si está encogido o estirado.",
+    "explicacion": "Lo más frecuente es longitudinal, cefálica, con el occipucio hacia delante y flexionado.",
+    "fuentes": [
+      "msd-presentacion",
+      "medline-presentacion"
+    ]
+  },
+  {
+    "id": "que-busca-cada-leopold",
+    "tipo": "comprension",
+    "seccion": "las-maniobras-de-leopold",
+    "pregunta": "¿Qué busca cada una de las cuatro maniobras de Leopold?",
+    "respuesta": "La primera, qué parte está en el fondo. La segunda, de qué lado está la espalda. La tercera, qué se presenta y si está encajado. La cuarta, confirmar la presentación y cuánto ha bajado.",
+    "explicacion": "Dependen de quién palpa. Si hay duda, se confirma con ecografía.",
+    "fuentes": [
+      "sp-leopold",
+      "msd-presentacion"
+    ]
+  },
+  {
+    "id": "altura-fuera-de-lo-esperado",
+    "tipo": "aplicacion",
+    "seccion": "altura-uterina",
+    "pregunta": "En la semana 32 la altura uterina queda por debajo del percentil 10. ¿Qué haces y qué le dices a ella?",
+    "respuesta": "Reviso las semanas y la técnica, y pido una ecografía. Le digo que la medida salió distinta a lo esperado, que hay varias razones posibles y que la ecografía lo aclara.",
+    "explicacion": "La Resolución 3280 indica ecografía por debajo del percentil 10 o por encima del 90. La cinta hace sospechar; no diagnostica.",
+    "fuentes": [
+      "res-3280-2018",
+      "nice-ng201",
+      "glowm-crecimiento"
+    ]
+  },
+  {
+    "id": "corazon-que-no-se-oye",
+    "tipo": "aplicacion",
+    "seccion": "el-corazon-del-bebe",
+    "pregunta": "En un control no logras oír el corazón del bebé. ¿Qué haces?",
+    "respuesta": "Tomo el pulso de ella, la acomodo de lado y vuelvo a buscar. Si no lo oigo, pido una ecografía en ese momento y me quedo con ella.",
+    "explicacion": "No se dice \"todo está bien\" ni \"no hay latido\" sin estudio, y no se deja para el próximo control.",
+    "fuentes": [
+      "nice-ng229",
+      "figo-auscultacion"
+    ]
+  },
+  {
+    "id": "sangrado-sin-tacto",
+    "tipo": "aplicacion",
+    "seccion": "si-hay-sangrado-no-hagas-tacto-vaginal",
+    "pregunta": "Una mujer de 33 semanas llega con sangrado y sin dolor. ¿Qué no haces y qué sí?",
+    "respuesta": "No hago tacto vaginal hasta que una ecografía descarte placenta previa. Sí pido ayuda, valoro su estado y sus signos vitales, valoro el corazón del bebé y la llevo a urgencias.",
+    "explicacion": "El dedo puede causar una hemorragia grave si la placenta cubre el cuello. Que no duela no descarta otras causas.",
+    "fuentes": [
+      "msd-placenta-previa",
+      "sp-placenta-previa"
+    ]
+  }
+]

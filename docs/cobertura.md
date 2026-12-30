@@ -164,7 +164,7 @@ lección ya escrita o si el estado no es el real.
 | Trimestres | diagnostico-embarazo-edad-gestacional |  | En preparación |
 | Fecha probable de parto | diagnostico-embarazo-edad-gestacional |  | En preparación |
 | Discrepancias de datación | diagnostico-embarazo-edad-gestacional |  | En preparación |
-| Terminología obstétrica | semiologia-terminologia-obstetrica |  | En preparación |
+| Terminología obstétrica | semiologia-terminologia-obstetrica | primigesta-nulipara-y-multipara | Borrador |
 | Cordón umbilical | desarrollo-fisiologia-fetal |  | En preparación |
 | Desarrollo por semanas | desarrollo-fisiologia-fetal |  | En preparación |
 | Circulación fetal | desarrollo-fisiologia-fetal |  | En preparación |
