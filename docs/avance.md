@@ -1,6 +1,6 @@
 # Avance
 
-**Fase actual:** variantes de Práctica, lote 2 (anatomía pélvica y mama), aprobado, en un pull request sin fusionar. El arreglo de "¿De qué temas?" (pull request 20) ya está fusionado.
+**Fase actual:** barra de partes, tablas y gráficas de valores renovadas, en un pull request sin fusionar. El lote 2 de variantes (pull request 21) ya está fusionado.
 **Después:** los lotes 3 (embriología y fecundación) y 4 (historia clínica), y el grupo 2 de contenido. No empezar sin aviso.
 
 ## Hecho en Práctica, Repasar, Progreso y Ajustes

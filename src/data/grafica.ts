@@ -108,6 +108,10 @@ export interface Rango {
   /** Valor central, si la fuente lo da. */
   promedio?: number;
   detalle: string;
+  /** Cómo se nombra este criterio dentro de una frase: "FIGO", "otros textos". Con `ejemplos`, obligatorio. */
+  quien?: string;
+  /** Cómo llama a lo que queda por debajo y por encima. Con `ejemplos`, obligatorio. */
+  fuera?: [menor: string, mayor: string];
   respaldo: Respaldo[];
 }
 
@@ -117,12 +121,39 @@ export interface GraficaRangos extends Comun {
   /** Extremos y marcas del eje. */
   eje: { desde: number; hasta: number; marcas: number[] };
   rangos: Rango[];
-  /** Valores para comparar con cada rango, con la frase que los explica. No son datos: son ejemplos elegidos. */
-  ejemplos?: { pregunta: string; valores: { valor: number; frase: string }[] };
+  /** Se puede elegir un valor y ver cómo lo llama cada rango. `valores` son atajos: ejemplos elegidos, no datos. */
+  ejemplos?: { pregunta: string; que: string; valores: number[] };
   /** Lo que se ve, si no hay ejemplos. */
   frase?: string;
   fraseRespaldo?: Respaldo[];
   nota: string;
 }
 
-export type Grafica = GraficaCurvas | GraficaRangos;
+/** Cómo llama un rango a un valor. */
+export const nombreEn = (r: Rango, valor: number): string => (valor < r.desde ? r.fuera?.[0] : valor > r.hasta ? r.fuera?.[1] : undefined) ?? 'Normal';
+
+/** Lo que se ve con ese valor, en una frase. */
+export function fraseDeValor({ rangos, unidad, ejemplos }: GraficaRangos, valor: number): string {
+  const nombres = rangos.map((r) => nombreEn(r, valor).toLowerCase());
+  const inicio = `Con ${valor} ${unidad}, ${ejemplos?.que ?? ''} es`;
+  if (new Set(nombres).size === 1) return `${inicio} ${nombres[0]} con ${rangos.length === 2 ? 'los dos' : 'todos los'} rangos.`;
+  return `${inicio} ${rangos.map((r, i) => `${nombres[i]} según ${r.quien}`).join(' y ')}.`;
+}
+
+/** Un parámetro con lo normal y lo que queda a los lados. Esquemático: el ancho de cada zona no es una medida. */
+export interface Parametro {
+  nombre: string;
+  /** Qué se mira, en palabras de la consulta. */
+  mira: string;
+  /** Varias, si lo normal cambia por ejemplo con la edad. */
+  escalas: { para?: string; zonas: { nombre: string; valor: string; normal?: true }[] }[];
+  respaldo: Respaldo[];
+}
+
+export interface GraficaParametros extends Comun {
+  tipo: 'parametros';
+  parametros: Parametro[];
+  nota: string;
+}
+
+export type Grafica = GraficaCurvas | GraficaRangos | GraficaParametros;

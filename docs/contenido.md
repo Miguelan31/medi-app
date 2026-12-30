@@ -105,7 +105,7 @@ Un objeto con una gráfica por `id`; los campos están en [`src/data/grafica.ts`
 la lección molde. Todas llevan `titulo` (la conclusión, no el tema), `leer`, `practica` y `practicaRespaldo`.
 - `curvas`: `visibles` dice qué series se ven al empezar. Un caso con `comparar` muestra solo dos barras: la primera banda y la
   de `referencia`, con la parte que cambia marcada con `resalta`.
-- `rangos`: con `ejemplos`, cada valor lleva su `frase`; sin ellos, `frase` y `fraseRespaldo`.
+- `rangos`: con `ejemplos`, se desliza un valor y la app escribe la frase; sin ellos, `frase` y `fraseRespaldo`.
 
 **Regla principal:** cada estado, fase, rango y frase lleva `respaldo` con la `fuente` y la `seccion` exacta. Lo que no
 tenga respaldo no se muestra, y la gráfica lo dice. Una curva termina donde termina su respaldo. Si es un
@@ -114,11 +114,15 @@ esquema, `esquema: true` lo avisa junto al dibujo y la nota lo explica.
 | Para mostrar | Gráfica | Estado |
 | --- | --- | --- |
 | Algo que cambia en el tiempo, por momentos | `curvas` | Disponible |
-| Valores normales o cuánto varía algo | `rangos` | Disponible |
+| Cuánto varía algo, o un valor frente a varios rangos | `rangos` | Disponible |
+| Valores normales de varios parámetros | `parametros` | Disponible |
 | Hechos o etapas en orden | Línea de tiempo | Crear cuando una lección la necesite |
 | Qué hacer según el caso | Algoritmo de decisión | Crear cuando una lección la necesite |
 | Diferencias entre dos o más cuadros | Tabla de comparación | Usar una tabla |
 | Dónde está una estructura, un proceso o una maniobra | Ilustración fija | `ilustracion:id` |
+
+Los valores normales de varios parámetros van en una gráfica `parametros`: qué se mira, sus zonas y una sola normal por escala. Un rango con `ejemplos` lleva `quien` y
+`fuera` (cómo llama a lo menor y a lo mayor), con las palabras de su fuente.
 
 No pongas una gráfica si una frase o una tabla lo explica igual de bien.
 

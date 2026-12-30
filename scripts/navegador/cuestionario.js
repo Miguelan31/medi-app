@@ -128,7 +128,7 @@ comprobar('Semana: un día y 15 preguntas', /estudiaste 1 día/.test(await texto
 bd = await base();
 await p.getByRole('tab', { name: 'Memoria' }).click();
 await p.waitForTimeout(200);
-comprobar('Memoria: los tres grupos suman lo respondido', (await p.locator('.tramos-leyenda dd').allInnerTexts()).reduce((n, t) => n + Number(t), 0) === bd.repasos.length);
+comprobar('Memoria: los tres grupos suman lo respondido', (await p.locator('.progreso-leyenda dd').allInnerTexts()).reduce((n, t) => n + Number(t), 0) === bd.repasos.length);
 await p.locator('.memoria-tema').first().click();
 await p.locator('dialog .numero-valor').fill('2');
 await p.locator('dialog .boton-principal').click();

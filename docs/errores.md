@@ -2,6 +2,13 @@
 
 Léelo antes de tocar animaciones. Cada error nuevo se añade arriba, con los mismos cinco puntos.
 
+## La barra de partes parpadeaba al avanzar (29 dic 2026)
+- **Qué se vio:** al pasar de parte, la barra de arriba se estiraba desde la izquierda y dejaba un hueco debajo.
+- **Causa:** la gráfica de Memoria, en Progreso, usaba la misma clase, `tramos`. Todo el CSS viaja junto, y la barra heredó su animación y sus márgenes.
+- **Arreglo:** cada una tiene su nombre. Además, la barra ya no se funde entre partes: solo se mueve su marca.
+- **Por qué no se detectó:** las pruebas cuadro a cuadro miraban la página, no lo que ocurría dentro de la barra.
+- **Qué lo evita:** `scripts/estilos.test.ts` falla si dos archivos definen la misma clase o animación.
+
 ## Un círculo de más en los tipos sin preguntas de Práctica (29 dic 2026)
 - **Qué se vio:** en los tipos que no se podían elegir aparecía el control del navegador encima de la fila.
 - **Causa:** la opacidad de lo desactivado (0,55) se aplicaba también al control, que debe quedar invisible.

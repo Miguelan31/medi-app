@@ -7,6 +7,7 @@ import { LienzoCurvas } from './LienzoCurvas.tsx';
 /** Gráfica de una lección dentro de una pregunta: quieta y sin nada que dé la respuesta. */
 export function FiguraPregunta({ grafica, vista }: { grafica: Grafica; vista: GraficaPregunta }) {
   const dibujo = () => {
+    if (grafica.tipo === 'parametros') return null;
     if (grafica.tipo === 'rangos') return <Barras grafica={grafica} valor={vista.valor} />;
     const caso = grafica.casos.find((c) => c.id === vista.caso);
     if (!caso) return null;

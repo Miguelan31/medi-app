@@ -102,7 +102,7 @@ async function recorrer(b, { ancho, tema, letra }) {
       const { cuadros: n, desvio } = await bajar(p);
       cuadros += n;
       comprobar(`${lugar} texto y dibujos a la vez`, desvio < 1, desvio);
-      comprobar(`${lugar} leída`, (await p.locator('.tramos [data-estado=leida]').count()) === i);
+      comprobar(`${lugar} leída`, (await p.locator('.tramos [data-leido]').count()) === i);
     }
     await p.locator('.lectura-pie .boton').last().click();
     await p.waitForSelector('.tema-completado');

@@ -5,7 +5,7 @@ type Rango = GraficaRangos['rangos'][number];
 
 interface Props {
   grafica: GraficaRangos;
-  /** Una línea lo marca sobre cada barra. */
+  /** Un círculo con el número lo marca sobre cada barra. */
   valor?: number | undefined;
   cita?: (rango: Rango) => ComponentChildren;
   alLado?: (rango: Rango) => ComponentChildren;
@@ -29,7 +29,7 @@ export function Barras({ grafica: { eje, rangos, unidad }, valor, cita, alLado }
           <span class="rango-pista" aria-hidden="true">
             <span class="rango-barra" style={{ left: en(r.desde), right: `calc(100% - ${en(r.hasta)})` }} />
             {r.promedio !== undefined && <span class="rango-promedio" style={{ left: en(r.promedio) }} />}
-            {valor !== undefined && <span class="rango-ejemplo" style={{ '--en': parte(valor) }} />}
+            {valor !== undefined && <span class="rango-ejemplo" style={{ '--en': parte(valor) }}><b>{valor}</b></span>}
             {[r.desde, r.hasta].map((v) => <span key={v} class="rango-extremo" style={{ left: en(v) }}>{v}</span>)}
           </span>
         </div>

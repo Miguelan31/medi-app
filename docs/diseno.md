@@ -35,7 +35,11 @@ aquí solo se explican las reglas.
 - **Todo se desplaza junto:** ningún dibujo ni columna queda fijo. Bajo la barra de arriba y sobre la de abajo, el texto se desvanece en 28 px (`--desvanecer`).
 - **Lectura en computador:** el índice toma el sitio del menú lateral. Desde 1100 px, cada subtítulo lleva el texto y su dibujo lado a lado, desde la misma altura.
 - **Dibujos numerados:** el dibujo va antes de lo que explica. Se numera cuando al menos tres filas coinciden con sus partes; cada fila lleva el mismo número.
-- **Tablas de las lecciones:** cada fila se lee como "**Nombre.** primer dato" y, debajo, los demás con su encabezado en pequeño.
+- **Tablas de las lecciones:** una tarjeta; cada fila, con su nombre arriba y sus datos debajo, cada uno con su encabezado. Dos datos cortos quedan enfrentados,
+  con una raya de color por columna; los largos van a todo el ancho. Con un solo dato por fila, el encabezado se dice una vez, arriba.
+- **Valores normales:** gráfica `parametros`: una pregunta por fila y una tira con lo normal en oscuro y lo de fuera en claro. Es un esquema, no una escala.
+- **Rangos con ejemplos:** se desliza un valor y cada rango dice cómo lo llama.
+- **Barra de partes:** se queda quieta al cambiar de parte; solo se desliza la marca dorada. Oscuro, lo leído.
 - **Lo clínico, siempre en su recuadro:** "En la consulta", "Signo de alarma" o "Paso de seguridad", oscuro en los dos modos (`--consulta-*`) y nunca plegado.
 - **Citas:** el número va siempre con la palabra a la que acompaña; nunca empieza un renglón.
 - **Listas de fuentes:** con más de 3, plegadas y con su número. Se abren solas si un enlace lleva a ellas o al imprimir.

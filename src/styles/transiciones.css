@@ -35,6 +35,9 @@
 /* El menú es siempre el mismo: se ve en vivo, y con él su indicador. */
 ::view-transition-old(menu) { display: none; }
 ::view-transition-new(menu) { animation: none; }
+/* Entre dos partes, la barra de arriba es la misma: se ve en vivo y solo se desliza su marca. */
+[data-sentido]:not([data-arriba])::view-transition-old(arriba) { display: none; }
+[data-sentido]:not([data-arriba])::view-transition-new(arriba) { animation: none; }
 
 [data-sentido='adelante'] { --viaje: 48px; }
 [data-sentido='atras'] { --viaje: -48px; }

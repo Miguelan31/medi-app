@@ -1131,7 +1131,7 @@
     40
    ]
   },
-  "leer": "Cada barra es un rango normal. Elige un ciclo de ejemplo y mira si la línea cae dentro o fuera de cada barra.",
+  "leer": "Mueve el control o toca un ejemplo. El círculo muestra dónde cae ese ciclo en cada rango y, a la derecha, cómo lo llama cada uno.",
   "practica": "Al decir que un ciclo es normal, corto o largo, di también qué rango usas. Esta app usa el de FIGO.",
   "practicaRespaldo": [
    {
@@ -1159,6 +1159,11 @@
       "fuente": "msd-parametros",
       "seccion": "Tabla, fila Frequency"
      }
+    ],
+    "quien": "FIGO",
+    "fuera": [
+     "Frecuente",
+     "Infrecuente"
     ]
    },
    {
@@ -1176,30 +1181,182 @@
       "fuente": "bull-2019",
       "seccion": "Methods: Study design"
      }
+    ],
+    "quien": "otros textos",
+    "fuera": [
+     "Muy frecuente",
+     "Poco frecuente"
     ]
    }
   ],
   "ejemplos": {
-   "pregunta": "Ciclo de ejemplo",
+   "pregunta": "¿Cuántos días dura el ciclo?",
+   "que": "el ciclo",
    "valores": [
-    {
-     "valor": 22,
-     "frase": "Con 22 días, el ciclo es más corto que el rango de FIGO, pero cae dentro del de otros textos."
-    },
-    {
-     "valor": 28,
-     "frase": "Con 28 días, el ciclo cae dentro de los dos rangos."
-    },
-    {
-     "valor": 37,
-     "frase": "Con 37 días, el ciclo cae dentro del rango de FIGO, pero es más largo que el de otros textos."
-    },
-    {
-     "valor": 40,
-     "frase": "Con 40 días, el ciclo es más largo que los dos rangos."
-    }
+    22,
+    28,
+    37,
+    40
    ]
   },
   "nota": "Los ciclos de 22, 28, 37 y 40 días son ejemplos, no casos reales."
+ },
+ "figo": {
+  "tipo": "parametros",
+  "titulo": "Cuatro preguntas describen cualquier sangrado",
+  "leer": "Cada fila es una pregunta. La zona oscura es lo normal según FIGO y las claras, cómo se llama lo que queda fuera.",
+  "practica": "Valora cada pregunta por separado: un ciclo puede ser regular y, aun así, infrecuente.",
+  "practicaRespaldo": [
+   {
+    "fuente": "jain-2023-figo",
+    "seccion": "FIGO System 1: Frequency"
+   },
+   {
+    "fuente": "jain-2023-figo",
+    "seccion": "FIGO System 1: Regularity"
+   }
+  ],
+  "parametros": [
+   {
+    "nombre": "Frecuencia",
+    "mira": "Cada cuánto llega el ciclo",
+    "escalas": [
+     {
+      "zonas": [
+       {
+        "nombre": "Frecuente",
+        "valor": "menos de 24 días"
+       },
+       {
+        "nombre": "Normal",
+        "valor": "24 a 38 días",
+        "normal": true
+       },
+       {
+        "nombre": "Infrecuente",
+        "valor": "más de 38 días"
+       }
+      ]
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "jain-2023-figo",
+      "seccion": "FIGO System 1: Frequency"
+     },
+     {
+      "fuente": "msd-parametros",
+      "seccion": "Tabla, fila Frequency"
+     }
+    ]
+   },
+   {
+    "nombre": "Duración",
+    "mira": "Cuántos días dura el sangrado",
+    "escalas": [
+     {
+      "zonas": [
+       {
+        "nombre": "Normal",
+        "valor": "hasta 8 días",
+        "normal": true
+       },
+       {
+        "nombre": "Prolongado",
+        "valor": "más de 8 días"
+       }
+      ]
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "jain-2023-figo",
+      "seccion": "FIGO System 1: Duration"
+     },
+     {
+      "fuente": "msd-parametros",
+      "seccion": "Tabla, fila Duration"
+     }
+    ]
+   },
+   {
+    "nombre": "Regularidad",
+    "mira": "Cuánto se diferencian el ciclo más corto y el más largo",
+    "escalas": [
+     {
+      "para": "De 26 a 41 años",
+      "zonas": [
+       {
+        "nombre": "Normal",
+        "valor": "hasta 7 días",
+        "normal": true
+       },
+       {
+        "nombre": "Irregular",
+        "valor": "más de 7 días"
+       }
+      ]
+     },
+     {
+      "para": "De 18 a 25 y de 42 a 45 años",
+      "zonas": [
+       {
+        "nombre": "Normal",
+        "valor": "hasta 9 días",
+        "normal": true
+       },
+       {
+        "nombre": "Irregular",
+        "valor": "más de 9 días"
+       }
+      ]
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "jain-2023-figo",
+      "seccion": "FIGO System 1: Regularity"
+     },
+     {
+      "fuente": "msd-parametros",
+      "seccion": "Tabla, fila Regularity"
+     }
+    ]
+   },
+   {
+    "nombre": "Volumen",
+    "mira": "Cuánto sangra, según lo describe la persona",
+    "escalas": [
+     {
+      "zonas": [
+       {
+        "nombre": "Leve",
+        "valor": "le parece poco"
+       },
+       {
+        "nombre": "Normal",
+        "valor": "le parece normal",
+        "normal": true
+       },
+       {
+        "nombre": "Abundante",
+        "valor": "le parece mucho"
+       }
+      ]
+     }
+    ],
+    "respaldo": [
+     {
+      "fuente": "jain-2023-figo",
+      "seccion": "FIGO System 1: Flow volume"
+     },
+     {
+      "fuente": "msd-parametros",
+      "seccion": "Tabla, fila Volume of bleeding"
+     }
+    ]
+   }
+  ],
+  "nota": "El ancho de cada zona no es una medida. No se consultó el artículo original de FIGO, sino la revisión de Jain y el Manual MSD."
  }
 }
