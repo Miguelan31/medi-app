@@ -38,7 +38,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 45 años, sin síntomas ni factores de riesgo, pide un examen pélvico para \"descartar un cáncer de ovario\". ¿Qué le explicas?",
           "opciones": [
@@ -71,7 +70,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 29 años pide pastillas anticonceptivas. No tiene síntomas y prefiere que no le hagan un examen pélvico. ¿Qué es correcto?",
           "opciones": [
@@ -104,7 +102,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿En cuál de estas situaciones hay una indicación para proponer un examen pélvico?",
           "opciones": [
@@ -137,7 +134,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante afirma: \"Toda consulta ginecológica incluye un examen pélvico\". ¿Qué corriges?",
           "opciones": [
@@ -208,7 +204,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 24 años acepta un examen pélvico y pide que entre su hermana. ¿La hermana reemplaza al acompañante clínico?",
           "opciones": [
@@ -237,7 +232,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Durante un examen pélvico, una mujer de 37 años pide parar. La acompañante clínica opina que falta poco y que conviene terminar. ¿Qué corresponde?",
           "opciones": [
@@ -266,7 +260,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué se ofrece también un acompañante clínico en el examen de mama?",
           "opciones": [
@@ -295,7 +288,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué diferencia al acompañante de la paciente del acompañante clínico?",
           "opciones": [
@@ -361,7 +353,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente de 15 años llega con su padre, que responde por ella y no quiere salir. Según la Resolución 3280 de 2018, ¿qué conviene hacer?",
           "opciones": [
@@ -390,7 +381,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una adolescente de 16 años ya conversó a solas contigo. Acepta el examen físico y pide que entre su madre. Según la Resolución 3280 de 2018, ¿qué corresponde?",
           "opciones": [
@@ -419,7 +409,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la Resolución 3280 de 2018, ¿de qué depende que el padre o la madre estén en el examen físico?",
           "opciones": [
@@ -448,7 +437,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Para qué sirve que la primera parte de la consulta con una adolescente sea a solas?",
           "opciones": [
@@ -518,7 +506,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 35 años tiene un embarazo confirmado. Antes tuvo un parto a término y una mola. ¿Cuál es su gravidez?",
           "opciones": [
@@ -547,7 +534,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 40 años tuvo dos partos a término, uno de ellos de gemelos, y un aborto. Sus tres hijos viven. ¿Cómo se anota con el sistema TPAL?",
           "opciones": [
@@ -576,7 +562,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué cuenta la gravidez?",
           "opciones": [
@@ -605,7 +590,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En una nota se lee G4 P1-1-2-3. ¿Cómo puede haber tres hijos vivos con solo dos partos?",
           "opciones": [
@@ -671,7 +655,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En la historia clínica de una mujer de 31 años, un estudiante anotó: \"G2 P1\", con fecha, hora, nombre y firma. Según la Resolución 1995 de 1999, ¿qué debe cambiar?",
           "opciones": [
@@ -700,7 +683,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 48 años aceptó el examen de mama y rechazó el tacto bimanual. ¿Cómo lo registras?",
           "opciones": [
@@ -729,7 +711,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué anotación cumple la Resolución 1995 de 1999?",
           "opciones": [
@@ -758,7 +739,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Si la historia clínica se escribe sin siglas, ¿para qué se aprenden G y P?",
           "opciones": [
@@ -828,7 +808,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "A una mujer de 27 años le duelen las relaciones sexuales y también los días de la menstruación. ¿Cómo describes los dos síntomas?",
           "opciones": [
@@ -861,7 +840,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 33 años dice que tiene \"dismenorrea\". Al preguntarle, el dolor genital aparece después de las relaciones y nunca con la menstruación. ¿Qué concluyes?",
           "opciones": [
@@ -894,7 +872,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué pregunta ayuda más a distinguir dispareunia de dismenorrea?",
           "opciones": [
@@ -927,7 +904,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un texto dice: \"La dispareunia es el dolor que ocurre solo durante la relación sexual\". ¿Qué corriges?",
           "opciones": [
@@ -993,7 +969,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 42 años trae un informe que solo dice \"menometrorragia\". ¿Qué le preguntas para describir su sangrado como recomienda FIGO?",
           "opciones": [
@@ -1022,7 +997,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos informes dicen \"menorragia\". Al preguntar, una paciente sangra muchos días y la otra, pocos días pero en gran cantidad. ¿Qué muestra este ejemplo?",
           "opciones": [
@@ -1051,7 +1025,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué nota sigue la recomendación de FIGO para describir un sangrado?",
           "opciones": [
@@ -1080,7 +1053,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Ya anotaste frecuencia, duración y regularidad de un sangrado. Según FIGO, ¿qué falta?",
           "opciones": [
@@ -1146,7 +1118,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 43 años, sin síntomas, pregunta qué tamización de mama le corresponde en Colombia. ¿Qué le explicas?",
           "opciones": [
@@ -1175,7 +1146,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 34 años nota un bulto en la mama. Le dicen que vuelva a los 40, cuando le toque el examen clínico anual. ¿Cuál es el error?",
           "opciones": [
@@ -1208,7 +1178,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Según la Resolución 3280 de 2018, ¿qué se añade a los 50 años en una mujer sin síntomas?",
           "opciones": [
@@ -1237,7 +1206,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Las guías no coinciden en el examen clínico de mama para mujeres sin síntomas. ¿Qué se sigue en Colombia desde los 40 años?",
           "opciones": [
@@ -1308,7 +1276,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 32 años tiene un bulto nuevo en la mama. Le duele más antes de la menstruación y pregunta si puede esperar unos meses. ¿Qué es correcto?",
           "opciones": [
@@ -1337,7 +1304,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos mujeres de 45 años tienen un bulto nuevo sin explicación en la mama. A una le duele y a la otra no. ¿A cuál hay que estudiar?",
           "opciones": [
@@ -1366,7 +1332,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué papel tiene el dolor al valorar un bulto en la mama?",
           "opciones": [
@@ -1400,7 +1365,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Alguien dice: \"Si el bulto duele, no es cáncer\". ¿Qué respondes?",
           "opciones": [
@@ -1466,7 +1430,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 44 años consulta por un bulto en la mama izquierda y acepta el examen. Empiezas a palpar la derecha y pregunta por qué. ¿Qué le explicas?",
           "opciones": [
@@ -1495,7 +1458,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 50 años tiene secreción por el pezón derecho y acepta el examen. Ya hiciste la inspección. ¿En qué orden sigues?",
           "opciones": [
@@ -1524,7 +1486,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Cuándo importa por qué mama se empieza la palpación?",
           "opciones": [
@@ -1553,7 +1514,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un estudiante quiere palpar solo la mama que tiene el bulto, para terminar antes. ¿Qué se pierde?",
           "opciones": [
@@ -1619,7 +1579,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 28 años acepta el espéculo. Al introducirlo siente mucha molestia hacia delante y pide parar. ¿Qué corresponde?",
           "opciones": [
@@ -1652,7 +1611,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Con el permiso de la paciente, un estudiante va a introducir el espéculo cerrado y apunta hacia el pubis. ¿Qué le corriges antes de que siga?",
           "opciones": [
@@ -1681,7 +1639,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dato de la anatomía explica que el espéculo se dirija hacia el sacro?",
           "opciones": [
@@ -1710,7 +1667,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En el tacto bimanual, ¿qué cuidado tiene la misma razón que dirigir el espéculo hacia atrás?",
           "opciones": [
@@ -1776,7 +1732,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 38 años acepta el espéculo. Su útero está en anteversión y no logras ver el cuello. ¿Qué haces?",
           "opciones": [
@@ -1805,7 +1760,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En un examen que la paciente aceptó, no ves el cuello con el espéculo hacia atrás. Lo retiras un poco, lo diriges hacia delante y aparece. ¿Qué posición del útero lo explica?",
           "opciones": [
@@ -1834,7 +1788,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué relación hay entre la inclinación del cuerpo del útero y la dirección del cuello?",
           "opciones": [
@@ -1863,7 +1816,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "No ves el cuello con el espéculo. ¿Para qué te sirve saber la posición del útero?",
           "opciones": [
@@ -1930,7 +1882,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 39 años tiene sangrado poscoital desde hace meses. Su citología reciente es normal. Con su permiso pones el espéculo y ves una úlcera en el cuello. ¿Qué corresponde?",
           "opciones": [
@@ -1964,7 +1915,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "En Colombia, el cuello de una mujer de 52 años tiene aspecto de cáncer invasor. No se ha hecho la prueba de tamización. ¿Qué va primero?",
           "opciones": [
@@ -1993,7 +1943,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué una citología normal no basta cuando se ve una lesión en el cuello?",
           "opciones": [
@@ -2006,7 +1955,7 @@
             {
               "id": "b",
               "texto": "Porque la citología solo sirve después de los 50 años",
-              "porque": "Lo que cambia aquí es que hay una lesión visible, no la edad."
+              "porque": "No es cierto: también se usa antes de esa edad. Lo que cambia aquí es que hay una lesión visible."
             },
             {
               "id": "c",
@@ -2022,7 +1971,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "Un colega dice: \"Hay una lesión en el cuello, pero la citología es normal: que espere a la próxima\". ¿Qué respondes?",
           "opciones": [
@@ -2089,7 +2037,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 36 años con una cirugía pélvica previa acepta el tacto bimanual. Su útero tiene tamaño normal, pero no se mueve. ¿Qué puede explicarlo?",
           "opciones": [
@@ -2118,7 +2065,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Dos mujeres con prueba de embarazo negativa aceptan el tacto bimanual. El útero de la primera es grande, irregular y móvil. El de la segunda tiene tamaño normal y está fijo. ¿Qué sugiere cada uno?",
           "opciones": [
@@ -2147,7 +2093,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué causas pueden dejar fijo el útero?",
           "opciones": [
@@ -2176,7 +2121,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "En una nota del tacto bimanual solo se lee \"útero de tamaño normal\". ¿Por qué es incompleta?",
           "opciones": [
@@ -2243,7 +2187,6 @@
       "variantes": [
         {
           "id": "v1",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 23 años que toma anticonceptivos tiene dolor pélvico. Acepta el tacto y le duele un anexo. Cree que no hace falta una prueba de embarazo. ¿Qué es correcto?",
           "opciones": [
@@ -2272,7 +2215,6 @@
         },
         {
           "id": "v2",
-          "borrador": true,
           "tipo": "caso",
           "enunciado": "Una mujer de 30 años tiene flujo y dolor al mover el cuello. Se piensa en una infección pélvica, pero la prueba de embarazo es positiva. ¿Qué cambia?",
           "opciones": [
@@ -2301,7 +2243,6 @@
         },
         {
           "id": "v3",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Por qué el dolor al mover el cuello no basta para diagnosticar una infección pélvica?",
           "opciones": [
@@ -2330,7 +2271,6 @@
         },
         {
           "id": "v4",
-          "borrador": true,
           "tipo": "concepto",
           "enunciado": "¿Qué dato hace que el dolor al mover el cuello obligue a pensar en un embarazo ectópico?",
           "opciones": [
